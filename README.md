@@ -170,13 +170,21 @@ it is not silently ignored before assuming it was committed.**
 
 ## Still to do
 
+**The endpoint models are the work.** Fifteen endpoints, each needing data
+collection, curation, model building and evaluation on honest splits. That is by
+far the largest remaining effort and it is what turns the seven property models
+into an actual screening tool. See *What's coming* above.
+
+Supporting that:
+
 - Gas-phase DFT bond dissociation energies for the fluorinated LD50 set.
-- Atmospheric OH rate is the one endpoint of the fifteen with no data yet.
+- Atmospheric OH rate, the one endpoint of the fifteen with no data yet.
 - Per-atom partial charges as graph-network node features, to give the networks
   charge information the current molecule-level features cannot carry.
-- `Fables_attempt/` is the endpoint campaign and belongs at
-  `research/endpoint_campaign/`. The move is pending because long-running jobs
-  currently hold files open in it.
+
+Housekeeping: `Fables_attempt/` is the endpoint campaign and belongs at
+`research/endpoint_campaign/`. The move is pending because long-running jobs
+currently hold files open in it.
 
 ---
 
