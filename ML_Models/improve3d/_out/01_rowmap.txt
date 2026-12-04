@@ -1,0 +1,20 @@
+reduction gated: 830 rows, 830 molecules
+reduction after Tukey: kept 825, dropped 5
+reduction charge classes: {'Neutral': 551, 'Anionic': 274}
+  reduction y        identical: True
+  reduction groups   identical: True
+  reduction charge   identical: True
+
+dipole gated: 2832 rows, 881 molecules
+dipole after stratified Tukey: kept 2827, dropped 5
+dipole charge classes: {'Neutral': 1925, 'Anionic': 902}
+  dipole y        identical: True
+  dipole groups   identical: True
+  dipole charge   identical: True
+  dipole solvent  identical: True
+
+row maps verified and written.
+reduction: n=825 median -1.954 IQR 0.653 middle60 [-2.324,-1.419] frac within +/-0.25 of median 0.447
+dipole: n=2827 median 4.474 IQR 6.131 middle60 [2.370,10.662] frac within +/-0.25 of median 0.059
+
+unique SMILES needing a conformer: 882

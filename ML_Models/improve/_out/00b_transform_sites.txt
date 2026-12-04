@@ -1,0 +1,27 @@
+RAW?     C:\Users\nateb\Documents\ML\predict.py:175: solvent_onehot = encoder.transform([[solvent]]).flatten()
+RAW?     C:\Users\nateb\Documents\ML\App\bde_utils.py:63: solvent_encoded = solvent_encoder.transform([[solvent]]).flatten()
+RAW?     C:\Users\nateb\Documents\ML\App\solvent_model_utils.backup-2026-11-06.py:210: solv = encoders["solvent"].transform([[solvent]]).flatten()
+RAW?     C:\Users\nateb\Documents\ML\App\solvent_model_utils.backup-2026-11-06.py:211: proto = encoders["protonation"].transform([[protonation]]).flatten()
+RAW?     C:\Users\nateb\Documents\ML\App\solvent_model_utils.backup-2026-11-06.py:234: encoders["solvent"].transform([[solvent]]).flatten(),
+RAW?     C:\Users\nateb\Documents\ML\App\solvent_model_utils.backup-2026-11-06.py:235: encoders["protonation"].transform([[protonation]]).flatten(),
+RAW?     C:\Users\nateb\Documents\ML\App\solvent_model_utils.py:348: blocks.append(encoders["solvent"].transform([[value]]).flatten().astype(float))
+RAW?     C:\Users\nateb\Documents\ML\App\solvent_model_utils.py:353: blocks.append(chg.transform([[value]]).flatten().astype(float))
+MATCHED  C:\Users\nateb\Documents\ML\App\solvent_model_utils.py:391: encoders["solvent"].transform([[match_category(solvent, encoders["solvent"])]]).flatten(),
+MATCHED  C:\Users\nateb\Documents\ML\App\solvent_model_utils.py:392: chg.transform([[match_category(protonation, chg)]]).flatten(),
+RAW?     C:\Users\nateb\Documents\ML\Fables_attempt\02_bde_audit.py:85: X[i, 6144:]     = SOLV.transform([[r.Solvent]]).flatten()
+RAW?     C:\Users\nateb\Documents\ML\Fables_attempt\05_build_matrix.py:131: conehot = cenc.transform(np.array(cvals).reshape(-1, 1))
+RAW?     C:\Users\nateb\Documents\ML\Fables_attempt\05_build_matrix.py:140: one = enc["solvent"].transform([[sv]])
+RAW?     C:\Users\nateb\Documents\ML\Fables_attempt\audit3\30_bde_bondtype_error.py:92: SOL = enc.transform(hold[["Solvent"]])
+RAW?     C:\Users\nateb\Documents\ML\Fables_attempt\rebuilds\lib\graph_features.py:108: sol = enc.transform(pd.DataFrame({"Solvent": [solvent]}))[0]
+RAW?     C:\Users\nateb\Documents\ML\Fables_attempt\rebuilds\lib\make_notebook.py:162: Xb_tr, Xb_te = sc.transform(W_tr), sc.transform(W_te)
+RAW?     C:\Users\nateb\Documents\ML\Fables_attempt\rebuilds\lib\make_notebook.py:252: return np.hstack([Xa_tr, s_.transform(a)]), np.hstack([Xa_te, s_.transform(b)])
+RAW?     C:\Users\nateb\Documents\ML\Fables_attempt\rebuilds\lib\make_notebook.py:305: Ftr_s = _sa.transform(np.nan_to_num(feat_tr[_allc].to_numpy(float), nan=0, posinf=0, neginf=0))
+RAW?     C:\Users\nateb\Documents\ML\Fables_attempt\rebuilds\lib\make_notebook.py:306: Fte_s = _sa.transform(np.nan_to_num(feat_te[_allc].to_numpy(float), nan=0, posinf=0, neginf=0))
+RAW?     C:\Users\nateb\Documents\ML\Fables_attempt\rebuilds\lib\opera_rebuild.py:122: A, B = sc.transform(Xtr[cols]), sc.transform(Xte[cols])
+RAW?     C:\Users\nateb\Documents\ML\Fables_attempt\rebuilds\lib\pfas_dft_features.py:283: sol = enc.transform(pd.DataFrame({"Solvent": [solvent]}))[0]
+RAW?     C:\Users\nateb\Documents\ML\ML_Models\bde_predict_scalars.py:30: sol = enc.transform(pd.DataFrame({"Solvent": [SOLVENT]}))[0]
+RAW?     C:\Users\nateb\Documents\ML\ML_Models\improve\00b_scan_transforms.py:3: Find every .py under ML\ that calls an encoder .transform(...) -- i.e. every
+RAW?     C:\Users\nateb\Documents\ML\src\bde_utils.py:63: solvent_encoded = solvent_encoder.transform([[solvent]]).flatten()
+RAW?     C:\Users\nateb\Documents\ML\src\property_utils.backup-2026-11-06.py:101: proto_encoded = encoders['protonation'].transform([[proto]]).flatten()
+RAW?     C:\Users\nateb\Documents\ML\src\property_utils.py:194: b = encoders['solvent'].transform([[solvent_value]]).flatten().astype(float)
+RAW?     C:\Users\nateb\Documents\ML\src\property_utils.py:200: b = charge_enc.transform([[charge_value]]).flatten().astype(float)

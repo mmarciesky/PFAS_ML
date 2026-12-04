@@ -1,0 +1,76 @@
+3D block after hygiene filter: 885 columns (of 912), of which core = 11
+core columns: ['D3_Asphericity', 'D3_Eccentricity', 'D3_InertialShapeFactor', 'D3_NPR1', 'D3_NPR2', 'D3_PMI1', 'D3_PMI2', 'D3_PMI3', 'D3_RadiusOfGyration', 'D3_SpherocityIndex', 'D3_PBF']
+
+reduction: X (825, 2236)  n_cat 2050  2D descriptors 186  rows without a conformer 0
+
+dipole: X (2827, 2240)  n_cat 2054  2D descriptors 186  rows without a conformer 0
+
+====================================================================================================
+REDUCTION  --  selection seeds [42, 43, 44, 45, 46]
+====================================================================================================
+baseline                           MAE 0.2624 +/- 0.0455   RMSE 0.3868 +/- 0.0719   R2 0.7109 +/- 0.0703
+                                  Anionic MAE 0.2252+/-0.0654 R2 0.751 | Neutral MAE 0.2787+/-0.0415 R2 0.667   [2236 cols, 10.2s]
++3D core                           MAE 0.2702 +/- 0.0414   RMSE 0.3929 +/- 0.0703   R2 0.7026 +/- 0.0648
+                                  Anionic MAE 0.2377+/-0.0509 R2 0.747 | Neutral MAE 0.2849+/-0.0404 R2 0.656   [2247 cols, 10.7s]
++3D full                           MAE 0.2926 +/- 0.0372   RMSE 0.4134 +/- 0.0597   R2 0.6738 +/- 0.0293
+                                  Anionic MAE 0.2615+/-0.0457 R2 0.721 | Neutral MAE 0.3063+/-0.0394 R2 0.627   [3121 cols, 78.9s]
+3D only core                       MAE 0.2844 +/- 0.0416   RMSE 0.4131 +/- 0.0754   R2 0.6712 +/- 0.0765
+                                  Anionic MAE 0.2571+/-0.0518 R2 0.720 | Neutral MAE 0.2967+/-0.0445 R2 0.619   [2061 cols, 5.6s]
+3D only full                       MAE 0.3184 +/- 0.0437   RMSE 0.4528 +/- 0.0690   R2 0.6081 +/- 0.0538
+                                  Anionic MAE 0.3005+/-0.0352 R2 0.618 | Neutral MAE 0.3264+/-0.0571 R2 0.580   [2935 cols, 73.8s]
+
+  baseline MAE 0.2624 +/- 0.0455   (sd is the spread a gain has to beat)
+  +3D core       delta +0.0079  paired mean +0.0079 +/- 0.0103  (wins 2/5 seeds)  |delta| > pooled sd (0.0615): False
+  +3D full       delta +0.0302  paired mean +0.0302 +/- 0.0330  (wins 1/5 seeds)  |delta| > pooled sd (0.0588): False
+  3D only core   delta +0.0220  paired mean +0.0220 +/- 0.0334  (wins 2/5 seeds)  |delta| > pooled sd (0.0616): False
+  3D only full   delta +0.0561  paired mean +0.0561 +/- 0.0373  (wins 0/5 seeds)  |delta| > pooled sd (0.0631): False
+
+  gain share by block, +3D core (seed 42): cat 66.9%  2D 30.8%  core 2.3%
+
+  gain share by block, +3D full (seed 42): GETAWAY 26.1%  cat 21.6%  2D 17.2%  MORSE 9.8%  core 9.7%  WHIM 7.2%  RDF 4.4%  AUTOCORR3D 4.0%
+  top 3D features by gain: D3_PMI1 16, GETAWAY_191 14, D3_InertialShapeFactor 6, WHIM_61 5, GETAWAY_33 4, GETAWAY_94 3, GETAWAY_255 3, GETAWAY_44 2, GETAWAY_96 2, RDF_31 2, WHIM_111 2, GETAWAY_186 1, GETAWAY_165 1, GETAWAY_169 1, AUTOCORR3D_52 1
+
+====================================================================================================
+DIPOLE  --  selection seeds [42, 43, 44, 45, 46]
+====================================================================================================
+baseline                           MAE 1.0227 +/- 0.0642   RMSE 1.5833 +/- 0.1196   R2 0.9287 +/- 0.0112
+                                  Anionic MAE 1.6337+/-0.1181 R2 0.856 | Neutral MAE 0.7270+/-0.0486 R2 0.724   [2240 cols, 10.7s]
++3D core                           MAE 1.0375 +/- 0.0583   RMSE 1.5935 +/- 0.0983   R2 0.9279 +/- 0.0094
+                                  Anionic MAE 1.6520+/-0.1238 R2 0.855 | Neutral MAE 0.7414+/-0.0719 R2 0.716   [2251 cols, 11.5s]
++3D full                           MAE 1.0887 +/- 0.0979   RMSE 1.7658 +/- 0.2266   R2 0.9111 +/- 0.0193
+                                  Anionic MAE 1.8476+/-0.2140 R2 0.800 | Neutral MAE 0.7210+/-0.0491 R2 0.738   [3125 cols, 89.1s]
+3D only core                       MAE 1.1077 +/- 0.1120   RMSE 1.7676 +/- 0.1789   R2 0.9107 +/- 0.0186
+                                  Anionic MAE 1.8415+/-0.2139 R2 0.807 | Neutral MAE 0.7542+/-0.1006 R2 0.719   [2065 cols, 6.5s]
+3D only full                       MAE 1.1963 +/- 0.1475   RMSE 2.0079 +/- 0.3428   R2 0.8841 +/- 0.0336
+                                  Anionic MAE 2.1130+/-0.3245 R2 0.723 | Neutral MAE 0.7532+/-0.0907 R2 0.721   [2939 cols, 81.2s]
+
+  baseline MAE 1.0227 +/- 0.0642   (sd is the spread a gain has to beat)
+  +3D core       delta +0.0148  paired mean +0.0148 +/- 0.0275  (wins 1/5 seeds)  |delta| > pooled sd (0.0868): False
+  +3D full       delta +0.0660  paired mean +0.0660 +/- 0.0478  (wins 1/5 seeds)  |delta| > pooled sd (0.1171): False
+  3D only core   delta +0.0850  paired mean +0.0850 +/- 0.0875  (wins 1/5 seeds)  |delta| > pooled sd (0.1291): False
+  3D only full   delta +0.1736  paired mean +0.1736 +/- 0.0958  (wins 0/5 seeds)  |delta| > pooled sd (0.1609): True
+
+  gain share by block, +3D core (seed 42): cat 51.6%  2D 43.7%  core 4.8%
+
+  gain share by block, +3D full (seed 42): cat 38.7%  RDF 22.7%  2D 12.9%  GETAWAY 10.7%  MORSE 7.1%  WHIM 4.0%  AUTOCORR3D 3.5%  core 0.4%
+  top 3D features by gain: RDF_121 3234, RDF_123 2015, RDF_61 887, RDF_132 813, GETAWAY_187 769, GETAWAY_85 441, WHIM_44 363, WHIM_11 352, AUTOCORR3D_11 322, MORSE_71 318, MORSE_135 262, MORSE_3 259, RDF_30 228, GETAWAY_225 202, GETAWAY_100 179
+
+====================================================================================================
+HELD-BACK SEEDS [47, 48, 49, 50, 51] -- baseline vs the best-looking 3D arm, not selected on
+====================================================================================================
+
+reduction: best 3D arm on selection seeds = +3D core (MAE 0.2702 vs baseline 0.2624)
+  baseline                           MAE 0.2509 +/- 0.0422   RMSE 0.3907 +/- 0.0760   R2 0.7244 +/- 0.0535
+                                  Anionic MAE 0.2383+/-0.0248 R2 0.750 | Neutral MAE 0.2569+/-0.0553 R2 0.684
+  +3D core                           MAE 0.2628 +/- 0.0442   RMSE 0.4042 +/- 0.0765   R2 0.7040 +/- 0.0608
+                                  Anionic MAE 0.2379+/-0.0171 R2 0.749 | Neutral MAE 0.2748+/-0.0586 R2 0.651
+  held-back paired delta +0.0119 +/- 0.0075  (wins 0/5 seeds)
+
+dipole: best 3D arm on selection seeds = +3D core (MAE 1.0375 vs baseline 1.0227)
+  baseline                           MAE 0.9781 +/- 0.0995   RMSE 1.5263 +/- 0.1517   R2 0.9262 +/- 0.0147
+                                  Anionic MAE 1.5683+/-0.2412 R2 0.862 | Neutral MAE 0.7168+/-0.1061 R2 0.667
+  +3D core                           MAE 0.9720 +/- 0.1017   RMSE 1.5238 +/- 0.1557   R2 0.9265 +/- 0.0142
+                                  Anionic MAE 1.5748+/-0.2933 R2 0.858 | Neutral MAE 0.7055+/-0.1007 R2 0.680
+  held-back paired delta -0.0061 +/- 0.0346  (wins 4/5 seeds)
+
+wrote C:\Users\nateb\Documents\ML\ML_Models\improve3d\_out\03_arms.json

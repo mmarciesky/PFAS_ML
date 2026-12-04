@@ -1,0 +1,64 @@
+X (2827, 2240)  N_CAT 2054  rows 2,827  molecules 879
+rows by charge class: {np.str_('Anionic'): 902, np.str_('Neutral'): 1925}
+selection seeds [42, 43, 44, 45, 46]   held-back check seeds [47, 48, 49, 50, 51]
+
+==============================================================================================================
+SELECTION SEEDS 42-46
+==============================================================================================================
+baseline: 5c config, FIXED params        MAE 1.0227 +/- 0.0642   RMSE 1.583 +/- 0.120   R2 0.9287 +/- 0.0112
+                                        Anionic MAE 1.6337+/-0.1181 R2 0.856 (n~139) | Neutral MAE 0.7270+/-0.0486 R2 0.724 (n~285)
+A1 class weight anion x1.5               MAE 1.0421 +/- 0.0581   RMSE 1.612 +/- 0.119   R2 0.9263 +/- 0.0091
+                                        Anionic MAE 1.6699+/-0.1474 R2 0.850 (n~139) | Neutral MAE 0.7406+/-0.0457 R2 0.720 (n~285)
+A2 class weight anion x2.13 (inv freq)   MAE 1.0491 +/- 0.0566   RMSE 1.586 +/- 0.113   R2 0.9287 +/- 0.0083
+                                        Anionic MAE 1.6543+/-0.1468 R2 0.859 (n~139) | Neutral MAE 0.7581+/-0.0525 R2 0.712 (n~285)
+A3 class weight anion x3.0               MAE 1.0508 +/- 0.0542   RMSE 1.614 +/- 0.114   R2 0.9261 +/- 0.0092
+                                        Anionic MAE 1.6398+/-0.1420 R2 0.853 (n~139) | Neutral MAE 0.7672+/-0.0421 R2 0.709 (n~285)
+B  charge x descriptor interaction       MAE 1.0461 +/- 0.0784   RMSE 1.592 +/- 0.129   R2 0.9278 +/- 0.0128
+                                        Anionic MAE 1.7214+/-0.0946 R2 0.851 (n~139) | Neutral MAE 0.7181+/-0.0676 R2 0.734 (n~285)
+C  log1p target                          MAE 1.0297 +/- 0.0620   RMSE 1.611 +/- 0.105   R2 0.9261 +/- 0.0110
+                                        Anionic MAE 1.6625+/-0.0692 R2 0.851 (n~139) | Neutral MAE 0.7242+/-0.0757 R2 0.715 (n~285)
+D1 log1p + interaction                   MAE 1.0436 +/- 0.0700   RMSE 1.640 +/- 0.145   R2 0.9234 +/- 0.0130
+                                        Anionic MAE 1.7192+/-0.1098 R2 0.844 (n~139) | Neutral MAE 0.7146+/-0.0678 R2 0.708 (n~285)
+D2 log1p + anion x2.13                   MAE 1.0506 +/- 0.0888   RMSE 1.657 +/- 0.154   R2 0.9218 +/- 0.0134
+                                        Anionic MAE 1.7391+/-0.1623 R2 0.839 (n~139) | Neutral MAE 0.7179+/-0.0683 R2 0.714 (n~285)
+
+(93s so far)
+
+==============================================================================================================
+E  retune on the FIVE-SEED mean (30 trials) -- 5c's study used single-split CV MAE and lost
+==============================================================================================================
+  trial   0  5-seed MAE 1.0627 +/- 0.0803  (108s)
+  trial   5  5-seed MAE 1.0745 +/- 0.0607  (159s)
+  trial  10  5-seed MAE 1.0323 +/- 0.0668  (234s)
+  trial  15  5-seed MAE 1.0328 +/- 0.0764  (343s)
+  trial  20  5-seed MAE 1.0586 +/- 0.0786  (465s)
+  trial  25  5-seed MAE 1.0423 +/- 0.0501  (571s)
+best 5-seed objective 1.0308
+best params {"n_estimators": 1151, "max_depth": 7, "learning_rate": 0.02042159155808536, "subsample": 0.6846691841535699, "colsample_bytree": 0.9023421628211232, "min_child_weight": 5, "gamma": 0.19067116461541878, "reg_alpha": 0.25902814747974007, "reg_lambda": 1.4872980558656173}
+E  retuned (5-seed objective)            MAE 1.0308 +/- 0.0717   RMSE 1.593 +/- 0.152   R2 0.9278 +/- 0.0132
+                                        Anionic MAE 1.6373+/-0.1160 R2 0.858 (n~139) | Neutral MAE 0.7366+/-0.0540 R2 0.708 (n~285)
+
+==============================================================================================================
+HELD-BACK CHECK SEEDS 47-51 -- baseline vs every variant that looked better
+==============================================================================================================
+baseline: 5c config, FIXED params  [check] MAE 0.9775 +/- 0.0996   RMSE 1.526 +/- 0.152   R2 0.9262 +/- 0.0147
+                                        Anionic MAE 1.5683+/-0.2412 R2 0.862 (n~134) | Neutral MAE 0.7159+/-0.1064 R2 0.667 (n~292)
+
+==============================================================================================================
+VERDICT
+==============================================================================================================
+baseline [select]: overall MAE 1.0227 +/- 0.0642, Anionic 1.6337 +/- 0.1181
+
+variant                                     dMAE sel   spread  dAnion sel  dMAE chk  inside noise?
+A1 class weight anion x1.5                   +0.0195   0.0642     +0.0363      +nan            yes
+A2 class weight anion x2.13 (inv freq)       +0.0265   0.0642     +0.0206      +nan            yes
+A3 class weight anion x3.0                   +0.0281   0.0642     +0.0061      +nan            yes
+B  charge x descriptor interaction           +0.0234   0.0784     +0.0877      +nan            yes
+C  log1p target                              +0.0070   0.0642     +0.0288      +nan            yes
+D1 log1p + interaction                       +0.0209   0.0700     +0.0855      +nan            yes
+D2 log1p + anion x2.13                       +0.0279   0.0888     +0.1055      +nan            yes
+E  retuned (5-seed objective)                +0.0082   0.0717     +0.0036      +nan            yes
+
+A negative dMAE is an improvement. 'inside noise? yes' means the change is smaller than the split-to-split spread and is NOT a claimable win, whatever its sign. dMAE chk is the same comparison on the held-back seeds.
+
+done in 694 s

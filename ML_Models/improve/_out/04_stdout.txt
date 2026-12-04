@@ -1,0 +1,16 @@
+dipole_moment_debye: 2,832 rows, 881 molecules (after gating)
+              count    mean    std    min     max
+charge_class                                     
+Anionic         904  13.057  6.185  1.183  48.673
+Neutral        1928   3.597  2.167  0.000  14.120
+
+stratified Tukey screen: kept 2,827, dropped 5
+              count     min     max
+charge_class                       
+Anionic           2  48.662  48.673
+Neutral           3  10.873  14.120
+solvent categories: ['DMSO', 'Gas', 'OCT', 'Water']
+charge categories : ['Anionic', 'Neutral']
+all2d: keeping 186 of 217 RDKit 2D descriptors
+X (2827, 2240)  N_CAT 2054  y range [0.000, 41.896]
+cached -> C:\Users\nateb\Documents\ML\ML_Models\improve\_cache\dipole_5c.npz

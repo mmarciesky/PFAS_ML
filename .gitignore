@@ -18,11 +18,21 @@ env/
 *.pt
 *.pth
 *.safetensors
+*.ckpt
 *.joblib
 *.pkl
-*.ckpt
-ML_Models/pfas_gpt2_finetuned/
 **/checkpoint-*/
+
+# ...but the DEPLOYED property models must stay in the repo: the app loads
+# them at startup and they are only a few MB each. Without these a fresh
+# clone cannot run.
+!ML_Models/*.pkl
+!ML_Models/*.json
+# superseded scratch inside ML_Models, which should NOT come back
+ML_Models/*_tmp_model.pkl
+ML_Models/*_tmp_metadata.json
+ML_Models/*_v3_backup_*
+ML_Models/optuna_study.pkl
 
 # ---- Large data and caches ----
 # Kept on disk, not in git. See README for how to obtain or rebuild.

@@ -1,0 +1,29 @@
+MAE judged against where the data lives (sorted by MAE/IQR):
+                                  model     unit    MAE     R2  prop_IQR  MAE_over_IQR  MAE_over_SD  MAE_pct_p1_p99 verdict_original verdict_scaled
+               BDE (deployed, Oct 2026) kcal/mol 1.1452 0.9797   27.2096        0.0421       0.0450          1.1723             None         STRONG
+BDE (archived parent-holdout, Jun 2026) kcal/mol 1.6337 0.9676   27.2096        0.0600       0.0642          1.6723             None         STRONG
+                          homo_lumo_gap       eV 0.2118 0.9444    2.4481        0.0865       0.1327          3.2831           STRONG         STRONG
+                                 logKaw      NaN 0.5689 0.9481    5.3958        0.1054       0.1489          3.2439           STRONG         STRONG
+                    oxidation_potential V vs SHE 0.2063 0.8756    1.7483        0.1180       0.1903          4.7626           STRONG         STRONG
+                                 logKow      NaN 0.2959 0.8885    1.8427        0.1606       0.2176          4.5392           STRONG         USABLE
+                          dipole_moment    Debye 1.2077 0.8970    6.1707        0.1957       0.2046          4.6215           STRONG         USABLE
+                    reduction_potential V vs SHE 0.2732 0.6585    0.6612        0.4132       0.3647          7.3467           USABLE           WEAK
+
+verdict rule: MAE/IQR <= 0.15 -> STRONG; <= 0.33 -> USABLE; else WEAK  (a judgement threshold, see the docstring)
+
+verdict changes vs the R2-driven column:
+  logKow                 STRONG -> USABLE  (R2 0.889 but MAE/IQR 0.161)
+  dipole_moment          STRONG -> USABLE  (R2 0.897 but MAE/IQR 0.196)
+  reduction_potential    USABLE -> WEAK  (R2 0.658 but MAE/IQR 0.413)
+
+Caveat that matters: model_analysis_summary.csv predates the promotion of sections 5b/5c, so its dipole and reduction MAEs are the RETIRED v3 models'. Against the deployed artifacts and this folder's five-seed means:
+              model    MAE  MAE_over_IQR  deployed_holdout_MAE  deployed_MAE_over_IQR verdict_scaled_deployed  five_seed_MAE_mean  five_seed_MAE_sd  five_seed_MAE_over_IQR verdict_scaled_five_seed deployed_date_trained
+      homo_lumo_gap 0.2118        0.0865                0.1932                 0.0789                  STRONG                 NaN               NaN                     NaN                     None            2026-10-01
+oxidation_potential 0.2063        0.1180                0.2327                 0.1331                  STRONG                 NaN               NaN                     NaN                     None            2026-10-02
+      dipole_moment 1.2077        0.1957                0.9273                 0.1503                  USABLE              1.0227            0.0642                  0.1657                   USABLE            2026-11-06
+reduction_potential 0.2732        0.4132                0.2429                 0.3674                    WEAK              0.2624            0.0455                  0.3968                     WEAK            2026-11-06
+
+The deployed holdout MAE is ONE 15% grouped holdout (seed 42); the five-seed mean is the more honest figure and is what the verdict should rest on.
+
+wrote C:\Users\nateb\Documents\ML\ML_Models\model_analysis_summary_scaled.csv
+model_analysis_summary.csv and partition_analysis_summary.csv were NOT modified.

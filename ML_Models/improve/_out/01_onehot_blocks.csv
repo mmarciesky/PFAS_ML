@@ -1,0 +1,45 @@
+model,molecule,derived,matched,live_block,old_block,live_all_zero,old_all_zero
+reduction_potential,trifluoroacetate,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+reduction_potential,PFOA anion,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+reduction_potential,PFBS anion,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+reduction_potential,acetate,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+reduction_potential,methanesulfonate,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+reduction_potential,trifluoroacetic acid,neutral,Neutral,"[0, 1]","[0, 0]",False,True
+reduction_potential,TFE,neutral,Neutral,"[0, 1]","[0, 0]",False,True
+reduction_potential,hexafluoropropene,neutral,Neutral,"[0, 1]","[0, 0]",False,True
+reduction_potential,nitrobenzene,neutral,Neutral,"[0, 1]","[0, 0]",False,True
+reduction_potential,"1,4-dinitrobenzene",neutral,Neutral,"[0, 1]","[0, 0]",False,True
+reduction_potential,tetramethylammonium,cationic,cationic,"[0, 0]","[0, 0]",True,True
+oxidation_potential,trifluoroacetate,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+oxidation_potential,PFOA anion,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+oxidation_potential,PFBS anion,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+oxidation_potential,acetate,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+oxidation_potential,methanesulfonate,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+oxidation_potential,trifluoroacetic acid,neutral,Neutral,"[0, 1]","[0, 0]",False,True
+oxidation_potential,TFE,neutral,Neutral,"[0, 1]","[0, 0]",False,True
+oxidation_potential,hexafluoropropene,neutral,Neutral,"[0, 1]","[0, 0]",False,True
+oxidation_potential,nitrobenzene,neutral,Neutral,"[0, 1]","[0, 0]",False,True
+oxidation_potential,"1,4-dinitrobenzene",neutral,Neutral,"[0, 1]","[0, 0]",False,True
+oxidation_potential,tetramethylammonium,cationic,cationic,"[0, 0]","[0, 0]",True,True
+dipole_moment,trifluoroacetate,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+dipole_moment,PFOA anion,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+dipole_moment,PFBS anion,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+dipole_moment,acetate,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+dipole_moment,methanesulfonate,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+dipole_moment,trifluoroacetic acid,neutral,Neutral,"[0, 1]","[0, 0]",False,True
+dipole_moment,TFE,neutral,Neutral,"[0, 1]","[0, 0]",False,True
+dipole_moment,hexafluoropropene,neutral,Neutral,"[0, 1]","[0, 0]",False,True
+dipole_moment,nitrobenzene,neutral,Neutral,"[0, 1]","[0, 0]",False,True
+dipole_moment,"1,4-dinitrobenzene",neutral,Neutral,"[0, 1]","[0, 0]",False,True
+dipole_moment,tetramethylammonium,cationic,cationic,"[0, 0]","[0, 0]",True,True
+homo_lumo_gap,trifluoroacetate,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+homo_lumo_gap,PFOA anion,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+homo_lumo_gap,PFBS anion,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+homo_lumo_gap,acetate,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+homo_lumo_gap,methanesulfonate,anionic,Anionic,"[1, 0]","[0, 0]",False,True
+homo_lumo_gap,trifluoroacetic acid,neutral,Neutral,"[0, 1]","[0, 0]",False,True
+homo_lumo_gap,TFE,neutral,Neutral,"[0, 1]","[0, 0]",False,True
+homo_lumo_gap,hexafluoropropene,neutral,Neutral,"[0, 1]","[0, 0]",False,True
+homo_lumo_gap,nitrobenzene,neutral,Neutral,"[0, 1]","[0, 0]",False,True
+homo_lumo_gap,"1,4-dinitrobenzene",neutral,Neutral,"[0, 1]","[0, 0]",False,True
+homo_lumo_gap,tetramethylammonium,cationic,cationic,"[0, 0]","[0, 0]",True,True

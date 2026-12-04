@@ -1,34 +1,55 @@
 {
   "model": "XGBoost (Optuna-tuned)",
   "hyperparameters": {
-    "n_estimators": 1080,
+    "n_estimators": 1230,
     "max_depth": 8,
-    "learning_rate": 0.06850968070526775,
-    "min_child_weight": 2,
-    "subsample": 0.8481088167105582,
-    "colsample_bytree": 0.931171548368163,
-    "gamma": 0.512923122488384,
-    "reg_alpha": 1.1400293898169112,
-    "reg_lambda": 0.02111602954023581
+    "learning_rate": 0.0899139880131607,
+    "subsample": 0.8371410060929095,
+    "colsample_bytree": 0.6721554345679228,
+    "min_child_weight": 3,
+    "gamma": 0.06833999595583383,
+    "reg_alpha": 1.9445196739607478,
+    "reg_lambda": 1.0832460093483405
   },
   "confidence": {
-    "conformal_quantile_90": 3.30187779450614,
-    "domain_threshold": 0.6805219012115564,
+    "conformal_quantile_80": 1.4760064248079545,
+    "conformal_quantile_90": 2.4455100207974874,
+    "conformal_quantile_95": 4.232115326321382,
+    "empirical_coverage_90": 0.8999425507468403,
+    "n_calibration_samples": 10444,
+    "domain_threshold": 0.7053267750391878,
     "domain_threshold_method": "leave-one-out mean top-5 Tanimoto similarity within training set"
   },
   "performance": {
-    "holdout_mae": 1.3574732487145083,
-    "holdout_rmse": 3.4147656809502496,
-    "holdout_r2": 0.9602470037675095
+    "cv_mae": 1.1452336750944347,
+    "cv_mae_std": 0.050174495786326094,
+    "cv_rmse": 2.2033732900416445,
+    "cv_rmse_std": 0.16364753313050184,
+    "cv_r2": 0.9797483327690495,
+    "cv_r2_std": 0.0025525825142552233,
+    "holdout_mae": 1.0646379598749514,
+    "holdout_rmse": 1.950569482540538,
+    "holdout_r2": 0.9839673982460283,
+    "baseline_cv_mae": 1.3885192076532085
   },
   "training_info": {
-    "n_dev_samples": 7241,
-    "n_holdout_samples": 1234,
+    "n_dev_samples": 10444,
+    "n_holdout_samples": 1809,
+    "n_features": 6147,
+    "n_dev_parents": 545,
+    "feature_type": "Parent + fragment fingerprints + solvent one-hot",
+    "fp_radius": 2,
+    "fp_bits": 2048,
     "solvent_options": [
       "DMSO",
       "Gas",
       "Water"
-    ]
+    ],
+    "target": "BDE_wB97X-V",
+    "units": "kcal/mol",
+    "cv_strategy": "5-fold GroupKFold grouped by Parent_SMILES",
+    "holdout_strategy": "Parent_SMILES-level holdout, 15%",
+    "n_optuna_trials": 120
   },
-  "date_trained": "2026-08-15"
+  "date_trained": "2026-10-01"
 }

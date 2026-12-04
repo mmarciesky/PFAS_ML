@@ -1,0 +1,43 @@
+X (825, 2236)  N_CAT 2050  molecules 825
+selection seeds [42, 43, 44, 45, 46]   held-back check seeds [47, 48, 49, 50, 51]
+optuna trials: 40  (objective = mean holdout MAE over the selection seeds)
+
+one 5-seed evaluation takes 10.2s
+FIXED_XGB_PARAMS [select]          MAE 0.2624 +/- 0.0455   RMSE 0.3868 +/- 0.0719   R2 0.7109 +/- 0.0703
+                                  Anionic MAE 0.2252+/-0.0654 R2 0.751 | Neutral MAE 0.2787+/-0.0415 R2 0.667
+
+
+best 5-seed objective: 0.2539
+best params: {"n_estimators": 295, "max_depth": 8, "learning_rate": 0.03686274807234886, "subsample": 0.8692928748612688, "colsample_bytree": 0.7898320330931031, "min_child_weight": 1, "gamma": 0.04239663132992137, "reg_alpha": 0.0725155453274931, "reg_lambda": 8.292038833242984}
+
+====================================================================================================
+HEAD TO HEAD -- identical splits
+====================================================================================================
+FIXED_XGB_PARAMS [select 42-46]    MAE 0.2624 +/- 0.0455   RMSE 0.3868 +/- 0.0719   R2 0.7109 +/- 0.0703
+                                  Anionic MAE 0.2252+/-0.0654 R2 0.751 | Neutral MAE 0.2787+/-0.0415 R2 0.667
+optuna winner    [select 42-46]    MAE 0.2539 +/- 0.0420   RMSE 0.3714 +/- 0.0694   R2 0.7352 +/- 0.0570
+                                  Anionic MAE 0.2135+/-0.0522 R2 0.786 | Neutral MAE 0.2723+/-0.0405 R2 0.688
+
+FIXED_XGB_PARAMS [check 47-51]     MAE 0.2509 +/- 0.0422   RMSE 0.3907 +/- 0.0760   R2 0.7244 +/- 0.0535
+                                  Anionic MAE 0.2383+/-0.0248 R2 0.750 | Neutral MAE 0.2569+/-0.0553 R2 0.684
+optuna winner    [check 47-51]     MAE 0.2581 +/- 0.0422   RMSE 0.4005 +/- 0.0812   R2 0.7088 +/- 0.0694
+                                  Anionic MAE 0.2434+/-0.0170 R2 0.719 | Neutral MAE 0.2647+/-0.0545 R2 0.675
+
+per-seed holdout MAE (selection seeds):
+    seed     fixed    optuna     delta
+      42    0.2501    0.2261   -0.0240
+      43    0.2620    0.2469   -0.0151
+      44    0.2133    0.2182   +0.0050
+      45    0.2495    0.2542   +0.0046
+      46    0.3368    0.3243   -0.0125
+per-seed holdout MAE (held-back check seeds):
+      47    0.3111    0.3131   +0.0021
+      48    0.2510    0.2565   +0.0054
+      49    0.2641    0.2745   +0.0104
+      50    0.1965    0.1969   +0.0003
+      51    0.2317    0.2496   +0.0179
+
+delta mean MAE, selection seeds : -0.0084 V   (split-to-split sd 0.0455)
+delta mean MAE, check seeds     : +0.0072 V   (sd 0.0422)
+
+VERDICT: tuned params are nominally better but the gain is INSIDE the split-to-split spread. Not a win. FIXED_XGB_PARAMS stand.

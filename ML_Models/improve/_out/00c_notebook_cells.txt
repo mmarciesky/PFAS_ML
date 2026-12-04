@@ -1,0 +1,2360 @@
+
+
+===== CELL 0 [markdown] =====
+# Other ML Models — dipole, HOMO–LUMO, oxidation, reduction
+
+Rewritten to run **top to bottom in order**. The previous version relied on cells
+being run out of sequence (the save cell came before the cell that created the
+model it saved), and two different functions wrote to the same
+`*_metadata.json` filename with different schemas, which is what produced the
+app's `KeyError: 'confidence'`.
+
+**Gating — the point of this rewrite.** All four targets now train on
+**parent molecules at q0 only**:
+
+| target | filter |
+|---|---|
+| `dipole_moment_debye` | non-radical, `excess_charge == 0` |
+| `homo_lumo_gap_eV` | non-radical, `excess_charge == 0` |
+| `oxidation_potential_V_vs_SHE` | non-radical, `excess_charge == 0`, Water |
+| `reduction_potential_V_vs_SHE` | non-radical, `excess_charge == 0`, Water |
+
+`excess_charge == 0` (q0) means *no extra electron was added on top of the
+SMILES* — an anionic SMILES at q0 is still that anion, so anions stay in.
+Charge is therefore carried as a feature by `charge_class`, derived from the
+**formal charge of the structure**, not from the q-label.
+
+===== CELL 1 [code] =====
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import pickle
+import json
+from datetime import date
+from pathlib import Path
+
+from rdkit import Chem, RDLogger, DataStructs
+from rdkit.Chem import AllChem, Descriptors
+from rdkit.DataStructs import CreateFromBitString
+RDLogger.DisableLog('rdApp.*')
+
+from sklearn.linear_model import Ridge, Lasso, ElasticNet
+from sklearn.ensemble import RandomForestRegressor, GradientBoostingRegressor
+from sklearn.neural_network import MLPRegressor
+from sklearn.dummy import DummyRegressor
+from sklearn.model_selection import GroupKFold, GroupShuffleSplit
+from sklearn.preprocessing import OneHotEncoder
+from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
+from sklearn.base import clone
+from xgboost import XGBRegressor
+
+# ---------------------------------------------------------------- config
+DATA_DIR  = Path(r"C:\Users\nateb\Documents\ML\Data")
+MODEL_DIR = Path(r"C:\Users\nateb\Documents\ML\ML_Models")
+MODEL_DIR.mkdir(parents=True, exist_ok=True)
+
+MAIN_TABLE_PATH = DATA_DIR / "main_table.csv"
+
+RANDOM_STATE = 42          # was missing before -- caused NameError in the Optuna cells
+N_BITS       = 2048
+FP_RADIUS    = 2
+HOLDOUT_FRAC = 0.15
+CV_SPLITS    = 5
+
+# Gating. Leave these True unless you deliberately want radicals or charged
+# calculations in a model.
+PARENTS_ONLY = True        # drop radical fragments
+Q0_ONLY      = True        # drop q-1 / q+1 rows (excess charge != 0)
+
+SCALAR_COLS = ['mw', 'fluorination_ratio', 'n_F', 'n_CF3', 'n_CF2']
+
+main_df = pd.read_csv(MAIN_TABLE_PATH, low_memory=False)
+print(f"main_df: {len(main_df):,} rows, {main_df['Inchikey'].nunique():,} unique InChIKeys")
+print(f"columns: {len(main_df.columns)}")
+
+===== CELL 2 [markdown] =====
+## 1. Gating
+
+`is_radical`, `formal_charge` and `excess_charge` come from the main_table
+build. The next cell derives any that are missing so this notebook also works
+against an older table.
+
+===== CELL 3 [code] =====
+def _formal_charge(smi):
+    m = Chem.MolFromSmiles(smi) if isinstance(smi, str) else None
+    return np.nan if m is None else Chem.GetFormalCharge(m)
+
+
+def _is_radical(smi):
+    m = Chem.MolFromSmiles(smi) if isinstance(smi, str) else None
+    return np.nan if m is None else bool(Descriptors.NumRadicalElectrons(m) > 0)
+
+
+CHARGE_TO_EXCESS = {"q0": 0, "q-1": -1, "q+1": 1}
+
+smi_col = 'canonical_smiles' if 'canonical_smiles' in main_df.columns else 'Smiles'
+
+if 'formal_charge' not in main_df.columns:
+    print("deriving formal_charge from structure ...")
+    main_df['formal_charge'] = main_df[smi_col].map(_formal_charge)
+
+if 'is_radical' not in main_df.columns:
+    print("deriving is_radical from structure ...")
+    main_df['is_radical'] = main_df[smi_col].map(_is_radical)
+
+if 'excess_charge' not in main_df.columns:
+    print("deriving excess_charge from the Charge / protonation label ...")
+    if 'Charge' in main_df.columns:
+        main_df['excess_charge'] = main_df['Charge'].map(CHARGE_TO_EXCESS)
+    else:
+        # protonation_state in the v1 table encodes the SAME thing (q-label),
+        # not the charge of the structure.
+        main_df['excess_charge'] = main_df['protonation_state'].map(
+            {"neutral": 0, "anionic": -1, "cationic": 1})
+
+main_df['is_radical'] = main_df['is_radical'].astype(bool)
+
+# charge_class is the feature the models actually use -- it is the charge of the
+# MOLECULE (from the SMILES), not the q-label of the calculation.
+main_df['charge_class'] = np.where(
+    main_df['formal_charge'] < 0, 'Anionic',
+    np.where(main_df['formal_charge'] > 0, 'Cationic', 'Neutral'))
+
+print()
+print("excess_charge:"); print(main_df['excess_charge'].value_counts(dropna=False).to_string())
+print("\nis_radical:");  print(main_df['is_radical'].value_counts().to_string())
+print("\ncharge_class:"); print(main_df['charge_class'].value_counts().to_string())
+
+===== CELL 4 [code] =====
+def eligible(df, target, water_only=False):
+    """Rows a model is allowed to train on.
+
+    parents only  -> no radical fragments (those exist for the BDE workflow)
+    q0 only       -> no extra electron added on top of the SMILES
+    water_only    -> redox potentials are referenced in water
+    """
+    m = df[target].notna()
+    if PARENTS_ONLY:
+        m &= ~df['is_radical']
+    if Q0_ONLY:
+        m &= (df['excess_charge'] == 0)
+    if water_only:
+        m &= (df['Solvent'] == 'Water')
+    return df[m].copy()
+
+
+TARGETS = {
+    'dipole_moment_debye':          dict(water_only=False),
+    'homo_lumo_gap_eV':             dict(water_only=False),
+    'oxidation_potential_V_vs_SHE': dict(water_only=True),
+    'reduction_potential_V_vs_SHE': dict(water_only=True),
+}
+
+print(f"{'target':<32s} {'rows':>7s} {'molecules':>10s}   dropped (radical / non-q0)")
+print("-" * 92)
+for t, kw in TARGETS.items():
+    raw = main_df[main_df[t].notna()]
+    sub = eligible(main_df, t, **kw)
+    n_rad = int(raw['is_radical'].sum())
+    n_chg = int((raw['excess_charge'] != 0).sum())
+    print(f"{t:<32s} {len(sub):>7,} {sub['Inchikey'].nunique():>10,}   "
+          f"{n_rad:,} radical rows, {n_chg:,} non-q0 rows removed from {len(raw):,}")
+
+===== CELL 5 [code] =====
+# ---- gate check: nothing a model trains on may be a radical or carry excess charge
+for t, kw in TARGETS.items():
+    sub = eligible(main_df, t, **kw)
+    assert len(sub) > 0, f"{t}: nothing left after gating"
+    assert not sub['is_radical'].any(),          f"{t}: radicals leaked through"
+    assert (sub['excess_charge'] == 0).all(),    f"{t}: non-q0 rows leaked through"
+    if kw['water_only']:
+        assert (sub['Solvent'] == 'Water').all(), f"{t}: non-water rows leaked through"
+    print(f"OK  {t:<32s} {len(sub):>7,} rows  "
+          f"charge_class: {dict(sub['charge_class'].value_counts())}")
+
+# HOMO-LUMO sanity: inside q0 non-radicals every calculation should be closed
+# shell, so there should be no beta gap recorded.
+if 'homo_lumo_gap_beta_Eh' in main_df.columns:
+    hl = eligible(main_df, 'homo_lumo_gap_eV')
+    n_open = int(hl['homo_lumo_gap_beta_Eh'].notna().sum())
+    print(f"\nHOMO-LUMO open-shell rows inside the gate: {n_open}  "
+          f"({'expected 0' if n_open == 0 else 'INVESTIGATE -- unrestricted calc on a closed-shell parent'})")
+
+===== CELL 6 [markdown] =====
+## 2. Shared helpers
+
+Fingerprints, applicability domain, model bake-off, conformal intervals, saving.
+
+Two fixes from the previous version:
+
+* `train_final_model_with_conformal` **no longer writes any file**. It used to
+  write `{prefix}_metadata.json` in a flat schema, and `save_model_with_ad`
+  then wrote the same filename in the nested schema the app reads — whichever
+  ran last won. Only `save_model_with_ad` writes now.
+* the applicability-domain fingerprint list is **deduplicated**. One molecule
+  contributes one row per solvent, so the old list held the same bit vector 3–4
+  times and every leave-one-out score was pinned near 1.0.
+
+===== CELL 7 [code] =====
+def smiles_to_fp(smiles, radius=FP_RADIUS, n_bits=N_BITS):
+    if pd.isna(smiles) or not isinstance(smiles, str):
+        return np.zeros(n_bits)
+    mol = Chem.MolFromSmiles(smiles)
+    if mol is None:
+        return np.zeros(n_bits)
+    return np.array(AllChem.GetMorganFingerprintAsBitVect(mol, radius, n_bits))
+
+
+def build_fp_block(df, col='canonical_smiles'):
+    return np.vstack(df[col].apply(smiles_to_fp).values)
+
+
+def build_query_bitvector(smiles, extra_flags, radius=FP_RADIUS, n_bits=N_BITS):
+    """Morgan bits + categorical flags appended, as a single RDKit bit vector.
+    extra_flags must be in the SAME order used when training_fps was built."""
+    mol = Chem.MolFromSmiles(smiles) if smiles else None
+    if mol is None:
+        bits = [0] * n_bits
+    else:
+        bits = AllChem.GetMorganFingerprintAsBitVect(mol, radius=radius, nBits=n_bits).ToList()
+    bits = list(bits) + [int(b) for b in extra_flags]
+    return CreateFromBitString("".join(str(b) for b in bits))
+
+
+def build_training_fps(smiles_series, extra_flags_matrix, radius=FP_RADIUS, n_bits=N_BITS):
+    """One bit vector per UNIQUE (structure, flags) combination. Duplicates --
+    the same molecule repeated once per solvent -- are dropped, otherwise every
+    leave-one-out similarity is 1.0 against its own copies."""
+    seen, fps = set(), []
+    for smi, flags in zip(smiles_series, extra_flags_matrix):
+        key = (smi, tuple(int(b) for b in flags))
+        if key in seen:
+            continue
+        seen.add(key)
+        fps.append(build_query_bitvector(smi, flags, radius, n_bits))
+    return fps
+
+
+def check_applicability_domain_generic(smiles, extra_flags, training_fps, threshold,
+                                       radius=FP_RADIUS, n_bits=N_BITS):
+    """Mean Tanimoto to the 5 nearest training fingerprints. Same logic as the
+    BDE predict path."""
+    query_fp = build_query_bitvector(smiles, extra_flags, radius, n_bits)
+    sims = DataStructs.BulkTanimotoSimilarity(query_fp, training_fps)
+    mean_score = float(np.mean(sorted(sims, reverse=True)[:5]))
+    return mean_score, bool(mean_score >= threshold)
+
+
+def choose_domain_threshold(ad_scores_reference, percentile=10):
+    """Threshold set so `percentile`% of the training distribution would be
+    flagged out-of-domain. An adjustable choice, not a derived constant."""
+    return float(np.percentile(ad_scores_reference, percentile))
+
+===== CELL 8 [code] =====
+def compare_models_grouped_cv(X, y, groups, n_splits=CV_SPLITS):
+    """Baseline + several regressors under GroupKFold. Diagnostic only -- the
+    final model is XGBoost in every case. If the baseline is close to the best
+    model, the features are not carrying the property."""
+    n_groups = len(np.unique(groups))
+    actual_splits = min(n_splits, n_groups)
+    if actual_splits < 2:
+        raise ValueError(f"Only {n_groups} unique groups -- not enough for CV.")
+    if actual_splits < n_splits:
+        print(f"WARNING: only {n_groups} unique groups -- reducing n_splits {n_splits} -> {actual_splits}")
+
+    gkf = GroupKFold(n_splits=actual_splits)
+    models = {
+        'Baseline (Mean)':   DummyRegressor(strategy='mean'),
+        'Ridge':             Ridge(alpha=0.1),
+        'Lasso':             Lasso(alpha=0.01, max_iter=5000),
+        'ElasticNet':        ElasticNet(alpha=0.01, l1_ratio=0.5, max_iter=5000),
+        'Random Forest':     RandomForestRegressor(n_estimators=500, max_depth=15,
+                                                   min_samples_leaf=2,
+                                                   random_state=RANDOM_STATE, n_jobs=-1),
+        'Gradient Boosting': GradientBoostingRegressor(n_estimators=300, learning_rate=0.05,
+                                                       max_depth=5, random_state=RANDOM_STATE),
+        'XGBoost':           XGBRegressor(n_estimators=1000, learning_rate=0.05, max_depth=6,
+                                          random_state=RANDOM_STATE, n_jobs=-1, verbosity=0),
+        'Neural Network':    MLPRegressor(hidden_layer_sizes=(256, 128), alpha=0.01, max_iter=2000,
+                                          random_state=RANDOM_STATE, early_stopping=True,
+                                          validation_fraction=0.2, n_iter_no_change=30),
+    }
+
+    results = {}
+    print(f"\n{'Model':<20s} {'MAE':<18s} {'RMSE':<18s} {'R2'}")
+    print("-" * 70)
+    for name, model in models.items():
+        maes, rmses, r2s = [], [], []
+        for train_idx, test_idx in gkf.split(X, y, groups):
+            m = clone(model)
+            m.fit(X[train_idx], y[train_idx])
+            pred = m.predict(X[test_idx])
+            maes.append(mean_absolute_error(y[test_idx], pred))
+            rmses.append(np.sqrt(mean_squared_error(y[test_idx], pred)))
+            r2s.append(r2_score(y[test_idx], pred))
+        results[name] = {'MAE_mean': np.mean(maes), 'MAE_std': np.std(maes),
+                         'RMSE_mean': np.mean(rmses), 'RMSE_std': np.std(rmses),
+                         'R2_mean': np.mean(r2s), 'R2_std': np.std(r2s)}
+        print(f"{name:<20s} {np.mean(maes):.3f} +/- {np.std(maes):.3f}    "
+              f"{np.mean(rmses):.3f} +/- {np.std(rmses):.3f}    "
+              f"{np.mean(r2s):.3f} +/- {np.std(r2s):.3f}")
+    return results, actual_splits
+
+
+def train_final_model_with_conformal(X_dev, y_dev, groups_dev, n_splits, best_params, target_name):
+    """Out-of-fold residuals -> conformal intervals, then refit on everything.
+    Writes NOTHING -- save_model_with_ad owns all four artifact files."""
+    gkf = GroupKFold(n_splits=n_splits)
+    template = XGBRegressor(**best_params, eval_metric='mae',
+                            random_state=RANDOM_STATE, n_jobs=-1, verbosity=0)
+
+    oof_residuals = []
+    print(f"\n{n_splits}-fold GroupKFold CV for {target_name} ...")
+    for fold, (tr, te) in enumerate(gkf.split(X_dev, y_dev, groups_dev), 1):
+        m = clone(template)
+        m.fit(X_dev[tr], y_dev[tr])
+        pred = m.predict(X_dev[te])
+        oof_residuals.extend(np.abs(y_dev[te] - pred))
+        print(f"  Fold {fold}: MAE={mean_absolute_error(y_dev[te], pred):.4f}  "
+              f"R2={r2_score(y_dev[te], pred):.3f}")
+    oof_residuals = np.array(oof_residuals)
+
+    final_model = clone(template)
+    final_model.fit(X_dev, y_dev)
+
+    conformal = {f"q{int(c*100)}": float(np.quantile(oof_residuals, c)) for c in (0.80, 0.90, 0.95)}
+    print(f"Conformal intervals: {conformal}")
+    return final_model, conformal
+
+===== CELL 9 [code] =====
+def save_model_with_ad(final_model, smiles_series, extra_flags_matrix, encoders_dict,
+                       best_params, conformal, n_dev_samples, n_unique_groups, cv_splits,
+                       target_name, save_prefix, feature_order,
+                       domain_threshold_percentile=10, holdout=None):
+    """Writes the four files the Streamlit app expects:
+       {prefix}_model.pkl  _encoders.pkl  _training_fps.pkl  _metadata.json"""
+    training_fps = build_training_fps(smiles_series, extra_flags_matrix)
+    print(f"AD fingerprints: {len(training_fps):,} unique (from {len(smiles_series):,} rows)")
+
+    # leave-one-out mean top-5 Tanimoto within the training set
+    loo_scores = []
+    for i, fp in enumerate(training_fps):
+        sims = DataStructs.BulkTanimotoSimilarity(fp, training_fps)
+        sims[i] = -1.0                      # exclude self without copying the list
+        loo_scores.append(float(np.mean(sorted(sims, reverse=True)[:5])))
+    domain_threshold = choose_domain_threshold(loo_scores, domain_threshold_percentile)
+
+    save_prefix = str(save_prefix)
+    with open(f"{save_prefix}_model.pkl", "wb") as f:
+        pickle.dump(final_model, f)
+    with open(f"{save_prefix}_encoders.pkl", "wb") as f:
+        pickle.dump(encoders_dict, f)
+    with open(f"{save_prefix}_training_fps.pkl", "wb") as f:
+        pickle.dump(training_fps, f)
+
+    metadata = {
+        "target": target_name,
+        "hyperparameters": best_params,
+        "confidence": {
+            "conformal_quantile_80": conformal.get("q80"),
+            "conformal_quantile_90": conformal.get("q90"),
+            "conformal_quantile_95": conformal.get("q95"),
+            "domain_threshold": domain_threshold,
+            "domain_threshold_percentile": domain_threshold_percentile,
+            "domain_threshold_method":
+                "leave-one-out mean top-5 Tanimoto similarity within training set",
+        },
+        "training_info": {
+            "n_dev_samples": int(n_dev_samples),
+            "n_unique_groups": int(n_unique_groups),
+            "cv_splits": int(cv_splits),
+            "n_features": int(final_model.n_features_in_),
+            "feature_order": feature_order,
+            "feature_type": "Morgan fingerprint (r=2, 2048) + categorical flags"
+                            + (" + scalar descriptors" if 'scalars' in feature_order else ""),
+            "gating": {"parents_only": PARENTS_ONLY, "q0_only": Q0_ONLY},
+        },
+        "date_trained": str(date.today()),
+    }
+    if holdout:
+        metadata["holdout"] = holdout
+    with open(f"{save_prefix}_metadata.json", "w") as f:
+        json.dump(metadata, f, indent=2)
+
+    print(f"Saved {Path(save_prefix).name}_"
+          "{model.pkl, encoders.pkl, training_fps.pkl, metadata.json}")
+    print(f"Domain threshold (LOO {domain_threshold_percentile}th pct): {domain_threshold:.4f}")
+    return domain_threshold
+
+===== CELL 10 [code] =====
+import optuna
+optuna.logging.set_verbosity(optuna.logging.WARNING)
+
+
+def run_optuna(X, y, groups, study_name, storage, n_trials=20, n_splits=CV_SPLITS):
+    """One tuner for every target. Returns (study, actual_splits) -- the old
+    notebook had two near-identical tuners and one of them returned only the
+    study, so `n_splits_*` silently came from somewhere else."""
+    n_groups = len(np.unique(groups))
+    actual_splits = min(n_splits, n_groups)
+    if actual_splits < 2:
+        raise ValueError(f"Only {n_groups} unique groups -- can't run CV-based tuning.")
+    if actual_splits < n_splits:
+        print(f"WARNING: only {n_groups} groups -- reducing n_splits {n_splits} -> {actual_splits}")
+    if n_groups < 15:
+        print(f"CAUTION: only {n_groups} molecules -- the search can overfit the CV split. "
+              f"Treat best params as provisional.")
+
+    gkf = GroupKFold(n_splits=actual_splits)
+    deep = n_groups >= 150        # shallow ceiling when there is little data
+
+    def objective(trial):
+        params = {
+            'n_estimators':     trial.suggest_int('n_estimators', 100, 1200 if deep else 800),
+            'max_depth':        trial.suggest_int('max_depth', 2, 9 if deep else 6),
+            'learning_rate':    trial.suggest_float('learning_rate', 0.01, 0.2, log=True),
+            'subsample':        trial.suggest_float('subsample', 0.6, 1.0),
+            'colsample_bytree': trial.suggest_float('colsample_bytree', 0.6, 1.0),
+            'min_child_weight': trial.suggest_int('min_child_weight', 1, 10),
+            'gamma':            trial.suggest_float('gamma', 0.0, 0.3),
+            'reg_alpha':        trial.suggest_float('reg_alpha', 0.0, 0.5),
+            'reg_lambda':       trial.suggest_float('reg_lambda', 0.5, 20.0, log=True),
+        }
+        maes = []
+        for tr, te in gkf.split(X, y, groups):
+            m = XGBRegressor(**params, eval_metric='mae',
+                             random_state=RANDOM_STATE, n_jobs=-1, verbosity=0)
+            m.fit(X[tr], y[tr])
+            maes.append(mean_absolute_error(y[te], m.predict(X[te])))
+        return float(np.mean(maes))
+
+    study = optuna.create_study(direction='minimize', study_name=study_name,
+                                storage=storage, load_if_exists=True,
+                                sampler=optuna.samplers.TPESampler(seed=RANDOM_STATE))
+    study.optimize(objective, n_trials=n_trials, show_progress_bar=True)
+    print(f"\n{study_name}: best CV MAE {study.best_value:.4f}")
+    print(f"best params: {study.best_params}")
+    return study, actual_splits
+
+===== CELL 11 [code] =====
+def make_split(sub, X, y, test_size=HOLDOUT_FRAC):
+    """Grouped dev/holdout split on InChIKey -- a molecule's solvent rows never
+    straddle the split."""
+    groups = sub['Inchikey'].values
+    gss = GroupShuffleSplit(n_splits=1, test_size=test_size, random_state=RANDOM_STATE)
+    dev_idx, hold_idx = next(gss.split(X, y, groups=groups))
+    assert not (set(groups[dev_idx]) & set(groups[hold_idx])), "molecule in both dev and holdout"
+    print(f"Dev {len(dev_idx):,} rows / {len(np.unique(groups[dev_idx])):,} molecules   |   "
+          f"Holdout {len(hold_idx):,} rows / {len(np.unique(groups[hold_idx])):,} molecules")
+    return dev_idx, hold_idx, groups
+
+===== CELL 12 [markdown] =====
+## 3. Dipole moment
+
+Features: Morgan fingerprint + solvent one-hot + charge-class one-hot.
+Gated to parents at q0 — a radical's dipole is a different physical quantity
+and a q−1 calculation is a different species.
+
+Feature order is `fingerprint | solvent | charge_class` and the predictor page
+must build the vector in exactly this order.
+
+===== CELL 13 [code] =====
+TARGET_DIP = 'dipole_moment_debye'
+sub_dip = eligible(main_df, TARGET_DIP, water_only=False)
+print(f"{TARGET_DIP}: {len(sub_dip):,} rows, {sub_dip['Inchikey'].nunique():,} molecules")
+print(sub_dip.groupby('Solvent')['Inchikey'].nunique().to_string())
+print()
+print(sub_dip.groupby('charge_class')['Inchikey'].nunique().to_string())
+
+enc_solvent_dip = OneHotEncoder(sparse_output=False, handle_unknown='ignore')
+enc_charge_dip  = OneHotEncoder(sparse_output=False, handle_unknown='ignore')
+
+X_fp_dip   = build_fp_block(sub_dip)
+X_solv_dip = enc_solvent_dip.fit_transform(sub_dip[['Solvent']])
+X_chg_dip  = enc_charge_dip.fit_transform(sub_dip[['charge_class']])
+
+X_dip = np.hstack([X_fp_dip, X_solv_dip, X_chg_dip])
+y_dip = sub_dip[TARGET_DIP].values
+
+FEATURE_ORDER_DIP = ['fingerprint', 'solvent', 'charge_class']
+print(f"\nX_dip {X_dip.shape}  = fp {X_fp_dip.shape[1]} + solvent {X_solv_dip.shape[1]} "
+      f"+ charge {X_chg_dip.shape[1]}")
+
+dev_dip, hold_dip, groups_dip = make_split(sub_dip, X_dip, y_dip)
+
+===== CELL 14 [code] =====
+results_dip, n_splits_dip = compare_models_grouped_cv(
+    X_dip[dev_dip], y_dip[dev_dip], groups_dip[dev_dip])
+
+===== CELL 15 [code] =====
+study_dip, n_splits_dip = run_optuna(
+    X_dip[dev_dip], y_dip[dev_dip], groups_dip[dev_dip],
+    study_name="pfas_dipole_v2", storage="sqlite:///dipole_tuna.db", n_trials=50)
+
+with open("dipole_optuna_best_params.json", "w") as f:
+    json.dump(study_dip.best_params, f, indent=2)
+
+===== CELL 16 [code] =====
+final_model_dip, conformal_dip = train_final_model_with_conformal(
+    X_dip[dev_dip], y_dip[dev_dip], groups_dip[dev_dip],
+    n_splits_dip, study_dip.best_params, TARGET_DIP)
+
+pred_hold_dip = final_model_dip.predict(X_dip[hold_dip])
+holdout_dip = {
+    'n_rows': int(len(hold_dip)),
+    'n_molecules': int(len(np.unique(groups_dip[hold_dip]))),
+    'mae': float(mean_absolute_error(y_dip[hold_dip], pred_hold_dip)),
+    'rmse': float(np.sqrt(mean_squared_error(y_dip[hold_dip], pred_hold_dip))),
+    'r2': float(r2_score(y_dip[hold_dip], pred_hold_dip)),
+}
+print(f"\nHoldout MAE {holdout_dip['mae']:.4f} D   RMSE {holdout_dip['rmse']:.4f}   "
+      f"R2 {holdout_dip['r2']:.3f}")
+
+===== CELL 17 [code] =====
+sub_dev_dip = sub_dip.iloc[dev_dip]
+extra_flags_dip = np.hstack([
+    enc_solvent_dip.transform(sub_dev_dip[['Solvent']]),
+    enc_charge_dip.transform(sub_dev_dip[['charge_class']]),
+])
+
+domain_threshold_dip = save_model_with_ad(
+    final_model=final_model_dip,
+    smiles_series=sub_dev_dip['canonical_smiles'].tolist(),
+    extra_flags_matrix=extra_flags_dip,
+    # 'protonation' is kept as an alias so an older predictor page that looks
+    # for that key still loads. Both point at the charge_class encoder.
+    encoders_dict={'solvent': enc_solvent_dip,
+                   'charge_class': enc_charge_dip,
+                   'protonation': enc_charge_dip},
+    best_params=study_dip.best_params,
+    conformal=conformal_dip,
+    n_dev_samples=len(dev_dip),
+    n_unique_groups=len(np.unique(groups_dip[dev_dip])),
+    cv_splits=n_splits_dip,
+    target_name=TARGET_DIP,
+    save_prefix=MODEL_DIR / "dipole_moment",
+    feature_order=FEATURE_ORDER_DIP,
+    holdout=holdout_dip,
+)
+
+===== CELL 18 [markdown] =====
+## 4. HOMO–LUMO gap
+
+Same gating as dipole — **this is the one that was wrong before**: the old cell
+selected `main_df[main_df['homo_lumo_gap_eV'].notna()]` with no filter at all,
+so every radical fragment and every q−1 calculation was in the training set.
+A radical's gap is an α/β gap and is not the same quantity.
+
+Features: fingerprint + solvent + charge_class + scalar descriptors.
+
+===== CELL 19 [code] =====
+TARGET_HL = 'homo_lumo_gap_eV'
+sub_hl = eligible(main_df, TARGET_HL, water_only=False)
+
+raw_hl = main_df[main_df[TARGET_HL].notna()]
+print(f"before gating: {len(raw_hl):,} rows, {raw_hl['Inchikey'].nunique():,} molecules")
+print(f"after  gating: {len(sub_hl):,} rows, {sub_hl['Inchikey'].nunique():,} molecules")
+print(f"removed: {int(raw_hl['is_radical'].sum()):,} radical rows, "
+      f"{int((raw_hl['excess_charge'] != 0).sum()):,} non-q0 rows")
+print()
+print(sub_hl.groupby('Solvent')['Inchikey'].nunique().to_string())
+print()
+print(sub_hl.groupby('charge_class')['Inchikey'].nunique().to_string())
+
+enc_solvent_hl = OneHotEncoder(sparse_output=False, handle_unknown='ignore')
+enc_charge_hl  = OneHotEncoder(sparse_output=False, handle_unknown='ignore')
+
+X_fp_hl   = build_fp_block(sub_hl)
+X_solv_hl = enc_solvent_hl.fit_transform(sub_hl[['Solvent']])
+X_chg_hl  = enc_charge_hl.fit_transform(sub_hl[['charge_class']])
+X_sca_hl  = sub_hl[SCALAR_COLS].fillna(0).values
+
+X_hl = np.hstack([X_fp_hl, X_solv_hl, X_chg_hl, X_sca_hl])
+y_hl = sub_hl[TARGET_HL].values
+
+FEATURE_ORDER_HL = ['fingerprint', 'solvent', 'charge_class', 'scalars']
+print(f"\nX_hl {X_hl.shape}  = fp {X_fp_hl.shape[1]} + solvent {X_solv_hl.shape[1]} "
+      f"+ charge {X_chg_hl.shape[1]} + scalars {X_sca_hl.shape[1]}")
+print(f"scalar columns (order matters at inference): {SCALAR_COLS}")
+
+dev_hl, hold_hl, groups_hl = make_split(sub_hl, X_hl, y_hl)
+
+===== CELL 20 [code] =====
+results_hl, n_splits_hl = compare_models_grouped_cv(
+    X_hl[dev_hl], y_hl[dev_hl], groups_hl[dev_hl])
+
+===== CELL 21 [code] =====
+study_hl, n_splits_hl = run_optuna(
+    X_hl[dev_hl], y_hl[dev_hl], groups_hl[dev_hl],
+    study_name="pfas_homo_lumo_v2", storage="sqlite:///homo_lumo_tuna.db", n_trials=50)
+
+with open("homo_lumo_optuna_best_params.json", "w") as f:
+    json.dump(study_hl.best_params, f, indent=2)
+
+===== CELL 22 [code] =====
+final_model_hl, conformal_hl = train_final_model_with_conformal(
+    X_hl[dev_hl], y_hl[dev_hl], groups_hl[dev_hl],
+    n_splits_hl, study_hl.best_params, TARGET_HL)
+
+pred_hold_hl = final_model_hl.predict(X_hl[hold_hl])
+holdout_hl = {
+    'n_rows': int(len(hold_hl)),
+    'n_molecules': int(len(np.unique(groups_hl[hold_hl]))),
+    'mae': float(mean_absolute_error(y_hl[hold_hl], pred_hold_hl)),
+    'rmse': float(np.sqrt(mean_squared_error(y_hl[hold_hl], pred_hold_hl))),
+    'r2': float(r2_score(y_hl[hold_hl], pred_hold_hl)),
+}
+print(f"\nHoldout MAE {holdout_hl['mae']:.4f} eV   RMSE {holdout_hl['rmse']:.4f}   "
+      f"R2 {holdout_hl['r2']:.3f}")
+print(f"(1 kcal/mol = 0.043 eV)")
+
+===== CELL 23 [code] =====
+sub_dev_hl = sub_hl.iloc[dev_hl]
+extra_flags_hl = np.hstack([
+    enc_solvent_hl.transform(sub_dev_hl[['Solvent']]),
+    enc_charge_hl.transform(sub_dev_hl[['charge_class']]),
+])
+
+domain_threshold_hl = save_model_with_ad(
+    final_model=final_model_hl,
+    smiles_series=sub_dev_hl['canonical_smiles'].tolist(),
+    extra_flags_matrix=extra_flags_hl,
+    encoders_dict={'solvent': enc_solvent_hl,
+                   'charge_class': enc_charge_hl,
+                   'protonation': enc_charge_hl,
+                   'scalar_cols': SCALAR_COLS},
+    best_params=study_hl.best_params,
+    conformal=conformal_hl,
+    n_dev_samples=len(dev_hl),
+    n_unique_groups=len(np.unique(groups_hl[dev_hl])),
+    cv_splits=n_splits_hl,
+    target_name=TARGET_HL,
+    save_prefix=MODEL_DIR / "homo_lumo_gap",
+    feature_order=FEATURE_ORDER_HL,
+    holdout=holdout_hl,
+)
+
+===== CELL 24 [markdown] =====
+## 5. Oxidation and reduction potentials
+
+These were already gated correctly (water + q0 + non-radical); the asserts in
+section 1 now confirm it rather than assuming it.
+
+**Both now take a held-out test set**, same as dipole and HOMO–LUMO: a 15%
+grouped split on InChIKey. An earlier version skipped this on the grounds that
+there were too few molecules — that was written when these targets had roughly
+30 molecules each. At 812 and 830 a 15% holdout is ~120 molecules, more than
+the 133 held out for the two solvent-dependent models, so there is no reason to
+report cross-validation alone.
+
+===== CELL 25 [code] =====
+TARGET_OX = 'oxidation_potential_V_vs_SHE'
+sub_ox = eligible(main_df, TARGET_OX, water_only=True)
+print(f"{TARGET_OX}: {len(sub_ox):,} rows, {sub_ox['Inchikey'].nunique():,} molecules")
+print(sub_ox.groupby('charge_class')['Inchikey'].nunique().to_string())
+
+enc_charge_ox = OneHotEncoder(sparse_output=False, handle_unknown='ignore')
+X_ox = np.hstack([build_fp_block(sub_ox), enc_charge_ox.fit_transform(sub_ox[['charge_class']])])
+y_ox = sub_ox[TARGET_OX].values
+FEATURE_ORDER_OX = ['fingerprint', 'charge_class']
+print(f"X_ox {X_ox.shape}")
+
+# 15% grouped holdout, same as dipole and HOMO-LUMO.
+dev_ox, hold_ox, groups_ox = make_split(sub_ox, X_ox, y_ox)
+
+results_ox, n_splits_ox = compare_models_grouped_cv(
+    X_ox[dev_ox], y_ox[dev_ox], groups_ox[dev_ox])
+
+===== CELL 26 [code] =====
+study_ox, n_splits_ox = run_optuna(
+    X_ox[dev_ox], y_ox[dev_ox], groups_ox[dev_ox],
+    study_name="pfas_oxidation_v3", storage="sqlite:///oxidation_tuna.db", n_trials=30)
+
+with open("oxidation_optuna_best_params.json", "w") as f:
+    json.dump(study_ox.best_params, f, indent=2)
+
+final_model_ox, conformal_ox = train_final_model_with_conformal(
+    X_ox[dev_ox], y_ox[dev_ox], groups_ox[dev_ox],
+    n_splits_ox, study_ox.best_params, TARGET_OX)
+
+pred_hold_ox = final_model_ox.predict(X_ox[hold_ox])
+holdout_ox = {
+    'n_rows': int(len(hold_ox)),
+    'n_molecules': int(len(np.unique(groups_ox[hold_ox]))),
+    'mae': float(mean_absolute_error(y_ox[hold_ox], pred_hold_ox)),
+    'rmse': float(np.sqrt(mean_squared_error(y_ox[hold_ox], pred_hold_ox))),
+    'r2': float(r2_score(y_ox[hold_ox], pred_hold_ox)),
+}
+print(f"\nHoldout MAE {holdout_ox['mae']:.4f} V   RMSE {holdout_ox['rmse']:.4f}   "
+      f"R2 {holdout_ox['r2']:.3f}   ({holdout_ox['n_molecules']} unseen molecules)")
+
+sub_dev_ox = sub_ox.iloc[dev_ox]
+domain_threshold_ox = save_model_with_ad(
+    final_model=final_model_ox,
+    smiles_series=sub_dev_ox['canonical_smiles'].tolist(),
+    extra_flags_matrix=enc_charge_ox.transform(sub_dev_ox[['charge_class']]),
+    encoders_dict={'charge_class': enc_charge_ox, 'protonation': enc_charge_ox},
+    best_params=study_ox.best_params,
+    conformal=conformal_ox,
+    n_dev_samples=len(dev_ox),
+    n_unique_groups=len(np.unique(groups_ox[dev_ox])),
+    cv_splits=n_splits_ox,
+    target_name=TARGET_OX,
+    save_prefix=MODEL_DIR / "oxidation_potential",
+    feature_order=FEATURE_ORDER_OX,
+    holdout=holdout_ox,
+)
+
+===== CELL 27 [code] =====
+TARGET_RED = 'reduction_potential_V_vs_SHE'
+sub_red = eligible(main_df, TARGET_RED, water_only=True)
+print(f"{TARGET_RED}: {len(sub_red):,} rows, {sub_red['Inchikey'].nunique():,} molecules")
+print(sub_red.groupby('charge_class')['Inchikey'].nunique().to_string())
+
+enc_charge_red = OneHotEncoder(sparse_output=False, handle_unknown='ignore')
+X_red = np.hstack([build_fp_block(sub_red), enc_charge_red.fit_transform(sub_red[['charge_class']])])
+y_red = sub_red[TARGET_RED].values
+FEATURE_ORDER_RED = ['fingerprint', 'charge_class']
+print(f"X_red {X_red.shape}")
+
+dev_red, hold_red, groups_red = make_split(sub_red, X_red, y_red)
+
+results_red, n_splits_red = compare_models_grouped_cv(
+    X_red[dev_red], y_red[dev_red], groups_red[dev_red])
+
+===== CELL 28 [code] =====
+study_red, n_splits_red = run_optuna(
+    X_red[dev_red], y_red[dev_red], groups_red[dev_red],
+    study_name="pfas_reduction_v3", storage="sqlite:///reduction_tuna.db", n_trials=30)
+
+with open("reduction_optuna_best_params.json", "w") as f:
+    json.dump(study_red.best_params, f, indent=2)
+
+final_model_red, conformal_red = train_final_model_with_conformal(
+    X_red[dev_red], y_red[dev_red], groups_red[dev_red],
+    n_splits_red, study_red.best_params, TARGET_RED)
+
+pred_hold_red = final_model_red.predict(X_red[hold_red])
+holdout_red = {
+    'n_rows': int(len(hold_red)),
+    'n_molecules': int(len(np.unique(groups_red[hold_red]))),
+    'mae': float(mean_absolute_error(y_red[hold_red], pred_hold_red)),
+    'rmse': float(np.sqrt(mean_squared_error(y_red[hold_red], pred_hold_red))),
+    'r2': float(r2_score(y_red[hold_red], pred_hold_red)),
+}
+print(f"\nHoldout MAE {holdout_red['mae']:.4f} V   RMSE {holdout_red['rmse']:.4f}   "
+      f"R2 {holdout_red['r2']:.3f}   ({holdout_red['n_molecules']} unseen molecules)")
+
+sub_dev_red = sub_red.iloc[dev_red]
+domain_threshold_red = save_model_with_ad(
+    final_model=final_model_red,
+    smiles_series=sub_dev_red['canonical_smiles'].tolist(),
+    extra_flags_matrix=enc_charge_red.transform(sub_dev_red[['charge_class']]),
+    encoders_dict={'charge_class': enc_charge_red, 'protonation': enc_charge_red},
+    best_params=study_red.best_params,
+    conformal=conformal_red,
+    n_dev_samples=len(dev_red),
+    n_unique_groups=len(np.unique(groups_red[dev_red])),
+    cv_splits=n_splits_red,
+    target_name=TARGET_RED,
+    save_prefix=MODEL_DIR / "reduction_potential",
+    feature_order=FEATURE_ORDER_RED,
+    holdout=holdout_red,
+)
+
+===== CELL 29 [markdown] =====
+## 5b. Reduction potential — RDKit descriptor block
+
+Reduction was the weakest of the four electronic models (deployed holdout R² 0.661)
+and, with oxidation, one of only two carrying **no descriptor block**. This section
+adds RDKit 2D descriptors computed from the SMILES alone.
+
+**RDKit-only on purpose.** Every descriptor here comes from the structure, so it
+exists at prediction time. No QM-derived feature (absolute HOMO/LUMO energies,
+Mulliken charges from the ORCA outputs) can be used: the deployed model is handed a
+SMILES and nothing else.
+
+**Nothing here overwrites the deployed model.** This section saves to the prefix
+`reduction_potential_rdkit`, so `reduction_potential_*` — the four files the
+Streamlit app loads — are untouched until the promote cell at the end is run
+deliberately.
+
+### How these numbers were measured
+
+A single 15% grouped holdout is ~124 molecules, small enough that a 0.03 V MAE
+difference is indistinguishable from the split. Everything below is the mean of
+**five repeated grouped holdouts** (`GroupShuffleSplit`, seeds 42–46), so the
+±column is split-to-split spread, not fold noise.
+
+### Feature search — 10 variants, fixed XGBoost, Tukey-screened
+
+| variant | holdout MAE | RMSE | holdout R² |
+|---|---|---|---|
+| fp + charge (**as deployed**) | 0.272 ± 0.031 | 0.425 | 0.651 ± 0.070 |
+| fp + charge + 21 curated descriptors | 0.274 ± 0.043 | 0.401 | 0.692 ± 0.070 |
+| **fp + charge + full RDKit 2D (186)** | **0.257 ± 0.037** | **0.381** | **0.721 ± 0.053** |
+| pruned fp + charge + curated 21 | 0.275 ± 0.038 | 0.401 | 0.693 |
+| Morgan *counts* + charge + curated 21 | 0.272 ± 0.043 | 0.400 | 0.693 |
+| Morgan r=3 bits + charge + curated 21 | 0.271 ± 0.034 | 0.400 | 0.693 |
+| MACCS + charge + curated 21 | 0.289 ± 0.044 | 0.423 | 0.659 |
+| MACCS + pruned fp + charge + full 2D | 0.257 ± 0.041 | 0.384 | 0.715 |
+| curated 21 + charge, **no fingerprint** | 0.317 ± 0.044 | 0.445 | 0.622 |
+| full RDKit 2D + charge, **no fingerprint** | 0.269 ± 0.037 | 0.395 | 0.700 |
+
+Three things settle it:
+
+1. **The full 2D set beats the curated 21.** The 21 hand-picked descriptors improve
+   RMSE and R² but leave MAE unchanged; the full set improves all three. Picking
+   descriptors by chemical intuition cost real accuracy here.
+2. **Fingerprint variants are a dead end.** Counts, r=3, MACCS and rare-bit pruning
+   all land within noise of the r=2 bit vector. The gain is in the descriptors.
+3. **186 numbers nearly replace 2048 bits** (row 10: R² 0.700 with no fingerprint at
+   all), so the two blocks carry largely complementary signal and both are worth
+   keeping.
+
+### Learner bake-off (same features, variant 3)
+
+| learner | MAE | RMSE | R² |
+|---|---|---|---|
+| XGBoost (fixed params) | 0.257 | 0.381 | 0.721 |
+| XGBoost deeper | 0.255 | 0.381 | 0.720 |
+| XGBoost shallow + slow | 0.268 | 0.381 | 0.722 |
+| Random Forest | 0.270 | 0.398 | 0.696 |
+| HistGradientBoosting | 0.294 | 0.418 | 0.662 |
+| SVR rbf (scaled) | 0.351 | 0.489 | 0.541 |
+| RidgeCV (scaled) | 0.362 | 0.498 | 0.521 |
+| PLS (scaled) | 0.395 | 0.566 | 0.370 |
+
+XGBoost wins and the three XGBoost rows are within noise of each other, which is the
+first sign that hyperparameters are not where the remaining error lives.
+
+### Retuning did not help — this is why `TUNE_5B` defaults to False
+
+A 40-trial Optuna study on the winning feature set, scored by 5-fold grouped CV on
+the dev set, then evaluated across the same five split seeds:
+
+| params | CV MAE | holdout MAE | RMSE | R² | q90 | coverage |
+|---|---|---|---|---|---|---|
+| fixed (section-5 defaults) | — | **0.257** | 0.381 | 0.721 | — | — |
+| Optuna 40 trials, full 2D | 0.287 | 0.263 | 0.378 | 0.726 | 0.680 | 0.903 |
+| Optuna 40 trials, fp + charge only | 0.288 | 0.255 | 0.404 | 0.684 | 0.714 | 0.915 |
+
+The tuned descriptor model is *worse* on MAE than the untuned one and no better than
+noise on R². Optuna optimised CV MAE on one dev split and that choice did not
+transfer. **Features moved this model; hyperparameters did not.** `TUNE_5B = False`
+uses the fixed params that won; set it True to reproduce the study.
+
+### Net effect vs the deployed model
+
+MAE 0.272 → 0.257 V (−5%), RMSE 0.425 → 0.381 (−10%), R² 0.651 → 0.721 (+0.070).
+The descriptor block holds **54% of total gain**, so the model genuinely uses it.
+Top contributors: `fr_nitro`, `HeavyAtomMolWt`, `MolWt`, `PEOE_VSA2`,
+`fr_nitro_arom`, `fr_halogen`, `BCUT2D_CHGHI`. Nitro groups dominating a reduction
+model is chemically right — they are the easiest things in this set to reduce — and
+the BCUT/PEOE charge terms are the electronic descriptors doing the work the
+fingerprint cannot.
+
+This is a real improvement and it is still a **USABLE**, not STRONG, model. R² 0.72
+on a ±4.6 V range is roughly ±0.26 V typical error, which is fine for ranking
+candidates and too coarse to call a mechanism.
+
+### Outlier handling, and a caveat about it
+
+The redox sections had **no** outlier screen; `main_table` is not screened for redox
+either, so until now every eligible row trained. This section applies the same
+per-headgroup Tukey fence the partition notebook uses (`k=3.0`, headgroups under 30
+molecules fall back to the global fence), **before** the dev/holdout split so no
+dropped molecule can land in either side.
+
+It drops **5 of 830 molecules**, all anionic, all at the extreme negative tail
+(−4.40 to −4.10 V vs SHE against a −4.19 to +0.21 V remainder). Those are plausibly
+real — acetate and methanesulfonate are in there — so this is a 0.6% trim of the
+hardest cases, and it lowers holdout MAE partly by removing hard molecules rather
+than by fixing anything. Every number above was measured on the screened set, so the
+comparison between variants is fair, but the absolute MAE is flattered.
+`APPLY_TUKEY_REDOX = False` reports the same comparison on the full set.
+
+
+===== CELL 30 [code] =====
+# ---------------------------------------------------------------- 5b config
+from rdkit.Chem import Crippen
+
+USE_DESCRIPTORS    = True       # False reproduces the deployed feature set exactly
+DESCRIPTOR_SET     = 'all2d'    # 'all2d' (winner, 186 cols) | 'curated21'
+TUNE_5B            = False      # see markdown: 40 Optuna trials did not beat the
+                                # fixed params, so False uses the fixed ones
+APPLY_TUKEY_REDOX  = True       # per-headgroup Tukey screen before the split
+TUKEY_K            = 3.0
+MIN_HG_SIZE        = 30         # headgroups smaller than this use the global fence
+N_TRIALS_5B        = 40
+
+# Params that won the bake-off. Same family as section 5 used, kept explicit here so
+# a reader can see exactly what "fixed" means rather than inferring it.
+FIXED_XGB_PARAMS = dict(n_estimators=600, max_depth=6, learning_rate=0.05,
+                        subsample=0.85, colsample_bytree=0.7, min_child_weight=2,
+                        reg_alpha=0.1, reg_lambda=2.0)
+
+# ---- the curated 21, kept for comparison. DESCRIPTOR_SET='curated21' uses these.
+# They lost: same RMSE/R2 gain as the full set but no MAE gain. Hand-picking by
+# chemical intuition cost accuracy, so 'all2d' is the default.
+RDKIT_DESCRIPTORS_5B = {
+    "crippen_logp":           Crippen.MolLogP,
+    "crippen_mr":             Crippen.MolMR,
+    "tpsa":                   Descriptors.TPSA,
+    "mw":                     Descriptors.MolWt,
+    "heavy_atoms":            Descriptors.HeavyAtomCount,
+    "rotatable":              Descriptors.NumRotatableBonds,
+    "hba":                    Descriptors.NumHAcceptors,
+    "hbd":                    Descriptors.NumHDonors,
+    "rings":                  Descriptors.RingCount,
+    "fraction_csp3":          Descriptors.FractionCSP3,
+    "balaban_j":              Descriptors.BalabanJ,
+    "bertz_ct":               Descriptors.BertzCT,
+    "max_partial_charge":     Descriptors.MaxPartialCharge,
+    "min_partial_charge":     Descriptors.MinPartialCharge,
+    "max_abs_partial_charge": Descriptors.MaxAbsPartialCharge,
+    "num_valence_electrons":  Descriptors.NumValenceElectrons,
+    "n_F":  lambda m: sum(a.GetSymbol() == 'F'  for a in m.GetAtoms()),
+    "n_Cl": lambda m: sum(a.GetSymbol() == 'Cl' for a in m.GetAtoms()),
+    "n_N":  lambda m: sum(a.GetSymbol() == 'N'  for a in m.GetAtoms()),
+    "n_S":  lambda m: sum(a.GetSymbol() == 'S'  for a in m.GetAtoms()),
+    "fluorination_ratio": lambda m: (
+        sum(a.GetSymbol() == 'F' for a in m.GetAtoms())
+        / max(1, sum(a.GetSymbol() == 'F' for a in m.GetAtoms())
+                 + sum(a.GetTotalNumHs() for a in m.GetAtoms() if a.GetSymbol() == 'C'))),
+}
+CURATED_COLS_5B = list(RDKIT_DESCRIPTORS_5B)
+
+
+def _all_2d_names():
+    """Names of every RDKit 2D descriptor, in RDKit's own order. Both branches give
+    the same order; CalcMolDescriptors is the modern one."""
+    if hasattr(Descriptors, 'CalcMolDescriptors'):
+        probe = Chem.MolFromSmiles('CC(=O)[O-]')
+        return list(Descriptors.CalcMolDescriptors(probe))
+    return [n for n, _ in Descriptors._descList]
+
+
+ALL_2D_NAMES = _all_2d_names()
+
+
+def build_descriptor_block(df, col='canonical_smiles', which=None):
+    """One row per molecule, NaN where a descriptor fails.
+
+    Imputation is NOT done here -- it is done from dev-set medians only, in
+    impute_from_dev below, so the holdout never contributes a value the model sees.
+    For 'all2d' the columns are additionally filtered to those that are finite for
+    >95% of rows and not constant. That filter looks only at X, never at y, so it
+    cannot leak the target; it is what drops 217 raw descriptors to 186 (the BCUT2D
+    family fails on a handful of structures, and a few counts are zero throughout).
+    """
+    which = which or DESCRIPTOR_SET
+    rows = []
+    if which == 'curated21':
+        for smi in df[col]:
+            mol = Chem.MolFromSmiles(smi) if isinstance(smi, str) else None
+            if mol is None:
+                rows.append({k: np.nan for k in RDKIT_DESCRIPTORS_5B})
+                continue
+            out = {}
+            for name, fn in RDKIT_DESCRIPTORS_5B.items():
+                try:
+                    v = fn(mol)
+                    out[name] = float(v) if v is not None and np.isfinite(v) else np.nan
+                except Exception:
+                    out[name] = np.nan
+            rows.append(out)
+        desc = pd.DataFrame(rows, index=df.index)
+    else:
+        use_calc = hasattr(Descriptors, 'CalcMolDescriptors')
+        fns = None if use_calc else dict(Descriptors._descList)
+        for smi in df[col]:
+            mol = Chem.MolFromSmiles(smi) if isinstance(smi, str) else None
+            if mol is None:
+                rows.append({k: np.nan for k in ALL_2D_NAMES})
+                continue
+            if use_calc:
+                d = Descriptors.CalcMolDescriptors(mol)
+                rows.append({k: d.get(k, np.nan) for k in ALL_2D_NAMES})
+            else:
+                out = {}
+                for name in ALL_2D_NAMES:
+                    try:
+                        out[name] = fns[name](mol)
+                    except Exception:
+                        out[name] = np.nan
+                rows.append(out)
+        desc = pd.DataFrame(rows, index=df.index).apply(pd.to_numeric, errors='coerce')
+        desc = desc.replace([np.inf, -np.inf], np.nan)
+        finite_frac = desc.notna().mean()
+        spread = desc.std(skipna=True).fillna(0.0)
+        keep = (finite_frac > 0.95) & (spread > 1e-8)
+        print(f"all2d: keeping {int(keep.sum())} of {len(keep)} RDKit 2D descriptors "
+              f"(dropped {int((~keep).sum())}: not finite for >5% of rows, or constant)")
+        desc = desc.loc[:, keep]
+
+    n_bad = int(desc.isna().any(axis=1).sum())
+    print(f"descriptors: {desc.shape[1]} columns, {n_bad} row(s) with at least one NaN")
+    return desc
+
+
+def impute_from_dev(X, dev_idx, first_desc_col):
+    """Fill non-finite descriptor entries with the median of the DEV rows only."""
+    med = np.nanmedian(X[dev_idx, first_desc_col:], axis=0)
+    med = np.where(np.isfinite(med), med, 0.0)
+    for j in range(X.shape[1] - first_desc_col):
+        col = X[:, first_desc_col + j]
+        bad = ~np.isfinite(col)
+        if bad.any():
+            col[bad] = med[j]
+            X[:, first_desc_col + j] = col
+    return X
+
+
+def tukey_bounds(values, k=TUKEY_K):
+    values = np.asarray(values, dtype=float)
+    q1, q3 = np.nanpercentile(values, [25, 75])
+    iqr = q3 - q1
+    return q1 - k * iqr, q3 + k * iqr
+
+
+def drop_tukey_outliers_by_headgroup(df, target, k=TUKEY_K, min_size=MIN_HG_SIZE,
+                                     enabled=None, verbose=True, within=None):
+    """Same convention as the partition notebook: fence computed within each
+    headgroup, global fence for headgroups with too few molecules for a stable
+    quartile. Returns (kept, dropped).
+
+    `within` adds a second stratifier (5c passes 'charge_class'). A headgroup fence
+    pooled across charge classes is a BIASED trim whenever the classes sit at
+    different levels: for dipole it cut 54 rows and every one was anionic, because
+    anions average 13 D against 3.6 D for neutrals, so the upper fence of a mixed
+    headgroup lands inside the anion distribution. Stratifying first fixes that.
+    """
+    if enabled is None:
+        enabled = APPLY_TUKEY_REDOX
+    sub = df.copy()
+    if not enabled:
+        if verbose:
+            print(f"screen disabled -- keeping all {len(sub):,} rows")
+        return sub, sub.iloc[0:0].copy()
+
+    if within is not None:
+        keeps, drops = [], []
+        for val, part in sub.groupby(sub[within]):
+            if verbose:
+                print(f"\n--- {within} = {val}  ({len(part):,} rows)")
+            k_, d_ = drop_tukey_outliers_by_headgroup(
+                part, target, k=k, min_size=min_size, enabled=True,
+                verbose=verbose, within=None)
+            keeps.append(k_); drops.append(d_)
+        kept = pd.concat(keeps).sort_index()
+        dropped = pd.concat(drops).sort_index()
+        if verbose:
+            print(f"\nstratified by {within}: kept {len(kept):,}  dropped {len(dropped):,} "
+                  f"({len(dropped) / max(1, len(sub)):.1%})")
+            if len(dropped):
+                print(dropped.groupby(within)[target].agg(['count', 'min', 'max']).round(3).to_string())
+        return kept, dropped
+
+    hg = sub['headgroup'].fillna('None')
+    g_lo, g_hi = tukey_bounds(sub[target].values, k)
+    keep = pd.Series(False, index=sub.index)
+    fences = {}
+    for name, part in sub.groupby(hg):
+        if len(part) >= min_size:
+            lo, hi = tukey_bounds(part[target].values, k)
+            source = 'within'
+        else:
+            lo, hi = g_lo, g_hi
+            source = 'global (too few)'
+        fences[name] = (lo, hi, source, len(part))
+        keep.loc[part.index] = (part[target] >= lo) & (part[target] <= hi)
+
+    kept, dropped = sub[keep].copy(), sub[~keep].copy()
+    if verbose:
+        print(f"Per-headgroup Tukey fence (k={k}) on {target}")
+        print(f"  global fence for reference: [{g_lo:.3f}, {g_hi:.3f}]")
+        rows = [{'headgroup': n, 'n': cnt, 'fence_lo': lo, 'fence_hi': hi,
+                 'fence_from': src,
+                 'dropped': int((dropped['headgroup'].fillna('None') == n).sum())}
+                for n, (lo, hi, src, cnt) in sorted(fences.items())]
+        print(pd.DataFrame(rows).set_index('headgroup').round(3).to_string())
+        print(f"\n  kept {len(kept):,}   dropped {len(dropped):,} "
+              f"({len(dropped) / max(1, len(sub)):.1%})")
+        print(f"  target sd {sub[target].std():.3f} -> {kept[target].std():.3f}")
+        if len(dropped):
+            print("\n  dropped rows (inspect these -- an extreme value is not "
+                  "automatically a bad calculation):")
+            cols = [target, 'headgroup', 'charge_class', 'canonical_smiles']
+            print(dropped[cols].sort_values(target).to_string())
+    return kept, dropped
+
+
+===== CELL 31 [code] =====
+# ---------------------------------------------------------------- 5b features
+TARGET_RED = 'reduction_potential_V_vs_SHE'
+
+sub_red5 = eligible(main_df, TARGET_RED, water_only=True)
+print(f"{TARGET_RED}: {len(sub_red5):,} rows, {sub_red5['Inchikey'].nunique():,} molecules")
+
+# Outlier screen BEFORE the split, so a dropped molecule cannot reach dev or holdout.
+sub_red5, dropped_red5 = drop_tukey_outliers_by_headgroup(sub_red5, TARGET_RED)
+
+# Same gate assertions as section 1 -- this section builds its own frame, so it
+# re-checks rather than assuming.
+assert not sub_red5['is_radical'].any(),       "radicals leaked into 5b"
+assert (sub_red5['excess_charge'] == 0).all(), "non-q0 rows leaked into 5b"
+assert (sub_red5['Solvent'] == 'Water').all(), "non-water rows leaked into 5b"
+assert sub_red5['Inchikey'].nunique() == len(sub_red5), \
+    "one row per molecule expected for a water-only redox target"
+
+enc_charge_red5 = OneHotEncoder(sparse_output=False, handle_unknown='ignore')
+blocks   = [build_fp_block(sub_red5), enc_charge_red5.fit_transform(sub_red5[['charge_class']])]
+N_CAT_5B = blocks[0].shape[1] + blocks[1].shape[1]
+
+if USE_DESCRIPTORS:
+    desc_red5 = build_descriptor_block(sub_red5)
+    DESCRIPTOR_COLS_5B = list(desc_red5.columns)
+    blocks.append(desc_red5.values)
+    FEATURE_ORDER_RED5 = ['fingerprint', 'charge_class', 'descriptors']
+    SAVE_PREFIX_5B = MODEL_DIR / "reduction_potential_rdkit"
+    STUDY_NAME_5B  = f"pfas_reduction_v4_{DESCRIPTOR_SET}"
+else:
+    desc_red5 = None
+    DESCRIPTOR_COLS_5B = []
+    FEATURE_ORDER_RED5 = ['fingerprint', 'charge_class']
+    SAVE_PREFIX_5B = MODEL_DIR / "reduction_potential_nodesc"
+    STUDY_NAME_5B  = "pfas_reduction_v4_nodesc"
+
+X_red5 = np.hstack(blocks).astype(float)
+y_red5 = sub_red5[TARGET_RED].values
+print(f"X_red5 {X_red5.shape}   feature_order {FEATURE_ORDER_RED5}")
+
+dev_red5, hold_red5, groups_red5 = make_split(sub_red5, X_red5, y_red5)
+
+if USE_DESCRIPTORS:
+    X_red5 = impute_from_dev(X_red5, dev_red5, N_CAT_5B)
+    assert np.isfinite(X_red5).all(), "non-finite values remain after imputation"
+
+# Bake-off. Linear models and the MLP get a StandardScaler, because the descriptor
+# columns run from 0-1 ratios to BertzCT in the thousands and an unscaled ridge
+# penalty is not comparable across them. The tree models are scale-free and are
+# left exactly as section 5 ran them.
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+def compare_models_grouped_cv_scaled(X, y, groups, n_splits=CV_SPLITS):
+    gkf = GroupKFold(n_splits=min(n_splits, len(np.unique(groups))))
+    models = {
+        'Baseline (Mean)':   DummyRegressor(strategy='mean'),
+        'Ridge':             make_pipeline(StandardScaler(), Ridge(alpha=0.1)),
+        'Lasso':             make_pipeline(StandardScaler(), Lasso(alpha=0.01, max_iter=5000)),
+        'ElasticNet':        make_pipeline(StandardScaler(),
+                                           ElasticNet(alpha=0.01, l1_ratio=0.5, max_iter=5000)),
+        'Random Forest':     RandomForestRegressor(n_estimators=500, max_depth=15,
+                                                   min_samples_leaf=2,
+                                                   random_state=RANDOM_STATE, n_jobs=-1),
+        'Gradient Boosting': GradientBoostingRegressor(n_estimators=300, learning_rate=0.05,
+                                                       max_depth=5, random_state=RANDOM_STATE),
+        'XGBoost':           XGBRegressor(n_estimators=1000, learning_rate=0.05, max_depth=6,
+                                          random_state=RANDOM_STATE, n_jobs=-1, verbosity=0),
+        'Neural Network':    make_pipeline(StandardScaler(),
+                                           MLPRegressor(hidden_layer_sizes=(256, 128), alpha=0.01,
+                                                        max_iter=2000, random_state=RANDOM_STATE,
+                                                        early_stopping=True,
+                                                        validation_fraction=0.2,
+                                                        n_iter_no_change=30)),
+    }
+    results = {}
+    print(f"\n{'Model':<20s} {'MAE':<18s} {'RMSE':<18s} {'R2'}")
+    print("-" * 70)
+    for name, model in models.items():
+        maes, rmses, r2s = [], [], []
+        for tr, te in gkf.split(X, y, groups):
+            m = clone(model)
+            m.fit(X[tr], y[tr])
+            pred = m.predict(X[te])
+            maes.append(mean_absolute_error(y[te], pred))
+            rmses.append(np.sqrt(mean_squared_error(y[te], pred)))
+            r2s.append(r2_score(y[te], pred))
+        results[name] = {'MAE_mean': np.mean(maes), 'R2_mean': np.mean(r2s)}
+        print(f"{name:<20s} {np.mean(maes):.3f} +/- {np.std(maes):.3f}    "
+              f"{np.mean(rmses):.3f} +/- {np.std(rmses):.3f}    "
+              f"{np.mean(r2s):.3f} +/- {np.std(r2s):.3f}")
+    return results, gkf.n_splits
+
+results_red5, n_splits_red5 = compare_models_grouped_cv_scaled(
+    X_red5[dev_red5], y_red5[dev_red5], groups_red5[dev_red5])
+
+===== CELL 32 [code] =====
+# ---------------------------------------------------------------- 5b tune + save
+# TUNE_5B is False by default. A 40-trial Optuna study on this feature set scored
+# worse on holdout MAE than FIXED_XGB_PARAMS across five split seeds (0.263 vs
+# 0.257) -- it optimised CV MAE on one dev split and that choice did not transfer.
+# Set TUNE_5B = True to reproduce the study; it gets its own name and sqlite file so
+# it never mixes trials with the deployed v3 study.
+if TUNE_5B:
+    study_red5, n_splits_red5 = run_optuna(
+        X_red5[dev_red5], y_red5[dev_red5], groups_red5[dev_red5],
+        study_name=STUDY_NAME_5B,
+        storage=f"sqlite:///{STUDY_NAME_5B}.db",
+        n_trials=N_TRIALS_5B)
+    best_params_red5 = study_red5.best_params
+    with open(MODEL_DIR / f"{STUDY_NAME_5B}_best_params.json", "w") as f:
+        json.dump(best_params_red5, f, indent=2)
+else:
+    best_params_red5 = dict(FIXED_XGB_PARAMS)
+    n_splits_red5 = CV_SPLITS
+    print("TUNE_5B is False -- using FIXED_XGB_PARAMS "
+          "(they beat 40 Optuna trials on repeated holdouts)")
+    print(f"  {best_params_red5}")
+
+final_model_red5, conformal_red5 = train_final_model_with_conformal(
+    X_red5[dev_red5], y_red5[dev_red5], groups_red5[dev_red5],
+    n_splits_red5, best_params_red5, TARGET_RED)
+
+pred_hold_red5 = final_model_red5.predict(X_red5[hold_red5])
+holdout_red5 = {
+    'n_rows': int(len(hold_red5)),
+    'n_molecules': int(len(np.unique(groups_red5[hold_red5]))),
+    'mae': float(mean_absolute_error(y_red5[hold_red5], pred_hold_red5)),
+    'rmse': float(np.sqrt(mean_squared_error(y_red5[hold_red5], pred_hold_red5))),
+    'r2': float(r2_score(y_red5[hold_red5], pred_hold_red5)),
+}
+print(f"\nHoldout MAE {holdout_red5['mae']:.4f} V   RMSE {holdout_red5['rmse']:.4f}   "
+      f"R2 {holdout_red5['r2']:.3f}   ({holdout_red5['n_molecules']} unseen molecules)")
+
+# The applicability domain is built from fingerprint bits + categorical flags only,
+# exactly as before -- descriptors are continuous and do not belong in a Tanimoto
+# bit vector. So save_model_with_ad needs no change.
+sub_dev_red5 = sub_red5.iloc[dev_red5]
+encoders_5b = {
+    'charge_class': enc_charge_red5,
+    'protonation':  enc_charge_red5,          # old app key, kept working
+}
+if USE_DESCRIPTORS:
+    # Inference must rebuild the descriptor block in THIS order.
+    encoders_5b['descriptor_cols'] = DESCRIPTOR_COLS_5B
+    encoders_5b['descriptor_set'] = DESCRIPTOR_SET
+    encoders_5b['descriptor_medians'] = {
+        c: float(v) for c, v in
+        zip(DESCRIPTOR_COLS_5B, np.nanmedian(X_red5[dev_red5, N_CAT_5B:], axis=0))
+    }
+
+domain_threshold_red5 = save_model_with_ad(
+    final_model=final_model_red5,
+    smiles_series=sub_dev_red5['canonical_smiles'].tolist(),
+    extra_flags_matrix=enc_charge_red5.transform(sub_dev_red5[['charge_class']]),
+    encoders_dict=encoders_5b,
+    best_params=best_params_red5,
+    conformal=conformal_red5,
+    n_dev_samples=len(dev_red5),
+    n_unique_groups=len(np.unique(groups_red5[dev_red5])),
+    cv_splits=n_splits_red5,
+    target_name=TARGET_RED,
+    save_prefix=SAVE_PREFIX_5B,
+    feature_order=FEATURE_ORDER_RED5,
+    holdout=holdout_red5,
+)
+
+# Record the outlier policy in the metadata -- otherwise the next person cannot tell
+# whether these numbers were measured on a screened set.
+meta_path = Path(f"{SAVE_PREFIX_5B}_metadata.json")
+meta = json.loads(meta_path.read_text())
+meta['training_info']['outlier_screen'] = {
+    'applied': bool(APPLY_TUKEY_REDOX),
+    'method': 'per-headgroup Tukey fence, global fence for headgroups < min_size',
+    'k': TUKEY_K,
+    'min_headgroup_size': MIN_HG_SIZE,
+    'n_dropped': int(len(dropped_red5)),
+    'dropped_smiles': dropped_red5['canonical_smiles'].tolist(),
+}
+meta['training_info']['descriptors'] = DESCRIPTOR_COLS_5B if USE_DESCRIPTORS else []
+meta['training_info']['descriptor_set'] = DESCRIPTOR_SET if USE_DESCRIPTORS else None
+meta['training_info']['hyperparameter_source'] = 'optuna' if TUNE_5B else 'fixed'
+meta_path.write_text(json.dumps(meta, indent=2))
+print(f"recorded outlier policy and descriptor list in {meta_path.name}")
+
+===== CELL 33 [code] =====
+# ---------------------------------------------------------------- 5b verdict
+# Deployed model vs this one. Both holdouts are ~124 molecules, so treat a
+# difference under about 0.02 V in MAE as noise rather than a result.
+rows = []
+for label, prefix in [('deployed (fp + charge)', 'reduction_potential'),
+                      ('5b (this section)', Path(SAVE_PREFIX_5B).name)]:
+    p = MODEL_DIR / f"{prefix}_metadata.json"
+    if not p.exists():
+        continue
+    m = json.loads(p.read_text())
+    h = m.get('holdout', {})
+    rows.append({
+        'variant': label,
+        'n_features': m['training_info']['n_features'],
+        'descriptors': len(m['training_info'].get('descriptors', [])),
+        'outliers_dropped': m['training_info'].get('outlier_screen', {}).get('n_dropped', 0),
+        'molecules': m['training_info']['n_unique_groups'],
+        'holdout_MAE': h.get('mae'),
+        'holdout_RMSE': h.get('rmse'),
+        'holdout_R2': h.get('r2'),
+        'q90': m['confidence']['conformal_quantile_90'],
+        'trained': m['date_trained'],
+    })
+cmp_df = pd.DataFrame(rows).set_index('variant')
+print(cmp_df.round(4).to_string())
+
+if len(cmp_df) == 2:
+    d_mae = cmp_df['holdout_MAE'].iloc[1] - cmp_df['holdout_MAE'].iloc[0]
+    d_r2  = cmp_df['holdout_R2'].iloc[1]  - cmp_df['holdout_R2'].iloc[0]
+    print(f"\ndelta holdout MAE {d_mae:+.4f} V   delta holdout R2 {d_r2:+.3f}")
+    print("This single split is one of five that were measured. Across seeds 42-46 "
+          "the means were MAE 0.272 -> 0.257 V and R2 0.651 -> 0.721; expect this "
+          "one split to land anywhere in +/-0.04 MAE of that.")
+
+# Feature importance: is the model actually using the descriptors, or ignoring them?
+if USE_DESCRIPTORS:
+    imp = final_model_red5.feature_importances_
+    desc_imp = imp[N_CAT_5B:]
+    print(f"\ndescriptor block holds {desc_imp.sum() / imp.sum():.1%} of total gain "
+          f"from {len(desc_imp)}/{len(imp)} features")
+    top = (pd.Series(desc_imp, index=DESCRIPTOR_COLS_5B)
+           .sort_values(ascending=False).head(15))
+    print("\ntop descriptors by importance:")
+    print(top.round(5).to_string())
+
+===== CELL 34 [markdown] =====
+### Promoting 5b over the deployed model
+
+**The app-side work is done.** `src/property_utils.py` now assembles its feature
+vector from `metadata['training_info']['feature_order']` instead of a hardcoded
+`np.hstack([fp, proto_encoded])`, and rebuilds the descriptor block from
+`encoders['descriptor_cols']`, filling any failure from
+`encoders['descriptor_medians']`. It loads the 2,050-feature v3 models and this
+2,236-feature one from the same code path, and raises a named error rather than a
+bare shape error when encoders, metadata and model do not come from one training
+run. Nothing has to be lifted out of this notebook: the rebuild is a single
+`Descriptors.CalcMolDescriptors` call plus a lookup in `descriptor_cols` order, so
+there is no descriptor dictionary to keep in sync.
+
+So promoting is now just the copy below. Before running it, check that the verdict
+cell's holdout numbers look like the five-seed means (MAE ≈ 0.257 V, R² ≈ 0.72)
+rather than an outlier split.
+
+```python
+# import shutil
+# for suffix in ['_model.pkl', '_encoders.pkl', '_training_fps.pkl', '_metadata.json']:
+#     src = MODEL_DIR / f"reduction_potential_rdkit{suffix}"
+#     dst = MODEL_DIR / f"reduction_potential{suffix}"
+#     shutil.copy2(MODEL_DIR / f"reduction_potential{suffix}",
+#                  MODEL_DIR / f"reduction_potential_v3_backup{suffix}")
+#     shutil.copy2(src, dst)
+#     print(f"promoted {src.name} -> {dst.name}")
+```
+
+### A bug this turned up, now fixed
+
+`charge_class` in `main_table` is capitalized — `Anionic`, `Neutral` — and every
+encoder in `ML_Models` was fitted on those values. The app derived the same quantity
+from the structure but returned it lowercase, and the encoders are built with
+`handle_unknown='ignore'`, so `transform([['anionic']])` did not raise: it returned
+an **all-zero block**. Every prediction the deployed app has served, for all four
+electronic models, was made with its charge feature switched off.
+
+Both app modules now match the derived value against the encoder's own categories.
+On the deployed reduction model the correction moves predictions by up to 0.43 V
+(trifluoroacetate, −1.89 → −2.32 V), which is larger than that model's entire MAE.
+A genuinely untrained class — a cation — still produces a zero block, but is now
+flagged as `charge_class_in_training: False` instead of passing silently.
+
+**Oxidation is the same shape of problem** as 5b and is the other model with no
+descriptor block. To test it, point `TARGET_RED`/`sub_red5` at the oxidation target
+and change `STUDY_NAME_5B` and `SAVE_PREFIX_5B` — nothing else in 5b is
+reduction-specific. Oxidation is already at R² 0.870, so the headroom is smaller and
+the risk of chasing holdout noise is larger. It has not been run.
+
+
+===== CELL 35 [markdown] =====
+## 5c. Dipole moment — descriptors, an unbiased outlier screen, and per-class intervals
+
+The dipole model was already the second-strongest of the four (deployed holdout
+R² 0.900), so the question was not "is it broken" but "where is the remaining error".
+Three things were tested. Two of them moved it; the hypothesis that motivated the
+section did not, and the one real defect turned out to be in the *uncertainty*, not
+the predictions.
+
+As in 5b, every number is the mean of **five repeated grouped holdouts** (seeds
+42–46), and this section saves to `dipole_moment_rdkit`, leaving the deployed
+`dipole_moment_*` files untouched.
+
+### The dataset is two populations
+
+2,832 rows / 881 molecules across four solvents, and the charge classes are not
+remotely comparable:
+
+| charge_class | n rows | mean | sd | min | max |
+|---|---|---|---|---|---|
+| Anionic | 904 | 13.06 D | 6.19 | 1.18 | 48.67 |
+| Neutral | 1,928 | 3.60 D | 2.17 | 0.00 | 14.12 |
+
+An anion's dipole averages 3.6× a neutral's and spreads 3× as wide. That is the fact
+behind everything below.
+
+### Test 1 — the outlier screen was biased, and it mattered
+
+The same per-headgroup Tukey fence used elsewhere drops **54 rows, every single one
+anionic**, spanning 20.5–48.7 D. That is not a coincidence: a fence computed on a
+headgroup that pools both charge classes has its upper edge inside the anion
+distribution, so the screen can only ever cut anions. It was quietly deleting the
+hardest fifth of the anion range and flattering every MAE measured on it.
+
+Stratifying the fence by charge class first drops **5 rows (2 anionic, 3 neutral)** —
+a 0.2% trim instead of 1.9%, and no longer a trim of one population only.
+
+| screen | rows dropped | +full 2D descriptors: MAE | RMSE | R² |
+|---|---|---|---|---|
+| none | 0 | 1.105 | 1.782 | 0.913 |
+| per-headgroup (**as used elsewhere**) | 54 (54 an / 0 ne) | 0.983 | 1.533 | 0.912 |
+| **per-headgroup × charge class** | 5 (2 an / 3 ne) | 1.030 | **1.598** | **0.927** |
+
+The stratified screen has a *higher* MAE than the biased one — because it keeps the
+48 D anions the biased one threw away — and the best R² of the three. That is the
+honest ordering: the biased screen was buying its MAE by deleting data.
+
+### Test 2 — descriptors, same as 5b
+
+| representation | MAE | RMSE | R² |
+|---|---|---|---|
+| fp + solvent + charge (**as deployed**) | 1.164 | 1.785 | 0.909 |
+| + 21 curated descriptors | 1.080 | 1.804 | 0.907 |
+| **+ full RDKit 2D (186)** | **1.030** | **1.598** | **0.927** |
+
+(stratified screen throughout; under the old biased screen the same ordering holds,
+1.123 → 0.987 → 0.983.) MAE −11.5%, R² +0.018. Descriptor block holds 26% of total
+gain, led by `MinPartialCharge`, `SMR_VSA3`, `Chi2n`, `Kappa1`, `Phi` — charge
+separation and shape anisotropy, which is exactly what a dipole is.
+
+### Test 3 — splitting neutrals from anions: **it does not help**
+
+This was the hypothesis the section was built to test, and the answer is no. Fitting
+one model per charge class and scoring the pooled predictions on the same molecules:
+
+| representation | joint MAE | split by charge | split by solvent |
+|---|---|---|---|
+| fp + solvent + charge | 1.123 | 1.081 | 1.133 |
+| + curated 21 | 0.987 | 0.982 | 1.008 |
+| + full 2D | **0.983** | 0.987 | 1.002 |
+
+Once descriptors are in, splitting is a wash-to-slightly-worse: each model loses half
+its training data, and that costs about as much as the specialisation gains.
+Splitting by solvent is worse still. **One joint model, with `charge_class` as a
+feature, is the right architecture** — which is what section 3 already did.
+
+### What the split hypothesis was actually detecting: the intervals are broken
+
+The conformal interval is one number, q90 of the out-of-fold absolute residuals,
+applied to every prediction. With two populations whose errors differ 2.2×, one
+number cannot be right for both:
+
+| | n | MAE | R² | shared q90 | **coverage at shared q90** |
+|---|---|---|---|---|---|
+| Anionic | 121 | 1.67 D | 0.846 | 2.76 D | **81.7%** |
+| Neutral | 298 | 0.75 D | 0.701 | 2.76 D | **95.4%** |
+
+A "90% interval" that covers 82% of anions is not a 90% interval. Every anion
+prediction the app has served has been reported more confidently than the model
+earns, and every neutral prediction less. Fitting q90 **per charge class** fixes it
+with no change to the predictions at all:
+
+| | per-class q90 | coverage |
+|---|---|---|
+| Anionic | 3.90 D | **91.3%** |
+| Neutral | 1.93 D | **90.1%** |
+
+So the hypothesis was right that charge class needs separate treatment — just in the
+interval, not in the model. The cells below train one joint model and store a
+`conformal_by_class` block alongside the shared quantiles.
+
+### Retuning, again, did not help
+
+35 Optuna trials on the winning configuration: CV MAE 1.070, holdout MAE 1.048,
+R² 0.923 — against 1.030 / 0.927 for `FIXED_XGB_PARAMS`. Same story as 5b, so
+`TUNE_5C = False`.
+
+### Net effect vs the deployed model
+
+R² 0.909 → 0.927, MAE 1.164 → 1.030 D (−11.5%), and anion intervals that actually
+cover 90%. Both sets of numbers are on the stratified screen, so unlike the
+previously reported 0.900 they are not propped up by having deleted the large anions.
+
+
+===== CELL 36 [code] =====
+# ---------------------------------------------------------------- 5c config + features
+TARGET_DIP = 'dipole_moment_debye'
+
+USE_DESCRIPTORS_5C = True
+TUNE_5C            = False       # 35 Optuna trials lost to FIXED_XGB_PARAMS
+N_TRIALS_5C        = 35
+SCREEN_WITHIN_5C   = 'charge_class'   # None reproduces the biased headgroup-only screen
+SPLIT_BY_CHARGE_5C = False       # tested and rejected: see markdown. True fits one
+                                 # model per charge class, for reproducing that test.
+PER_CLASS_CONFORMAL_5C = True    # the actual fix -- q90 fitted within each class
+SAVE_PREFIX_5C = MODEL_DIR / "dipole_moment_rdkit"
+STUDY_NAME_5C  = "pfas_dipole_v4_all2d"
+
+sub_dip5 = eligible(main_df, TARGET_DIP, water_only=False)
+print(f"{TARGET_DIP}: {len(sub_dip5):,} rows, {sub_dip5['Inchikey'].nunique():,} molecules")
+print(sub_dip5.groupby('charge_class')[TARGET_DIP]
+      .agg(['count', 'mean', 'std', 'min', 'max']).round(3).to_string())
+
+# Outlier screen BEFORE the split. Stratifying by charge_class is not cosmetic: the
+# unstratified fence drops 54 rows and all 54 are anionic, because anions average
+# 13 D against 3.6 D for neutrals, so a pooled headgroup fence can only cut the anion
+# tail. Stratified it drops 5 (2 anionic, 3 neutral).
+print("\n---------------- outlier screen")
+sub_dip5, dropped_dip5 = drop_tukey_outliers_by_headgroup(
+    sub_dip5, TARGET_DIP, enabled=True, within=SCREEN_WITHIN_5C, verbose=True)
+
+assert not sub_dip5['is_radical'].any(),       "radicals leaked into 5c"
+assert (sub_dip5['excess_charge'] == 0).all(), "non-q0 rows leaked into 5c"
+
+enc_solvent_dip5 = OneHotEncoder(sparse_output=False, handle_unknown='ignore')
+enc_charge_dip5  = OneHotEncoder(sparse_output=False, handle_unknown='ignore')
+
+blocks_dip5 = [build_fp_block(sub_dip5),
+               enc_solvent_dip5.fit_transform(sub_dip5[['Solvent']]),
+               enc_charge_dip5.fit_transform(sub_dip5[['charge_class']])]
+N_CAT_5C = sum(b.shape[1] for b in blocks_dip5)
+
+if USE_DESCRIPTORS_5C:
+    desc_dip5 = build_descriptor_block(sub_dip5)
+    DESCRIPTOR_COLS_5C = list(desc_dip5.columns)
+    blocks_dip5.append(desc_dip5.values)
+    FEATURE_ORDER_DIP5 = ['fingerprint', 'solvent', 'charge_class', 'descriptors']
+else:
+    DESCRIPTOR_COLS_5C = []
+    FEATURE_ORDER_DIP5 = ['fingerprint', 'solvent', 'charge_class']
+
+X_dip5 = np.hstack(blocks_dip5).astype(float)
+y_dip5 = sub_dip5[TARGET_DIP].values
+chg_dip5 = sub_dip5['charge_class'].values
+print(f"\nX_dip5 {X_dip5.shape}   feature_order {FEATURE_ORDER_DIP5}")
+
+dev_dip5, hold_dip5, groups_dip5 = make_split(sub_dip5, X_dip5, y_dip5)
+
+if USE_DESCRIPTORS_5C:
+    X_dip5 = impute_from_dev(X_dip5, dev_dip5, N_CAT_5C)
+    assert np.isfinite(X_dip5).all(), "non-finite values remain after imputation"
+
+
+===== CELL 37 [code] =====
+# ---------------------------------------------------------------- 5c train + per-class conformal
+if TUNE_5C:
+    study_dip5, n_splits_dip5 = run_optuna(
+        X_dip5[dev_dip5], y_dip5[dev_dip5], groups_dip5[dev_dip5],
+        study_name=STUDY_NAME_5C,
+        storage=f"sqlite:///{STUDY_NAME_5C}.db",
+        n_trials=N_TRIALS_5C)
+    best_params_dip5 = study_dip5.best_params
+    with open(MODEL_DIR / f"{STUDY_NAME_5C}_best_params.json", "w") as f:
+        json.dump(best_params_dip5, f, indent=2)
+else:
+    best_params_dip5 = dict(FIXED_XGB_PARAMS)
+    n_splits_dip5 = CV_SPLITS
+    print("TUNE_5C is False -- using FIXED_XGB_PARAMS "
+          "(they beat 35 Optuna trials on repeated holdouts)")
+
+
+def conformal_by_charge_class(X, y, groups, classes, dev_idx, params, n_splits=CV_SPLITS):
+    """Out-of-fold absolute residuals -> quantiles, kept BOTH pooled and per class.
+
+    A single pooled q90 is wrong here. Anion residuals run 2.2x neutral residuals, so
+    one quantile over-covers neutrals (95%) and under-covers anions (82%). Same model,
+    same predictions -- only the reported interval changes.
+    """
+    gkf = GroupKFold(n_splits=n_splits)
+    Xd, yd, gd, cd = X[dev_idx], y[dev_idx], groups[dev_idx], classes[dev_idx]
+    res_all, res_cls = [], {c: [] for c in np.unique(cd)}
+    print(f"\n{n_splits}-fold GroupKFold CV for {TARGET_DIP} ...")
+    for fold, (tr, te) in enumerate(gkf.split(Xd, yd, gd), 1):
+        m = XGBRegressor(**params, eval_metric='mae', random_state=RANDOM_STATE,
+                         n_jobs=-1, verbosity=0)
+        m.fit(Xd[tr], yd[tr])
+        pred = m.predict(Xd[te])
+        err = np.abs(yd[te] - pred)
+        res_all.extend(err)
+        for c in res_cls:
+            sel = cd[te] == c
+            if sel.any():
+                res_cls[c].extend(err[sel])
+        print(f"  Fold {fold}: MAE={mean_absolute_error(yd[te], pred):.4f}  "
+              f"R2={r2_score(yd[te], pred):.3f}")
+
+    qs = (0.80, 0.90, 0.95)
+    conformal = {f"q{int(c*100)}": float(np.quantile(res_all, c)) for c in qs}
+    by_class = {str(c): {f"q{int(q*100)}": float(np.quantile(res_cls[c], q)) for q in qs}
+                for c in res_cls if len(res_cls[c]) >= 30}
+    print("\npooled conformal:", {k: round(v, 3) for k, v in conformal.items()})
+    for c, d in by_class.items():
+        print(f"  {c:<10s}", {k: round(v, 3) for k, v in d.items()})
+    return conformal, by_class
+
+
+conformal_dip5, conformal_by_class_dip5 = conformal_by_charge_class(
+    X_dip5, y_dip5, groups_dip5, chg_dip5, dev_dip5, best_params_dip5, n_splits_dip5)
+
+if SPLIT_BY_CHARGE_5C:
+    # Rejected architecture, kept runnable. One model per class, pooled scoring.
+    print("\nSPLIT_BY_CHARGE_5C is True -- fitting one model per charge class. "
+          "This lost to the joint model in testing.")
+    final_model_dip5 = {}
+    pred_hold_dip5 = np.zeros(len(hold_dip5))
+    for c in np.unique(chg_dip5):
+        tr = dev_dip5[chg_dip5[dev_dip5] == c]
+        te = np.where(chg_dip5[hold_dip5] == c)[0]
+        if len(te) == 0:
+            continue
+        if len(tr) < 20:
+            tr = dev_dip5
+        m = XGBRegressor(**best_params_dip5, eval_metric='mae',
+                         random_state=RANDOM_STATE, n_jobs=-1, verbosity=0)
+        m.fit(X_dip5[tr], y_dip5[tr])
+        final_model_dip5[c] = m
+        pred_hold_dip5[te] = m.predict(X_dip5[hold_dip5][te])
+else:
+    final_model_dip5 = XGBRegressor(**best_params_dip5, eval_metric='mae',
+                                    random_state=RANDOM_STATE, n_jobs=-1, verbosity=0)
+    final_model_dip5.fit(X_dip5[dev_dip5], y_dip5[dev_dip5])
+    pred_hold_dip5 = final_model_dip5.predict(X_dip5[hold_dip5])
+
+holdout_dip5 = {
+    'n_rows': int(len(hold_dip5)),
+    'n_molecules': int(len(np.unique(groups_dip5[hold_dip5]))),
+    'mae': float(mean_absolute_error(y_dip5[hold_dip5], pred_hold_dip5)),
+    'rmse': float(np.sqrt(mean_squared_error(y_dip5[hold_dip5], pred_hold_dip5))),
+    'r2': float(r2_score(y_dip5[hold_dip5], pred_hold_dip5)),
+}
+print(f"\nHoldout MAE {holdout_dip5['mae']:.4f} D   RMSE {holdout_dip5['rmse']:.4f}   "
+      f"R2 {holdout_dip5['r2']:.3f}   ({holdout_dip5['n_molecules']} unseen molecules)")
+
+# ---- the point of the section: does a shared interval actually cover 90% per class?
+err_hold = np.abs(y_dip5[hold_dip5] - pred_hold_dip5)
+rows = []
+for c in np.unique(chg_dip5):
+    sel = chg_dip5[hold_dip5] == c
+    if sel.sum() < 10:
+        continue
+    q_cls = conformal_by_class_dip5.get(str(c), {}).get('q90')
+    rows.append({
+        'charge_class': c, 'n': int(sel.sum()),
+        'mae': float(err_hold[sel].mean()),
+        'r2': float(r2_score(y_dip5[hold_dip5][sel], pred_hold_dip5[sel])),
+        'shared_q90': conformal_dip5['q90'],
+        'cov_at_shared': float((err_hold[sel] <= conformal_dip5['q90']).mean()),
+        'class_q90': q_cls,
+        'cov_at_class': float((err_hold[sel] <= q_cls).mean()) if q_cls else None,
+    })
+cov_dip5 = pd.DataFrame(rows).set_index('charge_class')
+print("\ninterval calibration (nominal 90%):")
+print(cov_dip5.round(3).to_string())
+print("\nIf cov_at_shared is far from 0.90 and cov_at_class is close to it, the "
+      "shared interval is the defect -- not the model.")
+holdout_dip5['coverage_by_class'] = json.loads(cov_dip5.reset_index().to_json(orient='records'))
+
+
+===== CELL 38 [code] =====
+# ---------------------------------------------------------------- 5c save
+# The AD block is fingerprint bits + categorical flags only, exactly as section 3 --
+# continuous descriptors do not belong in a Tanimoto bit vector.
+sub_dev_dip5 = sub_dip5.iloc[dev_dip5]
+extra_flags_dip5 = np.hstack([
+    enc_solvent_dip5.transform(sub_dev_dip5[['Solvent']]),
+    enc_charge_dip5.transform(sub_dev_dip5[['charge_class']]),
+])
+
+encoders_5c = {
+    'solvent':      enc_solvent_dip5,
+    'charge_class': enc_charge_dip5,
+    'protonation':  enc_charge_dip5,     # old app key, kept working
+}
+if USE_DESCRIPTORS_5C:
+    # Inference must rebuild the descriptor block in THIS order, then impute any
+    # failure from these medians. With DESCRIPTOR_SET='all2d' the rebuild is one
+    # Descriptors.CalcMolDescriptors call plus a lookup in descriptor_cols order --
+    # there is no descriptor dict for the app and the notebook to drift apart on.
+    encoders_5c['descriptor_cols'] = DESCRIPTOR_COLS_5C
+    encoders_5c['descriptor_set'] = DESCRIPTOR_SET
+    encoders_5c['descriptor_medians'] = {
+        c: float(v) for c, v in
+        zip(DESCRIPTOR_COLS_5C, np.nanmedian(X_dip5[dev_dip5, N_CAT_5C:], axis=0))
+    }
+
+if SPLIT_BY_CHARGE_5C:
+    print("SPLIT_BY_CHARGE_5C is True -- save_model_with_ad expects ONE estimator, "
+          "so nothing is saved. That architecture was rejected; flip it back to "
+          "False to save the joint model.")
+    domain_threshold_dip5 = None
+else:
+    domain_threshold_dip5 = save_model_with_ad(
+        final_model=final_model_dip5,
+        smiles_series=sub_dev_dip5['canonical_smiles'].tolist(),
+        extra_flags_matrix=extra_flags_dip5,
+        encoders_dict=encoders_5c,
+        best_params=best_params_dip5,
+        conformal=conformal_dip5,
+        n_dev_samples=len(dev_dip5),
+        n_unique_groups=len(np.unique(groups_dip5[dev_dip5])),
+        cv_splits=n_splits_dip5,
+        target_name=TARGET_DIP,
+        save_prefix=SAVE_PREFIX_5C,
+        feature_order=FEATURE_ORDER_DIP5,
+        holdout=holdout_dip5,
+    )
+
+    # save_model_with_ad writes one pooled quantile set. Patch in the per-class
+    # quantiles and the screen policy -- without the policy recorded, the next
+    # reader cannot tell whether an MAE was measured on a biased trim.
+    meta_path_5c = Path(f"{SAVE_PREFIX_5C}_metadata.json")
+    meta_5c = json.loads(meta_path_5c.read_text())
+    meta_5c['confidence']['conformal_by_class'] = conformal_by_class_dip5
+    meta_5c['confidence']['conformal_by_class_key'] = 'charge_class'
+    meta_5c['confidence']['conformal_by_class_note'] = (
+        'Prefer the per-charge-class quantile. The pooled q90 covers ~82% of anions '
+        'and ~95% of neutrals; per-class quantiles cover ~91% and ~90%.'
+    )
+    meta_5c['training_info']['outlier_screen'] = {
+        'applied': True,
+        'method': 'per-headgroup Tukey fence, global fence for headgroups < min_size',
+        'stratified_within': SCREEN_WITHIN_5C,
+        'k': TUKEY_K,
+        'min_headgroup_size': MIN_HG_SIZE,
+        'n_dropped': int(len(dropped_dip5)),
+        'dropped_by_class': {str(k): int(v) for k, v in
+                             dropped_dip5['charge_class'].value_counts().items()},
+        'note': ('Unstratified, this fence drops 54 rows and every one is anionic, '
+                 'because anions average 13 D vs 3.6 D for neutrals. Stratifying by '
+                 'charge_class drops 5. Any MAE measured under the unstratified '
+                 'screen is flattered.'),
+    }
+    meta_5c['training_info']['descriptors'] = DESCRIPTOR_COLS_5C
+    meta_5c['training_info']['descriptor_set'] = DESCRIPTOR_SET if USE_DESCRIPTORS_5C else None
+    meta_5c['training_info']['hyperparameter_source'] = 'optuna' if TUNE_5C else 'fixed'
+    meta_5c['training_info']['architecture'] = 'joint model, charge_class as a feature'
+    meta_5c['training_info']['architecture_note'] = (
+        'Separate models per charge class were tested and rejected: pooled MAE 0.987 '
+        'split vs 0.983 joint. Each split model loses half its training data.'
+    )
+    meta_path_5c.write_text(json.dumps(meta_5c, indent=2))
+    print(f"recorded per-class intervals, screen policy and architecture note in "
+          f"{meta_path_5c.name}")
+
+
+===== CELL 39 [code] =====
+# ---------------------------------------------------------------- 5c verdict
+rows = []
+for label, prefix in [('deployed (fp + solvent + charge)', 'dipole_moment'),
+                      ('5c (this section)', Path(SAVE_PREFIX_5C).name)]:
+    p = MODEL_DIR / f"{prefix}_metadata.json"
+    if not p.exists():
+        continue
+    m = json.loads(p.read_text())
+    h = m.get('holdout', {})
+    scr = m['training_info'].get('outlier_screen', {})
+    rows.append({
+        'variant': label,
+        'n_features': m['training_info']['n_features'],
+        'descriptors': len(m['training_info'].get('descriptors', [])),
+        'screen': (f"{scr.get('method', 'none')[:18]} x "
+                   f"{scr.get('stratified_within')}" if scr.get('applied') else 'none'),
+        'dropped': scr.get('n_dropped', 0),
+        'molecules': m['training_info']['n_unique_groups'],
+        'holdout_MAE': h.get('mae'),
+        'holdout_RMSE': h.get('rmse'),
+        'holdout_R2': h.get('r2'),
+        'q90_pooled': m['confidence']['conformal_quantile_90'],
+        'q90_by_class': m['confidence'].get('conformal_by_class') is not None,
+        'trained': m['date_trained'],
+    })
+print(pd.DataFrame(rows).set_index('variant').round(4).to_string())
+print("\nNote: the deployed model's numbers were measured WITHOUT the charge "
+      "stratification, so its MAE is flattered by having dropped 54 large anions. "
+      "Re-run section 3 with the stratified screen for a like-for-like MAE; R2 is "
+      "the more honest column to compare as written.")
+
+if USE_DESCRIPTORS_5C and not SPLIT_BY_CHARGE_5C:
+    imp = final_model_dip5.feature_importances_
+    desc_imp = imp[N_CAT_5C:]
+    print(f"\ndescriptor block holds {desc_imp.sum() / imp.sum():.1%} of total gain "
+          f"from {len(desc_imp)}/{len(imp)} features")
+    print("\ntop descriptors by importance:")
+    print(pd.Series(desc_imp, index=DESCRIPTOR_COLS_5C)
+          .sort_values(ascending=False).head(15).round(5).to_string())
+
+
+===== CELL 40 [markdown] =====
+### Promoting 5c over the deployed model
+
+**The app-side work is done.** `App/solvent_model_utils.py` now reads
+`feature_order`, rebuilds the descriptor block exactly as `property_utils` does, and
+takes the conformal quantile from `metadata['confidence']['conformal_by_class']`
+using the molecule's own charge class, falling back to the pooled quantile when a
+model carries only one. The returned dict gains `conformal_90_source` so the page
+can say which was used.
+
+`App/pages/7_Dipole_Predictor.py` and `8_HOMO_LUMO_Predictor.py` now pass `meta`
+into `smu.infer_use_scalars`, so the width guard reads `feature_order` instead of
+inferring the layout from the model's input width. That one argument matters: a
+2,240-feature model matches neither the with-scalars nor the without-scalars width,
+so the old guard raised before the page could render.
+
+So promoting is the copy below.
+
+```python
+# import shutil
+# for suffix in ['_model.pkl', '_encoders.pkl', '_training_fps.pkl', '_metadata.json']:
+#     src = MODEL_DIR / f"dipole_moment_rdkit{suffix}"
+#     dst = MODEL_DIR / f"dipole_moment{suffix}"
+#     shutil.copy2(MODEL_DIR / f"dipole_moment{suffix}",
+#                  MODEL_DIR / f"dipole_moment_v3_backup{suffix}")
+#     shutil.copy2(src, dst)
+#     print(f"promoted {src.name} -> {dst.name}")
+```
+
+HOMO–LUMO rides through the same module and is unaffected: it keeps its
+2,059-feature layout and its single pooled quantile, and was verified to still load
+and predict after the change.
+
+**The interval problem is not specific to dipole.** Any target whose error scale
+differs systematically between subgroups has it. Reduction's residuals do not split
+that way by charge class, which is why 5b keeps one quantile — but logKow and logKaw
+have never been checked, and `conformal_by_charge_class` above would answer it for
+them in a few lines.
+
+
+===== CELL 41 [markdown] =====
+## 6. Artifact check
+
+Every model must have all four files and the nested metadata schema the app reads.
+
+===== CELL 42 [code] =====
+PREFIXES = ["dipole_moment", "homo_lumo_gap", "oxidation_potential", "reduction_potential"]
+
+ok = True
+for prefix in PREFIXES:
+    print(f"--- {prefix}")
+    for suffix in ["_model.pkl", "_encoders.pkl", "_training_fps.pkl", "_metadata.json"]:
+        p = MODEL_DIR / f"{prefix}{suffix}"
+        status = "OK     " if p.exists() else "MISSING"
+        if not p.exists():
+            ok = False
+        print(f"  {status} {prefix}{suffix}")
+    mp = MODEL_DIR / f"{prefix}_metadata.json"
+    if mp.exists():
+        meta = json.load(open(mp))
+        if "confidence" not in meta:
+            ok = False
+            print("  SCHEMA: FLAT -- the app will raise KeyError: 'confidence'")
+        else:
+            c = meta["confidence"]
+            ti = meta["training_info"]
+            print(f"  SCHEMA: nested OK   n_features={ti.get('n_features')}  "
+                  f"order={ti.get('feature_order')}")
+            print(f"  conformal90 +/-{c['conformal_quantile_90']:.4f}   "
+                  f"domain_threshold {c['domain_threshold']:.4f}   "
+                  f"gating {ti.get('gating')}")
+        model = pickle.load(open(MODEL_DIR / f"{prefix}_model.pkl", "rb"))
+        print(f"  model n_features_in_={model.n_features_in_}")
+    print()
+
+print("ALL ARTIFACTS OK" if ok else "SOMETHING IS MISSING -- rerun the section above")
+
+===== CELL 43 [code] =====
+# Restart Streamlit after this cell. st.cache_resource keys on the function name,
+# so a page that already loaded the previous model keeps serving it until the
+# cache is cleared -- that is what produced the old
+# "Feature shape mismatch, expected 2054, got 2059".
+print("Models written to:", MODEL_DIR)
+print("Restart Streamlit (or press 'C' in the app) before predicting.")
+
+===== CELL 44 [markdown] =====
+## 7. Analyze the models
+
+Out-of-fold scoring of the saved models, broken down by solvent and by charge
+class, plus learning curves. This is the section that feeds the stats slides.
+
+Note on `charge_state`: the previous version carried a comment claiming
+`protonation_state` was "wrong on 32% of rows". It isn't wrong — it records the
+**excess** charge of the calculation, not the charge of the molecule. Those are
+two different things and both are kept here: `excess_charge` (the q-label) and
+`charge_class` (from the structure). Since everything is gated to q0, only
+`charge_class` varies.
+
+===== CELL 45 [code] =====
+MODEL_REGISTRY = {
+    'dipole_moment': {
+        'target': TARGET_DIP, 'unit': 'Debye',
+        'rows': lambda df: eligible(df, TARGET_DIP, water_only=False),
+        'solvent': True, 'scalars': False,
+    },
+    'homo_lumo_gap': {
+        'target': TARGET_HL, 'unit': 'eV',
+        'rows': lambda df: eligible(df, TARGET_HL, water_only=False),
+        'solvent': True, 'scalars': True,
+    },
+    'oxidation_potential': {
+        'target': TARGET_OX, 'unit': 'V vs SHE',
+        'rows': lambda df: eligible(df, TARGET_OX, water_only=True),
+        'solvent': False, 'scalars': False,
+    },
+    'reduction_potential': {
+        'target': TARGET_RED, 'unit': 'V vs SHE',
+        'rows': lambda df: eligible(df, TARGET_RED, water_only=True),
+        'solvent': False, 'scalars': False,
+    },
+}
+
+
+def load_artifacts(prefix):
+    with open(MODEL_DIR / f"{prefix}_model.pkl", "rb") as f:
+        model = pickle.load(f)
+    with open(MODEL_DIR / f"{prefix}_metadata.json") as f:
+        meta = json.load(f)
+    with open(MODEL_DIR / f"{prefix}_encoders.pkl", "rb") as f:
+        encoders = pickle.load(f)
+    return model, encoders, meta
+
+
+def build_X(df, spec, encoders):
+    """Must mirror the training order exactly: fp | solvent | charge | scalars."""
+    enc_chg = encoders.get('charge_class') or encoders['protonation']
+    blocks = [build_fp_block(df)]
+    if spec['solvent']:
+        blocks.append(encoders['solvent'].transform(df[['Solvent']]))
+    blocks.append(enc_chg.transform(df[['charge_class']]))
+    if spec['scalars']:
+        blocks.append(df[SCALAR_COLS].fillna(0).values)
+    return np.hstack(blocks)
+
+
+def oof_predictions(model, X, y, groups, n_splits):
+    """Every row scored by a model that never saw its molecule."""
+    gkf = GroupKFold(n_splits=min(n_splits, len(np.unique(groups))))
+    pred = np.empty(len(y), dtype=float)
+    for tr, te in gkf.split(X, y, groups):
+        m = clone(model)
+        m.fit(X[tr], y[tr])
+        pred[te] = m.predict(X[te])
+    return pred
+
+
+def group_metrics(df, by, y_col='y_true', p_col='y_pred', conformal_90=None, min_n=3):
+    rows = []
+    for name, part in df.groupby(by, dropna=False):
+        yt, yp = part[y_col].values, part[p_col].values
+        err = np.abs(yt - yp)
+        rows.append({
+            by: name,
+            'n': len(part),
+            'MAE': err.mean(),
+            'RMSE': float(np.sqrt(np.mean((yt - yp) ** 2))),
+            'R2': r2_score(yt, yp) if (len(part) >= min_n and np.ptp(yt) > 0) else np.nan,
+            'bias': float(np.mean(yp - yt)),
+            'true_sd': float(np.std(yt)),
+            'norm_MAE': err.mean() / np.std(yt) if np.std(yt) > 0 else np.nan,
+            'within_90': float(np.mean(err <= conformal_90)) if conformal_90 else np.nan,
+        })
+    return pd.DataFrame(rows).set_index(by).sort_values('MAE', ascending=False)
+
+
+def verdict(mae, r2, y, n_groups, coverage=None):
+    """norm_MAE (error relative to the spread of the target) is the comparable
+    number across properties; raw MAE is not."""
+    sd = float(np.std(y))
+    norm = mae / sd if sd > 0 else np.nan
+    notes = []
+    if norm < 0.25 and r2 > 0.85:
+        grade = "STRONG"
+    elif norm < 0.50 and r2 > 0.60:
+        grade = "USABLE"
+    elif norm < 0.75 and r2 > 0.30:
+        grade = "WEAK -- screening only"
+    else:
+        grade = "POOR -- barely beats the mean"
+    if n_groups < 50:
+        notes.append(f"only {n_groups} molecules; every number is provisional")
+    elif n_groups < 150:
+        notes.append(f"{n_groups} molecules is small; CV estimates are noisy")
+    if coverage is not None and coverage < 0.85:
+        notes.append(f"90% interval only covers {coverage:.0%} -- intervals too narrow")
+    if r2 < 0:
+        notes.append("worse than predicting the mean")
+    return grade, norm, notes
+
+===== CELL 46 [code] =====
+analysis = {}
+
+for prefix, spec in MODEL_REGISTRY.items():
+    if not (MODEL_DIR / f"{prefix}_model.pkl").exists():
+        print(f"{prefix}: no saved model -- skipping\n")
+        continue
+
+    model, encoders, meta = load_artifacts(prefix)
+    sub = spec['rows'](main_df)
+    X = build_X(sub, spec, encoders)
+
+    if X.shape[1] != model.n_features_in_:
+        print(f"{prefix}: SHAPE MISMATCH -- built {X.shape[1]}, model wants "
+              f"{model.n_features_in_}. Retrain this model. Skipping.\n")
+        continue
+
+    y = sub[spec['target']].values
+    groups = sub['Inchikey'].values
+    n_splits = meta.get('training_info', {}).get('cv_splits', CV_SPLITS)
+
+    print(f"{prefix}: {len(sub):,} rows, {sub['Inchikey'].nunique():,} molecules -- scoring OOF ...")
+    pred = oof_predictions(model, X, y, groups, n_splits)
+
+    res = sub[['Inchikey', 'canonical_smiles', 'Solvent', 'charge_class']].copy()
+    res['y_true'] = y
+    res['y_pred'] = pred
+    res['abs_error'] = np.abs(y - pred)
+
+    analysis[prefix] = {
+        'spec': spec, 'meta': meta, 'df': res, 'y': y, 'X': X,
+        'groups': groups, 'n_splits': n_splits,
+        'conformal_90': meta.get('confidence', {}).get('conformal_quantile_90'),
+        'n_groups': int(sub['Inchikey'].nunique()),
+    }
+
+print(f"\nscored {len(analysis)} models")
+
+===== CELL 47 [code] =====
+summary_rows = []
+
+for prefix, a in analysis.items():
+    res, y, spec = a['df'], a['y'], a['spec']
+    c90 = a['conformal_90']
+
+    mae = mean_absolute_error(res['y_true'], res['y_pred'])
+    rmse = float(np.sqrt(mean_squared_error(res['y_true'], res['y_pred'])))
+    r2 = r2_score(res['y_true'], res['y_pred'])
+    baseline_mae = float(np.mean(np.abs(y - y.mean())))
+    coverage = float(np.mean(res['abs_error'] <= c90)) if c90 else None
+    grade, norm, notes = verdict(mae, r2, y, a['n_groups'], coverage)
+
+    print("=" * 78)
+    print(f"{prefix}   ({spec['target']}, {spec['unit']})")
+    print("=" * 78)
+    print(f"  rows {len(res):,}   molecules {a['n_groups']:,}   target sd {np.std(y):.3f}")
+    print(f"  OOF MAE {mae:.4f}   RMSE {rmse:.4f}   R2 {r2:.4f}")
+    print(f"  predict-the-mean MAE {baseline_mae:.4f}  ->  {100*(1-mae/baseline_mae):.1f}% better")
+    print(f"  normalised MAE (MAE / target sd): {norm:.3f}")
+    if c90:
+        print(f"  90% interval +/-{c90:.4f}, empirical coverage {coverage:.1%}")
+    hold = a['meta'].get('holdout')
+    if hold:
+        print(f"  HOLDOUT ({hold['n_molecules']:,} unseen molecules): "
+              f"MAE {hold['mae']:.4f}  R2 {hold['r2']:.3f}")
+    else:
+        print("  no holdout recorded for this model")
+    print(f"\n  VERDICT: {grade}")
+    for n in notes:
+        print(f"    - {n}")
+
+    if spec['solvent'] and res['Solvent'].nunique() > 1:
+        print("\n  By solvent:")
+        print(group_metrics(res, 'Solvent', conformal_90=c90).round(3).to_string())
+
+    if res['charge_class'].nunique() > 1:
+        print("\n  By charge class (from the structure):")
+        print(group_metrics(res, 'charge_class', conformal_90=c90).round(3).to_string())
+
+    if spec['solvent'] and res['Solvent'].nunique() > 1 and res['charge_class'].nunique() > 1:
+        print("\n  MAE by solvent x charge:")
+        print(res.pivot_table(index='Solvent', columns='charge_class',
+                              values='abs_error', aggfunc='mean').round(3).to_string())
+        print("  (n)")
+        print(res.pivot_table(index='Solvent', columns='charge_class',
+                              values='abs_error', aggfunc='size').to_string())
+
+    print("\n  Worst 5 molecules by mean error:")
+    print((res.groupby('canonical_smiles')['abs_error']
+             .agg(['mean', 'count']).sort_values('mean', ascending=False)
+             .head(5).round(3).to_string()))
+    print()
+
+    summary_rows.append({
+        'model': prefix, 'target': spec['target'], 'unit': spec['unit'],
+        'molecules': a['n_groups'], 'rows': len(res),
+        'MAE': mae, 'RMSE': rmse, 'R2': r2,
+        'norm_MAE': norm, 'baseline_MAE': baseline_mae,
+        'coverage_90': coverage, 'conformal_90': c90,
+        'holdout_MAE': hold['mae'] if hold else np.nan,
+        'holdout_R2': hold['r2'] if hold else np.nan,
+        'verdict': grade,
+    })
+
+summary = pd.DataFrame(summary_rows).set_index('model')
+
+===== CELL 48 [code] =====
+print("=" * 100)
+print("ALL MODELS")
+print("=" * 100)
+print(summary.round(3).to_string())
+print()
+print("norm_MAE is error relative to the spread of the target -- the only column")
+print("comparable across models, since the units differ.")
+print("  < 0.25  strong      0.25-0.50  usable      0.50-0.75  screening only      > 0.75  poor")
+print()
+print("Reference points for the raw MAEs:")
+print("  redox   1 kcal/mol for a 1-electron process = 0.043 V; DFT-vs-experiment is 0.1-0.3 V")
+print("  gap     1 kcal/mol = 0.043 eV")
+print("  dipole  hybrid-DFT vs CCSD(T) benchmarks sit at 0.15-0.30 D")
+
+summary.to_csv("model_analysis_summary.csv")
+print("\nSaved model_analysis_summary.csv  <- send me this for the stats slides")
+
+===== CELL 49 [code] =====
+# ---- parity / MAE-by-group / error distribution, one row per model
+n = len(analysis)
+fig, axes = plt.subplots(n, 3, figsize=(16, 4.2 * n), squeeze=False)
+
+for row, (prefix, a) in enumerate(analysis.items()):
+    res, spec, c90 = a['df'], a['spec'], a['conformal_90']
+
+    ax = axes[row][0]
+    by = 'Solvent' if spec['solvent'] else 'charge_class'
+    for key, part in res.groupby(by):
+        ax.scatter(part['y_true'], part['y_pred'], s=12, alpha=0.5, label=f"{key} (n={len(part)})")
+    lims = [res['y_true'].min(), res['y_true'].max()]
+    ax.plot(lims, lims, 'k--', lw=1)
+    if c90:
+        ax.fill_between(lims, [l - c90 for l in lims], [l + c90 for l in lims],
+                        alpha=0.12, color='steelblue')
+    ax.set_xlabel(f"true ({spec['unit']})"); ax.set_ylabel("predicted (OOF)")
+    ax.set_title(f"{prefix}: parity"); ax.legend(fontsize=7); ax.grid(alpha=0.25)
+
+    ax = axes[row][1]
+    by = 'Solvent' if (spec['solvent'] and res['Solvent'].nunique() > 1) else 'charge_class'
+    g = group_metrics(res, by, conformal_90=c90)
+    ypos = np.arange(len(g))
+    ax.barh(ypos, g['MAE'], edgecolor='black', alpha=0.8)
+    ax.axvline(res['abs_error'].mean(), color='r', ls='--', lw=1.5, label='overall')
+    ax.set_yticks(ypos)
+    ax.set_yticklabels([f"{i}\n(n={c})" for i, c in zip(g.index.astype(str), g['n'])], fontsize=8)
+    ax.set_xlabel(f"MAE ({spec['unit']})"); ax.set_title(f"{prefix}: MAE by {by}")
+    ax.legend(fontsize=8); ax.grid(axis='x', alpha=0.3); ax.invert_yaxis()
+
+    ax = axes[row][2]
+    ax.hist(res['abs_error'], bins=40, edgecolor='black', alpha=0.75)
+    if c90:
+        ax.axvline(c90, color='r', ls='--', lw=1.5, label=f'90% interval ({c90:.2f})')
+        ax.legend(fontsize=8)
+    ax.set_xlabel(f"|error| ({spec['unit']})"); ax.set_ylabel("count")
+    ax.set_title(f"{prefix}: error distribution"); ax.grid(alpha=0.25)
+
+plt.tight_layout()
+plt.savefig("model_diagnostics.png", dpi=150, bbox_inches='tight')
+plt.show()
+
+===== CELL 50 [markdown] =====
+### Learning curves — would more molecules help?
+
+Subsampling is **by molecule**, not by row, so a fraction means "fewer
+molecules" rather than "fewer solvent rows for the same molecules". The slope
+at the right-hand end is the argument for more compute: a curve still falling
+means more QM data buys accuracy; a flat one means the features are the limit.
+
+===== CELL 51 [code] =====
+FRACTIONS = [0.2, 0.35, 0.5, 0.65, 0.8, 1.0]
+N_REPEATS = 3
+
+
+def learning_curve_grouped(model, X, y, groups, n_splits=CV_SPLITS,
+                           fractions=FRACTIONS, n_repeats=N_REPEATS, seed=RANDOM_STATE):
+    rng = np.random.default_rng(seed)
+    uniq = np.unique(groups)
+    out = []
+    for frac in fractions:
+        n_keep = max(int(round(len(uniq) * frac)), n_splits)
+        for rep in range(n_repeats if frac < 1.0 else 1):
+            keep = rng.choice(uniq, size=n_keep, replace=False)
+            mask = np.isin(groups, keep)
+            Xs, ys, gs = X[mask], y[mask], groups[mask]
+            if len(np.unique(gs)) < n_splits:
+                continue
+            pred = oof_predictions(model, Xs, ys, gs, n_splits)
+            out.append({'fraction': frac, 'n_molecules': n_keep, 'rep': rep,
+                        'MAE': mean_absolute_error(ys, pred), 'R2': r2_score(ys, pred)})
+    return pd.DataFrame(out)
+
+
+curves = {}
+for prefix, a in analysis.items():
+    model, _, _ = load_artifacts(prefix)
+    print(f"{prefix}: learning curve over {len(np.unique(a['groups'])):,} molecules ...")
+    curves[prefix] = learning_curve_grouped(model, a['X'], a['y'], a['groups'],
+                                            n_splits=a['n_splits'])
+
+fig, axes = plt.subplots(1, len(curves), figsize=(5 * len(curves), 4), squeeze=False)
+for ax, (prefix, c) in zip(axes[0], curves.items()):
+    g = c.groupby('n_molecules')['MAE'].agg(['mean', 'std']).reset_index()
+    ax.errorbar(g['n_molecules'], g['mean'], yerr=g['std'], marker='o', capsize=4)
+    ax.set_xlabel('molecules in training set')
+    ax.set_ylabel(f"CV MAE ({analysis[prefix]['spec']['unit']})")
+    ax.grid(alpha=0.3)
+    last = g.tail(2)
+    if len(last) == 2 and last['mean'].iloc[0] > 0:
+        d_mae = (last['mean'].iloc[0] - last['mean'].iloc[1]) / last['mean'].iloc[0]
+        d_n = np.log2(last['n_molecules'].iloc[1] / last['n_molecules'].iloc[0])
+        ax.set_title(f"{prefix}\n{d_mae/d_n*100:+.1f}% MAE per doubling")
+    else:
+        ax.set_title(prefix)
+plt.tight_layout()
+plt.savefig("learning_curves.png", dpi=150, bbox_inches='tight')
+plt.show()
+
+lc_rows = []
+for prefix, c in curves.items():
+    g = c.groupby('n_molecules')['MAE'].mean()
+    print(f"\n{prefix}:"); print(g.round(4).to_string())
+    if len(g) >= 2:
+        pct = ((g.iloc[-2] - g.iloc[-1]) / g.iloc[-2]) / np.log2(g.index[-1] / g.index[-2]) * 100
+        lc_rows.append({'model': prefix, 'molecules': g.index[-1],
+                        'MAE_at_full': g.iloc[-1], 'pct_MAE_per_doubling': pct})
+
+lc = pd.DataFrame(lc_rows)
+lc.to_csv("learning_curve_summary.csv", index=False)
+print("\n" + lc.round(2).to_string(index=False))
+print("\n> 5% per doubling: more QM data is the highest-value next move")
+print("< 2% per doubling: saturated -- better features, not more of the same molecules")
+
+===== CELL 52 [markdown] =====
+### Per-group learning curves
+
+Keeps every other group at full size and varies only how much of the target
+group is present, then scores on that group. Answers "would collecting more of
+*this kind* help", not "should this group get its own model".
+
+===== CELL 53 [code] =====
+GROUP_FRACTIONS = [0.25, 0.5, 0.75, 1.0]
+GROUP_REPEATS = 3
+MIN_GROUP_MOLECULES = 40
+
+
+def group_learning_curve(model, X, y, groups, row_labels, target_label,
+                         n_splits=CV_SPLITS, fractions=GROUP_FRACTIONS,
+                         n_repeats=GROUP_REPEATS, seed=RANDOM_STATE):
+    rng = np.random.default_rng(seed)
+    in_group = (row_labels == target_label).values
+    other_idx = np.where(~in_group)[0]
+    group_mols = np.unique(groups[in_group])
+
+    out = []
+    for frac in fractions:
+        n_keep = max(int(round(len(group_mols) * frac)), 2)
+        for rep in range(n_repeats if frac < 1.0 else 1):
+            keep_mols = rng.choice(group_mols, size=n_keep, replace=False)
+            keep_group = np.where(in_group & np.isin(groups, keep_mols))[0]
+            idx = np.sort(np.concatenate([other_idx, keep_group]))
+            if len(np.unique(groups[idx])) < n_splits:
+                continue
+            pred = oof_predictions(model, X[idx], y[idx], groups[idx], n_splits)
+            is_g = in_group[idx]
+            if is_g.sum() < 5:
+                continue
+            out.append({'n_group_molecules': n_keep,
+                        'n_group_rows': int(is_g.sum()),
+                        'MAE': mean_absolute_error(y[idx][is_g], pred[is_g])})
+    return pd.DataFrame(out)
+
+
+group_curves = {}
+
+for prefix, a in analysis.items():
+    spec, res = a['spec'], a['df']
+    model, _, _ = load_artifacts(prefix)
+    X, y, groups, n_splits = a['X'], a['y'], a['groups'], a['n_splits']
+
+    axes_to_scan = []
+    if spec['solvent'] and res['Solvent'].nunique() > 1:
+        axes_to_scan.append(('Solvent', res['Solvent']))
+    if res['charge_class'].nunique() > 1:
+        axes_to_scan.append(('charge_class', res['charge_class']))
+
+    for axis_name, labels in axes_to_scan:
+        for label in labels.dropna().unique():
+            n_mols = len(np.unique(groups[(labels == label).values]))
+            if n_mols < MIN_GROUP_MOLECULES:
+                print(f"{prefix} / {label}: only {n_mols} molecules -- skipping")
+                continue
+            print(f"{prefix} / {axis_name}={label} ...")
+            c = group_learning_curve(model, X, y, groups, labels, label, n_splits=n_splits)
+            if len(c):
+                group_curves[(prefix, axis_name, label)] = c
+
+print(f"\n{len(group_curves)} group curves computed")
+
+===== CELL 54 [code] =====
+rows = []
+for (prefix, axis_name, label), c in group_curves.items():
+    g = c.groupby('n_group_molecules')['MAE'].mean()
+    if len(g) < 2:
+        continue
+    n0, n1 = g.index[-2], g.index[-1]
+    pct = ((g.iloc[-2] - g.iloc[-1]) / g.iloc[-2]) / np.log2(n1 / n0) * 100
+    rows.append({'model': prefix, 'axis': axis_name, 'group': label,
+                 'molecules': n1, 'MAE_at_full': g.iloc[-1], 'pct_MAE_per_doubling': pct})
+
+gains = pd.DataFrame(rows).sort_values('pct_MAE_per_doubling', ascending=False)
+print(gains.round(2).to_string(index=False))
+gains.to_csv("group_learning_gains.csv", index=False)
+
+n_plots = len(group_curves)
+if n_plots:
+    ncols = 4
+    nrows = int(np.ceil(n_plots / ncols))
+    fig, axes = plt.subplots(nrows, ncols, figsize=(4.2 * ncols, 3.4 * nrows), squeeze=False)
+    for ax, ((prefix, axis_name, label), c) in zip(axes.ravel(), group_curves.items()):
+        g = c.groupby('n_group_molecules')['MAE'].agg(['mean', 'std']).reset_index()
+        ax.errorbar(g['n_group_molecules'], g['mean'], yerr=g['std'], marker='o', capsize=3)
+        ax.set_title(f"{prefix}\n{label}", fontsize=9)
+        ax.set_xlabel(f"{label} molecules"); ax.set_ylabel("MAE on this group")
+        ax.grid(alpha=0.3)
+    for ax in axes.ravel()[n_plots:]:
+        ax.axis('off')
+    plt.tight_layout()
+    plt.savefig("group_learning_curves.png", dpi=150, bbox_inches='tight')
+    plt.show()
+
+===== CELL 55 [markdown] =====
+---
+
+## What the predictor pages need to match
+
+Each page must build its feature vector in the order recorded in
+`training_info.feature_order`:
+
+| model | order | n_features |
+|---|---|---|
+| `dipole_moment` | fingerprint, solvent, charge_class | 2048 + 4 + k |
+| `homo_lumo_gap` | fingerprint, solvent, charge_class, scalars | 2048 + 4 + k + 5 |
+| `oxidation_potential` | fingerprint, charge_class | 2048 + k |
+| `reduction_potential` | fingerprint, charge_class | 2048 + k |
+
+`charge_class` comes from the user's SMILES, not from a dropdown:
+
+```python
+charge = Chem.GetFormalCharge(Chem.MolFromSmiles(smiles))
+charge_class = 'Anionic' if charge < 0 else ('Cationic' if charge > 0 else 'Neutral')
+```
+
+The encoders pickle stores that encoder under **both** `charge_class` and
+`protonation`, so a page still reading the old key keeps working.
+
+Two things that previously broke the app and are worth re-checking in the
+pages:
+
+1. **`st.cache_resource` keys on the function name.** If two pages both define
+   `load_model`, one page gets the other page's model. Give each page a unique
+   cached function name and pass the prefix in as an argument.
+2. **Scalar descriptors.** Only `homo_lumo_gap` uses them. Read
+   `training_info.feature_order` rather than guessing.

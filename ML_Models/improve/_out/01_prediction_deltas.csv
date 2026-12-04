@@ -1,0 +1,45 @@
+model,solvent,molecule,derived,matched,pred_live,pred_old_buggy,delta,charge_in_training
+reduction_potential,,trifluoroacetate,anionic,Anionic,-2.443880558013916,-2.443880558013916,0.0,True
+reduction_potential,,PFOA anion,anionic,Anionic,-1.912980556488037,-1.912980556488037,0.0,True
+reduction_potential,,PFBS anion,anionic,Anionic,-2.0099823474884033,-2.0099823474884033,0.0,True
+reduction_potential,,acetate,anionic,Anionic,-2.925811767578125,-2.925811767578125,0.0,True
+reduction_potential,,methanesulfonate,anionic,Anionic,-3.4354407787323,-3.4354407787323,0.0,True
+reduction_potential,,trifluoroacetic acid,neutral,Neutral,-2.0048673152923584,-2.0052902698516846,0.0004229545593261719,True
+reduction_potential,,TFE,neutral,Neutral,-3.20548415184021,-3.205907106399536,0.0004229545593261719,True
+reduction_potential,,hexafluoropropene,neutral,Neutral,-1.9577664136886597,-1.9577664136886597,0.0,True
+reduction_potential,,nitrobenzene,neutral,Neutral,-1.7000895738601685,-1.7000895738601685,0.0,True
+reduction_potential,,"1,4-dinitrobenzene",neutral,Neutral,-1.0595649480819702,-1.0595649480819702,0.0,True
+reduction_potential,,tetramethylammonium,cationic,cationic,-3.5926949977874756,-3.5926949977874756,0.0,False
+oxidation_potential,,trifluoroacetate,anionic,Anionic,2.085610866546631,2.4041922092437744,-0.31858134269714355,True
+oxidation_potential,,PFOA anion,anionic,Anionic,2.588695526123047,2.81445050239563,-0.225754976272583,True
+oxidation_potential,,PFBS anion,anionic,Anionic,3.268862724304199,3.4060099124908447,-0.1371471881866455,True
+oxidation_potential,,acetate,anionic,Anionic,1.7972826957702637,2.0313961505889893,-0.23411345481872559,True
+oxidation_potential,,methanesulfonate,anionic,Anionic,2.6294357776641846,2.751197099685669,-0.12176132202148438,True
+oxidation_potential,,trifluoroacetic acid,neutral,Neutral,4.074224472045898,3.8485515117645264,0.22567296028137207,True
+oxidation_potential,,TFE,neutral,Neutral,3.69522762298584,3.4850316047668457,0.21019601821899414,True
+oxidation_potential,,hexafluoropropene,neutral,Neutral,2.9845407009124756,2.9128174781799316,0.07172322273254395,True
+oxidation_potential,,nitrobenzene,neutral,Neutral,2.4127752780914307,2.40310001373291,0.009675264358520508,True
+oxidation_potential,,"1,4-dinitrobenzene",neutral,Neutral,2.418942451477051,2.4092671871185303,0.009675264358520508,True
+oxidation_potential,,tetramethylammonium,cationic,cationic,3.7634336948394775,3.7634336948394775,0.0,False
+dipole_moment,DMSO,trifluoroacetate,anionic,Anionic,5.484278678894043,5.0848774909973145,0.3994011878967285,True
+dipole_moment,DMSO,PFOA anion,anionic,Anionic,20.338979721069336,17.30998420715332,3.0289955139160156,True
+dipole_moment,DMSO,PFBS anion,anionic,Anionic,12.936817169189453,11.13430118560791,1.802515983581543,True
+dipole_moment,DMSO,acetate,anionic,Anionic,4.737307548522949,4.434732913970947,0.30257463455200195,True
+dipole_moment,DMSO,methanesulfonate,anionic,Anionic,5.005688190460205,4.887716293334961,0.11797189712524414,True
+dipole_moment,DMSO,trifluoroacetic acid,neutral,Neutral,3.070930004119873,3.1268181800842285,-0.05588817596435547,True
+dipole_moment,DMSO,TFE,neutral,Neutral,2.7798545360565186,2.835742712020874,-0.05588817596435547,True
+dipole_moment,DMSO,hexafluoropropene,neutral,Neutral,1.3400821685791016,1.395970344543457,-0.05588817596435547,True
+dipole_moment,DMSO,nitrobenzene,neutral,Neutral,4.447818279266357,4.497239112854004,-0.049420833587646484,True
+dipole_moment,DMSO,"1,4-dinitrobenzene",neutral,Neutral,4.291106700897217,4.447665214538574,-0.15655851364135742,True
+dipole_moment,DMSO,tetramethylammonium,cationic,cationic,1.4626591205596924,1.4626591205596924,0.0,False
+homo_lumo_gap,DMSO,trifluoroacetate,anionic,Anionic,11.14743423461914,11.33057975769043,-0.18314552307128906,True
+homo_lumo_gap,DMSO,PFOA anion,anionic,Anionic,10.868311882019043,11.0675630569458,-0.1992511749267578,True
+homo_lumo_gap,DMSO,PFBS anion,anionic,Anionic,11.306851387023926,11.586736679077148,-0.27988529205322266,True
+homo_lumo_gap,DMSO,acetate,anionic,Anionic,10.132868766784668,10.270572662353516,-0.13770389556884766,True
+homo_lumo_gap,DMSO,methanesulfonate,anionic,Anionic,10.642890930175781,10.846433639526367,-0.20354270935058594,True
+homo_lumo_gap,DMSO,trifluoroacetic acid,neutral,Neutral,12.997663497924805,12.878872871398926,0.1187906265258789,True
+homo_lumo_gap,DMSO,TFE,neutral,Neutral,13.161063194274902,12.990596771240234,0.17046642303466797,True
+homo_lumo_gap,DMSO,hexafluoropropene,neutral,Neutral,12.024611473083496,11.949339866638184,0.0752716064453125,True
+homo_lumo_gap,DMSO,nitrobenzene,neutral,Neutral,9.642126083374023,9.643355369567871,-0.0012292861938476562,True
+homo_lumo_gap,DMSO,"1,4-dinitrobenzene",neutral,Neutral,8.987105369567871,8.989032745361328,-0.0019273757934570312,True
+homo_lumo_gap,DMSO,tetramethylammonium,cationic,cationic,12.762389183044434,12.762389183044434,0.0,False

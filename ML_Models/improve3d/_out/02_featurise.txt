@@ -1,0 +1,34 @@
+unique SMILES to featurise: 882
+to compute now: 882
+  100/882  0.8s
+  200/882  1.5s
+  300/882  2.3s
+  400/882  3.0s
+  500/882  3.7s
+  600/882  4.5s
+  700/882  5.3s
+  800/882  6.0s
+
+featurisation wall clock: 6.8 s for 882 molecules (7.7 ms/mol)
+  embed 3.2s  optimise 2.7s  core11 0.03s  AUTOCORR3D 0.03s  RDF 0.16s  MORSE 0.08s  WHIM 0.04s  GETAWAY 0.19s
+
+embed outcome, all molecules:
+outcome
+ok    882
+
+embed success by charge class:
+                n  n_ok  rate
+charge_class                 
+Anionic       287   287   1.0
+Neutral       595   595   1.0
+
+forcefield used, successes only:
+charge_class  forcefield
+Anionic       MMFF          287
+Neutral       MMFF          594
+              UFF             1
+
+3D descriptor table: 882 molecules x 912 columns
+columns with >5% non-finite: 0
+columns entirely constant: 27
+cached -> C:\Users\nateb\Documents\ML\ML_Models\improve3d\_cache\desc3d.parquet

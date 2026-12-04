@@ -1,0 +1,56 @@
+   0  markdown  # Other ML Models — dipole, HOMO–LUMO, oxidation, reduction
+   1  code      import pandas as pd
+   2  markdown  ## 1. Gating
+   3  code      def _formal_charge(smi):
+   4  code      def eligible(df, target, water_only=False):
+   5  code      # ---- gate check: nothing a model trains on may be a radical or carry excess charge
+   6  markdown  ## 2. Shared helpers
+   7  code      def smiles_to_fp(smiles, radius=FP_RADIUS, n_bits=N_BITS):
+   8  code      def compare_models_grouped_cv(X, y, groups, n_splits=CV_SPLITS):
+   9  code      def save_model_with_ad(final_model, smiles_series, extra_flags_matrix, encoders_dict,
+  10  code      import optuna
+  11  code      def make_split(sub, X, y, test_size=HOLDOUT_FRAC):
+  12  markdown  ## 3. Dipole moment
+  13  code      TARGET_DIP = 'dipole_moment_debye'
+  14  code      results_dip, n_splits_dip = compare_models_grouped_cv(
+  15  code      study_dip, n_splits_dip = run_optuna(
+  16  code      final_model_dip, conformal_dip = train_final_model_with_conformal(
+  17  code      sub_dev_dip = sub_dip.iloc[dev_dip]
+  18  markdown  ## 4. HOMO–LUMO gap
+  19  code      TARGET_HL = 'homo_lumo_gap_eV'
+  20  code      results_hl, n_splits_hl = compare_models_grouped_cv(
+  21  code      study_hl, n_splits_hl = run_optuna(
+  22  code      final_model_hl, conformal_hl = train_final_model_with_conformal(
+  23  code      sub_dev_hl = sub_hl.iloc[dev_hl]
+  24  markdown  ## 5. Oxidation and reduction potentials
+  25  code      TARGET_OX = 'oxidation_potential_V_vs_SHE'
+  26  code      study_ox, n_splits_ox = run_optuna(
+  27  code      TARGET_RED = 'reduction_potential_V_vs_SHE'
+  28  code      study_red, n_splits_red = run_optuna(
+  29  markdown  ## 5b. Reduction potential — RDKit descriptor block
+  30  code      # ---------------------------------------------------------------- 5b config
+  31  code      # ---------------------------------------------------------------- 5b features
+  32  code      # ---------------------------------------------------------------- 5b tune + save
+  33  code      # ---------------------------------------------------------------- 5b verdict
+  34  markdown  ### Promoting 5b over the deployed model
+  35  markdown  ## 5c. Dipole moment — descriptors, an unbiased outlier screen, and per-class intervals
+  36  code      # ---------------------------------------------------------------- 5c config + features
+  37  code      # ---------------------------------------------------------------- 5c train + per-class conformal
+  38  code      # ---------------------------------------------------------------- 5c save
+  39  code      # ---------------------------------------------------------------- 5c verdict
+  40  markdown  ### Promoting 5c over the deployed model
+  41  markdown  ## 6. Artifact check
+  42  code      PREFIXES = ["dipole_moment", "homo_lumo_gap", "oxidation_potential", "reduction_potential"]
+  43  code      # Restart Streamlit after this cell. st.cache_resource keys on the function name,
+  44  markdown  ## 7. Analyze the models
+  45  code      MODEL_REGISTRY = {
+  46  code      analysis = {}
+  47  code      summary_rows = []
+  48  code      print("=" * 100)
+  49  code      # ---- parity / MAE-by-group / error distribution, one row per model
+  50  markdown  ### Learning curves — would more molecules help?
+  51  code      FRACTIONS = [0.2, 0.35, 0.5, 0.65, 0.8, 1.0]
+  52  markdown  ### Per-group learning curves
+  53  code      GROUP_FRACTIONS = [0.25, 0.5, 0.75, 1.0]
+  54  code      rows = []
+  55  markdown  ---

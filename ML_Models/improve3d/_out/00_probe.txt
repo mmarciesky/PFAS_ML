@@ -1,0 +1,31 @@
+rdkit 2026.03.3 | numpy 2.4.4 | sklearn 1.9.0 | xgboost 3.2.0
+Descriptors3D members: ['Asphericity', 'CalcMolDescriptors3D', 'Eccentricity', 'InertialShapeFactor', 'NPR1', 'NPR2', 'PBF', 'PMI1', 'PMI2', 'PMI3', 'RadiusOfGyration', 'SpherocityIndex', 'descList', 'rdMolDescriptors']
+  rdMolDescriptors.CalcPBF: True
+  rdMolDescriptors.CalcAUTOCORR3D: True
+  rdMolDescriptors.CalcRDF: True
+  rdMolDescriptors.CalcMORSE: True
+  rdMolDescriptors.CalcWHIM: True
+  rdMolDescriptors.CalcGETAWAY: True
+  rdMolDescriptors.CalcNumAtomStereoCenters: True
+
+main_table rows 11393 cols 34
+  has canonical_smiles: True
+  has Inchikey: True
+  has Charge: False
+  has Solvent: True
+  has headgroup: True
+  has dipole_moment_debye: True
+  has reduction_potential_V_vs_SHE: True
+
+unique canonical_smiles in main_table: 4755
+probe set size 12
+
+embedded ok 12/12
+  embed          3.2 ms/mol
+  optimise       2.6 ms/mol
+  core 11       0.06 ms/mol
+  AUTOCORR3D    0.02 ms/mol  len=80  nonfinite=0/960
+  RDF           0.12 ms/mol  len=210  nonfinite=0/2520
+  MORSE         0.06 ms/mol  len=224  nonfinite=0/2688
+  WHIM          0.07 ms/mol  len=114  nonfinite=0/1368
+  GETAWAY       0.16 ms/mol  len=273  nonfinite=0/3276
