@@ -1,0 +1,44 @@
+[
+  {
+    "endpoint": "hlm_clearance",
+    "suffix": "",
+    "ok": true,
+    "secs": 3638.1
+  },
+  {
+    "endpoint": "rlm_clearance",
+    "suffix": "",
+    "ok": true,
+    "secs": 1172.1
+  },
+  {
+    "endpoint": "ppb_human",
+    "suffix": "",
+    "ok": true,
+    "secs": 1307.0
+  },
+  {
+    "endpoint": "ppb_rat",
+    "suffix": "",
+    "ok": true,
+    "secs": 397.6
+  },
+  {
+    "endpoint": "mdr1_efflux",
+    "suffix": "",
+    "ok": true,
+    "secs": 1022.7
+  },
+  {
+    "endpoint": "solubility_ph68",
+    "suffix": "",
+    "ok": true,
+    "secs": 834.9
+  },
+  {
+    "endpoint": "atmospheric_oh_rate",
+    "suffix": "",
+    "ok": false,
+    "secs": 0.0
+  }
+]

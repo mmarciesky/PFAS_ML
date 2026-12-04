@@ -1,0 +1,29 @@
+endpoint,tier,n,best_model,family,r2,pearson_r2,rmse,mae,split
+acute_oral_ld50,all,2174,claude_blend,independent,0.6063,0.61,0.5383,0.3861,shipped
+acute_oral_ld50,fluorinated,140,gnn+pre(bde),GNN,0.6566,0.6566,0.597,0.4333,shipped
+boiling_point,all,1358,gnn+bde,GNN,0.9747,0.9753,13.4546,7.8381,shipped(unlabelled)
+boiling_point,fluorinated,115,gnn,GNN,0.9736,0.9761,13.071,7.732,shipped(unlabelled)
+fraction_unbound,all,807,gnn+bde+dft,GNN,0.6577,0.6594,0.47,0.3521,shipped(unlabelled)
+fraction_unbound,fluorinated,151,gnn+bde+pre(bde),GNN,0.6873,0.6959,0.4406,0.3324,shipped(unlabelled)
+hlm_clearance,all,618,gnn+bde,GNN,0.5026,0.5057,0.4366,0.334,shipped
+hlm_clearance,fluorinated,113,gnn+pre(patents),GNN,0.516,0.5275,0.4448,0.3364,shipped
+mdr1_efflux,all,528,gnn+dft,GNN,0.683,0.6838,0.3989,0.2921,shipped
+mdr1_efflux,fluorinated,97,gnn+bde+pre(patents),GNN,0.6059,0.6084,0.4429,0.319,shipped
+melting_point,all,2166,gnn+bde,GNN,0.8354,0.8368,41.2305,28.7862,shipped(unlabelled)
+melting_point,fluorinated,150,gnn,GNN,0.9036,0.9051,37.8433,27.4736,shipped(unlabelled)
+ppb_human,all,359,gnn+bde,GNN,0.6403,0.6454,0.4457,0.3386,shipped
+ppb_human,fluorinated,112,gnn+bde,GNN,0.6769,0.6878,0.3883,0.2958,shipped
+ppb_rat,all,172,gnn+pre(bde),GNN,0.5172,0.5241,0.5008,0.3766,shipped
+ppb_rat,fluorinated,49,claude_blend,independent,0.567,0.5934,0.4197,0.343,shipped
+radiative_efficiency,all,121,gnn+bdescalars,GNN,0.849,0.8541,0.0652,0.0387,OURS: leave-family-out over 14 families
+radiative_efficiency,fluorinated,52,gnn+bdescalars,GNN,0.7793,0.7851,0.0966,0.0672,OURS: leave-family-out over 14 families
+rlm_clearance,all,611,gnn,GNN,0.5878,0.5911,0.4891,0.3795,shipped
+rlm_clearance,fluorinated,113,gnn+bde,GNN,0.6552,0.6608,0.4245,0.323,shipped
+solubility_ph68,all,435,gnn+bde+pre(bde),GNN,0.4287,0.4419,0.5643,0.3704,shipped
+solubility_ph68,fluorinated,68,gnn+pre(patents),GNN,0.5015,0.5075,0.5601,0.4102,shipped
+thyroid_in_vitro,all,10,"gnn+bde+pre(patents,frozen)",GNN,0.694,0.7407,24.1188,20.5752,"OURS: random 75/25, seed 0"
+thyroid_in_vitro,fluorinated,10,"gnn+bde+pre(patents,frozen)",GNN,0.694,0.7407,24.1188,20.5752,"OURS: random 75/25, seed 0"
+vapour_pressure,all,679,C HistGB / wide+dft,classical,0.9341,0.9348,0.9106,0.5645,shipped(unlabelled)
+vapour_pressure,fluorinated,50,claude_xgb,independent,0.9507,0.9542,1.0526,0.7123,shipped
+water_solubility,all,1067,gnn+bde,GNN,0.9081,0.9092,0.697,0.4844,shipped(unlabelled)
+water_solubility,fluorinated,53,gnn+bde+pre(patents_bde),GNN,0.895,0.8972,0.7889,0.5696,shipped(unlabelled)

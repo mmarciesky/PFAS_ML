@@ -53,7 +53,7 @@ if models_loaded:
 
     # Guard against loading the wrong model: the input width has to match the
     # feature layout this page builds.
-    _expected_scalars = smu.infer_use_scalars(model, encoders)
+    _expected_scalars = smu.infer_use_scalars(model, encoders, meta)
     if _expected_scalars is not None and _expected_scalars != SPEC["scalars"]:
         st.error(
             f"Loaded model expects {model.n_features_in_} features, which does not "
@@ -77,7 +77,10 @@ if models_loaded:
     def render_result(result):
         st.metric(f"{SPEC['label']} ({SPEC['unit']}) in {result['solvent']}",
                   f"{result['prediction']:.3f}")
-        st.caption(f"90% interval: [{result['lower_90']:.3f}, {result['upper_90']:.3f}]")
+        _src = result.get("conformal_90_source", "pooled")
+        _note = "" if _src == "pooled" else f"  ·  {_src} interval"
+        st.caption(f"90% interval: [{result['lower_90']:.3f}, {result['upper_90']:.3f}]"
+                   f"  (+/-{result['conformal_90']:.3f}){_note}")
         if result["in_domain"] is None:
             st.info("Domain check unavailable for this model")
         elif result["in_domain"]:

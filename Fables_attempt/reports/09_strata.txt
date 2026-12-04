@@ -1,0 +1,48 @@
+THE WHOLE DATASET BY FLUORINE COUNT
+
+  stratum               n  clus  y mean   y sd  in part.  in all 6
+  no F              12486  3403   2.382  0.861      2.0%      0.0%
+  1 F                 262   150   2.670  0.882     17.6%      9.2%
+  2-3 F               424   170   2.945  1.070     55.2%     31.8%
+  4-6 F               111    62   3.008  1.317     55.0%     34.2%
+  7-12 F               28    22   2.695  1.010     67.9%     42.9%
+  13+ F                17     6   2.621  0.635    100.0%     70.6%
+
+FLUORINATED MOLECULES ONLY, BY PERFLUORO CHAIN LENGTH
+
+  stratum               n  clus  y mean   y sd  in part.  in all 6
+  no CF2/CF3          370   199   2.601  0.872     21.1%     10.8%
+  chain 1             432   157   3.116  1.149     60.2%     35.6%
+  chain 2-3            16    11   2.052  0.542     93.8%     68.8%
+  chain 4-6            13     9   2.156  0.291    100.0%     53.8%
+  chain 7+             11     3   2.955  0.520    100.0%     81.8%
+
+CANDIDATE SCREENING SPACE  (what the platform would actually be asked about)
+  fluorinated molecules with a label        842
+  clusters                                  345
+  in partition domain                       377
+  in all six domains                        221
+  label spread (sd)                         1.051
+
+  Split by the two halves of the platform's job:
+    replacement-like (chain 0-3)   n=  818  clusters= 338  y sd=1.060  in part. domain= 353
+    legacy-like (chain 4+)         n=   24  clusters=   9  y sd=0.572  in part. domain=  24
+
+WHY A POOLED NUMBER WOULD HIDE THE PROBLEM
+  the legacy-like end is 2.9% of the fluorinated set and 0.18% of everything
+  so a pooled loss is set almost entirely by the replacement-like end;
+  the legacy end can be arbitrarily bad without moving the headline MAE.
+
+  Minimum detectable effect scales as 1/sqrt(clusters). Relative to the
+  replacement-like stratum, the legacy-like stratum's floor is wider by:
+      sqrt(338 / 9) = 6.1x
+
+WHAT THIS MEANS FOR THE EARLIER RESULT
+  Set D (628 molecules, in partition domain) showed a real signal:
+  -0.0109 MAE against shuffled features, CI [-0.0186, -0.0035], P=0.998.
+  I had discounted it as a narrow slice. It is not -- it sits in the
+  replacement-like space the platform must screen. The signal stands and
+  it is on target.
+
+  What does NOT stand is any claim about the legacy-like end. With 9 clusters
+  there it cannot be measured at all on this endpoint.

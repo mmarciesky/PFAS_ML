@@ -1,0 +1,27 @@
+subset,feature,n,n_added,baseline,with_feature,delta,pct
+all,logKow ALONE,172,1,0.5304,0.5293,-0.0011,-0.2
+all,logKaw ALONE,172,1,0.5304,0.5324,0.002,0.4
+all,dipole ALONE,172,1,0.5304,0.5337,0.0033,0.6
+all,gap_neutral ALONE,172,1,0.5304,0.5337,0.0033,0.6
+all,gap_anionic ALONE,172,1,0.5304,0.5323,0.0019,0.4
+all,oxidation ALONE,172,1,0.5304,0.5348,0.0044,0.8
+all,reduction ALONE,172,1,0.5304,0.5318,0.0014,0.3
+all,gap (both states),172,2,0.5304,0.5331,0.0027,0.5
+all,redox (ox + red),172,2,0.5304,0.5358,0.0054,1.0
+all,partition (Kow + Kaw),172,2,0.5304,0.5303,-0.0001,-0.0
+all,BDE scalars ONLY,172,75,0.5304,0.548,0.0176,3.3
+all,all 7 scalars (no BDE),172,7,0.5304,0.5382,0.0078,1.5
+all,EVERYTHING,172,82,0.5304,0.5494,0.019,3.6
+fluorinated,logKow ALONE,48,1,0.4647,0.4576,-0.0071,-1.5
+fluorinated,logKaw ALONE,48,1,0.4647,0.4753,0.0106,2.3
+fluorinated,dipole ALONE,48,1,0.4647,0.4632,-0.0015,-0.3
+fluorinated,gap_neutral ALONE,48,1,0.4647,0.4677,0.003,0.6
+fluorinated,gap_anionic ALONE,48,1,0.4647,0.4653,0.0006,0.1
+fluorinated,oxidation ALONE,48,1,0.4647,0.4683,0.0036,0.8
+fluorinated,reduction ALONE,48,1,0.4647,0.4696,0.0049,1.1
+fluorinated,gap (both states),48,2,0.4647,0.4636,-0.0011,-0.2
+fluorinated,redox (ox + red),48,2,0.4647,0.4748,0.0101,2.2
+fluorinated,partition (Kow + Kaw),48,2,0.4647,0.4649,0.0002,0.0
+fluorinated,BDE scalars ONLY,48,75,0.4647,0.4847,0.02,4.3
+fluorinated,all 7 scalars (no BDE),48,7,0.4647,0.4675,0.0028,0.6
+fluorinated,EVERYTHING,48,82,0.4647,0.4921,0.0274,5.9

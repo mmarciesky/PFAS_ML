@@ -1,0 +1,15 @@
+endpoint,split_origin,n_train,n_test,n_test_distinct,unparseable,leak_exact_records,leak_canon_records,leak_ikey_records,leak_ikey_pct,test_fluorinated,test_run4,clean_n,clean_fluorinated,clean_run4,pub_r2,pub_rmse,unit
+boiling_point,shipped,4076,1358,1358,0,0,0,0,0.0,115,15,1358,115,15,0.93,22.08,degC
+melting_point,shipped,6480,2166,2159,0,16,19,19,0.88,150,5,2147,149,5,0.74,52.27,degC
+vapour_pressure,shipped,2032,679,679,0,0,0,0,0.0,50,4,679,50,4,0.92,1.0,log10 mmHg
+water_solubility,shipped,3156,1067,1064,0,8,9,9,0.84,53,0,1058,53,0,0.86,0.86,log10 mol/L
+fraction_unbound,shipped,2422,807,807,0,0,0,0,0.0,151,3,807,151,3,,,log10 fup
+hlm_clearance,shipped,2469,618,618,0,0,0,0,0.0,113,0,618,113,0,,,log mL/min/kg
+rlm_clearance,shipped,2443,611,611,0,0,0,0,0.0,113,0,611,113,0,,,log mL/min/kg
+ppb_human,shipped,1446,362,362,0,3,3,3,0.83,113,0,359,112,0,,,log % unbound
+ppb_rat,shipped,708,177,177,0,5,5,5,2.82,49,0,172,48,0,,,log % unbound
+mdr1_efflux,shipped,2113,529,529,0,1,1,1,0.19,97,0,528,97,0,,,log B-A/A-B
+solubility_ph68,shipped,1738,435,435,0,0,0,0,0.0,68,0,435,68,0,,,log ug/mL
+acute_oral_ld50,shipped,6734,2174,2139,0,155,186,189,8.69,144,4,1985,139,3,0.67,0.47,log10 mg/kg
+thyroid_in_vitro,"OURS: random 75/25, seed 0",29,10,10,0,0,0,0,0.0,10,7,10,10,7,0.81,,log relative potency vs T4
+radiative_efficiency,OURS: leave-family-out over 14 families,324,121,121,0,0,0,0,0.0,52,10,121,52,10,0.9,0.05,W m-2 ppb-1

@@ -1,0 +1,67 @@
+raw rows  16839
+
+COLUMN VALUES THAT DECIDE THE FILTERS
+  Endpoint
+      LD50                                             13624
+      GHS Classification                               1614
+      EPA Classification                               1601
+  Units
+      mg/kg                                            13624
+      nan                                              3215
+  Response Modifier
+                                                       10901
+      >                                                3855
+      nan                                              1659
+      <                                                424
+  Data Type
+      In Vivo                                          16839
+  Mixture
+      N                                                12180
+      Y                                                4659
+  Sex
+      nan                                              11829
+      Female                                           2948
+      Male                                             1237
+      Male/Female                                      825
+  Species
+      Rat                                              16616
+      nan                                              223
+
+FILTERING TO CLEAN SINGLE-SUBSTANCE LD50 VALUES
+  Endpoint == LD50                                  16839 ->  13624
+  Species == Rat                                    13624 ->  13621
+  Route == Oral                                     13621 ->  13621
+  Response numeric and > 0                          13621 ->  13485
+  dominant unit                                    'mg/kg'
+  Units == mg/kg                                    13485 ->  13485
+  uncensored (no >, <, ~ modifier)                  13485 ->   9206
+  not a mixture                                      9206 ->   9206
+  Percent Active >= 99 (or unstated)                 9206 ->   8759
+  CASRN present                                      8759 ->   8759
+
+REPLICATE STRUCTURE
+  chemicals (unique CASRN)        6775
+  with 1 record                   5873
+  with 2-4 records                776
+  with 5+ records                 126
+  median records per chemical     1
+
+LABEL NOISE, log10(mg/kg)
+  chemicals with repeats          902
+  pooled sd_within                0.3220   <-- per single measurement
+  median per-chemical sd          0.1500
+  mean per-chemical sd            0.2122
+  median max-min range            0.2728
+  90th pct max-min range          0.8593
+
+NOISE IN THE AVERAGED LABEL  (what a model is actually fit to)
+  chemical with  1 record(s): sd_of_mean = 0.3220
+  chemical with  2 record(s): sd_of_mean = 0.2277
+  chemical with  3 record(s): sd_of_mean = 0.1859
+  chemical with  5 record(s): sd_of_mean = 0.1440
+  chemical with 10 record(s): sd_of_mean = 0.1018
+  across this set: median sd_of_mean 0.3220, mean 0.3051
+
+WHAT THIS IMPLIES FOR A MODEL'S BEST POSSIBLE SCORE
+  irreducible MAE against averaged labels  ~0.2434 log units
+  irreducible MAE if every label were a single record  ~0.2569 log units

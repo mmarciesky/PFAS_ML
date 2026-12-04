@@ -1,0 +1,15 @@
+endpoint,published,their_split_best,their_split_dft,their_rmse,beat_published,right_split_best,right_split_dft,right_rmse,vs_control_pct,arms_tested,classical_tested
+boiling_point,22.08,gnn+bde,YES,14.3926,YES,gnn,no (structure only),14.7535,0.0,8,6
+melting_point,52.27,claude_blend,no (open-source feats only),41.9067,YES,claude_blend,no (open-source feats only),42.4285,0.6,8,6
+vapour_pressure,1.0,claude_xgb,no (open-source feats only),0.9155,YES,gnn+dft,YES,1.0828,1.1,9,7
+water_solubility,0.86,claude_blend,no (open-source feats only),0.7268,YES,claude_blend,no (open-source feats only),0.8736,5.3,8,6
+fraction_unbound,,claude_blend,no (open-source feats only),0.4844,-,claude_blend,no (open-source feats only),0.5454,1.8,10,7
+hlm_clearance,,claude_blend,no (open-source feats only),0.4479,-,claude_blend,no (open-source feats only),0.4562,4.8,9,7
+rlm_clearance,,gnn,no (structure only),0.5123,-,claude_blend,no (open-source feats only),0.5034,1.7,9,7
+ppb_human,,claude_blend,no (open-source feats only),0.4586,-,claude_blend,no (open-source feats only),0.4879,3.4,9,7
+ppb_rat,,claude_blend,no (open-source feats only),0.5034,-,claude_blend,no (open-source feats only),0.5473,9.3,9,7
+mdr1_efflux,,claude_xgb,no (open-source feats only),0.4343,-,gnn,no (structure only),0.4333,0.0,9,7
+solubility_ph68,,gnn+pre(bde),YES,0.5777,-,claude_xgb,no (open-source feats only),0.5474,4.0,14,7
+acute_oral_ld50,0.47,claude_blend,no (open-source feats only),0.539,no,claude_blend,no (open-source feats only),0.5579,11.1,8,6
+thyroid_in_vitro,,"gnn+bde+pre(patents,frozen)",YES,0.5742,-,NOT RUN,no,,,0,0
+radiative_efficiency,0.05,gnn+bdescalars,YES,0.0676,no,claude_rf,no (open-source feats only),0.0468,15.9,10,7

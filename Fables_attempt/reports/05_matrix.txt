@@ -1,0 +1,24 @@
+LDToxDB rows                 13329
+parsed by RDKit              13328
+unique structures            13328
+y mean / sd                  2.411 / 0.881
+
+descriptors computed         (13328, 217) in 67s
+baseline descriptor columns  214
+fluorinated molecules        842
+
+PREDICTING YOUR SIX PROPERTIES IN BULK
+  dipole_moment          unknown charge class   252   in domain    285/13328
+  homo_lumo_gap          unknown charge class   252   in domain    268/13328
+  oxidation_potential    unknown charge class   252   in domain    458/13328
+  reduction_potential    unknown charge class   252   in domain    535/13328
+  logKow                 in domain    852/13328
+  logKaw                 in domain    676/13328
+
+SELF-CHECK  bulk assembly vs predict_with_confidence
+  all 48 spot checks agree to 1e-3
+
+clusters at Tanimoto >= 0.35   3577 for 13328 molecules (5s)
+  largest cluster 92   singletons 1160   median size 2
+
+wrote C:\Users\nateb\Documents\ML\Fables_attempt\matrix\modeling_matrix.csv  (13328, 239)

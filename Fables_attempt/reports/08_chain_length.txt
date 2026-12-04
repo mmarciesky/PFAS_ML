@@ -1,0 +1,64 @@
+PFAS DEFINITIONS COMPARED
+  has_F (what 06/07 used)          842
+  OECD 2021 (>=1 CF2 or CF3)       472
+  has_F but NOT PFAS by OECD       370
+  longest perfluoro chain >= 4     24
+
+  So the 'fluorinated' set in 06/07 was mostly NOT PFAS. That set is
+  retired; use is_pfas_oecd from here on.
+
+CHAIN LENGTH ACROSS THE EVALUATION SETS
+  set                               n  clus   y_sd chain: med   p10   p90   max
+  A_all                         13328  3577  0.881          0     0     0     9
+  B_fluorinated_hasF              842   345  1.051          1     0     1     9
+  C_indomain_all_six              221    75  1.185          1     0     3     9
+  D_indomain_partition            628   224  1.126          0     0     1     9
+  E_pfas_oecd                     472   172  1.134          1     1     1     9
+  F_pfas_indomain_partition       299    91  1.165          1     1     3     9
+
+DID THE DOMAIN FILTER TRUNCATE CHAIN LENGTH?  (PFAS only)
+  PFAS molecules                   472
+  of those, in partition domain    299
+  in domain        n=  299  chain median    1  p10    1  p90    3  max    9   y mean 3.174  y sd 1.165
+  OUT of domain    n=  173  chain median    1  p10    1  p90    1  max    2   y mean 2.836  y sd 1.047
+
+  chain 1-3  n=  448   in domain   275 ( 61.4%)   y mean 3.078
+  chain 4-6  n=   13   in domain    13 (100.0%)   y mean 2.156
+  chain 7-9  n=   11   in domain    11 (100.0%)   y mean 2.955
+
+DOES TOXICITY TRACK CHAIN LENGTH?  (PFAS only)
+  Spearman(y, pf_chain)            -0.189
+  Spearman(y, n_F)                 -0.098
+  Spearman(y, MolWt)               +0.093
+  mean y, chain 1-3  n=  448   3.078
+  mean y, chain 4-6  n=   13   2.156
+  mean y, chain 7+   n=   11   2.955
+
+HOW MUCH OF THE BASELINE IS JUST SIZE?
+  Fitting three feature sets on the same folds. If 'size only' nearly
+  matches 'all 214', the baseline's power is mostly molecular size.
+  E_pfas_oecd  (n=472, clusters=172)
+      size + chain only (7 cols)   MAE 0.6793
+      all 214 descriptors                MAE 0.5223
+      all descriptors + your 6 DFT          MAE 0.5254
+      -> size explains 123% of what the full baseline achieves
+  F_pfas_indomain_partition  (n=299, clusters=91)
+      size + chain only (7 cols)   MAE 0.6278
+      all 214 descriptors                MAE 0.4411
+      all descriptors + your 6 DFT          MAE 0.4445
+      -> size explains 130% of what the full baseline achieves
+  D_indomain_partition  (n=628, clusters=224)
+      size + chain only (7 cols)   MAE 0.5665
+      all 214 descriptors                MAE 0.4272
+      all descriptors + your 6 DFT          MAE 0.4222
+      -> size explains 125% of what the full baseline achieves
+
+DO CLUSTERS SWALLOW HOMOLOGOUS SERIES?  (PFAS only)
+  PFAS clusters with >=3 members    48
+  chain-length spread within them: median 0, mean 0.4, max 8
+  clusters spanning >=3 chain lengths 2
+
+  A cluster spanning several chain lengths means fold splitting holds
+  out the whole homologous series at once. That measures extrapolation
+  to a new family, not interpolation to the next chain length -- which
+  is the task a screening platform actually performs.

@@ -1,0 +1,9 @@
+endpoint,model,subset,n,r2,pearson_r2,rmse,mae,gf_cols,split_origin
+mdr1_efflux,gnn+bde+pre(patents_bde),all,528,0.6540398572169008,0.6566376763914087,0.41665234710869675,0.30454250151672746,0,shipped
+mdr1_efflux,gnn+bde+pre(patents_bde),fluorinated,97,0.5065051776028568,0.5234259465413719,0.4956460275118301,0.3293460216469425,0,shipped
+mdr1_efflux,gnn+bde+pre(patents_bde),non-fluorinated,431,0.6861744433121113,0.6935229934354826,0.396711723795341,0.29896027076816406,0,shipped
+mdr1_efflux,gnn+bde+pre(patents_bde),run>=4 (PFAS),0,,,,,0,shipped
+mdr1_efflux,gnn+pre(patents_bde),all,528,0.6516403945693388,0.6575057133501957,0.4180947304040528,0.30667809216762026,0,shipped
+mdr1_efflux,gnn+pre(patents_bde),fluorinated,97,0.5761239043323549,0.5809198442392675,0.4593564217933458,0.32124564576919545,0,shipped
+mdr1_efflux,gnn+pre(patents_bde),non-fluorinated,431,0.6676800146457478,0.6788660101469737,0.408233942525903,0.30339954762155813,0,shipped
+mdr1_efflux,gnn+pre(patents_bde),run>=4 (PFAS),0,,,,,0,shipped

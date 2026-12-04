@@ -1,0 +1,36 @@
+endpoint,subset,n,best_A,best_B,best_C,overall_best,best_model,dft_in_winner,B_vs_A_pct,C_vs_A_pct
+acute_oral_ld50,all,2019,0.582,0.5929,0.5693,0.5693,C ExtraTrees / wide+dft,True,1.9,-2.2
+acute_oral_ld50,fluorinated,140,0.6217,0.6654,0.6628,0.6217,A1 Morgan+8desc / RF,False,7.0,6.6
+acute_oral_ld50,run>=4 (PFAS),3,0.1831,0.1991,0.187,0.1831,A3 RDKit desc / wkNN(5),False,8.7,2.1
+boiling_point,all,1358,21.4508,21.2055,17.6977,17.6977,C HistGB / wide+dft,True,-1.1,-17.5
+boiling_point,fluorinated,115,29.3797,27.302,17.2143,17.2143,C ExtraTrees / wide+dft,True,-7.1,-41.4
+boiling_point,run>=4 (PFAS),15,28.3391,31.6358,15.1289,15.1289,C ExtraTrees / wide+dft,True,11.6,-46.6
+fraction_unbound,all,807,0.5202,0.5276,0.5121,0.5121,C HistGB / wide+dft,True,1.4,-1.6
+fraction_unbound,fluorinated,151,0.5122,0.5193,0.4725,0.4725,C HistGB / base,False,1.4,-7.8
+fraction_unbound,run>=4 (PFAS),3,0.2078,0.2106,0.3228,0.2078,A2 RDKit descriptors / RF,False,1.3,55.3
+hlm_clearance,all,618,0.4839,0.491,0.4686,0.4686,C HistGB / wide+dft,True,1.5,-3.2
+hlm_clearance,fluorinated,113,0.5245,0.5291,0.5185,0.5185,C ExtraTrees / base+dft,True,0.9,-1.1
+mdr1_efflux,all,528,0.4918,0.4845,0.4534,0.4534,C HistGB / wide+dft,True,-1.5,-7.8
+mdr1_efflux,fluorinated,97,0.5018,0.4788,0.4732,0.4732,C HistGB / wide+dft,True,-4.6,-5.7
+melting_point,all,2150,44.8443,44.9014,41.723,41.723,C HistGB / wide+dft,True,0.1,-7.0
+melting_point,fluorinated,149,43.2706,44.9405,40.663,40.663,C HistGB / wide+dft,True,3.9,-6.0
+melting_point,run>=4 (PFAS),5,48.6276,45.9872,38.2173,38.2173,C ExtraTrees / base,False,-5.4,-21.4
+ppb_human,all,359,0.4914,0.496,0.4684,0.4684,C HistGB / base,False,0.9,-4.7
+ppb_human,fluorinated,112,0.4447,0.4355,0.4059,0.4059,C HistGB / base,False,-2.1,-8.7
+ppb_rat,all,172,0.5235,0.5287,0.5165,0.5165,C HistGB / wide+dft,True,1.0,-1.3
+ppb_rat,fluorinated,48,0.4647,0.4921,0.4653,0.4647,A1 Morgan+8desc / RF,False,5.9,0.1
+radiative_efficiency,all,142,0.1215,0.1356,0.1145,0.1145,C HistGB / base,False,11.6,-5.8
+radiative_efficiency,fluorinated,65,0.1779,0.1989,0.1661,0.1661,C HistGB / base,False,11.8,-6.6
+radiative_efficiency,run>=4 (PFAS),12,0.3093,0.3589,0.3039,0.3039,C HistGB / base,False,16.0,-1.7
+rlm_clearance,all,611,0.5889,0.5861,0.5485,0.5485,C HistGB / base,False,-0.5,-6.9
+rlm_clearance,fluorinated,113,0.5953,0.5899,0.5239,0.5239,C HistGB / base,False,-0.9,-12.0
+solubility_ph68,all,435,0.621,0.6178,0.5907,0.5907,C HistGB / base,False,-0.5,-4.9
+solubility_ph68,fluorinated,68,0.6952,0.7009,0.6677,0.6677,C ExtraTrees / base+dft,True,0.8,-4.0
+thyroid_in_vitro,all,16,32.7294,35.9144,29.016,29.016,C ExtraTrees / base+dft,True,9.7,-11.3
+thyroid_in_vitro,fluorinated,16,32.7294,35.9144,29.016,29.016,C ExtraTrees / base+dft,True,9.7,-11.3
+thyroid_in_vitro,run>=4 (PFAS),14,34.8053,37.3603,30.0923,30.0923,C ExtraTrees / base+dft,True,7.3,-13.5
+vapour_pressure,all,679,1.0164,1.0037,0.9106,0.9106,C HistGB / wide+dft,True,-1.2,-10.4
+vapour_pressure,fluorinated,50,1.2291,1.2299,1.0743,1.0743,C HistGB / wide+dft,True,0.1,-12.6
+vapour_pressure,run>=4 (PFAS),4,1.3817,1.1474,1.4784,1.1474,B1 Morgan+8desc + DFT / RF,True,-17.0,7.0
+water_solubility,all,1059,0.8146,0.8284,0.7596,0.7596,C HistGB / wide+dft,True,1.7,-6.8
+water_solubility,fluorinated,53,1.0336,1.0413,0.9261,0.9261,C HistGB / base+dft,True,0.7,-10.4

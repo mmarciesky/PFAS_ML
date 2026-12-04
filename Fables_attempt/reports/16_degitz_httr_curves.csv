@@ -1,0 +1,85 @@
+DTXSID,Preferred_Name,n_conc,act_min,act_max,conc_lo,conc_hi,range,crosses_50,range_ge_30
+DTXSID00190950,6:1 Fluorotelomer alcohol,12,-2.1,53.5,0.023,150.0,55.6,True,True
+DTXSID00192353,8:2 Fluorotelomer sulfonic acid,12,-0.6,90.7,0.023,150.0,91.3,True,True
+DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",12,-4.7,48.9,0.023,150.0,53.6,True,True
+DTXSID00379268,3:3 Fluorotelomer carboxylic acid,12,-0.2,87.1,0.023,150.0,87.3,True,True
+DTXSID00379925,Perfluorononanoyl chloride,12,7.3,101.6,0.023,150.0,94.3,True,True
+DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",12,2.1,96.9,0.023,150.0,94.80000000000001,True,True
+DTXSID0059829,Perfluorooctanoyl fluoride,12,5.5,100.9,0.023,150.0,95.4,True,True
+DTXSID00880026,Potassium perfluorooctanoate,8,5.5,98.2,0.022984175,6.1509375,92.7,True,True
+DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",12,2.9,43.9,0.023,150.0,41.0,True,True
+DTXSID1032646,N-Ethylperfluorooctanesulfonamide,12,6.0,101.1,0.023,150.0,95.1,True,True
+DTXSID1037303,Perfluoroheptanoic acid,12,5.0,100.1,0.023,150.0,95.1,True,True
+DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",12,-2.3,67.5,0.023,150.0,69.8,True,True
+DTXSID1067629,N-Methylperfluorooctanesulfonamide,12,9.1,48.9,0.023,150.0,39.8,True,True
+DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,12,-2.2,2.2,0.023,150.0,4.4,True,False
+DTXSID20179883,2-(Perfluorohexyl)ethylphosphonic acid,12,-1.1,96.3,0.023,150.0,97.39999999999999,True,True
+DTXSID20375106,"Perfluoro-3,6-dioxaoctane-1,8-dioic acid",12,17.0,94.0,0.023,150.0,77.0,True,True
+DTXSID20874028,"2H,2H,3H,3H-Perfluorooctanoic acid",12,3.7,98.5,0.023,150.0,94.8,True,True
+DTXSID20880144,Ethyl pentafluoropropionyl acetate,12,2.0,64.2,0.023,150.0,62.2,True,True
+DTXSID30190948,"Perfluoro-1,4-diiodobutane",12,4.7,97.8,0.023,150.0,93.1,True,True
+DTXSID3031860,Perfluorodecanoic acid,12,0.3,101.1,0.023,150.0,100.8,True,True
+DTXSID3031862,Perfluorohexanoic acid,12,4.9,99.3,0.023,150.0,94.39999999999999,True,True
+DTXSID3031864,Perfluorooctanesulfonic acid,8,7.7,100.7,0.022984175,6.1509375,93.0,True,True
+DTXSID3037707,Potassium perfluorobutanesulfonate,12,12.4,98.4,0.023,150.0,86.0,True,True
+DTXSID3037709,Potassium perfluorohexanesulfonate,8,8.9,99.3,0.022984175,6.1509375,90.39999999999999,True,True
+DTXSID30382063,"Perfluoro-3,6-dioxaheptanoic acid",12,1.5,97.7,0.023,150.0,96.2,True,True
+DTXSID30382104,9-Chloro-perfluorononanoic acid,12,7.5,101.4,0.023,150.0,93.9,True,True
+DTXSID3038939,Perfluorooctanesulfonamide,8,5.7,97.7,0.022984175,6.1509375,92.0,True,True
+DTXSID30396867,"1H,1H,8H,8H-Perfluorooctane-1,8-diol",12,2.5,94.9,0.023,150.0,92.4,True,True
+DTXSID3059921,Perfluorotetradecanoic acid,12,2.2,84.7,0.00766,50.0,82.5,True,True
+DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,12,0.8,100.1,0.023,150.0,99.3,True,True
+DTXSID3066215,(Heptafluorobutanoyl)pivaloylmethane,12,-5.9,10.2,0.023,150.0,16.1,True,False
+DTXSID30891564,4:2 Fluorotelomer sulfonic acid,12,5.0,97.3,0.023,150.0,92.3,True,True
+DTXSID40187142,Pentadecafluorooctanoyl chloride,12,8.4,100.6,0.023,150.0,92.19999999999999,True,True
+DTXSID40380257,3-(Perfluoroisopropyl)-2-propenoic acid,12,-0.9,93.4,0.023,150.0,94.30000000000001,True,True
+DTXSID4059833,Octafluoroadipic acid,12,-1.8,74.3,0.023,150.0,76.1,True,True
+DTXSID4059916,Perfluorobutanoic acid,12,3.8,54.0,0.023,150.0,50.2,True,True
+DTXSID40880025,Sodium perfluorooctanoate,12,2.7,100.4,0.00465,30.375,97.7,True,True
+DTXSID50226894,9-H-Perfluorononanoic acid,12,3.9,100.1,0.00465,30.375,96.19999999999999,True,True
+DTXSID5027140,Perfluorooctanesulfonyl fluoride,12,-2.8,81.3,0.023,150.0,84.1,True,True
+DTXSID5030030,Perfluorobutanesulfonic acid,12,13.2,98.5,0.023,150.0,85.3,True,True
+DTXSID50369896,"1H,1H,10H,10H-Perfluorodecane-1,10-diol",12,0.2,99.6,0.023,150.0,99.39999999999999,True,True
+DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",8,7.0,95.9,0.051075943,13.66875,88.9,True,True
+DTXSID50379814,Perfluoro(2-ethoxyethane)sulfonic acid,12,3.9,99.7,0.023,150.0,95.8,True,True
+DTXSID50381073,"Perfluoro-3,6-dioxadecanoic acid",12,3.7,101.2,0.0153,100.0,97.5,True,True
+DTXSID50441560,"Methyl 2H,2H,3H,3H-perfluoroheptanoate",12,2.6,34.8,0.023,150.0,32.199999999999996,True,True
+DTXSID50469320,Perfluorohexanesulfonamide,12,11.3,101.5,0.023,150.0,90.2,True,True
+DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",12,12.3,98.4,0.023,150.0,86.10000000000001,True,True
+DTXSID5061954,11-H-Perfluoroundecanoic acid,12,2.0,101.5,0.023,150.0,99.5,True,True
+DTXSID50892417,4H-Perfluorobutanoic acid,12,5.0,68.1,0.023,150.0,63.099999999999994,True,True
+DTXSID60195123,Perfluorooctanamide,12,-2.1,98.7,0.023,150.0,100.8,True,True
+DTXSID60238701,Perfluoropinacol,12,1.8,92.2,0.023,150.0,90.4,True,True
+DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",12,0.2,98.2,0.023,150.0,98.0,True,True
+DTXSID60500450,Perfluoro(4-methoxybutanoic) acid,12,3.9,96.1,0.023,150.0,92.19999999999999,True,True
+DTXSID6062599,Perfluoropentanoic acid,12,-3.3,92.4,0.023,150.0,95.7,True,True
+DTXSID60663110,Perfluoro-4-isopropoxybutanoic acid,12,6.2,100.4,0.023,150.0,94.2,True,True
+DTXSID6067331,6:2 Fluorotelomer sulfonic acid,12,-5.6,98.3,0.023,150.0,103.89999999999999,True,True
+DTXSID70191136,Perfluoro-3-methoxypropanoic acid,12,-3.7,78.6,0.023,150.0,82.3,True,True
+DTXSID70366226,Perfluoropentanamide,12,5.0,47.8,0.023,150.0,42.8,True,True
+DTXSID70379917,"4,4,5,5,6,6,7,7,8,8,9,9,9-Tridecafluorononanoic acid",12,3.1,98.1,0.023,150.0,95.0,True,True
+DTXSID70381090,"1H,1H,8H,8H-Perfluoro-3,6-dioxaoctane-1,8-diol",12,2.0,59.1,0.023,150.0,57.1,True,True
+DTXSID70381151,Perfluorooctanamidine,12,-2.7,46.4,0.023,150.0,49.1,True,True
+DTXSID7040150,Perfluorohexanesulfonic acid,12,8.4,100.9,0.023,150.0,92.5,True,True
+DTXSID70565479,8H-Perfluorooctanoic acid,12,12.2,100.9,0.023,150.0,88.7,True,True
+DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,12,18.4,102.5,0.023,150.0,84.1,True,True
+DTXSID80310730,Octafluoroadipamide,12,1.7,39.9,0.023,150.0,38.199999999999996,True,True
+DTXSID8031863,Perfluorononanoic acid,8,9.2,98.1,0.022984175,6.1509375,88.89999999999999,True,True
+DTXSID8031865,Perfluorooctanoic acid,8,8.2,98.7,0.022984175,6.1509375,90.5,True,True
+DTXSID8037706,Potassium perfluorooctanesulfonate,8,9.3,100.6,0.022984175,6.1509375,91.3,True,True
+DTXSID8037708,Ammonium perfluorooctanoate,8,8.4,98.2,0.022984175,6.1509375,89.8,True,True
+DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",12,-3.5,98.2,0.023,150.0,101.7,True,True
+DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",12,9.1,101.3,0.0153,100.0,92.2,True,True
+DTXSID80382154,Perfluoroheptanoyl chloride,12,7.9,100.3,0.023,150.0,92.39999999999999,True,True
+DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),12,-4.9,99.7,0.0076,50.0,104.60000000000001,True,True
+DTXSID8047553,Perfluoroundecanoic acid,12,-4.9,99.7,0.023,150.0,104.60000000000001,True,True
+DTXSID8051419,Perfluorooctanesulfonamido ammonium iodide,12,5.7,95.9,0.023,150.0,90.2,True,True
+DTXSID8059920,Perfluoroheptanesulfonic acid,12,22.7,101.6,0.023,150.0,78.89999999999999,True,True
+DTXSID90190949,"1,6-Diiodoperfluorohexane",12,-6.2,93.8,0.023,150.0,100.0,True,True
+DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,12,14.0,101.7,0.023,150.0,87.7,True,True
+DTXSID90382620,3-Perfluoroheptylpropanoic acid,12,-4.9,99.6,0.023,150.0,104.5,True,True
+DTXSID9059832,"1H,1H,7H-Dodecafluoro-1-heptanol",12,2.9,81.8,0.023,150.0,78.89999999999999,True,True
+DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",12,3.7,102.2,0.023,150.0,98.5,True,True
+DTXSID90868151,Perfluorotridecanoic acid,12,2.9,91.9,0.015,100.0,89.0,True,True
+DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",12,5.0,64.6,0.023,150.0,59.599999999999994,True,True
+DTXSID90880156,"1-Iodo-1H,1H,2H,2H-perfluorononane",12,-5.0,85.2,0.00766,50.0,90.2,True,True

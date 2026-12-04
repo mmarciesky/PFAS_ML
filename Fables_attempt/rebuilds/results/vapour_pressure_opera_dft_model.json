@@ -1,0 +1,18 @@
+{
+ "ga_pool_selected": [
+  "AATS3i",
+  "VP-6",
+  "SpMAD_Dt",
+  "SdssC",
+  "ETA_dEpsilon_D",
+  "nHBAcc",
+  "TIC0",
+  "ZMIC0",
+  "MLFER_L",
+  "nRing",
+  "nF11Ring",
+  "TopoPSA"
+ ],
+ "dft_picked": [],
+ "k": 7
+}

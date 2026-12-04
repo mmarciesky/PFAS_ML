@@ -1,0 +1,24 @@
+name,expected,got,ok,smiles
+PFOA,PFCA,PFCA,True,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+PFOA anion,PFCA,PFCA,True,[O-]C(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+PFBA,PFCA,PFCA,True,OC(=O)C(F)(F)C(F)(F)C(F)(F)F
+PFOS,PFSA,PFSA,True,OS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+PFBS,PFSA,PFSA,True,OS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)F
+GenX / HFPO-DA,PFECA,PFECA,True,OC(=O)C(F)(OC(F)(F)C(F)(F)C(F)(F)F)C(F)(F)F
+ADONA,PFECA,PFECA,True,OC(=O)C(F)(F)OC(F)(F)C(F)(F)OC(F)(F)C(F)(F)C(F)(F)F
+6:2 FTS,FTS,FTS,True,OS(=O)(=O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+4:2 FTS,FTS,FTS,True,OS(=O)(=O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+8:2 FTOH,FTOH,FTOH,True,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+6:2 FTOH,FTOH,FTOH,True,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+FOSA (PFOSA),FOSA,FOSA,True,NS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+N-EtFOSA,FOSA,FOSA,True,CCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+PFHxA,PFCA,PFCA,True,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+HFPO-TA,PFECA,PFECA,True,OC(=O)C(F)(OC(F)(C(F)(F)F)OC(F)(F)C(F)(F)F)C(F)(F)F
+ethanesulfonic acid,non_fluorinated,FTS,False,OS(=O)(=O)CC
+1-butanesulfonic acid,non_fluorinated,FTS,False,OS(=O)(=O)CCCC
+taurine,non_fluorinated,FTS,False,NCCS(=O)(=O)O
+MES-like alkyl sulf.,non_fluorinated,FTS,False,OS(=O)(=O)CCCCCCCCCCCC
+1-butanol,non_fluorinated,non_fluorinated,True,OCCCC
+benzoic acid,non_fluorinated,non_fluorinated,True,OC(=O)c1ccccc1
+methanesulfonic acid,non_fluorinated,non_fluorinated,True,OS(=O)(=O)C
+4-F-benzenesulfonic,fluorinated_other,fluorinated_other,True,OS(=O)(=O)c1ccc(F)cc1

@@ -1,0 +1,9 @@
+endpoint,model,subset,n,r2,pearson_r2,rmse,mae,gf_cols,split_origin
+thyroid_in_vitro,gnn+bde+pre(bde),all,10,0.014713055367229888,0.15188664970971108,43.279587620550565,33.823624000549316,0,"OURS: random 75/25, seed 0"
+thyroid_in_vitro,gnn+bde+pre(bde),fluorinated,10,0.014713055367229888,0.15188664970971108,43.279587620550565,33.823624000549316,0,"OURS: random 75/25, seed 0"
+thyroid_in_vitro,gnn+bde+pre(bde),non-fluorinated,0,,,,,0,"OURS: random 75/25, seed 0"
+thyroid_in_vitro,gnn+bde+pre(bde),run>=4 (PFAS),7,0.34353985903429296,0.3664936531790163,34.17115976873679,26.344762693132672,0,"OURS: random 75/25, seed 0"
+thyroid_in_vitro,gnn+pre(bde),all,10,0.16371684144927523,0.22168529079944282,39.872955251756395,32.40074611663819,0,"OURS: random 75/25, seed 0"
+thyroid_in_vitro,gnn+pre(bde),fluorinated,10,0.16371684144927523,0.22168529079944282,39.872955251756395,32.40074611663819,0,"OURS: random 75/25, seed 0"
+thyroid_in_vitro,gnn+pre(bde),non-fluorinated,0,,,,,0,"OURS: random 75/25, seed 0"
+thyroid_in_vitro,gnn+pre(bde),run>=4 (PFAS),7,0.39039721374228764,0.42542348692859905,32.92903546391164,27.34811145237514,0,"OURS: random 75/25, seed 0"

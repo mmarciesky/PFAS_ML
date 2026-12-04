@@ -1,0 +1,5 @@
+endpoint,model,subset,n,r2,pearson_r2,rmse,mae,gf_cols
+vapour_pressure,"gnn+bde+pre(patents_bde,frozen)",all,679,0.9163815136946933,0.9186237180076572,1.0261098541384819,0.621888387745743,0
+vapour_pressure,"gnn+bde+pre(patents_bde,frozen)",fluorinated,50,0.9149815520473509,0.9170966364043945,1.3829561465860194,0.9058297816229655,0
+vapour_pressure,"gnn+bde+pre(patents_bde,frozen)",non-fluorinated,629,0.9163288409428397,0.918656462513361,0.9922527305079497,0.5993175297268858,0
+vapour_pressure,"gnn+bde+pre(patents_bde,frozen)",run>=4 (PFAS),4,0.5582571317825409,0.8227788747638694,1.7782305667140155,1.0230984683187898,0

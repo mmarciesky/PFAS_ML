@@ -1,0 +1,97 @@
+endpoint,model,track,subset,n,r2,pearson_r2,rmse,mae,n_leaked_removed,seed,agg,gf_cols,split_origin,seeds_run
+ppb_human,gnn,as_shipped,all,362,0.6195615043013039,0.6212878369477489,0.46132909961718016,0.35310951335748003,3,0,single,0,shipped,3
+ppb_human,gnn,as_shipped,fluorinated,113,0.6518783118782364,0.6583420958332696,0.4077244960651669,0.31580658112134236,3,0,single,0,shipped,3
+ppb_human,gnn,as_shipped,non-fluorinated,249,0.6077901819248788,0.6086173347985091,0.4836999547142545,0.3700381532879361,3,0,single,0,shipped,3
+ppb_human,gnn,as_shipped,run>=4 (PFAS),0,,,,,3,0,single,0,shipped,3
+ppb_human,gnn,leak_free,all,359,0.6151556687070765,0.6167582176088809,0.4610293694844797,0.35224689122111225,3,0,single,0,shipped,3
+ppb_human,gnn,leak_free,fluorinated,112,0.6463102152762177,0.6527638984114463,0.4061962963127153,0.3136908851730421,3,0,single,0,shipped,3
+ppb_human,gnn,leak_free,non-fluorinated,247,0.6039415319779367,0.6046189440663378,0.48384957788498234,0.3697297765546501,3,0,single,0,shipped,3
+ppb_human,gnn,leak_free,run>=4 (PFAS),0,,,,,3,0,single,0,shipped,3
+ppb_human,gnn,as_shipped,all,362,0.592169412388613,0.604487293919907,0.4776486113483053,0.37107137939826523,3,1,single,0,shipped,3
+ppb_human,gnn,as_shipped,fluorinated,113,0.5971929565373888,0.6142168526788301,0.43858097854193073,0.3415321097948422,3,1,single,0,shipped,3
+ppb_human,gnn,as_shipped,non-fluorinated,249,0.5903110962222056,0.6010229801051675,0.4943606754427508,0.384476750744397,3,1,single,0,shipped,3
+ppb_human,gnn,as_shipped,run>=4 (PFAS),0,,,,,3,1,single,0,shipped,3
+ppb_human,gnn,leak_free,all,359,0.5853496310123951,0.5992664616220742,0.47854972809395163,0.37176047890234554,3,1,single,0,shipped,3
+ppb_human,gnn,leak_free,fluorinated,112,0.58446527825166,0.6034581378910511,0.4402793942843943,0.343164862545866,3,1,single,0,shipped,3
+ppb_human,gnn,leak_free,non-fluorinated,247,0.5855957705011829,0.5977904649282335,0.49492888920938544,0.38472691222997996,3,1,single,0,shipped,3
+ppb_human,gnn,leak_free,run>=4 (PFAS),0,,,,,3,1,single,0,shipped,3
+ppb_human,gnn,as_shipped,all,362,0.587999034137932,0.5969246507482716,0.48008456017832074,0.365485600167168,3,2,single,0,shipped,3
+ppb_human,gnn,as_shipped,fluorinated,113,0.5807234454230336,0.595411715744419,0.4474572540543592,0.33497699110502055,3,2,single,0,shipped,3
+ppb_human,gnn,as_shipped,non-fluorinated,249,0.5906084729834868,0.5976776713831334,0.4941812245687881,0.3793308725528011,3,2,single,0,shipped,3
+ppb_human,gnn,as_shipped,run>=4 (PFAS),0,,,,,3,2,single,0,shipped,3
+ppb_human,gnn,leak_free,all,359,0.580315821887341,0.5903366323178009,0.4814457354078703,0.3664235207594359,3,2,single,0,shipped,3
+ppb_human,gnn,leak_free,fluorinated,112,0.5677631914803141,0.5843929272696791,0.44904056410192983,0.33615464502153564,3,2,single,0,shipped,3
+ppb_human,gnn,leak_free,non-fluorinated,247,0.5847366778160831,0.5926746480631793,0.49544163693640275,0.38014867898876714,3,2,single,0,shipped,3
+ppb_human,gnn,leak_free,run>=4 (PFAS),0,,,,,3,2,single,0,shipped,3
+ppb_human,gnn,as_shipped,all,362,0.6301840690226876,0.6354242257628909,0.45484291045561026,0.35370088797699434,3,-1,ensemble,0,shipped,3
+ppb_human,gnn,as_shipped,fluorinated,113,0.6436754753811675,0.6535513921183512,0.412500160061546,0.3194094866051516,3,-1,ensemble,0,shipped,3
+ppb_human,gnn,as_shipped,non-fluorinated,249,0.6252526090919845,0.6290549035639537,0.47280942493131295,0.3692628492421277,3,-1,ensemble,0,shipped,3
+ppb_human,gnn,as_shipped,run>=4 (PFAS),0,,,,,3,-1,ensemble,0,shipped,3
+ppb_human,gnn,leak_free,all,359,0.6243153018254713,0.6300585540477582,0.4555098775436236,0.35387612239673816,3,-1,ensemble,0,shipped,3
+ppb_human,gnn,leak_free,fluorinated,112,0.6337688496713758,0.644471210876535,0.4133351520632476,0.31953960677880927,3,-1,ensemble,0,shipped,3
+ppb_human,gnn,leak_free,non-fluorinated,247,0.6208685645295334,0.6250728638937804,0.47339712107373366,0.36944571652308655,3,-1,ensemble,0,shipped,3
+ppb_human,gnn,leak_free,run>=4 (PFAS),0,,,,,3,-1,ensemble,0,shipped,3
+ppb_human,gnn+bde,as_shipped,all,362,0.5902945949322576,0.6154611875662114,0.4787452396683647,0.3701397828685021,3,0,single,0,shipped,3
+ppb_human,gnn+bde,as_shipped,fluorinated,113,0.6496196079819365,0.6920484337696908,0.40904506866854995,0.31860981144309086,3,0,single,0,shipped,3
+ppb_human,gnn+bde,as_shipped,non-fluorinated,249,0.5687091924928336,0.588293323202495,0.5072264789023556,0.3935248703025241,3,0,single,0,shipped,3
+ppb_human,gnn+bde,as_shipped,run>=4 (PFAS),0,,,,,3,0,single,0,shipped,3
+ppb_human,gnn+bde,leak_free,all,359,0.5837071821605281,0.611077339453904,0.47949656995038387,0.37043819753738655,3,0,single,0,shipped,3
+ppb_human,gnn+bde,leak_free,fluorinated,112,0.6382931697950973,0.6837769741590122,0.41077410277473253,0.3206285455927951,3,0,single,0,shipped,3
+ppb_human,gnn+bde,leak_free,non-fluorinated,247,0.5641026151895614,0.585615284570926,0.5076014413291867,0.3930239506458652,3,0,single,0,shipped,3
+ppb_human,gnn+bde,leak_free,run>=4 (PFAS),0,,,,,3,0,single,0,shipped,3
+ppb_human,gnn+bde,as_shipped,all,362,0.5626502163946199,0.5858214878941461,0.4946329914351571,0.37232682891954394,3,1,single,0,shipped,3
+ppb_human,gnn+bde,as_shipped,fluorinated,113,0.628382283803638,0.6524246256706748,0.421259268424515,0.32290827336906036,3,1,single,0,shipped,3
+ppb_human,gnn+bde,as_shipped,non-fluorinated,249,0.5387349647650056,0.5616653617126017,0.5245562717691429,0.3947537236071128,3,1,single,0,shipped,3
+ppb_human,gnn+bde,as_shipped,run>=4 (PFAS),0,,,,,3,1,single,0,shipped,3
+ppb_human,gnn+bde,leak_free,all,359,0.5542233587578038,0.5796779621381724,0.4961862206690306,0.37341042032781563,3,1,single,0,shipped,3
+ppb_human,gnn+bde,leak_free,fluorinated,112,0.6175549024032854,0.6450896144894358,0.42238574219341424,0.32341194218519803,3,1,single,0,shipped,3
+ppb_human,gnn+bde,leak_free,non-fluorinated,247,0.5314841358009645,0.5562455554462512,0.5262509166639555,0.39608179503216046,3,1,single,0,shipped,3
+ppb_human,gnn+bde,leak_free,run>=4 (PFAS),0,,,,,3,1,single,0,shipped,3
+ppb_human,gnn+bde,as_shipped,all,362,0.6059233543738417,0.6123965854294389,0.469525269711191,0.35495781658638276,3,2,single,0,shipped,3
+ppb_human,gnn+bde,as_shipped,fluorinated,113,0.61932668908505,0.636979427583018,0.4263610066336483,0.32887593179685914,3,2,single,0,shipped,3
+ppb_human,gnn+bde,as_shipped,non-fluorinated,249,0.6010219065404432,0.6045817029163372,0.48785565282104026,0.3667941739406646,3,2,single,0,shipped,3
+ppb_human,gnn+bde,as_shipped,run>=4 (PFAS),0,,,,,3,2,single,0,shipped,3
+ppb_human,gnn+bde,leak_free,all,359,0.5986743100849463,0.6062470952058687,0.47079790996328763,0.355989283563662,3,2,single,0,shipped,3
+ppb_human,gnn+bde,leak_free,fluorinated,112,0.6092869576346871,0.6302181220651728,0.4269270329842114,0.32862181733122414,3,2,single,0,shipped,3
+ppb_human,gnn+bde,leak_free,non-fluorinated,247,0.59480843213751,0.5989543003540003,0.48939656229126527,0.3683988229079253,3,2,single,0,shipped,3
+ppb_human,gnn+bde,leak_free,run>=4 (PFAS),0,,,,,3,2,single,0,shipped,3
+ppb_human,gnn+bde,as_shipped,all,362,0.628291210448451,0.6398289156840147,0.4560054542642409,0.35007672042385135,3,-1,ensemble,0,shipped,3
+ppb_human,gnn+bde,as_shipped,fluorinated,113,0.6784375703048595,0.6989623013298142,0.39186268955904685,0.30536574218577894,3,-1,ensemble,0,shipped,3
+ppb_human,gnn+bde,as_shipped,non-fluorinated,249,0.6100433848842453,0.6187025368609845,0.48230855152410945,0.37036724468450266,3,-1,ensemble,0,shipped,3
+ppb_human,gnn+bde,as_shipped,run>=4 (PFAS),0,,,,,3,-1,ensemble,0,shipped,3
+ppb_human,gnn+bde,leak_free,all,359,0.6214575139079273,0.6342521805159439,0.4572390994643554,0.35077761894374115,3,-1,ensemble,0,shipped,3
+ppb_human,gnn+bde,leak_free,fluorinated,112,0.6689836512507316,0.6918326990456263,0.3929609751182747,0.3059602408517725,3,-1,ensemble,0,shipped,3
+ppb_human,gnn+bde,leak_free,non-fluorinated,247,0.6043857641368061,0.6139960100699243,0.48357815098074225,0.37109966892876334,3,-1,ensemble,0,shipped,3
+ppb_human,gnn+bde,leak_free,run>=4 (PFAS),0,,,,,3,-1,ensemble,0,shipped,3
+ppb_human,gnn+bde+pre(patents),as_shipped,all,362,0.5627879543927785,0.5692886894475679,0.4945550959775369,0.3793259340182565,3,0,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),as_shipped,fluorinated,113,0.6103865773539734,0.6213700562141993,0.4313384957241308,0.3445793800432261,3,0,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),as_shipped,non-fluorinated,249,0.5454603303682778,0.5506431075414805,0.5207181459334541,0.3950944504808204,3,0,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),as_shipped,run>=4 (PFAS),0,,,,,3,0,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),leak_free,all,359,0.55475988913502,0.5620300070979057,0.4958875294545439,0.38003585560533676,3,0,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),leak_free,fluorinated,112,0.5992791871332606,0.6125447107746309,0.43236014187639427,0.3450190323200963,3,0,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),leak_free,non-fluorinated,247,0.5387528436037874,0.5442945304892137,0.5221527453281298,0.39591392932172115,3,0,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),leak_free,run>=4 (PFAS),0,,,,,3,0,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),as_shipped,all,362,0.5873983272907788,0.5963243264966549,0.48043441984264873,0.36132347425662614,3,1,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),as_shipped,fluorinated,113,0.6043289542583664,0.6216476921575578,0.43467874009592644,0.3373989543639282,3,1,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),as_shipped,non-fluorinated,249,0.5812139513180121,0.5875649618461917,0.4998191813578243,0.37218078649708747,3,1,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),as_shipped,run>=4 (PFAS),0,,,,,3,1,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),leak_free,all,359,0.5790519005566187,0.5885233430314812,0.48217015165688004,0.3631462460296187,3,1,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),leak_free,fluorinated,112,0.5925647361404394,0.6123632493577341,0.4359673926681878,0.33816530951623297,3,1,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),leak_free,non-fluorinated,247,0.5741448428505118,0.580589546332765,0.5017202966192074,0.3744736342462147,3,1,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),leak_free,run>=4 (PFAS),0,,,,,3,1,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),as_shipped,all,362,0.5568117965889263,0.5603736684204554,0.49792360801694324,0.3810858370136251,3,2,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),as_shipped,fluorinated,113,0.5394602341227084,0.5481705229127329,0.46895895368717205,0.36161397077652097,3,2,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),as_shipped,non-fluorinated,249,0.5630791407752138,0.5656721192098779,0.5105264009188779,0.3899224670730337,3,2,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),as_shipped,run>=4 (PFAS),0,,,,,3,2,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),leak_free,all,359,0.548545026696047,0.5525079057079635,0.499336446761047,0.38222619683333936,3,2,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),leak_free,fluorinated,112,0.5263596297623141,0.5369883067412192,0.47005541146309116,0.36195487838436896,3,2,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),leak_free,non-fluorinated,247,0.556407642896684,0.5590160348041567,0.5120622289218375,0.39141804973327726,3,2,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),leak_free,run>=4 (PFAS),0,,,,,3,2,single,0,shipped,3
+ppb_human,gnn+bde+pre(patents),as_shipped,all,362,0.6179767733619724,0.6215923110433347,0.46228894299431245,0.35701508566084306,3,-1,ensemble,0,shipped,3
+ppb_human,gnn+bde+pre(patents),as_shipped,fluorinated,113,0.6349975405523646,0.63934324755087,0.4174929629252506,0.33007414568184484,3,-1,ensemble,0,shipped,3
+ppb_human,gnn+bde+pre(patents),as_shipped,non-fluorinated,249,0.6117621502144308,0.6156706061122733,0.4812444707429685,0.3692412953701877,3,-1,ensemble,0,shipped,3
+ppb_human,gnn+bde+pre(patents),as_shipped,run>=4 (PFAS),0,,,,,3,-1,ensemble,0,shipped,3
+ppb_human,gnn+bde+pre(patents),leak_free,all,359,0.6106940104504633,0.6143833998261252,0.4636941196888445,0.3580982389540867,3,-1,ensemble,0,shipped,3
+ppb_human,gnn+bde+pre(patents),leak_free,fluorinated,112,0.6246386772857604,0.6299953780754206,0.4184556742576156,0.330430945134251,3,-1,ensemble,0,shipped,3
+ppb_human,gnn+bde+pre(patents),leak_free,non-fluorinated,247,0.6056377861353661,0.6094710717760036,0.48281234149616853,0.37064373250802035,3,-1,ensemble,0,shipped,3
+ppb_human,gnn+bde+pre(patents),leak_free,run>=4 (PFAS),0,,,,,3,-1,ensemble,0,shipped,3

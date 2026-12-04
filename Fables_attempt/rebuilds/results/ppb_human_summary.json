@@ -1,0 +1,14 @@
+{
+ "all": {
+  "best_model": "C HistGB / base",
+  "n": 359,
+  "rmse": 0.4684,
+  "r2": 0.6028
+ },
+ "fluorinated": {
+  "best_model": "C HistGB / base",
+  "n": 112,
+  "rmse": 0.4059,
+  "r2": 0.6468
+ }
+}

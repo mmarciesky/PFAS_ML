@@ -1,0 +1,20 @@
+{
+ "all": {
+  "best_model": "C HistGB / base",
+  "n": 142,
+  "rmse": 0.1145,
+  "r2": 0.5704
+ },
+ "fluorinated": {
+  "best_model": "C HistGB / base",
+  "n": 65,
+  "rmse": 0.1661,
+  "r2": 0.3951
+ },
+ "run>=4 (PFAS)": {
+  "best_model": "C HistGB / base",
+  "n": 12,
+  "rmse": 0.3039,
+  "r2": -0.0877
+ }
+}

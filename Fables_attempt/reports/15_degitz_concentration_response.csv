@@ -1,0 +1,1999 @@
+enzyme,DTXSID,Preferred_Name,CASRN,Conc,Conc_unit,Resp_unit,Median % Activity,Min % Activity,Max % Activity
+hDIO1,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,0.032,uM,% activity,4.7,4.0,76.8
+hDIO1,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,0.16,uM,% activity,-1.1,-2.9,29.3
+hDIO1,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,0.8,uM,% activity,22.0,-0.5,29.3
+hDIO1,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,4.0,uM,% activity,27.7,20.9,28.9
+hDIO1,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,20.0,uM,% activity,68.4,61.5,70.9
+hDIO1,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,100.0,uM,% activity,92.5,86.1,93.2
+hDIO1,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,200.0,uM,% activity,83.0,82.2,83.2
+hDIO1,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.032,uM,% activity,6.9,-11.7,13.4
+hDIO1,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.16,uM,% activity,3.7,-5.2,7.8
+hDIO1,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.8,uM,% activity,13.7,-20.4,25.8
+hDIO1,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,4.0,uM,% activity,-0.2,-7.7,1.4
+hDIO1,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,20.0,uM,% activity,-14.2,-14.4,8.2
+hDIO1,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,100.0,uM,% activity,-4.9,-6.3,6.8
+hDIO1,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,200.0,uM,% activity,45.2,24.3,50.2
+hDIO1,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,0.032,uM,% activity,3.6,-0.5,14.5
+hDIO1,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,0.16,uM,% activity,15.5,10.0,30.5
+hDIO1,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,0.8,uM,% activity,9.1,-1.1,21.2
+hDIO1,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,4.0,uM,% activity,8.8,4.3,16.1
+hDIO1,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,20.0,uM,% activity,3.8,-2.6,18.0
+hDIO1,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,100.0,uM,% activity,26.1,24.2,32.6
+hDIO1,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,200.0,uM,% activity,34.7,29.9,42.5
+hDIO1,DTXSID30170109,"3,3-Bis(trifluoromethyl)-2-propenoic acid",1763-28-6,0.032,uM,% activity,-1.7,-11.3,1.6
+hDIO1,DTXSID30170109,"3,3-Bis(trifluoromethyl)-2-propenoic acid",1763-28-6,0.16,uM,% activity,1.0,-2.7,8.1
+hDIO1,DTXSID30170109,"3,3-Bis(trifluoromethyl)-2-propenoic acid",1763-28-6,0.8,uM,% activity,8.1,-6.6,12.9
+hDIO1,DTXSID30170109,"3,3-Bis(trifluoromethyl)-2-propenoic acid",1763-28-6,4.0,uM,% activity,11.0,8.3,12.4
+hDIO1,DTXSID30170109,"3,3-Bis(trifluoromethyl)-2-propenoic acid",1763-28-6,20.0,uM,% activity,28.7,24.0,31.6
+hDIO1,DTXSID30170109,"3,3-Bis(trifluoromethyl)-2-propenoic acid",1763-28-6,100.0,uM,% activity,57.2,53.4,62.6
+hDIO1,DTXSID30170109,"3,3-Bis(trifluoromethyl)-2-propenoic acid",1763-28-6,200.0,uM,% activity,58.5,55.3,69.7
+hDIO1,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.032,uM,% activity,11.8,10.0,15.2
+hDIO1,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.16,uM,% activity,7.1,-9.6,26.7
+hDIO1,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.8,uM,% activity,-9.0,-15.4,5.1
+hDIO1,DTXSID3031860,Perfluorodecanoic acid,335-76-2,4.0,uM,% activity,-17.0,-22.9,6.4
+hDIO1,DTXSID3031860,Perfluorodecanoic acid,335-76-2,20.0,uM,% activity,-16.2,-22.5,-2.1
+hDIO1,DTXSID3031860,Perfluorodecanoic acid,335-76-2,100.0,uM,% activity,86.9,82.8,94.9
+hDIO1,DTXSID3031860,Perfluorodecanoic acid,335-76-2,200.0,uM,% activity,86.5,79.3,87.1
+hDIO1,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.032,uM,% activity,0.2,-7.9,20.7
+hDIO1,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.16,uM,% activity,6.0,-11.3,11.5
+hDIO1,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.8,uM,% activity,-0.1,-11.0,8.6
+hDIO1,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,4.0,uM,% activity,-10.0,-25.0,-1.5
+hDIO1,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,20.0,uM,% activity,-12.1,-20.9,-9.2
+hDIO1,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,100.0,uM,% activity,-14.7,-28.1,-2.9
+hDIO1,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,200.0,uM,% activity,65.4,51.2,70.0
+hDIO1,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.032,uM,% activity,-3.2,-13.7,17.1
+hDIO1,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.16,uM,% activity,-4.6,-17.6,10.8
+hDIO1,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.8,uM,% activity,-8.5,-9.6,7.7
+hDIO1,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,4.0,uM,% activity,-13.0,-19.5,7.7
+hDIO1,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,20.0,uM,% activity,-27.3,-36.3,-2.9
+hDIO1,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,100.0,uM,% activity,-8.7,-16.4,-2.5
+hDIO1,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,200.0,uM,% activity,33.8,27.3,60.7
+hDIO1,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,0.032,uM,% activity,-6.8,-12.6,-2.0
+hDIO1,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,0.16,uM,% activity,-1.8,-2.0,20.5
+hDIO1,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,0.8,uM,% activity,10.5,0.6,13.4
+hDIO1,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,4.0,uM,% activity,2.3,-0.4,8.1
+hDIO1,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,20.0,uM,% activity,36.0,35.4,44.1
+hDIO1,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,100.0,uM,% activity,71.4,63.6,74.7
+hDIO1,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,200.0,uM,% activity,85.3,77.9,86.0
+hDIO1,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,0.0064,uM,% activity,-2.0,-11.2,7.9
+hDIO1,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,0.032,uM,% activity,12.0,10.8,29.6
+hDIO1,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,0.16,uM,% activity,0.3,-9.6,10.0
+hDIO1,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,0.8,uM,% activity,8.8,8.3,23.4
+hDIO1,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,4.0,uM,% activity,23.2,16.8,24.2
+hDIO1,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,20.0,uM,% activity,49.6,40.1,60.1
+hDIO1,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,100.0,uM,% activity,111.8,94.5,112.9
+hDIO1,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.032,uM,% activity,-7.5,-13.5,14.3
+hDIO1,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.16,uM,% activity,7.5,3.6,21.0
+hDIO1,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.8,uM,% activity,-1.8,-4.0,31.5
+hDIO1,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,4.0,uM,% activity,-8.5,-12.9,23.7
+hDIO1,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,20.0,uM,% activity,4.5,-12.7,11.8
+hDIO1,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,100.0,uM,% activity,1.8,-20.4,15.2
+hDIO1,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,200.0,uM,% activity,80.0,76.8,88.4
+hDIO1,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.032,uM,% activity,10.5,-5.7,16.4
+hDIO1,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.16,uM,% activity,-1.5,-4.8,2.0
+hDIO1,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.8,uM,% activity,-4.9,-10.6,11.9
+hDIO1,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,4.0,uM,% activity,-2.8,-9.4,4.3
+hDIO1,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,20.0,uM,% activity,12.9,7.0,16.9
+hDIO1,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,100.0,uM,% activity,102.1,92.5,112.3
+hDIO1,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,200.0,uM,% activity,94.7,91.4,115.9
+hDIO1,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,0.032,uM,% activity,8.8,-13.0,15.2
+hDIO1,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,0.16,uM,% activity,-5.3,-9.2,13.8
+hDIO1,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,0.8,uM,% activity,5.1,4.3,7.7
+hDIO1,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,4.0,uM,% activity,9.3,6.2,12.3
+hDIO1,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,20.0,uM,% activity,23.4,13.1,32.4
+hDIO1,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,100.0,uM,% activity,81.9,73.1,85.4
+hDIO1,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,200.0,uM,% activity,97.3,86.5,98.9
+hDIO1,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,0.032,uM,% activity,6.2,5.0,15.0
+hDIO1,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,0.16,uM,% activity,12.6,10.7,15.6
+hDIO1,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,0.8,uM,% activity,11.2,5.8,21.3
+hDIO1,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,4.0,uM,% activity,30.3,22.3,40.7
+hDIO1,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,20.0,uM,% activity,55.9,52.0,56.9
+hDIO1,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,100.0,uM,% activity,86.9,86.4,94.7
+hDIO1,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,200.0,uM,% activity,93.7,89.6,95.6
+hDIO1,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.032,uM,% activity,-6.2,-8.5,9.0
+hDIO1,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.16,uM,% activity,-9.9,-13.1,-1.5
+hDIO1,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.8,uM,% activity,-2.5,-12.8,-1.7
+hDIO1,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,4.0,uM,% activity,-16.1,-20.1,-7.5
+hDIO1,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,20.0,uM,% activity,-4.7,-11.3,-1.3
+hDIO1,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,100.0,uM,% activity,80.1,66.0,83.4
+hDIO1,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,200.0,uM,% activity,96.1,83.8,96.7
+hDIO1,DTXSID70880230,"((2,2,3,3-Tetrafluoropropoxy)methyl)oxirane",19932-26-4,0.032,uM,% activity,11.9,6.2,12.1
+hDIO1,DTXSID70880230,"((2,2,3,3-Tetrafluoropropoxy)methyl)oxirane",19932-26-4,0.16,uM,% activity,19.7,0.6,39.4
+hDIO1,DTXSID70880230,"((2,2,3,3-Tetrafluoropropoxy)methyl)oxirane",19932-26-4,0.8,uM,% activity,5.8,-3.6,15.7
+hDIO1,DTXSID70880230,"((2,2,3,3-Tetrafluoropropoxy)methyl)oxirane",19932-26-4,4.0,uM,% activity,13.3,-18.2,27.2
+hDIO1,DTXSID70880230,"((2,2,3,3-Tetrafluoropropoxy)methyl)oxirane",19932-26-4,20.0,uM,% activity,5.5,-4.8,20.4
+hDIO1,DTXSID70880230,"((2,2,3,3-Tetrafluoropropoxy)methyl)oxirane",19932-26-4,100.0,uM,% activity,22.0,17.2,41.1
+hDIO1,DTXSID70880230,"((2,2,3,3-Tetrafluoropropoxy)methyl)oxirane",19932-26-4,200.0,uM,% activity,36.2,27.3,48.3
+hDIO1,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.032,uM,% activity,5.5,5.0,12.2
+hDIO1,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.16,uM,% activity,8.1,-8.9,8.1
+hDIO1,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.8,uM,% activity,-2.2,-24.8,5.5
+hDIO1,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,4.0,uM,% activity,-13.5,-17.3,-10.7
+hDIO1,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,20.0,uM,% activity,-23.2,-25.2,-14.5
+hDIO1,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,100.0,uM,% activity,-8.5,-15.9,-7.0
+hDIO1,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,200.0,uM,% activity,78.7,63.8,81.7
+hDIO1,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.032,uM,% activity,1.6,-0.5,6.4
+hDIO1,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.16,uM,% activity,7.9,-11.7,20.0
+hDIO1,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.8,uM,% activity,18.2,11.8,20.1
+hDIO1,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,4.0,uM,% activity,31.6,30.6,44.4
+hDIO1,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,20.0,uM,% activity,91.3,69.8,97.3
+hDIO1,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,100.0,uM,% activity,102.0,90.6,102.7
+hDIO1,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,200.0,uM,% activity,100.1,92.3,106.3
+hDIO1,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.0064,uM,% activity,4.6,2.7,9.5
+hDIO1,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.032,uM,% activity,20.1,19.5,26.9
+hDIO1,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.16,uM,% activity,29.1,20.7,63.6
+hDIO1,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.8,uM,% activity,63.4,44.8,74.5
+hDIO1,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,4.0,uM,% activity,81.7,77.0,90.4
+hDIO1,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,20.0,uM,% activity,104.4,99.0,105.2
+hDIO1,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,100.0,uM,% activity,99.1,91.0,104.6
+hDIO1,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.032,uM,% activity,18.0,4.2,20.9
+hDIO1,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.16,uM,% activity,16.8,-7.4,24.5
+hDIO1,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.8,uM,% activity,-2.4,-9.8,14.3
+hDIO1,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,4.0,uM,% activity,-3.1,-8.1,1.9
+hDIO1,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,20.0,uM,% activity,80.7,69.0,88.0
+hDIO1,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,100.0,uM,% activity,105.2,99.2,113.7
+hDIO1,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,200.0,uM,% activity,93.3,90.4,102.2
+hDIO1,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,0.032,uM,% activity,17.2,6.7,23.4
+hDIO1,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,0.16,uM,% activity,5.3,-16.6,22.1
+hDIO1,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,0.8,uM,% activity,-6.7,-7.2,24.8
+hDIO1,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,4.0,uM,% activity,9.0,0.8,11.9
+hDIO1,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,20.0,uM,% activity,16.3,10.4,21.3
+hDIO1,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,100.0,uM,% activity,102.1,96.8,108.1
+hDIO1,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,200.0,uM,% activity,102.4,97.0,104.6
+hDIO1,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,0.032,uM,% activity,15.9,9.8,26.5
+hDIO1,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,0.16,uM,% activity,19.1,13.1,22.6
+hDIO1,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,0.8,uM,% activity,11.2,-1.9,11.3
+hDIO1,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,4.0,uM,% activity,20.0,10.3,21.0
+hDIO1,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,20.0,uM,% activity,23.0,20.1,32.7
+hDIO1,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,100.0,uM,% activity,72.3,70.5,72.9
+hDIO1,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,200.0,uM,% activity,71.8,67.8,79.2
+hDIO2,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,0.032,uM,% activity,2.3,-6.3,8.9
+hDIO2,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,0.16,uM,% activity,2.7,0.6,4.3
+hDIO2,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,0.8,uM,% activity,15.8,5.9,17.7
+hDIO2,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,4.0,uM,% activity,16.0,14.4,17.1
+hDIO2,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,20.0,uM,% activity,52.2,51.0,56.4
+hDIO2,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,100.0,uM,% activity,69.1,68.1,72.5
+hDIO2,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,200.0,uM,% activity,76.3,68.6,76.5
+hDIO2,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.032,uM,% activity,3.0,2.8,11.9
+hDIO2,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.16,uM,% activity,3.8,-0.1,6.5
+hDIO2,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.8,uM,% activity,7.1,6.3,10.0
+hDIO2,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,4.0,uM,% activity,3.4,-4.7,11.0
+hDIO2,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,20.0,uM,% activity,11.5,8.1,15.7
+hDIO2,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,100.0,uM,% activity,15.1,13.1,32.6
+hDIO2,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,200.0,uM,% activity,46.8,45.0,52.8
+hDIO2,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,0.032,uM,% activity,4.2,2.1,15.9
+hDIO2,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,0.16,uM,% activity,0.6,-2.6,6.1
+hDIO2,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,0.8,uM,% activity,5.9,5.3,9.1
+hDIO2,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,4.0,uM,% activity,1.4,-10.9,6.8
+hDIO2,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,20.0,uM,% activity,19.3,18.5,20.2
+hDIO2,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,100.0,uM,% activity,42.2,34.1,44.2
+hDIO2,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,200.0,uM,% activity,54.0,53.2,69.1
+hDIO2,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,0.032,uM,% activity,9.8,-2.9,17.0
+hDIO2,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,0.16,uM,% activity,-1.3,-9.2,16.2
+hDIO2,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,0.8,uM,% activity,8.9,7.2,14.3
+hDIO2,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,4.0,uM,% activity,1.8,-4.7,8.0
+hDIO2,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,20.0,uM,% activity,8.1,0.6,11.3
+hDIO2,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,100.0,uM,% activity,26.0,23.5,30.6
+hDIO2,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,200.0,uM,% activity,55.2,48.6,60.0
+hDIO2,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,0.032,uM,% activity,8.6,-1.5,9.8
+hDIO2,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,0.16,uM,% activity,7.7,0.2,12.7
+hDIO2,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,0.8,uM,% activity,12.0,0.6,20.3
+hDIO2,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,4.0,uM,% activity,1.4,-7.1,7.2
+hDIO2,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,20.0,uM,% activity,14.3,3.8,18.8
+hDIO2,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,100.0,uM,% activity,30.5,27.3,31.0
+hDIO2,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,200.0,uM,% activity,34.7,27.4,56.1
+hDIO2,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.032,uM,% activity,-2.5,-9.2,3.2
+hDIO2,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.16,uM,% activity,6.4,-14.4,13.2
+hDIO2,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.8,uM,% activity,1.9,-4.8,6.0
+hDIO2,DTXSID3031860,Perfluorodecanoic acid,335-76-2,4.0,uM,% activity,-4.1,-7.7,-2.3
+hDIO2,DTXSID3031860,Perfluorodecanoic acid,335-76-2,20.0,uM,% activity,13.9,1.1,15.1
+hDIO2,DTXSID3031860,Perfluorodecanoic acid,335-76-2,100.0,uM,% activity,65.2,48.0,68.3
+hDIO2,DTXSID3031860,Perfluorodecanoic acid,335-76-2,200.0,uM,% activity,83.3,80.7,92.9
+hDIO2,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.032,uM,% activity,-3.0,-8.0,1.8
+hDIO2,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.16,uM,% activity,-2.3,-5.2,3.4
+hDIO2,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.8,uM,% activity,1.6,-1.0,18.2
+hDIO2,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,4.0,uM,% activity,-1.8,-9.7,17.8
+hDIO2,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,20.0,uM,% activity,13.4,11.2,18.0
+hDIO2,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,100.0,uM,% activity,45.3,43.4,47.7
+hDIO2,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,200.0,uM,% activity,72.3,60.4,78.0
+hDIO2,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.032,uM,% activity,9.0,7.4,17.2
+hDIO2,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.16,uM,% activity,2.5,-4.1,11.0
+hDIO2,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.8,uM,% activity,3.4,-1.5,7.4
+hDIO2,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,4.0,uM,% activity,-4.8,-10.3,1.8
+hDIO2,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,20.0,uM,% activity,13.6,6.8,31.2
+hDIO2,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,100.0,uM,% activity,36.8,25.4,38.4
+hDIO2,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,200.0,uM,% activity,75.9,65.6,84.6
+hDIO2,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.032,uM,% activity,1.4,-2.5,2.3
+hDIO2,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.16,uM,% activity,0.4,-0.1,11.0
+hDIO2,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.8,uM,% activity,4.3,-9.0,4.8
+hDIO2,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,4.0,uM,% activity,4.3,-1.1,6.9
+hDIO2,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,20.0,uM,% activity,-3.4,-10.2,-2.9
+hDIO2,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,100.0,uM,% activity,11.3,7.0,17.1
+hDIO2,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,200.0,uM,% activity,47.2,37.5,54.6
+hDIO2,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.032,uM,% activity,0.6,-6.2,3.4
+hDIO2,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.16,uM,% activity,7.0,0.6,7.4
+hDIO2,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.8,uM,% activity,1.3,-14.4,4.1
+hDIO2,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,4.0,uM,% activity,8.6,7.9,11.2
+hDIO2,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,20.0,uM,% activity,24.7,17.8,34.7
+hDIO2,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,100.0,uM,% activity,77.6,71.7,93.4
+hDIO2,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,200.0,uM,% activity,106.0,101.0,119.0
+hDIO2,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,0.032,uM,% activity,3.0,1.0,3.5
+hDIO2,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,0.16,uM,% activity,3.5,2.8,4.9
+hDIO2,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,0.8,uM,% activity,17.1,-2.6,21.2
+hDIO2,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,4.0,uM,% activity,17.1,10.1,31.6
+hDIO2,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,20.0,uM,% activity,37.0,33.3,40.7
+hDIO2,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,100.0,uM,% activity,82.0,74.9,84.5
+hDIO2,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,200.0,uM,% activity,87.1,76.2,88.4
+hDIO2,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.032,uM,% activity,-2.0,-6.2,8.9
+hDIO2,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.16,uM,% activity,2.2,-5.5,8.3
+hDIO2,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.8,uM,% activity,4.2,3.0,15.3
+hDIO2,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,4.0,uM,% activity,3.5,-10.4,8.6
+hDIO2,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,20.0,uM,% activity,25.2,19.7,27.9
+hDIO2,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,100.0,uM,% activity,69.7,65.3,73.9
+hDIO2,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,200.0,uM,% activity,96.6,86.5,98.4
+hDIO2,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.032,uM,% activity,7.7,4.0,12.7
+hDIO2,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.16,uM,% activity,4.2,0.0,5.7
+hDIO2,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.8,uM,% activity,4.0,3.9,9.3
+hDIO2,DTXSID8031863,Perfluorononanoic acid,375-95-1,4.0,uM,% activity,6.2,-19.8,12.4
+hDIO2,DTXSID8031863,Perfluorononanoic acid,375-95-1,20.0,uM,% activity,11.2,10.5,19.0
+hDIO2,DTXSID8031863,Perfluorononanoic acid,375-95-1,100.0,uM,% activity,25.3,18.7,29.0
+hDIO2,DTXSID8031863,Perfluorononanoic acid,375-95-1,200.0,uM,% activity,40.1,36.4,41.5
+hDIO2,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.032,uM,% activity,3.3,-4.2,16.1
+hDIO2,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.16,uM,% activity,0.1,-1.5,8.3
+hDIO2,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.8,uM,% activity,7.2,-3.6,10.0
+hDIO2,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,4.0,uM,% activity,9.3,-1.7,11.8
+hDIO2,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,20.0,uM,% activity,15.9,15.5,29.3
+hDIO2,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,100.0,uM,% activity,53.5,44.6,71.7
+hDIO2,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,200.0,uM,% activity,78.8,68.8,102.7
+hDIO2,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.032,uM,% activity,3.4,-7.9,7.5
+hDIO2,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.16,uM,% activity,1.7,-0.4,9.2
+hDIO2,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.8,uM,% activity,10.2,8.1,16.2
+hDIO2,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,4.0,uM,% activity,22.3,18.4,27.6
+hDIO2,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,20.0,uM,% activity,65.1,64.5,70.1
+hDIO2,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,100.0,uM,% activity,90.0,89.4,90.6
+hDIO2,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,200.0,uM,% activity,102.2,92.3,108.8
+hDIO2,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.0064,uM,% activity,7.8,-3.9,13.0
+hDIO2,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.032,uM,% activity,0.2,-2.5,11.4
+hDIO2,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.08,uM,% activity,6.6,1.9,11.4
+hDIO2,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.16,uM,% activity,2.4,-0.9,8.7
+hDIO2,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,2.0,uM,% activity,11.5,6.1,20.6
+hDIO2,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,20.0,uM,% activity,39.5,37.7,42.4
+hDIO2,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,100.0,uM,% activity,73.0,45.2,79.5
+hDIO2,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.032,uM,% activity,1.7,-5.6,2.7
+hDIO2,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.16,uM,% activity,4.5,-6.3,4.9
+hDIO2,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.8,uM,% activity,1.2,-2.2,8.1
+hDIO2,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,4.0,uM,% activity,2.6,-0.5,15.1
+hDIO2,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,20.0,uM,% activity,28.4,22.4,33.2
+hDIO2,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,100.0,uM,% activity,73.0,67.0,84.3
+hDIO2,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,200.0,uM,% activity,100.1,97.8,101.6
+hDIO2,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,0.032,uM,% activity,0.2,-1.4,2.0
+hDIO2,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,0.16,uM,% activity,-1.4,-3.2,3.1
+hDIO2,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,0.8,uM,% activity,4.1,3.8,8.3
+hDIO2,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,4.0,uM,% activity,0.3,-0.5,9.5
+hDIO2,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,20.0,uM,% activity,5.4,2.0,10.4
+hDIO2,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,100.0,uM,% activity,19.3,8.8,27.4
+hDIO2,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,200.0,uM,% activity,28.9,26.0,37.3
+hDIO2,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,0.032,uM,% activity,7.6,2.9,8.7
+hDIO2,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,0.16,uM,% activity,2.2,0.3,8.7
+hDIO2,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,0.8,uM,% activity,7.1,1.3,8.8
+hDIO2,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,4.0,uM,% activity,0.9,-3.6,4.1
+hDIO2,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,20.0,uM,% activity,5.7,4.3,10.4
+hDIO2,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,100.0,uM,% activity,25.7,23.7,27.2
+hDIO2,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,200.0,uM,% activity,38.7,38.1,58.4
+hDIO2,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,0.032,uM,% activity,6.1,0.0,14.4
+hDIO2,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,0.16,uM,% activity,7.0,-6.9,8.6
+hDIO2,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,0.8,uM,% activity,10.3,7.9,13.8
+hDIO2,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,4.0,uM,% activity,5.4,5.4,15.7
+hDIO2,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,20.0,uM,% activity,36.8,19.5,43.7
+hDIO2,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,100.0,uM,% activity,68.1,59.0,69.4
+hDIO2,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,200.0,uM,% activity,77.8,73.7,82.4
+hDIO3,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,0.032,uM,% activity,-4.6,-5.8,13.7
+hDIO3,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,0.16,uM,% activity,0.7,0.2,15.3
+hDIO3,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,0.8,uM,% activity,-4.2,-6.9,-0.3
+hDIO3,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,4.0,uM,% activity,4.8,2.9,24.3
+hDIO3,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,20.0,uM,% activity,7.0,4.2,28.1
+hDIO3,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,100.0,uM,% activity,22.7,-19.1,30.0
+hDIO3,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,200.0,uM,% activity,34.5,25.8,37.1
+hDIO3,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,0.032,uM,% activity,-13.2,-20.2,-9.7
+hDIO3,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,0.16,uM,% activity,-12.8,-14.0,-2.0
+hDIO3,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,0.8,uM,% activity,-15.8,-20.8,-2.8
+hDIO3,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,4.0,uM,% activity,-4.2,-16.0,13.2
+hDIO3,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,20.0,uM,% activity,-7.4,-9.9,2.9
+hDIO3,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,100.0,uM,% activity,15.5,-7.5,23.0
+hDIO3,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,200.0,uM,% activity,24.8,23.0,46.5
+hDIO3,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,0.032,uM,% activity,1.0,-1.1,8.5
+hDIO3,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,0.16,uM,% activity,2.6,-1.4,13.1
+hDIO3,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,0.8,uM,% activity,-2.1,-9.9,23.0
+hDIO3,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,4.0,uM,% activity,11.7,1.0,25.2
+hDIO3,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,20.0,uM,% activity,7.7,7.2,14.1
+hDIO3,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,100.0,uM,% activity,28.4,2.0,41.9
+hDIO3,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,200.0,uM,% activity,44.2,6.7,49.6
+hDIO3,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.032,uM,% activity,2.4,-0.1,4.1
+hDIO3,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.16,uM,% activity,1.9,-3.3,8.4
+hDIO3,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.8,uM,% activity,4.3,-14.3,4.5
+hDIO3,DTXSID3031860,Perfluorodecanoic acid,335-76-2,4.0,uM,% activity,1.3,-1.8,3.8
+hDIO3,DTXSID3031860,Perfluorodecanoic acid,335-76-2,20.0,uM,% activity,-1.9,-2.0,7.9
+hDIO3,DTXSID3031860,Perfluorodecanoic acid,335-76-2,100.0,uM,% activity,75.6,71.9,75.7
+hDIO3,DTXSID3031860,Perfluorodecanoic acid,335-76-2,200.0,uM,% activity,80.9,6.1,87.7
+hDIO3,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,0.0064,uM,% activity,-2.6,-7.0,15.2
+hDIO3,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,0.032,uM,% activity,-6.2,-10.9,7.5
+hDIO3,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,0.16,uM,% activity,0.3,-4.9,7.4
+hDIO3,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,0.8,uM,% activity,0.4,-22.8,9.7
+hDIO3,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,4.0,uM,% activity,11.7,6.2,18.6
+hDIO3,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,20.0,uM,% activity,33.3,18.2,46.1
+hDIO3,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,100.0,uM,% activity,85.0,84.8,88.3
+hDIO3,DTXSID3065586,"2,2,3,3,4,4,4-Heptafluorobutyl methacrylate",13695-31-3,0.032,uM,% activity,1.6,-1.8,7.2
+hDIO3,DTXSID3065586,"2,2,3,3,4,4,4-Heptafluorobutyl methacrylate",13695-31-3,0.16,uM,% activity,2.9,0.3,18.9
+hDIO3,DTXSID3065586,"2,2,3,3,4,4,4-Heptafluorobutyl methacrylate",13695-31-3,0.8,uM,% activity,0.8,-15.8,3.6
+hDIO3,DTXSID3065586,"2,2,3,3,4,4,4-Heptafluorobutyl methacrylate",13695-31-3,4.0,uM,% activity,0.1,-2.1,2.0
+hDIO3,DTXSID3065586,"2,2,3,3,4,4,4-Heptafluorobutyl methacrylate",13695-31-3,20.0,uM,% activity,0.0,-2.5,5.1
+hDIO3,DTXSID3065586,"2,2,3,3,4,4,4-Heptafluorobutyl methacrylate",13695-31-3,100.0,uM,% activity,6.9,-11.9,14.3
+hDIO3,DTXSID3065586,"2,2,3,3,4,4,4-Heptafluorobutyl methacrylate",13695-31-3,200.0,uM,% activity,12.1,10.3,19.4
+hDIO3,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,0.032,uM,% activity,0.1,-7.4,0.6
+hDIO3,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,0.16,uM,% activity,5.8,3.8,14.3
+hDIO3,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,0.8,uM,% activity,5.4,-4.5,17.5
+hDIO3,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,4.0,uM,% activity,5.7,2.0,9.8
+hDIO3,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,20.0,uM,% activity,15.7,14.0,23.0
+hDIO3,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,100.0,uM,% activity,46.5,31.2,51.6
+hDIO3,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,200.0,uM,% activity,46.3,42.8,79.2
+hDIO3,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.032,uM,% activity,-5.7,-9.8,-1.6
+hDIO3,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.16,uM,% activity,2.9,-0.7,3.2
+hDIO3,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.8,uM,% activity,0.1,-6.1,12.7
+hDIO3,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,4.0,uM,% activity,-2.3,-2.4,2.3
+hDIO3,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,20.0,uM,% activity,27.7,24.4,30.3
+hDIO3,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,100.0,uM,% activity,98.9,97.4,114.8
+hDIO3,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,200.0,uM,% activity,89.2,81.8,110.1
+hDIO3,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,0.032,uM,% activity,-12.3,-14.3,-5.1
+hDIO3,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,0.16,uM,% activity,-13.5,-22.0,-3.0
+hDIO3,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,0.8,uM,% activity,-2.5,-24.4,13.1
+hDIO3,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,4.0,uM,% activity,7.5,-5.9,11.4
+hDIO3,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,20.0,uM,% activity,20.1,11.6,22.6
+hDIO3,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,100.0,uM,% activity,46.3,43.5,57.9
+hDIO3,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,200.0,uM,% activity,60.8,57.0,67.2
+hDIO3,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.032,uM,% activity,-0.9,-3.1,1.7
+hDIO3,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.16,uM,% activity,1.7,-4.3,3.7
+hDIO3,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.8,uM,% activity,0.8,-1.0,1.4
+hDIO3,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,4.0,uM,% activity,2.1,-0.4,2.8
+hDIO3,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,20.0,uM,% activity,-18.1,-20.5,-7.0
+hDIO3,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,100.0,uM,% activity,24.5,19.8,29.7
+hDIO3,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,200.0,uM,% activity,87.5,72.0,89.7
+hDIO3,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.032,uM,% activity,12.7,-2.3,14.5
+hDIO3,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.16,uM,% activity,9.4,-3.9,18.4
+hDIO3,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.8,uM,% activity,8.0,-7.6,30.8
+hDIO3,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,4.0,uM,% activity,14.5,4.1,17.5
+hDIO3,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,20.0,uM,% activity,34.7,32.2,41.4
+hDIO3,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,100.0,uM,% activity,62.2,60.0,73.6
+hDIO3,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,200.0,uM,% activity,76.7,75.9,93.0
+hDIO3,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.0064,uM,% activity,0.5,-2.0,5.1
+hDIO3,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.032,uM,% activity,0.8,-6.1,17.5
+hDIO3,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.16,uM,% activity,4.4,3.8,30.4
+hDIO3,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.8,uM,% activity,18.4,2.0,31.4
+hDIO3,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,4.0,uM,% activity,54.6,50.9,71.2
+hDIO3,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,20.0,uM,% activity,79.8,75.6,82.5
+hDIO3,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,100.0,uM,% activity,93.5,87.5,100.1
+hDIO3,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.032,uM,% activity,-5.6,-14.9,2.4
+hDIO3,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.16,uM,% activity,-0.5,-3.6,11.6
+hDIO3,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.8,uM,% activity,-5.8,-19.4,4.8
+hDIO3,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,4.0,uM,% activity,4.2,-9.5,11.5
+hDIO3,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,20.0,uM,% activity,40.5,26.0,45.1
+hDIO3,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,100.0,uM,% activity,99.0,88.8,99.0
+hDIO3,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,200.0,uM,% activity,100.4,95.8,102.8
+hDIO3,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,0.032,uM,% activity,-1.3,-10.9,2.6
+hDIO3,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,0.16,uM,% activity,4.6,-0.6,5.5
+hDIO3,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,0.8,uM,% activity,-3.8,-14.0,1.9
+hDIO3,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,4.0,uM,% activity,-4.6,-6.0,5.8
+hDIO3,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,20.0,uM,% activity,17.8,15.5,31.2
+hDIO3,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,100.0,uM,% activity,85.9,74.8,96.0
+hDIO3,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,200.0,uM,% activity,90.6,84.3,96.6
+hDIO3,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,0.032,uM,% activity,-17.8,-21.4,5.6
+hDIO3,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,0.16,uM,% activity,-9.5,-9.7,-0.6
+hDIO3,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,0.8,uM,% activity,-6.5,-11.0,1.4
+hDIO3,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,4.0,uM,% activity,23.8,12.6,27.3
+hDIO3,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,20.0,uM,% activity,41.2,33.3,51.3
+hDIO3,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,100.0,uM,% activity,68.6,62.2,72.4
+hDIO3,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,200.0,uM,% activity,71.8,70.9,76.6
+hIYD,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.032,uM,% activity,-5.2,-8.8,3.0
+hIYD,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.16,uM,% activity,1.8,-6.8,3.3
+hIYD,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.8,uM,% activity,1.5,0.8,8.2
+hIYD,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,4.0,uM,% activity,3.2,0.5,14.4
+hIYD,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,20.0,uM,% activity,1.7,-0.7,9.3
+hIYD,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,100.0,uM,% activity,14.6,10.7,17.7
+hIYD,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,200.0,uM,% activity,49.3,42.5,58.2
+hIYD,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.032,uM,% activity,9.8,-2.0,12.1
+hIYD,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.16,uM,% activity,-22.0,-24.6,-8.7
+hIYD,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.8,uM,% activity,-15.3,-26.9,-12.7
+hIYD,DTXSID3031860,Perfluorodecanoic acid,335-76-2,4.0,uM,% activity,-23.2,-33.6,-22.1
+hIYD,DTXSID3031860,Perfluorodecanoic acid,335-76-2,20.0,uM,% activity,-6.3,-33.6,-2.5
+hIYD,DTXSID3031860,Perfluorodecanoic acid,335-76-2,100.0,uM,% activity,54.2,52.8,60.8
+hIYD,DTXSID3031860,Perfluorodecanoic acid,335-76-2,200.0,uM,% activity,90.8,81.4,92.6
+hIYD,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.032,uM,% activity,-2.6,-3.7,15.7
+hIYD,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.16,uM,% activity,-4.8,-7.0,7.0
+hIYD,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.8,uM,% activity,-20.6,-22.9,-20.3
+hIYD,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,4.0,uM,% activity,-19.2,-23.6,-6.7
+hIYD,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,20.0,uM,% activity,1.2,-4.3,6.2
+hIYD,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,100.0,uM,% activity,59.4,51.8,68.0
+hIYD,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,200.0,uM,% activity,70.0,58.6,71.0
+hIYD,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.032,uM,% activity,12.3,12.1,14.5
+hIYD,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.16,uM,% activity,8.7,-1.6,10.3
+hIYD,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.8,uM,% activity,1.6,-4.7,8.8
+hIYD,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,4.0,uM,% activity,0.5,-11.5,7.0
+hIYD,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,20.0,uM,% activity,8.1,7.7,22.7
+hIYD,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,100.0,uM,% activity,56.6,54.8,61.9
+hIYD,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,200.0,uM,% activity,92.9,77.6,93.5
+hIYD,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,0.032,uM,% activity,-2.3,-8.0,-1.5
+hIYD,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,0.16,uM,% activity,6.8,-7.6,9.3
+hIYD,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,0.8,uM,% activity,-4.5,-7.0,8.5
+hIYD,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,4.0,uM,% activity,-8.4,-12.6,-1.1
+hIYD,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,20.0,uM,% activity,8.0,3.6,28.5
+hIYD,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,100.0,uM,% activity,43.9,41.9,45.0
+hIYD,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,200.0,uM,% activity,48.5,32.9,59.1
+hIYD,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.032,uM,% activity,7.7,6.2,9.4
+hIYD,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.16,uM,% activity,-18.5,-26.1,-1.6
+hIYD,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.8,uM,% activity,-26.6,-42.0,-7.3
+hIYD,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,4.0,uM,% activity,-29.0,-29.2,-24.3
+hIYD,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,20.0,uM,% activity,-31.7,-35.1,-15.3
+hIYD,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,100.0,uM,% activity,8.4,-3.6,25.5
+hIYD,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,200.0,uM,% activity,38.8,18.9,45.2
+hIYD,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.032,uM,% activity,3.6,-5.7,19.2
+hIYD,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.16,uM,% activity,2.5,-8.9,33.1
+hIYD,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.8,uM,% activity,4.9,-20.6,15.9
+hIYD,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,4.0,uM,% activity,5.0,4.0,10.7
+hIYD,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,20.0,uM,% activity,-4.9,-31.3,11.7
+hIYD,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,100.0,uM,% activity,70.2,67.2,73.5
+hIYD,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,200.0,uM,% activity,98.4,94.5,106.6
+hIYD,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.032,uM,% activity,7.6,-11.2,8.6
+hIYD,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.16,uM,% activity,13.6,-12.4,13.6
+hIYD,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.8,uM,% activity,-1.7,-8.0,9.1
+hIYD,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,4.0,uM,% activity,2.7,-3.8,10.6
+hIYD,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,20.0,uM,% activity,9.8,7.2,27.3
+hIYD,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,100.0,uM,% activity,54.2,29.5,60.7
+hIYD,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,200.0,uM,% activity,73.0,70.3,90.6
+hIYD,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.032,uM,% activity,10.4,0.2,22.0
+hIYD,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.16,uM,% activity,-4.9,-8.2,4.9
+hIYD,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.8,uM,% activity,-3.8,-10.9,-3.7
+hIYD,DTXSID8031863,Perfluorononanoic acid,375-95-1,4.0,uM,% activity,-4.2,-14.8,0.2
+hIYD,DTXSID8031863,Perfluorononanoic acid,375-95-1,20.0,uM,% activity,-8.3,-8.6,7.9
+hIYD,DTXSID8031863,Perfluorononanoic acid,375-95-1,100.0,uM,% activity,57.2,42.1,58.3
+hIYD,DTXSID8031863,Perfluorononanoic acid,375-95-1,200.0,uM,% activity,71.1,60.2,78.7
+hIYD,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.032,uM,% activity,-12.8,-19.1,-10.9
+hIYD,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.16,uM,% activity,-11.0,-27.2,4.5
+hIYD,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.8,uM,% activity,0.2,-30.2,10.6
+hIYD,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,4.0,uM,% activity,13.2,-25.3,15.0
+hIYD,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,20.0,uM,% activity,0.9,-13.5,6.3
+hIYD,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,100.0,uM,% activity,48.3,47.6,55.4
+hIYD,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,200.0,uM,% activity,65.0,60.0,66.8
+hIYD,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.032,uM,% activity,2.2,-10.0,5.0
+hIYD,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.16,uM,% activity,-7.3,-13.0,14.1
+hIYD,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.8,uM,% activity,5.0,-18.0,6.3
+hIYD,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,4.0,uM,% activity,-4.7,-14.2,1.1
+hIYD,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,20.0,uM,% activity,16.3,-5.4,21.8
+hIYD,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,100.0,uM,% activity,54.4,52.7,67.6
+hIYD,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,200.0,uM,% activity,68.6,68.5,70.0
+hIYD,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,0.032,uM,% activity,-3.6,-5.5,9.8
+hIYD,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,0.16,uM,% activity,-10.4,-32.3,1.0
+hIYD,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,0.8,uM,% activity,-11.3,-24.0,2.8
+hIYD,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,4.0,uM,% activity,-4.4,-17.7,6.1
+hIYD,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,20.0,uM,% activity,2.4,-13.4,5.9
+hIYD,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,100.0,uM,% activity,33.1,24.8,50.9
+hIYD,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,200.0,uM,% activity,58.4,39.5,60.4
+hIYD,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,0.032,uM,% activity,3.0,-3.6,6.8
+hIYD,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,0.16,uM,% activity,-3.6,-13.2,-3.0
+hIYD,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,0.8,uM,% activity,-4.1,-6.7,6.3
+hIYD,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,4.0,uM,% activity,6.4,-5.8,12.7
+hIYD,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,20.0,uM,% activity,8.8,-4.8,9.6
+hIYD,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,100.0,uM,% activity,27.1,25.5,33.5
+hIYD,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,200.0,uM,% activity,54.0,36.6,60.0
+hIYD,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,0.032,uM,% activity,-1.6,-28.2,0.6
+hIYD,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,0.16,uM,% activity,-21.2,-28.3,-10.0
+hIYD,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,0.8,uM,% activity,-21.6,-24.2,10.1
+hIYD,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,4.0,uM,% activity,-19.8,-20.3,-0.1
+hIYD,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,20.0,uM,% activity,-5.9,-13.8,-3.0
+hIYD,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,100.0,uM,% activity,10.0,-13.2,12.7
+hIYD,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,200.0,uM,% activity,43.5,32.9,44.1
+hTBG,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.023,uM,% activity,11.5,8.4,24.8
+hTBG,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.051,uM,% activity,13.3,11.9,14.9
+hTBG,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.114,uM,% activity,14.4,4.6,29.2
+hTBG,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.252,uM,% activity,12.7,10.8,19.8
+hTBG,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.561,uM,% activity,15.9,10.7,16.8
+hTBG,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,1.246,uM,% activity,6.3,4.6,14.3
+hTBG,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,2.768,uM,% activity,15.6,9.4,18.9
+hTBG,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,6.151,uM,% activity,14.5,8.8,14.9
+hTBG,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,13.669,uM,% activity,16.7,13.2,18.2
+hTBG,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,30.375,uM,% activity,23.3,19.9,26.8
+hTBG,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,67.5,uM,% activity,30.2,23.8,31.5
+hTBG,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,150.0,uM,% activity,48.5,46.8,50.1
+hTBG,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,0.023,uM,% activity,-2.1,-5.9,11.4
+hTBG,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,0.051,uM,% activity,-2.3,-2.6,4.4
+hTBG,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,0.114,uM,% activity,5.4,1.9,6.6
+hTBG,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,0.252,uM,% activity,3.4,0.8,5.9
+hTBG,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,0.561,uM,% activity,1.8,1.5,11.7
+hTBG,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,1.246,uM,% activity,5.0,4.8,7.5
+hTBG,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,2.768,uM,% activity,5.4,4.0,7.1
+hTBG,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,6.151,uM,% activity,9.6,2.1,10.6
+hTBG,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,13.669,uM,% activity,13.9,11.9,15.0
+hTBG,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,30.375,uM,% activity,12.8,12.6,17.9
+hTBG,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,67.5,uM,% activity,24.0,23.0,27.7
+hTBG,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,150.0,uM,% activity,41.2,40.2,41.6
+hTBG,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,0.023,uM,% activity,-4.9,-5.2,-1.4
+hTBG,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,0.051,uM,% activity,0.8,-4.8,6.4
+hTBG,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,0.114,uM,% activity,0.7,-0.3,3.7
+hTBG,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,0.252,uM,% activity,1.8,-3.6,2.4
+hTBG,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,0.561,uM,% activity,5.0,0.7,8.4
+hTBG,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,1.246,uM,% activity,-0.9,-9.0,2.9
+hTBG,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,2.768,uM,% activity,-0.3,-1.4,9.0
+hTBG,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,6.151,uM,% activity,3.4,3.2,3.5
+hTBG,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,13.669,uM,% activity,9.0,7.0,18.6
+hTBG,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,30.375,uM,% activity,25.3,23.3,26.6
+hTBG,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,67.5,uM,% activity,82.7,66.9,85.9
+hTBG,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,150.0,uM,% activity,105.1,104.5,108.5
+hTBG,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.023,uM,% activity,-4.2,-6.7,-1.9
+hTBG,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.051,uM,% activity,-2.9,-6.6,2.1
+hTBG,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.114,uM,% activity,-1.1,-5.1,1.2
+hTBG,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.252,uM,% activity,-1.1,-5.5,2.5
+hTBG,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.561,uM,% activity,-4.2,-4.7,-1.6
+hTBG,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,1.246,uM,% activity,-0.3,-5.7,0.6
+hTBG,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,2.768,uM,% activity,-2.9,-3.5,-0.5
+hTBG,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,6.151,uM,% activity,1.5,0.1,4.1
+hTBG,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,13.669,uM,% activity,11.7,6.8,14.2
+hTBG,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,30.375,uM,% activity,19.1,17.1,21.2
+hTBG,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,67.5,uM,% activity,40.4,40.4,45.4
+hTBG,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,150.0,uM,% activity,69.8,66.4,71.5
+hTBG,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.023,uM,% activity,-1.0,-6.7,9.4
+hTBG,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.051,uM,% activity,-0.9,-7.8,2.5
+hTBG,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.114,uM,% activity,-3.0,-9.2,-1.3
+hTBG,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.252,uM,% activity,-7.1,-9.6,-4.5
+hTBG,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.561,uM,% activity,-7.1,-8.3,0.9
+hTBG,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,1.246,uM,% activity,-11.4,-14.9,-3.5
+hTBG,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,2.768,uM,% activity,-17.4,-17.5,-8.1
+hTBG,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,6.151,uM,% activity,-10.1,-12.7,-10.0
+hTBG,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,13.669,uM,% activity,-5.3,-8.1,-5.0
+hTBG,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,30.375,uM,% activity,9.0,4.3,9.2
+hTBG,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,67.5,uM,% activity,11.6,7.5,13.3
+hTBG,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,150.0,uM,% activity,37.6,28.8,40.2
+hTBG,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,0.023,uM,% activity,-1.6,-11.6,4.5
+hTBG,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,0.051,uM,% activity,-0.8,-2.0,0.3
+hTBG,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,0.114,uM,% activity,-3.5,-7.2,0.0
+hTBG,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,0.252,uM,% activity,1.0,-5.4,1.3
+hTBG,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,0.561,uM,% activity,-6.9,-8.8,-3.0
+hTBG,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,1.246,uM,% activity,-4.7,-6.5,-3.0
+hTBG,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,2.768,uM,% activity,-3.6,-7.1,-2.5
+hTBG,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,6.151,uM,% activity,-1.8,-13.4,2.1
+hTBG,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,13.669,uM,% activity,2.2,1.1,4.7
+hTBG,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,30.375,uM,% activity,6.1,4.3,8.9
+hTBG,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,67.5,uM,% activity,20.8,19.0,22.4
+hTBG,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,150.0,uM,% activity,41.0,39.7,46.2
+hTBG,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.023,uM,% activity,-5.6,-11.4,-0.5
+hTBG,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.051,uM,% activity,-4.6,-5.6,4.0
+hTBG,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.114,uM,% activity,0.1,-0.7,4.7
+hTBG,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.252,uM,% activity,-0.9,-7.6,6.9
+hTBG,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.561,uM,% activity,5.3,4.3,10.0
+hTBG,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,1.246,uM,% activity,10.2,8.1,11.4
+hTBG,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,2.768,uM,% activity,17.8,16.8,18.9
+hTBG,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,6.151,uM,% activity,28.6,26.0,34.8
+hTBG,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,13.669,uM,% activity,53.6,49.6,56.8
+hTBG,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,30.375,uM,% activity,67.7,66.5,68.8
+hTBG,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,67.5,uM,% activity,94.5,94.0,96.6
+hTBG,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,150.0,uM,% activity,105.1,104.2,108.7
+hTBG,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,0.023,uM,% activity,10.6,9.2,10.8
+hTBG,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,0.051,uM,% activity,6.6,2.0,11.2
+hTBG,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,0.114,uM,% activity,11.5,10.1,13.0
+hTBG,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,0.252,uM,% activity,14.5,10.4,15.7
+hTBG,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,0.561,uM,% activity,13.7,6.9,15.2
+hTBG,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,1.246,uM,% activity,14.8,10.8,15.4
+hTBG,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,2.768,uM,% activity,13.1,8.7,19.0
+hTBG,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,6.151,uM,% activity,9.2,7.2,15.2
+hTBG,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,13.669,uM,% activity,12.6,11.9,15.1
+hTBG,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,30.375,uM,% activity,17.1,13.1,20.5
+hTBG,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,67.5,uM,% activity,26.8,23.5,30.0
+hTBG,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,150.0,uM,% activity,38.2,37.5,38.9
+hTBG,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,0.023,uM,% activity,-5.1,-5.5,-0.9
+hTBG,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,0.051,uM,% activity,-1.9,-2.4,2.7
+hTBG,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,0.114,uM,% activity,0.4,0.3,3.2
+hTBG,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,0.252,uM,% activity,4.1,2.4,8.4
+hTBG,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,0.561,uM,% activity,7.7,6.2,11.2
+hTBG,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,1.246,uM,% activity,10.5,9.0,12.7
+hTBG,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,2.768,uM,% activity,16.3,16.1,19.6
+hTBG,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,6.151,uM,% activity,32.7,31.9,36.3
+hTBG,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,13.669,uM,% activity,54.4,52.4,55.5
+hTBG,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,30.375,uM,% activity,73.6,72.5,75.9
+hTBG,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,67.5,uM,% activity,88.7,88.3,91.3
+hTBG,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,150.0,uM,% activity,98.1,96.6,99.7
+hTBG,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.023,uM,% activity,-1.0,-3.5,11.9
+hTBG,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.051,uM,% activity,-1.7,-7.3,-0.3
+hTBG,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.114,uM,% activity,-3.1,-8.7,-2.2
+hTBG,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.252,uM,% activity,0.2,-4.8,0.7
+hTBG,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.561,uM,% activity,-3.6,-9.2,2.4
+hTBG,DTXSID8031863,Perfluorononanoic acid,375-95-1,1.246,uM,% activity,-8.3,-9.1,0.6
+hTBG,DTXSID8031863,Perfluorononanoic acid,375-95-1,2.768,uM,% activity,-5.4,-8.8,2.7
+hTBG,DTXSID8031863,Perfluorononanoic acid,375-95-1,6.151,uM,% activity,-4.6,-6.2,-2.0
+hTBG,DTXSID8031863,Perfluorononanoic acid,375-95-1,13.669,uM,% activity,0.7,-2.6,2.2
+hTBG,DTXSID8031863,Perfluorononanoic acid,375-95-1,30.375,uM,% activity,7.1,6.0,7.7
+hTBG,DTXSID8031863,Perfluorononanoic acid,375-95-1,67.5,uM,% activity,16.2,11.8,18.6
+hTBG,DTXSID8031863,Perfluorononanoic acid,375-95-1,150.0,uM,% activity,40.1,39.5,41.7
+hTBG,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.023,uM,% activity,-4.5,-5.4,-3.3
+hTBG,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.051,uM,% activity,-5.3,-5.9,-1.6
+hTBG,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.114,uM,% activity,-7.3,-8.0,-6.3
+hTBG,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.252,uM,% activity,2.2,-1.3,2.8
+hTBG,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.561,uM,% activity,-1.1,-6.0,7.1
+hTBG,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,1.246,uM,% activity,3.5,0.4,12.4
+hTBG,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,2.768,uM,% activity,2.7,-0.7,9.5
+hTBG,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,6.151,uM,% activity,8.8,6.7,15.7
+hTBG,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,13.669,uM,% activity,7.9,0.2,12.6
+hTBG,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,30.375,uM,% activity,15.7,15.6,18.7
+hTBG,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,67.5,uM,% activity,22.9,18.5,25.5
+hTBG,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,150.0,uM,% activity,25.1,24.3,27.0
+hTBG,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,0.0153,uM,% activity,10.2,9.4,11.0
+hTBG,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,0.034,uM,% activity,7.6,6.3,14.2
+hTBG,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,0.0756,uM,% activity,10.8,10.3,15.5
+hTBG,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,0.168,uM,% activity,11.8,11.1,14.5
+hTBG,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,0.3736,uM,% activity,12.0,10.4,15.7
+hTBG,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,0.83,uM,% activity,18.2,15.2,19.1
+hTBG,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,1.845,uM,% activity,16.4,13.5,17.7
+hTBG,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,4.1,uM,% activity,14.6,7.7,15.6
+hTBG,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,9.1125,uM,% activity,20.5,19.6,23.8
+hTBG,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,20.25,uM,% activity,31.7,28.6,34.0
+hTBG,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,45.0,uM,% activity,50.3,49.4,50.4
+hTBG,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,100.0,uM,% activity,70.6,66.7,71.6
+hTBG,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.0076,uM,% activity,-0.8,-4.6,0.9
+hTBG,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.017,uM,% activity,0.6,-0.6,3.1
+hTBG,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.0378,uM,% activity,2.5,-2.8,3.7
+hTBG,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.084,uM,% activity,1.9,-2.0,4.7
+hTBG,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.187,uM,% activity,5.6,-2.9,6.2
+hTBG,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.415,uM,% activity,-2.3,-2.4,1.4
+hTBG,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.923,uM,% activity,1.4,-0.3,6.7
+hTBG,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,2.05,uM,% activity,1.2,-2.3,6.2
+hTBG,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,4.56,uM,% activity,3.2,-0.7,5.1
+hTBG,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,10.125,uM,% activity,6.6,3.0,7.1
+hTBG,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,22.5,uM,% activity,37.0,26.2,38.1
+hTBG,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,50.0,uM,% activity,71.5,69.0,71.8
+hTBG,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.023,uM,% activity,-3.7,-8.5,6.0
+hTBG,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.051,uM,% activity,-3.2,-7.0,-0.6
+hTBG,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.114,uM,% activity,-6.0,-6.3,-1.6
+hTBG,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.252,uM,% activity,-2.5,-6.6,-0.5
+hTBG,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.561,uM,% activity,-5.2,-7.7,3.6
+hTBG,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,1.246,uM,% activity,-5.9,-7.0,2.3
+hTBG,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,2.768,uM,% activity,-5.5,-8.0,-0.4
+hTBG,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,6.151,uM,% activity,-5.7,-7.1,-1.7
+hTBG,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,13.669,uM,% activity,4.0,1.8,7.0
+hTBG,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,30.375,uM,% activity,14.1,10.2,15.3
+hTBG,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,67.5,uM,% activity,22.6,20.5,24.7
+hTBG,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,150.0,uM,% activity,34.3,33.6,34.9
+hTBG,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,0.023,uM,% activity,-3.8,-4.7,-2.0
+hTBG,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,0.051,uM,% activity,-1.3,-2.8,0.2
+hTBG,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,0.114,uM,% activity,0.7,-0.3,2.5
+hTBG,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,0.252,uM,% activity,1.9,-15.7,4.4
+hTBG,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,0.561,uM,% activity,4.7,2.6,8.9
+hTBG,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,1.246,uM,% activity,3.3,3.0,7.9
+hTBG,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,2.768,uM,% activity,5.3,3.4,7.2
+hTBG,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,6.151,uM,% activity,3.1,3.0,8.2
+hTBG,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,13.669,uM,% activity,17.9,15.9,23.9
+hTBG,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,30.375,uM,% activity,61.5,55.8,65.7
+hTBG,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,67.5,uM,% activity,104.1,102.8,107.6
+hTBG,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,150.0,uM,% activity,105.2,104.7,107.9
+hTPO,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,3e-05,uM,% activity,1.2,-0.4,9.7
+hTPO,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.0003,uM,% activity,6.3,1.2,11.9
+hTPO,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.003,uM,% activity,10.2,-3.7,16.5
+hTPO,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.03,uM,% activity,6.5,4.2,12.8
+hTPO,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.3,uM,% activity,-0.5,-6.1,7.3
+hTPO,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,3.0,uM,% activity,-5.8,-6.6,2.5
+hTPO,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,30.0,uM,% activity,-11.7,-13.7,-8.2
+hTPO,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,300.0,uM,% activity,23.8,18.5,25.1
+hTPO,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,3e-05,uM,% activity,-11.7,-20.6,-11.6
+hTPO,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,0.0003,uM,% activity,-7.2,-14.0,-5.3
+hTPO,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,0.003,uM,% activity,-7.9,-12.9,-5.7
+hTPO,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,0.03,uM,% activity,-11.9,-13.6,-8.4
+hTPO,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,0.3,uM,% activity,-6.1,-14.8,-3.4
+hTPO,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,3.0,uM,% activity,3.0,-16.1,5.7
+hTPO,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,30.0,uM,% activity,23.0,22.5,24.8
+hTPO,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,300.0,uM,% activity,51.1,47.0,53.1
+hTPO,DTXSID0060985,Hexafluoroglutaryl chloride,678-77-3,3e-05,uM,% activity,-28.6,-39.6,-25.5
+hTPO,DTXSID0060985,Hexafluoroglutaryl chloride,678-77-3,0.0003,uM,% activity,-16.9,-17.4,-16.6
+hTPO,DTXSID0060985,Hexafluoroglutaryl chloride,678-77-3,0.003,uM,% activity,-12.6,-15.8,-10.0
+hTPO,DTXSID0060985,Hexafluoroglutaryl chloride,678-77-3,0.03,uM,% activity,-10.0,-19.3,-9.0
+hTPO,DTXSID0060985,Hexafluoroglutaryl chloride,678-77-3,0.3,uM,% activity,-3.6,-5.0,-3.4
+hTPO,DTXSID0060985,Hexafluoroglutaryl chloride,678-77-3,3.0,uM,% activity,11.9,-6.2,28.4
+hTPO,DTXSID0060985,Hexafluoroglutaryl chloride,678-77-3,30.0,uM,% activity,9.9,-4.3,22.7
+hTPO,DTXSID0060985,Hexafluoroglutaryl chloride,678-77-3,300.0,uM,% activity,55.5,44.0,56.5
+hTPO,DTXSID20337446,2-(Perfluorooctyl)ethanthiol,34143-74-3,1e-05,uM,% activity,-5.6,-17.1,-3.5
+hTPO,DTXSID20337446,2-(Perfluorooctyl)ethanthiol,34143-74-3,0.0001,uM,% activity,-7.4,-8.4,-5.1
+hTPO,DTXSID20337446,2-(Perfluorooctyl)ethanthiol,34143-74-3,0.001,uM,% activity,-7.2,-16.2,-3.7
+hTPO,DTXSID20337446,2-(Perfluorooctyl)ethanthiol,34143-74-3,0.01,uM,% activity,2.0,-2.5,2.3
+hTPO,DTXSID20337446,2-(Perfluorooctyl)ethanthiol,34143-74-3,0.1,uM,% activity,5.5,-3.8,7.3
+hTPO,DTXSID20337446,2-(Perfluorooctyl)ethanthiol,34143-74-3,1.0,uM,% activity,17.4,14.4,44.2
+hTPO,DTXSID20337446,2-(Perfluorooctyl)ethanthiol,34143-74-3,10.0,uM,% activity,-2.4,-24.4,-0.6
+hTPO,DTXSID20337446,2-(Perfluorooctyl)ethanthiol,34143-74-3,100.0,uM,% activity,30.2,30.0,37.5
+hTPO,DTXSID20379947,2-(Perfluorohexyl)ethanethiol,34451-26-8,1e-05,uM,% activity,-10.8,-12.9,-7.4
+hTPO,DTXSID20379947,2-(Perfluorohexyl)ethanethiol,34451-26-8,0.0001,uM,% activity,-8.7,-12.4,-6.7
+hTPO,DTXSID20379947,2-(Perfluorohexyl)ethanethiol,34451-26-8,0.001,uM,% activity,-5.0,-7.0,-4.9
+hTPO,DTXSID20379947,2-(Perfluorohexyl)ethanethiol,34451-26-8,0.01,uM,% activity,-24.7,-33.6,-20.2
+hTPO,DTXSID20379947,2-(Perfluorohexyl)ethanethiol,34451-26-8,0.1,uM,% activity,-15.6,-29.5,-13.7
+hTPO,DTXSID20379947,2-(Perfluorohexyl)ethanethiol,34451-26-8,1.0,uM,% activity,-23.0,-28.6,-17.4
+hTPO,DTXSID20379947,2-(Perfluorohexyl)ethanethiol,34451-26-8,10.0,uM,% activity,-0.2,-5.5,7.1
+hTPO,DTXSID20379947,2-(Perfluorohexyl)ethanethiol,34451-26-8,100.0,uM,% activity,28.6,27.7,43.5
+hTPO,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,3e-05,uM,% activity,-11.7,-13.9,-0.1
+hTPO,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.0003,uM,% activity,-3.8,-9.2,-1.7
+hTPO,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.003,uM,% activity,2.8,0.3,3.2
+hTPO,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.03,uM,% activity,3.5,-5.5,5.0
+hTPO,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.3,uM,% activity,-4.4,-16.3,-1.3
+hTPO,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,3.0,uM,% activity,-16.6,-20.4,-11.9
+hTPO,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,30.0,uM,% activity,-29.0,-34.6,-26.9
+hTPO,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,300.0,uM,% activity,42.4,39.9,45.7
+hTPO,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,3e-05,uM,% activity,-5.0,-22.6,3.9
+hTPO,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.0003,uM,% activity,-4.0,-5.5,3.9
+hTPO,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.003,uM,% activity,-5.5,-14.8,1.3
+hTPO,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.03,uM,% activity,-0.7,-5.6,2.6
+hTPO,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.3,uM,% activity,7.5,1.8,9.0
+hTPO,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,3.0,uM,% activity,14.4,-7.3,25.3
+hTPO,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,30.0,uM,% activity,-18.0,-39.9,-17.1
+hTPO,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,300.0,uM,% activity,45.0,43.8,46.0
+hTPO,DTXSID40379666,N-Methyl-N-trimethylsilylheptafluorobutyramide,53296-64-3,3e-05,uM,% activity,-7.9,-12.9,-1.3
+hTPO,DTXSID40379666,N-Methyl-N-trimethylsilylheptafluorobutyramide,53296-64-3,0.0003,uM,% activity,-9.6,-10.8,-9.2
+hTPO,DTXSID40379666,N-Methyl-N-trimethylsilylheptafluorobutyramide,53296-64-3,0.003,uM,% activity,-0.6,-0.8,3.2
+hTPO,DTXSID40379666,N-Methyl-N-trimethylsilylheptafluorobutyramide,53296-64-3,0.03,uM,% activity,-9.2,-11.1,-7.0
+hTPO,DTXSID40379666,N-Methyl-N-trimethylsilylheptafluorobutyramide,53296-64-3,0.3,uM,% activity,0.1,-2.2,1.3
+hTPO,DTXSID40379666,N-Methyl-N-trimethylsilylheptafluorobutyramide,53296-64-3,3.0,uM,% activity,24.2,4.8,39.7
+hTPO,DTXSID40379666,N-Methyl-N-trimethylsilylheptafluorobutyramide,53296-64-3,30.0,uM,% activity,21.7,0.1,30.4
+hTPO,DTXSID40379666,N-Methyl-N-trimethylsilylheptafluorobutyramide,53296-64-3,300.0,uM,% activity,54.5,50.0,59.5
+hTPO,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,3e-05,uM,% activity,-14.3,-24.3,-13.5
+hTPO,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.0003,uM,% activity,-9.2,-16.4,-5.9
+hTPO,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.003,uM,% activity,-19.3,-19.3,-12.4
+hTPO,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.03,uM,% activity,-10.3,-14.1,-8.9
+hTPO,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.3,uM,% activity,0.4,-38.6,5.3
+hTPO,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,3.0,uM,% activity,5.1,4.0,6.8
+hTPO,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,30.0,uM,% activity,-21.5,-26.7,-21.2
+hTPO,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,300.0,uM,% activity,33.2,25.4,38.8
+hTPO,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,3e-05,uM,% activity,-8.8,-21.2,-4.7
+hTPO,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,0.0003,uM,% activity,-3.1,-7.9,-2.5
+hTPO,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,0.003,uM,% activity,-8.5,-17.1,-8.0
+hTPO,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,0.03,uM,% activity,1.5,-5.4,3.3
+hTPO,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,0.3,uM,% activity,6.2,4.9,9.5
+hTPO,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,3.0,uM,% activity,14.2,4.4,19.9
+hTPO,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,30.0,uM,% activity,14.7,5.9,19.2
+hTPO,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,300.0,uM,% activity,39.4,27.9,47.7
+hTPO,DTXSID70276659,"Perfluoro-(2,5,8-trimethyl-3,6,9-trioxadodecanoic)acid",65294-16-8,5e-06,uM,% activity,-6.7,-17.4,2.0
+hTPO,DTXSID70276659,"Perfluoro-(2,5,8-trimethyl-3,6,9-trioxadodecanoic)acid",65294-16-8,5e-05,uM,% activity,-8.6,-8.9,-3.1
+hTPO,DTXSID70276659,"Perfluoro-(2,5,8-trimethyl-3,6,9-trioxadodecanoic)acid",65294-16-8,0.0005,uM,% activity,-4.1,-5.8,-3.2
+hTPO,DTXSID70276659,"Perfluoro-(2,5,8-trimethyl-3,6,9-trioxadodecanoic)acid",65294-16-8,0.005,uM,% activity,1.9,-5.4,9.2
+hTPO,DTXSID70276659,"Perfluoro-(2,5,8-trimethyl-3,6,9-trioxadodecanoic)acid",65294-16-8,0.05,uM,% activity,12.6,3.6,17.4
+hTPO,DTXSID70276659,"Perfluoro-(2,5,8-trimethyl-3,6,9-trioxadodecanoic)acid",65294-16-8,0.5,uM,% activity,32.5,21.1,35.8
+hTPO,DTXSID70276659,"Perfluoro-(2,5,8-trimethyl-3,6,9-trioxadodecanoic)acid",65294-16-8,5.0,uM,% activity,12.0,9.8,18.7
+hTPO,DTXSID70276659,"Perfluoro-(2,5,8-trimethyl-3,6,9-trioxadodecanoic)acid",65294-16-8,50.0,uM,% activity,31.6,29.9,40.7
+hTPO,DTXSID8031863,Perfluorononanoic acid,375-95-1,3e-05,uM,% activity,-23.1,-25.8,-16.4
+hTPO,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.0003,uM,% activity,-10.0,-12.0,-5.6
+hTPO,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.003,uM,% activity,-5.5,-6.4,-4.9
+hTPO,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.03,uM,% activity,-15.9,-25.3,-12.3
+hTPO,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.3,uM,% activity,-8.4,-11.2,-7.9
+hTPO,DTXSID8031863,Perfluorononanoic acid,375-95-1,3.0,uM,% activity,-13.4,-31.3,-7.3
+hTPO,DTXSID8031863,Perfluorononanoic acid,375-95-1,30.0,uM,% activity,-23.1,-29.5,-18.0
+hTPO,DTXSID8031863,Perfluorononanoic acid,375-95-1,300.0,uM,% activity,33.0,29.4,40.3
+hTPO,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,3e-05,uM,% activity,-24.2,-29.5,-17.4
+hTPO,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.0003,uM,% activity,-19.1,-21.6,-18.2
+hTPO,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.003,uM,% activity,-14.0,-14.0,-10.1
+hTPO,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.03,uM,% activity,-16.2,-19.7,-11.6
+hTPO,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.3,uM,% activity,-22.1,-43.3,-15.9
+hTPO,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,3.0,uM,% activity,-22.8,-26.4,-21.3
+hTPO,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,30.0,uM,% activity,-38.9,-39.1,-36.3
+hTPO,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,300.0,uM,% activity,32.9,32.1,39.4
+hTPO,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,3e-05,uM,% activity,-5.6,-32.1,0.5
+hTPO,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,0.0003,uM,% activity,-6.7,-18.3,2.1
+hTPO,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,0.003,uM,% activity,-12.4,-16.5,-5.6
+hTPO,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,0.03,uM,% activity,-7.1,-11.2,-3.1
+hTPO,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,0.3,uM,% activity,-10.0,-16.7,-4.8
+hTPO,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,3.0,uM,% activity,1.2,-5.9,7.6
+hTPO,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,30.0,uM,% activity,15.2,0.1,18.3
+hTPO,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,300.0,uM,% activity,35.3,30.5,36.7
+hTPO,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,3e-05,uM,% activity,-17.2,-22.2,-12.9
+hTPO,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,0.0003,uM,% activity,-4.9,-5.7,-3.7
+hTPO,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,0.003,uM,% activity,-9.6,-25.6,-8.4
+hTPO,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,0.03,uM,% activity,-7.1,-7.2,-5.8
+hTPO,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,0.3,uM,% activity,-0.3,-1.9,8.7
+hTPO,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,3.0,uM,% activity,14.3,13.6,16.5
+hTPO,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,30.0,uM,% activity,-14.5,-18.5,-10.5
+hTPO,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,300.0,uM,% activity,31.8,25.9,42.7
+hTTR,DTXSID00190950,6:1 Fluorotelomer alcohol,375-82-6,0.023,uM,% activity,-2.0,-6.3,-0.2
+hTTR,DTXSID00190950,6:1 Fluorotelomer alcohol,375-82-6,0.051,uM,% activity,-1.1,-2.2,-1.0
+hTTR,DTXSID00190950,6:1 Fluorotelomer alcohol,375-82-6,0.114,uM,% activity,0.5,-2.4,1.9
+hTTR,DTXSID00190950,6:1 Fluorotelomer alcohol,375-82-6,0.252,uM,% activity,0.8,-5.4,1.0
+hTTR,DTXSID00190950,6:1 Fluorotelomer alcohol,375-82-6,0.561,uM,% activity,0.5,-0.1,1.9
+hTTR,DTXSID00190950,6:1 Fluorotelomer alcohol,375-82-6,1.246,uM,% activity,-2.1,-3.6,-1.2
+hTTR,DTXSID00190950,6:1 Fluorotelomer alcohol,375-82-6,2.768,uM,% activity,0.5,-2.4,0.5
+hTTR,DTXSID00190950,6:1 Fluorotelomer alcohol,375-82-6,6.151,uM,% activity,1.8,-0.2,2.2
+hTTR,DTXSID00190950,6:1 Fluorotelomer alcohol,375-82-6,13.669,uM,% activity,7.7,4.7,12.3
+hTTR,DTXSID00190950,6:1 Fluorotelomer alcohol,375-82-6,30.375,uM,% activity,23.0,16.5,24.4
+hTTR,DTXSID00190950,6:1 Fluorotelomer alcohol,375-82-6,67.5,uM,% activity,45.2,38.1,50.0
+hTTR,DTXSID00190950,6:1 Fluorotelomer alcohol,375-82-6,150.0,uM,% activity,53.5,52.8,63.8
+hTTR,DTXSID00192353,8:2 Fluorotelomer sulfonic acid,39108-34-4,0.023,uM,% activity,-0.6,-0.9,2.4
+hTTR,DTXSID00192353,8:2 Fluorotelomer sulfonic acid,39108-34-4,0.051,uM,% activity,2.4,1.8,3.0
+hTTR,DTXSID00192353,8:2 Fluorotelomer sulfonic acid,39108-34-4,0.114,uM,% activity,2.5,2.2,5.2
+hTTR,DTXSID00192353,8:2 Fluorotelomer sulfonic acid,39108-34-4,0.252,uM,% activity,5.9,5.5,9.9
+hTTR,DTXSID00192353,8:2 Fluorotelomer sulfonic acid,39108-34-4,0.561,uM,% activity,10.1,9.9,11.3
+hTTR,DTXSID00192353,8:2 Fluorotelomer sulfonic acid,39108-34-4,1.246,uM,% activity,18.9,16.6,19.8
+hTTR,DTXSID00192353,8:2 Fluorotelomer sulfonic acid,39108-34-4,2.768,uM,% activity,30.3,29.7,31.0
+hTTR,DTXSID00192353,8:2 Fluorotelomer sulfonic acid,39108-34-4,6.151,uM,% activity,46.2,44.1,47.8
+hTTR,DTXSID00192353,8:2 Fluorotelomer sulfonic acid,39108-34-4,13.669,uM,% activity,58.1,57.7,58.8
+hTTR,DTXSID00192353,8:2 Fluorotelomer sulfonic acid,39108-34-4,30.375,uM,% activity,65.8,59.4,67.6
+hTTR,DTXSID00192353,8:2 Fluorotelomer sulfonic acid,39108-34-4,67.5,uM,% activity,71.3,64.8,79.0
+hTTR,DTXSID00192353,8:2 Fluorotelomer sulfonic acid,39108-34-4,150.0,uM,% activity,90.7,90.6,91.1
+hTTR,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,0.023,uM,% activity,-3.1,-4.8,-2.4
+hTTR,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,0.051,uM,% activity,-4.7,-4.8,-3.9
+hTTR,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,0.114,uM,% activity,-1.5,-2.3,-0.8
+hTTR,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,0.252,uM,% activity,0.4,-1.5,1.0
+hTTR,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,0.561,uM,% activity,2.9,2.5,5.8
+hTTR,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,1.246,uM,% activity,17.0,15.0,19.1
+hTTR,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,2.768,uM,% activity,28.4,27.5,28.5
+hTTR,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,6.151,uM,% activity,35.4,33.1,36.1
+hTTR,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,13.669,uM,% activity,37.7,37.3,38.2
+hTTR,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,30.375,uM,% activity,40.5,39.3,40.8
+hTTR,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,67.5,uM,% activity,42.6,42.3,43.6
+hTTR,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,150.0,uM,% activity,48.9,48.9,51.7
+hTTR,DTXSID00379268,3:3 Fluorotelomer carboxylic acid,356-02-5,0.023,uM,% activity,-0.2,-2.0,1.3
+hTTR,DTXSID00379268,3:3 Fluorotelomer carboxylic acid,356-02-5,0.051,uM,% activity,0.7,-0.5,2.2
+hTTR,DTXSID00379268,3:3 Fluorotelomer carboxylic acid,356-02-5,0.114,uM,% activity,2.0,0.2,2.8
+hTTR,DTXSID00379268,3:3 Fluorotelomer carboxylic acid,356-02-5,0.252,uM,% activity,2.8,1.7,6.6
+hTTR,DTXSID00379268,3:3 Fluorotelomer carboxylic acid,356-02-5,0.561,uM,% activity,5.5,4.8,12.9
+hTTR,DTXSID00379268,3:3 Fluorotelomer carboxylic acid,356-02-5,1.246,uM,% activity,9.5,6.8,12.2
+hTTR,DTXSID00379268,3:3 Fluorotelomer carboxylic acid,356-02-5,2.768,uM,% activity,12.3,12.3,13.4
+hTTR,DTXSID00379268,3:3 Fluorotelomer carboxylic acid,356-02-5,6.151,uM,% activity,23.0,21.8,24.0
+hTTR,DTXSID00379268,3:3 Fluorotelomer carboxylic acid,356-02-5,13.669,uM,% activity,39.5,39.4,39.8
+hTTR,DTXSID00379268,3:3 Fluorotelomer carboxylic acid,356-02-5,30.375,uM,% activity,58.4,57.3,60.2
+hTTR,DTXSID00379268,3:3 Fluorotelomer carboxylic acid,356-02-5,67.5,uM,% activity,76.7,75.2,76.7
+hTTR,DTXSID00379268,3:3 Fluorotelomer carboxylic acid,356-02-5,150.0,uM,% activity,87.1,86.7,87.6
+hTTR,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.023,uM,% activity,7.3,5.6,13.0
+hTTR,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.051,uM,% activity,13.1,10.2,17.1
+hTTR,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.114,uM,% activity,16.8,16.2,17.8
+hTTR,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.252,uM,% activity,31.4,30.3,35.3
+hTTR,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.561,uM,% activity,55.3,55.1,56.1
+hTTR,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,1.246,uM,% activity,77.3,75.1,78.8
+hTTR,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,2.768,uM,% activity,92.4,92.3,92.7
+hTTR,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,6.151,uM,% activity,97.0,96.6,97.5
+hTTR,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,13.669,uM,% activity,99.6,99.5,99.8
+hTTR,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,30.375,uM,% activity,101.2,100.7,101.5
+hTTR,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,67.5,uM,% activity,101.5,101.1,101.8
+hTTR,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,150.0,uM,% activity,101.6,101.5,101.7
+hTTR,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,0.023,uM,% activity,2.6,2.1,6.1
+hTTR,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,0.051,uM,% activity,2.1,1.1,6.1
+hTTR,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,0.114,uM,% activity,6.1,2.8,23.9
+hTTR,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,0.252,uM,% activity,7.3,6.1,9.6
+hTTR,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,0.561,uM,% activity,10.9,9.4,10.9
+hTTR,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,1.246,uM,% activity,19.4,10.4,20.7
+hTTR,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,2.768,uM,% activity,28.7,28.3,41.5
+hTTR,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,6.151,uM,% activity,45.3,44.9,52.2
+hTTR,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,13.669,uM,% activity,62.5,62.4,64.0
+hTTR,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,30.375,uM,% activity,77.3,76.8,78.0
+hTTR,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,67.5,uM,% activity,91.2,90.6,92.1
+hTTR,DTXSID00380798,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,150.0,uM,% activity,96.9,96.7,98.2
+hTTR,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,0.023,uM,% activity,5.5,-0.6,10.2
+hTTR,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,0.051,uM,% activity,11.3,10.1,13.1
+hTTR,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,0.114,uM,% activity,14.7,13.6,15.5
+hTTR,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,0.252,uM,% activity,28.0,24.2,33.0
+hTTR,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,0.561,uM,% activity,52.8,50.7,53.4
+hTTR,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,1.246,uM,% activity,76.2,74.4,79.7
+hTTR,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,2.768,uM,% activity,90.7,89.2,91.3
+hTTR,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,6.151,uM,% activity,97.1,96.5,97.3
+hTTR,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,13.669,uM,% activity,99.2,99.0,99.6
+hTTR,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,30.375,uM,% activity,99.8,99.8,100.0
+hTTR,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,67.5,uM,% activity,100.6,100.1,101.0
+hTTR,DTXSID0059829,Perfluorooctanoyl fluoride,335-66-0,150.0,uM,% activity,100.9,100.7,101.2
+hTTR,DTXSID00880026,Potassium perfluorooctanoate,2395-00-8,0.022984175,uM,% activity,5.5,3.7,7.1
+hTTR,DTXSID00880026,Potassium perfluorooctanoate,2395-00-8,0.051075943,uM,% activity,12.4,9.0,22.6
+hTTR,DTXSID00880026,Potassium perfluorooctanoate,2395-00-8,0.113502096,uM,% activity,18.7,17.5,23.1
+hTTR,DTXSID00880026,Potassium perfluorooctanoate,2395-00-8,0.252226881,uM,% activity,24.8,23.2,28.8
+hTTR,DTXSID00880026,Potassium perfluorooctanoate,2395-00-8,0.56050418,uM,% activity,59.2,58.6,61.8
+hTTR,DTXSID00880026,Potassium perfluorooctanoate,2395-00-8,1.245564844,uM,% activity,84.3,83.3,85.5
+hTTR,DTXSID00880026,Potassium perfluorooctanoate,2395-00-8,2.767921875,uM,% activity,93.8,90.4,94.0
+hTTR,DTXSID00880026,Potassium perfluorooctanoate,2395-00-8,6.1509375,uM,% activity,98.2,97.9,99.2
+hTTR,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,0.023,uM,% activity,3.8,3.7,4.8
+hTTR,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,0.051,uM,% activity,5.4,5.2,5.6
+hTTR,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,0.114,uM,% activity,6.4,4.5,7.2
+hTTR,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,0.252,uM,% activity,4.5,3.5,6.4
+hTTR,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,0.561,uM,% activity,3.4,1.9,6.2
+hTTR,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,1.246,uM,% activity,3.6,1.1,3.7
+hTTR,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,2.768,uM,% activity,2.9,1.5,4.4
+hTTR,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,6.151,uM,% activity,8.0,7.2,8.5
+hTTR,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,13.669,uM,% activity,9.4,8.7,11.2
+hTTR,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,30.375,uM,% activity,13.0,11.8,13.5
+hTTR,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,67.5,uM,% activity,25.0,22.4,27.4
+hTTR,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,150.0,uM,% activity,43.9,43.3,46.6
+hTTR,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,0.023,uM,% activity,8.0,4.0,10.4
+hTTR,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,0.051,uM,% activity,6.0,4.8,6.6
+hTTR,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,0.114,uM,% activity,9.0,8.9,11.2
+hTTR,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,0.252,uM,% activity,8.4,3.0,9.0
+hTTR,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,0.561,uM,% activity,21.1,20.5,22.1
+hTTR,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,1.246,uM,% activity,40.8,40.4,41.7
+hTTR,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,2.768,uM,% activity,76.0,69.0,76.8
+hTTR,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,6.151,uM,% activity,92.5,92.3,93.6
+hTTR,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,13.669,uM,% activity,98.7,88.9,99.0
+hTTR,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,30.375,uM,% activity,101.1,100.5,101.2
+hTTR,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,67.5,uM,% activity,100.9,100.6,101.1
+hTTR,DTXSID1032646,N-Ethylperfluorooctanesulfonamide,4151-50-2,150.0,uM,% activity,93.6,93.4,95.8
+hTTR,DTXSID1037303,Perfluoroheptanoic acid,375-85-9,0.023,uM,% activity,5.0,4.1,5.9
+hTTR,DTXSID1037303,Perfluoroheptanoic acid,375-85-9,0.051,uM,% activity,7.1,6.1,13.6
+hTTR,DTXSID1037303,Perfluoroheptanoic acid,375-85-9,0.114,uM,% activity,22.6,17.7,23.8
+hTTR,DTXSID1037303,Perfluoroheptanoic acid,375-85-9,0.252,uM,% activity,30.9,28.7,33.1
+hTTR,DTXSID1037303,Perfluoroheptanoic acid,375-85-9,0.561,uM,% activity,61.0,59.0,61.4
+hTTR,DTXSID1037303,Perfluoroheptanoic acid,375-85-9,1.246,uM,% activity,83.7,83.3,85.3
+hTTR,DTXSID1037303,Perfluoroheptanoic acid,375-85-9,2.768,uM,% activity,90.9,88.1,93.1
+hTTR,DTXSID1037303,Perfluoroheptanoic acid,375-85-9,6.151,uM,% activity,96.3,95.2,97.9
+hTTR,DTXSID1037303,Perfluoroheptanoic acid,375-85-9,13.669,uM,% activity,97.7,95.9,99.3
+hTTR,DTXSID1037303,Perfluoroheptanoic acid,375-85-9,30.375,uM,% activity,99.1,96.2,100.7
+hTTR,DTXSID1037303,Perfluoroheptanoic acid,375-85-9,67.5,uM,% activity,99.5,99.5,101.0
+hTTR,DTXSID1037303,Perfluoroheptanoic acid,375-85-9,150.0,uM,% activity,100.1,99.9,101.8
+hTTR,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,0.023,uM,% activity,-1.2,-3.6,2.1
+hTTR,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,0.051,uM,% activity,0.0,-2.8,5.0
+hTTR,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,0.114,uM,% activity,-1.0,-3.9,2.2
+hTTR,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,0.252,uM,% activity,-2.3,-2.4,0.0
+hTTR,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,0.561,uM,% activity,2.8,-1.1,4.2
+hTTR,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,1.246,uM,% activity,-0.9,-1.2,0.6
+hTTR,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,2.768,uM,% activity,1.0,-8.7,1.4
+hTTR,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,6.151,uM,% activity,3.0,2.3,5.7
+hTTR,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,13.669,uM,% activity,7.4,7.3,8.4
+hTTR,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,30.375,uM,% activity,12.2,12.1,12.9
+hTTR,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,67.5,uM,% activity,31.7,29.0,35.1
+hTTR,DTXSID1047578,"1H,1H,2H,2H-Perfluorohexyl iodide",2043-55-2,150.0,uM,% activity,67.5,58.4,67.7
+hTTR,DTXSID1067629,N-Methylperfluorooctanesulfonamide,31506-32-8,0.023,uM,% activity,9.1,-3.6,14.2
+hTTR,DTXSID1067629,N-Methylperfluorooctanesulfonamide,31506-32-8,0.051,uM,% activity,12.1,-0.5,15.4
+hTTR,DTXSID1067629,N-Methylperfluorooctanesulfonamide,31506-32-8,0.114,uM,% activity,15.1,8.6,25.3
+hTTR,DTXSID1067629,N-Methylperfluorooctanesulfonamide,31506-32-8,0.252,uM,% activity,18.3,5.1,24.6
+hTTR,DTXSID1067629,N-Methylperfluorooctanesulfonamide,31506-32-8,0.561,uM,% activity,25.2,11.5,31.1
+hTTR,DTXSID1067629,N-Methylperfluorooctanesulfonamide,31506-32-8,1.246,uM,% activity,26.3,19.3,33.9
+hTTR,DTXSID1067629,N-Methylperfluorooctanesulfonamide,31506-32-8,2.768,uM,% activity,26.4,22.4,35.1
+hTTR,DTXSID1067629,N-Methylperfluorooctanesulfonamide,31506-32-8,6.151,uM,% activity,30.9,27.2,38.3
+hTTR,DTXSID1067629,N-Methylperfluorooctanesulfonamide,31506-32-8,13.669,uM,% activity,46.0,38.4,48.8
+hTTR,DTXSID1067629,N-Methylperfluorooctanesulfonamide,31506-32-8,30.375,uM,% activity,48.9,42.5,50.0
+hTTR,DTXSID1067629,N-Methylperfluorooctanesulfonamide,31506-32-8,67.5,uM,% activity,46.1,41.9,48.5
+hTTR,DTXSID1067629,N-Methylperfluorooctanesulfonamide,31506-32-8,150.0,uM,% activity,44.6,42.0,51.2
+hTTR,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,0.023,uM,% activity,2.0,-5.8,3.8
+hTTR,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,0.051,uM,% activity,0.9,-5.4,4.7
+hTTR,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,0.114,uM,% activity,1.6,-5.4,5.9
+hTTR,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,0.252,uM,% activity,-0.3,-6.7,3.6
+hTTR,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,0.561,uM,% activity,1.4,-3.4,3.5
+hTTR,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,1.246,uM,% activity,-0.2,-6.7,2.1
+hTTR,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,2.768,uM,% activity,-0.4,-4.3,3.1
+hTTR,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,6.151,uM,% activity,-1.6,-6.0,1.9
+hTTR,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,13.669,uM,% activity,2.2,-3.4,3.8
+hTTR,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,30.375,uM,% activity,-0.2,-5.0,5.2
+hTTR,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,67.5,uM,% activity,-0.1,-5.4,2.4
+hTTR,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,150.0,uM,% activity,-2.2,-7.3,4.2
+hTTR,DTXSID20179883,2-(Perfluorohexyl)ethylphosphonic acid,252237-40-4,0.023,uM,% activity,-1.1,-4.0,-0.7
+hTTR,DTXSID20179883,2-(Perfluorohexyl)ethylphosphonic acid,252237-40-4,0.051,uM,% activity,0.1,-3.3,1.0
+hTTR,DTXSID20179883,2-(Perfluorohexyl)ethylphosphonic acid,252237-40-4,0.114,uM,% activity,3.2,-1.4,3.6
+hTTR,DTXSID20179883,2-(Perfluorohexyl)ethylphosphonic acid,252237-40-4,0.252,uM,% activity,4.0,2.8,5.6
+hTTR,DTXSID20179883,2-(Perfluorohexyl)ethylphosphonic acid,252237-40-4,0.561,uM,% activity,8.3,4.5,10.3
+hTTR,DTXSID20179883,2-(Perfluorohexyl)ethylphosphonic acid,252237-40-4,1.246,uM,% activity,16.1,14.4,16.6
+hTTR,DTXSID20179883,2-(Perfluorohexyl)ethylphosphonic acid,252237-40-4,2.768,uM,% activity,30.4,28.6,32.2
+hTTR,DTXSID20179883,2-(Perfluorohexyl)ethylphosphonic acid,252237-40-4,6.151,uM,% activity,47.6,47.2,48.2
+hTTR,DTXSID20179883,2-(Perfluorohexyl)ethylphosphonic acid,252237-40-4,13.669,uM,% activity,68.9,68.5,69.2
+hTTR,DTXSID20179883,2-(Perfluorohexyl)ethylphosphonic acid,252237-40-4,30.375,uM,% activity,83.7,71.3,84.7
+hTTR,DTXSID20179883,2-(Perfluorohexyl)ethylphosphonic acid,252237-40-4,67.5,uM,% activity,91.3,90.9,91.5
+hTTR,DTXSID20179883,2-(Perfluorohexyl)ethylphosphonic acid,252237-40-4,150.0,uM,% activity,96.3,95.4,96.4
+hTTR,DTXSID20375106,"Perfluoro-3,6-dioxaoctane-1,8-dioic acid",55621-21-1,0.023,uM,% activity,17.0,16.8,17.2
+hTTR,DTXSID20375106,"Perfluoro-3,6-dioxaoctane-1,8-dioic acid",55621-21-1,0.051,uM,% activity,21.6,19.6,22.0
+hTTR,DTXSID20375106,"Perfluoro-3,6-dioxaoctane-1,8-dioic acid",55621-21-1,0.114,uM,% activity,36.8,35.8,42.1
+hTTR,DTXSID20375106,"Perfluoro-3,6-dioxaoctane-1,8-dioic acid",55621-21-1,0.252,uM,% activity,46.1,43.5,56.8
+hTTR,DTXSID20375106,"Perfluoro-3,6-dioxaoctane-1,8-dioic acid",55621-21-1,0.561,uM,% activity,46.9,46.5,47.7
+hTTR,DTXSID20375106,"Perfluoro-3,6-dioxaoctane-1,8-dioic acid",55621-21-1,1.246,uM,% activity,55.5,53.1,57.9
+hTTR,DTXSID20375106,"Perfluoro-3,6-dioxaoctane-1,8-dioic acid",55621-21-1,2.768,uM,% activity,64.4,63.9,64.9
+hTTR,DTXSID20375106,"Perfluoro-3,6-dioxaoctane-1,8-dioic acid",55621-21-1,6.151,uM,% activity,74.9,74.1,76.0
+hTTR,DTXSID20375106,"Perfluoro-3,6-dioxaoctane-1,8-dioic acid",55621-21-1,13.669,uM,% activity,78.4,78.4,79.6
+hTTR,DTXSID20375106,"Perfluoro-3,6-dioxaoctane-1,8-dioic acid",55621-21-1,30.375,uM,% activity,82.6,82.4,83.5
+hTTR,DTXSID20375106,"Perfluoro-3,6-dioxaoctane-1,8-dioic acid",55621-21-1,67.5,uM,% activity,89.1,88.4,89.7
+hTTR,DTXSID20375106,"Perfluoro-3,6-dioxaoctane-1,8-dioic acid",55621-21-1,150.0,uM,% activity,94.0,93.7,95.3
+hTTR,DTXSID20874028,"2H,2H,3H,3H-Perfluorooctanoic acid",914637-49-3,0.023,uM,% activity,5.3,2.9,6.2
+hTTR,DTXSID20874028,"2H,2H,3H,3H-Perfluorooctanoic acid",914637-49-3,0.051,uM,% activity,3.7,2.3,5.2
+hTTR,DTXSID20874028,"2H,2H,3H,3H-Perfluorooctanoic acid",914637-49-3,0.114,uM,% activity,5.5,3.0,5.8
+hTTR,DTXSID20874028,"2H,2H,3H,3H-Perfluorooctanoic acid",914637-49-3,0.252,uM,% activity,7.7,6.5,9.0
+hTTR,DTXSID20874028,"2H,2H,3H,3H-Perfluorooctanoic acid",914637-49-3,0.561,uM,% activity,13.3,11.4,13.9
+hTTR,DTXSID20874028,"2H,2H,3H,3H-Perfluorooctanoic acid",914637-49-3,1.246,uM,% activity,25.9,23.8,26.4
+hTTR,DTXSID20874028,"2H,2H,3H,3H-Perfluorooctanoic acid",914637-49-3,2.768,uM,% activity,45.2,42.4,46.8
+hTTR,DTXSID20874028,"2H,2H,3H,3H-Perfluorooctanoic acid",914637-49-3,6.151,uM,% activity,72.3,72.2,74.2
+hTTR,DTXSID20874028,"2H,2H,3H,3H-Perfluorooctanoic acid",914637-49-3,13.669,uM,% activity,81.9,81.1,82.6
+hTTR,DTXSID20874028,"2H,2H,3H,3H-Perfluorooctanoic acid",914637-49-3,30.375,uM,% activity,91.1,90.7,91.7
+hTTR,DTXSID20874028,"2H,2H,3H,3H-Perfluorooctanoic acid",914637-49-3,67.5,uM,% activity,95.7,95.5,96.3
+hTTR,DTXSID20874028,"2H,2H,3H,3H-Perfluorooctanoic acid",914637-49-3,150.0,uM,% activity,98.5,92.3,98.6
+hTTR,DTXSID20880144,Ethyl pentafluoropropionyl acetate,663-35-4,0.023,uM,% activity,5.0,4.4,9.0
+hTTR,DTXSID20880144,Ethyl pentafluoropropionyl acetate,663-35-4,0.051,uM,% activity,3.2,2.6,5.9
+hTTR,DTXSID20880144,Ethyl pentafluoropropionyl acetate,663-35-4,0.114,uM,% activity,3.3,2.1,15.7
+hTTR,DTXSID20880144,Ethyl pentafluoropropionyl acetate,663-35-4,0.252,uM,% activity,6.5,3.6,7.7
+hTTR,DTXSID20880144,Ethyl pentafluoropropionyl acetate,663-35-4,0.561,uM,% activity,2.0,1.3,5.9
+hTTR,DTXSID20880144,Ethyl pentafluoropropionyl acetate,663-35-4,1.246,uM,% activity,6.2,5.3,7.4
+hTTR,DTXSID20880144,Ethyl pentafluoropropionyl acetate,663-35-4,2.768,uM,% activity,4.4,4.2,7.6
+hTTR,DTXSID20880144,Ethyl pentafluoropropionyl acetate,663-35-4,6.151,uM,% activity,9.9,8.1,13.1
+hTTR,DTXSID20880144,Ethyl pentafluoropropionyl acetate,663-35-4,13.669,uM,% activity,17.8,16.3,19.9
+hTTR,DTXSID20880144,Ethyl pentafluoropropionyl acetate,663-35-4,30.375,uM,% activity,19.8,19.5,20.1
+hTTR,DTXSID20880144,Ethyl pentafluoropropionyl acetate,663-35-4,67.5,uM,% activity,42.9,42.1,54.5
+hTTR,DTXSID20880144,Ethyl pentafluoropropionyl acetate,663-35-4,150.0,uM,% activity,64.2,62.9,64.5
+hTTR,DTXSID30190948,"Perfluoro-1,4-diiodobutane",375-50-8,0.023,uM,% activity,4.7,3.9,5.9
+hTTR,DTXSID30190948,"Perfluoro-1,4-diiodobutane",375-50-8,0.051,uM,% activity,6.8,5.1,7.3
+hTTR,DTXSID30190948,"Perfluoro-1,4-diiodobutane",375-50-8,0.114,uM,% activity,11.5,7.6,12.2
+hTTR,DTXSID30190948,"Perfluoro-1,4-diiodobutane",375-50-8,0.252,uM,% activity,13.1,12.9,15.6
+hTTR,DTXSID30190948,"Perfluoro-1,4-diiodobutane",375-50-8,0.561,uM,% activity,25.0,24.2,25.9
+hTTR,DTXSID30190948,"Perfluoro-1,4-diiodobutane",375-50-8,1.246,uM,% activity,32.2,29.6,35.7
+hTTR,DTXSID30190948,"Perfluoro-1,4-diiodobutane",375-50-8,2.768,uM,% activity,42.9,42.4,43.9
+hTTR,DTXSID30190948,"Perfluoro-1,4-diiodobutane",375-50-8,6.151,uM,% activity,60.0,57.7,62.5
+hTTR,DTXSID30190948,"Perfluoro-1,4-diiodobutane",375-50-8,13.669,uM,% activity,67.8,66.6,69.0
+hTTR,DTXSID30190948,"Perfluoro-1,4-diiodobutane",375-50-8,30.375,uM,% activity,82.3,76.8,82.6
+hTTR,DTXSID30190948,"Perfluoro-1,4-diiodobutane",375-50-8,67.5,uM,% activity,94.4,93.2,94.8
+hTTR,DTXSID30190948,"Perfluoro-1,4-diiodobutane",375-50-8,150.0,uM,% activity,97.8,97.1,97.8
+hTTR,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.023,uM,% activity,0.3,0.1,6.6
+hTTR,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.051,uM,% activity,8.0,1.7,21.7
+hTTR,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.114,uM,% activity,10.2,8.7,23.6
+hTTR,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.252,uM,% activity,23.6,20.4,23.8
+hTTR,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.561,uM,% activity,42.0,38.4,54.1
+hTTR,DTXSID3031860,Perfluorodecanoic acid,335-76-2,1.246,uM,% activity,68.9,67.0,78.5
+hTTR,DTXSID3031860,Perfluorodecanoic acid,335-76-2,2.768,uM,% activity,84.0,82.5,86.3
+hTTR,DTXSID3031860,Perfluorodecanoic acid,335-76-2,6.151,uM,% activity,94.4,93.2,95.3
+hTTR,DTXSID3031860,Perfluorodecanoic acid,335-76-2,13.669,uM,% activity,99.3,99.1,100.2
+hTTR,DTXSID3031860,Perfluorodecanoic acid,335-76-2,30.375,uM,% activity,100.7,100.7,101.9
+hTTR,DTXSID3031860,Perfluorodecanoic acid,335-76-2,67.5,uM,% activity,101.1,100.9,102.7
+hTTR,DTXSID3031860,Perfluorodecanoic acid,335-76-2,150.0,uM,% activity,101.1,100.9,102.6
+hTTR,DTXSID3031862,Perfluorohexanoic acid,307-24-4,0.023,uM,% activity,4.9,4.2,7.6
+hTTR,DTXSID3031862,Perfluorohexanoic acid,307-24-4,0.051,uM,% activity,6.0,5.3,6.4
+hTTR,DTXSID3031862,Perfluorohexanoic acid,307-24-4,0.114,uM,% activity,12.9,2.9,13.9
+hTTR,DTXSID3031862,Perfluorohexanoic acid,307-24-4,0.252,uM,% activity,16.7,15.6,16.7
+hTTR,DTXSID3031862,Perfluorohexanoic acid,307-24-4,0.561,uM,% activity,30.3,29.6,30.8
+hTTR,DTXSID3031862,Perfluorohexanoic acid,307-24-4,1.246,uM,% activity,48.8,46.8,48.9
+hTTR,DTXSID3031862,Perfluorohexanoic acid,307-24-4,2.768,uM,% activity,65.1,63.8,65.2
+hTTR,DTXSID3031862,Perfluorohexanoic acid,307-24-4,6.151,uM,% activity,79.4,70.9,80.7
+hTTR,DTXSID3031862,Perfluorohexanoic acid,307-24-4,13.669,uM,% activity,90.6,90.5,91.4
+hTTR,DTXSID3031862,Perfluorohexanoic acid,307-24-4,30.375,uM,% activity,95.6,95.3,96.6
+hTTR,DTXSID3031862,Perfluorohexanoic acid,307-24-4,67.5,uM,% activity,98.2,98.2,99.5
+hTTR,DTXSID3031862,Perfluorohexanoic acid,307-24-4,150.0,uM,% activity,99.3,99.2,100.8
+hTTR,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.022984175,uM,% activity,7.7,7.1,9.8
+hTTR,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.051075943,uM,% activity,12.7,12.0,14.2
+hTTR,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.113502096,uM,% activity,15.1,13.6,15.9
+hTTR,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.252226881,uM,% activity,20.3,-5.2,21.9
+hTTR,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.56050418,uM,% activity,54.1,52.7,57.0
+hTTR,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,1.245564844,uM,% activity,86.1,86.1,88.4
+hTTR,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,2.767921875,uM,% activity,97.9,97.5,98.6
+hTTR,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,6.1509375,uM,% activity,100.7,100.6,101.7
+hTTR,DTXSID3037707,Potassium perfluorobutanesulfonate,29420-49-3,0.023,uM,% activity,12.5,6.8,15.4
+hTTR,DTXSID3037707,Potassium perfluorobutanesulfonate,29420-49-3,0.051,uM,% activity,12.4,11.6,24.0
+hTTR,DTXSID3037707,Potassium perfluorobutanesulfonate,29420-49-3,0.114,uM,% activity,20.3,19.0,22.2
+hTTR,DTXSID3037707,Potassium perfluorobutanesulfonate,29420-49-3,0.252,uM,% activity,36.8,30.2,45.7
+hTTR,DTXSID3037707,Potassium perfluorobutanesulfonate,29420-49-3,0.561,uM,% activity,53.9,50.3,57.6
+hTTR,DTXSID3037707,Potassium perfluorobutanesulfonate,29420-49-3,1.246,uM,% activity,58.3,58.3,62.2
+hTTR,DTXSID3037707,Potassium perfluorobutanesulfonate,29420-49-3,2.768,uM,% activity,67.5,66.0,68.4
+hTTR,DTXSID3037707,Potassium perfluorobutanesulfonate,29420-49-3,6.151,uM,% activity,77.9,77.0,78.4
+hTTR,DTXSID3037707,Potassium perfluorobutanesulfonate,29420-49-3,13.669,uM,% activity,85.3,76.5,86.6
+hTTR,DTXSID3037707,Potassium perfluorobutanesulfonate,29420-49-3,30.375,uM,% activity,89.1,88.9,90.3
+hTTR,DTXSID3037707,Potassium perfluorobutanesulfonate,29420-49-3,67.5,uM,% activity,94.1,94.0,96.1
+hTTR,DTXSID3037707,Potassium perfluorobutanesulfonate,29420-49-3,150.0,uM,% activity,98.4,98.0,99.9
+hTTR,DTXSID3037709,Potassium perfluorohexanesulfonate,3871-99-6,0.022984175,uM,% activity,8.9,8.1,9.8
+hTTR,DTXSID3037709,Potassium perfluorohexanesulfonate,3871-99-6,0.051075943,uM,% activity,12.3,10.5,13.0
+hTTR,DTXSID3037709,Potassium perfluorohexanesulfonate,3871-99-6,0.113502096,uM,% activity,11.2,10.0,11.5
+hTTR,DTXSID3037709,Potassium perfluorohexanesulfonate,3871-99-6,0.252226881,uM,% activity,20.6,20.5,23.3
+hTTR,DTXSID3037709,Potassium perfluorohexanesulfonate,3871-99-6,0.56050418,uM,% activity,59.7,59.5,62.2
+hTTR,DTXSID3037709,Potassium perfluorohexanesulfonate,3871-99-6,1.245564844,uM,% activity,90.6,89.8,91.4
+hTTR,DTXSID3037709,Potassium perfluorohexanesulfonate,3871-99-6,2.767921875,uM,% activity,96.1,95.8,96.9
+hTTR,DTXSID3037709,Potassium perfluorohexanesulfonate,3871-99-6,6.1509375,uM,% activity,99.3,99.2,100.5
+hTTR,DTXSID30382063,"Perfluoro-3,6-dioxaheptanoic acid",151772-58-6,0.023,uM,% activity,1.5,-5.8,3.1
+hTTR,DTXSID30382063,"Perfluoro-3,6-dioxaheptanoic acid",151772-58-6,0.051,uM,% activity,1.9,-1.4,2.9
+hTTR,DTXSID30382063,"Perfluoro-3,6-dioxaheptanoic acid",151772-58-6,0.114,uM,% activity,4.6,2.6,4.7
+hTTR,DTXSID30382063,"Perfluoro-3,6-dioxaheptanoic acid",151772-58-6,0.252,uM,% activity,8.3,7.8,12.8
+hTTR,DTXSID30382063,"Perfluoro-3,6-dioxaheptanoic acid",151772-58-6,0.561,uM,% activity,16.2,15.6,16.8
+hTTR,DTXSID30382063,"Perfluoro-3,6-dioxaheptanoic acid",151772-58-6,1.246,uM,% activity,22.2,22.1,25.8
+hTTR,DTXSID30382063,"Perfluoro-3,6-dioxaheptanoic acid",151772-58-6,2.768,uM,% activity,44.3,43.5,49.3
+hTTR,DTXSID30382063,"Perfluoro-3,6-dioxaheptanoic acid",151772-58-6,6.151,uM,% activity,61.1,59.9,63.3
+hTTR,DTXSID30382063,"Perfluoro-3,6-dioxaheptanoic acid",151772-58-6,13.669,uM,% activity,79.9,79.5,80.7
+hTTR,DTXSID30382063,"Perfluoro-3,6-dioxaheptanoic acid",151772-58-6,30.375,uM,% activity,88.3,86.3,89.4
+hTTR,DTXSID30382063,"Perfluoro-3,6-dioxaheptanoic acid",151772-58-6,67.5,uM,% activity,94.1,93.9,94.4
+hTTR,DTXSID30382063,"Perfluoro-3,6-dioxaheptanoic acid",151772-58-6,150.0,uM,% activity,97.7,82.1,98.0
+hTTR,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.023,uM,% activity,7.5,5.6,13.4
+hTTR,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.051,uM,% activity,10.2,9.7,16.1
+hTTR,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.114,uM,% activity,26.1,25.9,28.9
+hTTR,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.252,uM,% activity,48.3,47.1,49.5
+hTTR,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.561,uM,% activity,76.4,74.8,78.0
+hTTR,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,1.246,uM,% activity,92.5,91.9,94.0
+hTTR,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,2.768,uM,% activity,96.7,94.3,98.2
+hTTR,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,6.151,uM,% activity,99.0,99.0,100.7
+hTTR,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,13.669,uM,% activity,100.1,100.1,101.7
+hTTR,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,30.375,uM,% activity,100.9,100.7,102.3
+hTTR,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,67.5,uM,% activity,101.3,100.8,103.0
+hTTR,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,150.0,uM,% activity,101.4,101.4,101.5
+hTTR,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,0.022984175,uM,% activity,5.7,4.9,7.5
+hTTR,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,0.051075943,uM,% activity,8.9,8.1,9.4
+hTTR,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,0.113502096,uM,% activity,9.2,9.0,10.5
+hTTR,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,0.252226881,uM,% activity,17.2,15.8,17.5
+hTTR,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,0.56050418,uM,% activity,44.8,42.5,45.9
+hTTR,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,1.245564844,uM,% activity,60.3,58.0,64.2
+hTTR,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,2.767921875,uM,% activity,88.7,88.4,88.9
+hTTR,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,6.1509375,uM,% activity,97.7,97.4,98.2
+hTTR,DTXSID30396867,"1H,1H,8H,8H-Perfluorooctane-1,8-diol",90177-96-1,0.023,uM,% activity,2.5,1.2,6.2
+hTTR,DTXSID30396867,"1H,1H,8H,8H-Perfluorooctane-1,8-diol",90177-96-1,0.051,uM,% activity,3.8,-5.9,6.0
+hTTR,DTXSID30396867,"1H,1H,8H,8H-Perfluorooctane-1,8-diol",90177-96-1,0.114,uM,% activity,8.0,4.9,8.6
+hTTR,DTXSID30396867,"1H,1H,8H,8H-Perfluorooctane-1,8-diol",90177-96-1,0.252,uM,% activity,10.1,9.3,18.9
+hTTR,DTXSID30396867,"1H,1H,8H,8H-Perfluorooctane-1,8-diol",90177-96-1,0.561,uM,% activity,19.2,17.4,19.9
+hTTR,DTXSID30396867,"1H,1H,8H,8H-Perfluorooctane-1,8-diol",90177-96-1,1.246,uM,% activity,25.5,25.3,27.2
+hTTR,DTXSID30396867,"1H,1H,8H,8H-Perfluorooctane-1,8-diol",90177-96-1,2.768,uM,% activity,32.2,30.9,32.4
+hTTR,DTXSID30396867,"1H,1H,8H,8H-Perfluorooctane-1,8-diol",90177-96-1,6.151,uM,% activity,47.8,47.2,49.0
+hTTR,DTXSID30396867,"1H,1H,8H,8H-Perfluorooctane-1,8-diol",90177-96-1,13.669,uM,% activity,64.1,63.9,64.7
+hTTR,DTXSID30396867,"1H,1H,8H,8H-Perfluorooctane-1,8-diol",90177-96-1,30.375,uM,% activity,72.4,72.0,73.0
+hTTR,DTXSID30396867,"1H,1H,8H,8H-Perfluorooctane-1,8-diol",90177-96-1,67.5,uM,% activity,85.4,84.5,87.1
+hTTR,DTXSID30396867,"1H,1H,8H,8H-Perfluorooctane-1,8-diol",90177-96-1,150.0,uM,% activity,94.9,94.8,96.5
+hTTR,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,0.00766,uM,% activity,2.3,-0.5,3.8
+hTTR,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,0.017,uM,% activity,2.2,2.2,2.2
+hTTR,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,0.0378,uM,% activity,5.1,3.9,6.1
+hTTR,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,0.084,uM,% activity,7.1,4.5,7.2
+hTTR,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,0.187,uM,% activity,9.8,7.5,10.0
+hTTR,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,0.415,uM,% activity,8.8,6.6,10.1
+hTTR,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,0.932,uM,% activity,11.1,10.8,17.0
+hTTR,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,2.05,uM,% activity,16.8,12.8,18.2
+hTTR,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,4.56,uM,% activity,41.9,39.7,44.2
+hTTR,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,10.125,uM,% activity,40.1,39.7,43.4
+hTTR,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,22.5,uM,% activity,69.1,66.1,70.5
+hTTR,DTXSID3059921,Perfluorotetradecanoic acid,376-06-7,50.0,uM,% activity,84.7,80.8,84.9
+hTTR,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.023,uM,% activity,1.7,-2.7,6.2
+hTTR,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.051,uM,% activity,0.8,-0.8,5.3
+hTTR,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.114,uM,% activity,1.6,1.0,7.9
+hTTR,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.252,uM,% activity,8.6,5.9,12.3
+hTTR,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.561,uM,% activity,18.0,3.0,22.9
+hTTR,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,1.246,uM,% activity,35.9,32.1,40.5
+hTTR,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,2.768,uM,% activity,55.6,54.2,57.7
+hTTR,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,6.151,uM,% activity,77.3,74.1,78.1
+hTTR,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,13.669,uM,% activity,85.7,84.9,87.4
+hTTR,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,30.375,uM,% activity,94.1,93.8,95.7
+hTTR,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,67.5,uM,% activity,98.1,97.7,99.5
+hTTR,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,150.0,uM,% activity,100.1,99.9,101.2
+hTTR,DTXSID3066215,(Heptafluorobutanoyl)pivaloylmethane,17587-22-3,0.023,uM,% activity,-0.9,-7.1,0.4
+hTTR,DTXSID3066215,(Heptafluorobutanoyl)pivaloylmethane,17587-22-3,0.051,uM,% activity,-1.1,-5.5,1.5
+hTTR,DTXSID3066215,(Heptafluorobutanoyl)pivaloylmethane,17587-22-3,0.114,uM,% activity,-0.7,-14.1,13.7
+hTTR,DTXSID3066215,(Heptafluorobutanoyl)pivaloylmethane,17587-22-3,0.252,uM,% activity,-5.4,-6.6,-4.1
+hTTR,DTXSID3066215,(Heptafluorobutanoyl)pivaloylmethane,17587-22-3,0.561,uM,% activity,-3.4,-3.9,-2.5
+hTTR,DTXSID3066215,(Heptafluorobutanoyl)pivaloylmethane,17587-22-3,1.246,uM,% activity,-5.5,-6.5,-3.1
+hTTR,DTXSID3066215,(Heptafluorobutanoyl)pivaloylmethane,17587-22-3,2.768,uM,% activity,-5.1,-5.2,-1.8
+hTTR,DTXSID3066215,(Heptafluorobutanoyl)pivaloylmethane,17587-22-3,6.151,uM,% activity,-5.9,-6.3,-2.4
+hTTR,DTXSID3066215,(Heptafluorobutanoyl)pivaloylmethane,17587-22-3,13.669,uM,% activity,-1.5,-3.8,-1.0
+hTTR,DTXSID3066215,(Heptafluorobutanoyl)pivaloylmethane,17587-22-3,30.375,uM,% activity,-1.1,-6.9,-0.3
+hTTR,DTXSID3066215,(Heptafluorobutanoyl)pivaloylmethane,17587-22-3,67.5,uM,% activity,1.9,-0.1,3.8
+hTTR,DTXSID3066215,(Heptafluorobutanoyl)pivaloylmethane,17587-22-3,150.0,uM,% activity,10.2,9.1,14.1
+hTTR,DTXSID30891564,4:2 Fluorotelomer sulfonic acid,757124-72-4,0.023,uM,% activity,5.1,2.3,6.3
+hTTR,DTXSID30891564,4:2 Fluorotelomer sulfonic acid,757124-72-4,0.051,uM,% activity,5.0,1.8,8.4
+hTTR,DTXSID30891564,4:2 Fluorotelomer sulfonic acid,757124-72-4,0.114,uM,% activity,10.6,6.8,12.6
+hTTR,DTXSID30891564,4:2 Fluorotelomer sulfonic acid,757124-72-4,0.252,uM,% activity,25.0,24.9,27.3
+hTTR,DTXSID30891564,4:2 Fluorotelomer sulfonic acid,757124-72-4,0.561,uM,% activity,23.9,23.5,27.6
+hTTR,DTXSID30891564,4:2 Fluorotelomer sulfonic acid,757124-72-4,1.246,uM,% activity,45.7,44.1,48.4
+hTTR,DTXSID30891564,4:2 Fluorotelomer sulfonic acid,757124-72-4,2.768,uM,% activity,53.8,53.3,55.0
+hTTR,DTXSID30891564,4:2 Fluorotelomer sulfonic acid,757124-72-4,6.151,uM,% activity,68.3,67.9,70.4
+hTTR,DTXSID30891564,4:2 Fluorotelomer sulfonic acid,757124-72-4,13.669,uM,% activity,72.3,71.6,73.3
+hTTR,DTXSID30891564,4:2 Fluorotelomer sulfonic acid,757124-72-4,30.375,uM,% activity,81.8,81.2,83.2
+hTTR,DTXSID30891564,4:2 Fluorotelomer sulfonic acid,757124-72-4,67.5,uM,% activity,92.4,92.3,92.5
+hTTR,DTXSID30891564,4:2 Fluorotelomer sulfonic acid,757124-72-4,150.0,uM,% activity,97.3,89.4,97.4
+hTTR,DTXSID40187142,Pentadecafluorooctanoyl chloride,335-64-8,0.023,uM,% activity,8.4,4.3,10.6
+hTTR,DTXSID40187142,Pentadecafluorooctanoyl chloride,335-64-8,0.051,uM,% activity,10.1,9.2,11.4
+hTTR,DTXSID40187142,Pentadecafluorooctanoyl chloride,335-64-8,0.114,uM,% activity,15.3,13.7,16.1
+hTTR,DTXSID40187142,Pentadecafluorooctanoyl chloride,335-64-8,0.252,uM,% activity,22.3,20.1,24.5
+hTTR,DTXSID40187142,Pentadecafluorooctanoyl chloride,335-64-8,0.561,uM,% activity,46.1,42.7,49.3
+hTTR,DTXSID40187142,Pentadecafluorooctanoyl chloride,335-64-8,1.246,uM,% activity,76.0,73.0,76.5
+hTTR,DTXSID40187142,Pentadecafluorooctanoyl chloride,335-64-8,2.768,uM,% activity,91.5,91.0,91.6
+hTTR,DTXSID40187142,Pentadecafluorooctanoyl chloride,335-64-8,6.151,uM,% activity,97.1,96.7,97.3
+hTTR,DTXSID40187142,Pentadecafluorooctanoyl chloride,335-64-8,13.669,uM,% activity,99.3,98.7,99.8
+hTTR,DTXSID40187142,Pentadecafluorooctanoyl chloride,335-64-8,30.375,uM,% activity,100.0,99.9,100.4
+hTTR,DTXSID40187142,Pentadecafluorooctanoyl chloride,335-64-8,67.5,uM,% activity,100.6,100.2,100.9
+hTTR,DTXSID40187142,Pentadecafluorooctanoyl chloride,335-64-8,150.0,uM,% activity,100.5,99.6,101.4
+hTTR,DTXSID40380257,3-(Perfluoroisopropyl)-2-propenoic acid,243139-64-2,0.023,uM,% activity,3.8,2.8,7.8
+hTTR,DTXSID40380257,3-(Perfluoroisopropyl)-2-propenoic acid,243139-64-2,0.051,uM,% activity,0.4,-2.7,1.0
+hTTR,DTXSID40380257,3-(Perfluoroisopropyl)-2-propenoic acid,243139-64-2,0.114,uM,% activity,-0.9,-1.5,0.1
+hTTR,DTXSID40380257,3-(Perfluoroisopropyl)-2-propenoic acid,243139-64-2,0.252,uM,% activity,3.8,3.2,4.5
+hTTR,DTXSID40380257,3-(Perfluoroisopropyl)-2-propenoic acid,243139-64-2,0.561,uM,% activity,3.0,1.3,4.5
+hTTR,DTXSID40380257,3-(Perfluoroisopropyl)-2-propenoic acid,243139-64-2,1.246,uM,% activity,10.2,9.3,12.5
+hTTR,DTXSID40380257,3-(Perfluoroisopropyl)-2-propenoic acid,243139-64-2,2.768,uM,% activity,20.4,18.7,20.5
+hTTR,DTXSID40380257,3-(Perfluoroisopropyl)-2-propenoic acid,243139-64-2,6.151,uM,% activity,40.4,39.0,41.2
+hTTR,DTXSID40380257,3-(Perfluoroisopropyl)-2-propenoic acid,243139-64-2,13.669,uM,% activity,59.1,58.2,59.9
+hTTR,DTXSID40380257,3-(Perfluoroisopropyl)-2-propenoic acid,243139-64-2,30.375,uM,% activity,74.2,72.8,74.4
+hTTR,DTXSID40380257,3-(Perfluoroisopropyl)-2-propenoic acid,243139-64-2,67.5,uM,% activity,86.6,86.2,87.4
+hTTR,DTXSID40380257,3-(Perfluoroisopropyl)-2-propenoic acid,243139-64-2,150.0,uM,% activity,93.4,93.4,94.8
+hTTR,DTXSID4059833,Octafluoroadipic acid,336-08-3,0.023,uM,% activity,-1.8,-2.8,-0.5
+hTTR,DTXSID4059833,Octafluoroadipic acid,336-08-3,0.051,uM,% activity,0.5,0.4,1.3
+hTTR,DTXSID4059833,Octafluoroadipic acid,336-08-3,0.114,uM,% activity,2.9,1.1,3.3
+hTTR,DTXSID4059833,Octafluoroadipic acid,336-08-3,0.252,uM,% activity,8.2,6.7,8.5
+hTTR,DTXSID4059833,Octafluoroadipic acid,336-08-3,0.561,uM,% activity,15.4,14.0,16.6
+hTTR,DTXSID4059833,Octafluoroadipic acid,336-08-3,1.246,uM,% activity,22.6,21.2,23.7
+hTTR,DTXSID4059833,Octafluoroadipic acid,336-08-3,2.768,uM,% activity,31.2,24.8,33.4
+hTTR,DTXSID4059833,Octafluoroadipic acid,336-08-3,6.151,uM,% activity,42.5,32.6,42.6
+hTTR,DTXSID4059833,Octafluoroadipic acid,336-08-3,13.669,uM,% activity,51.9,49.7,52.2
+hTTR,DTXSID4059833,Octafluoroadipic acid,336-08-3,30.375,uM,% activity,62.4,61.4,64.4
+hTTR,DTXSID4059833,Octafluoroadipic acid,336-08-3,67.5,uM,% activity,69.3,64.9,70.4
+hTTR,DTXSID4059833,Octafluoroadipic acid,336-08-3,150.0,uM,% activity,74.3,74.3,74.5
+hTTR,DTXSID4059916,Perfluorobutanoic acid,375-22-4,0.023,uM,% activity,3.8,-5.1,9.1
+hTTR,DTXSID4059916,Perfluorobutanoic acid,375-22-4,0.051,uM,% activity,8.2,3.7,12.7
+hTTR,DTXSID4059916,Perfluorobutanoic acid,375-22-4,0.114,uM,% activity,7.7,-4.1,16.8
+hTTR,DTXSID4059916,Perfluorobutanoic acid,375-22-4,0.252,uM,% activity,9.0,-4.4,14.2
+hTTR,DTXSID4059916,Perfluorobutanoic acid,375-22-4,0.561,uM,% activity,8.3,-2.9,13.2
+hTTR,DTXSID4059916,Perfluorobutanoic acid,375-22-4,1.246,uM,% activity,8.0,0.6,16.4
+hTTR,DTXSID4059916,Perfluorobutanoic acid,375-22-4,2.768,uM,% activity,7.6,-6.9,15.5
+hTTR,DTXSID4059916,Perfluorobutanoic acid,375-22-4,6.151,uM,% activity,15.0,8.3,21.5
+hTTR,DTXSID4059916,Perfluorobutanoic acid,375-22-4,13.669,uM,% activity,13.0,12.5,22.4
+hTTR,DTXSID4059916,Perfluorobutanoic acid,375-22-4,30.375,uM,% activity,18.9,16.4,26.5
+hTTR,DTXSID4059916,Perfluorobutanoic acid,375-22-4,67.5,uM,% activity,39.7,39.6,43.8
+hTTR,DTXSID4059916,Perfluorobutanoic acid,375-22-4,150.0,uM,% activity,54.0,53.6,57.6
+hTTR,DTXSID40880025,Sodium perfluorooctanoate,335-95-5,0.00465,uM,% activity,2.7,2.5,3.2
+hTTR,DTXSID40880025,Sodium perfluorooctanoate,335-95-5,0.0103,uM,% activity,4.0,2.4,5.6
+hTTR,DTXSID40880025,Sodium perfluorooctanoate,335-95-5,0.023,uM,% activity,6.0,4.2,8.6
+hTTR,DTXSID40880025,Sodium perfluorooctanoate,335-95-5,0.051,uM,% activity,7.3,5.0,9.1
+hTTR,DTXSID40880025,Sodium perfluorooctanoate,335-95-5,0.114,uM,% activity,11.6,10.3,13.1
+hTTR,DTXSID40880025,Sodium perfluorooctanoate,335-95-5,0.252,uM,% activity,19.4,16.9,20.8
+hTTR,DTXSID40880025,Sodium perfluorooctanoate,335-95-5,0.561,uM,% activity,43.5,42.4,46.8
+hTTR,DTXSID40880025,Sodium perfluorooctanoate,335-95-5,1.246,uM,% activity,80.3,79.3,80.3
+hTTR,DTXSID40880025,Sodium perfluorooctanoate,335-95-5,2.768,uM,% activity,92.3,91.7,92.9
+hTTR,DTXSID40880025,Sodium perfluorooctanoate,335-95-5,6.151,uM,% activity,97.5,97.2,97.6
+hTTR,DTXSID40880025,Sodium perfluorooctanoate,335-95-5,13.669,uM,% activity,99.1,98.9,99.7
+hTTR,DTXSID40880025,Sodium perfluorooctanoate,335-95-5,30.375,uM,% activity,100.4,100.1,100.6
+hTTR,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,0.00465,uM,% activity,3.9,-1.2,4.0
+hTTR,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,0.0103,uM,% activity,4.1,1.2,4.4
+hTTR,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,0.023,uM,% activity,4.7,4.0,7.0
+hTTR,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,0.051,uM,% activity,7.5,5.8,9.2
+hTTR,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,0.114,uM,% activity,14.3,11.6,15.2
+hTTR,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,0.252,uM,% activity,24.1,23.4,25.0
+hTTR,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,0.561,uM,% activity,52.0,48.7,54.0
+hTTR,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,1.246,uM,% activity,83.1,82.3,83.9
+hTTR,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,2.768,uM,% activity,92.6,91.9,93.0
+hTTR,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,6.151,uM,% activity,97.3,97.0,98.0
+hTTR,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,13.669,uM,% activity,99.0,98.9,99.2
+hTTR,DTXSID50226894,9-H-Perfluorononanoic acid,76-21-1,30.375,uM,% activity,100.1,99.8,100.5
+hTTR,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,0.023,uM,% activity,-0.5,-1.0,0.1
+hTTR,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,0.051,uM,% activity,-2.8,-2.9,0.9
+hTTR,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,0.114,uM,% activity,0.3,-6.7,0.6
+hTTR,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,0.252,uM,% activity,3.0,0.7,4.4
+hTTR,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,0.561,uM,% activity,3.4,0.1,6.2
+hTTR,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,1.246,uM,% activity,4.3,1.3,5.0
+hTTR,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,2.768,uM,% activity,2.3,0.6,5.2
+hTTR,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,6.151,uM,% activity,7.8,6.6,9.0
+hTTR,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,13.669,uM,% activity,16.9,14.6,18.3
+hTTR,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,30.375,uM,% activity,25.7,25.0,26.4
+hTTR,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,67.5,uM,% activity,49.5,47.2,49.9
+hTTR,DTXSID5027140,Perfluorooctanesulfonyl fluoride,307-35-7,150.0,uM,% activity,81.3,80.7,81.7
+hTTR,DTXSID5030030,Perfluorobutanesulfonic acid,375-73-5,0.023,uM,% activity,15.3,15.1,16.3
+hTTR,DTXSID5030030,Perfluorobutanesulfonic acid,375-73-5,0.051,uM,% activity,13.2,10.8,15.0
+hTTR,DTXSID5030030,Perfluorobutanesulfonic acid,375-73-5,0.114,uM,% activity,21.5,20.1,23.5
+hTTR,DTXSID5030030,Perfluorobutanesulfonic acid,375-73-5,0.252,uM,% activity,34.5,32.5,34.6
+hTTR,DTXSID5030030,Perfluorobutanesulfonic acid,375-73-5,0.561,uM,% activity,46.3,44.2,46.6
+hTTR,DTXSID5030030,Perfluorobutanesulfonic acid,375-73-5,1.246,uM,% activity,58.8,58.2,61.1
+hTTR,DTXSID5030030,Perfluorobutanesulfonic acid,375-73-5,2.768,uM,% activity,67.6,67.1,70.4
+hTTR,DTXSID5030030,Perfluorobutanesulfonic acid,375-73-5,6.151,uM,% activity,79.8,79.7,81.2
+hTTR,DTXSID5030030,Perfluorobutanesulfonic acid,375-73-5,13.669,uM,% activity,84.0,82.6,84.2
+hTTR,DTXSID5030030,Perfluorobutanesulfonic acid,375-73-5,30.375,uM,% activity,87.4,86.6,88.0
+hTTR,DTXSID5030030,Perfluorobutanesulfonic acid,375-73-5,67.5,uM,% activity,95.4,95.0,95.8
+hTTR,DTXSID5030030,Perfluorobutanesulfonic acid,375-73-5,150.0,uM,% activity,98.5,98.5,99.3
+hTTR,DTXSID50369896,"1H,1H,10H,10H-Perfluorodecane-1,10-diol",754-96-1,0.023,uM,% activity,1.9,0.6,4.9
+hTTR,DTXSID50369896,"1H,1H,10H,10H-Perfluorodecane-1,10-diol",754-96-1,0.051,uM,% activity,3.1,0.8,4.7
+hTTR,DTXSID50369896,"1H,1H,10H,10H-Perfluorodecane-1,10-diol",754-96-1,0.114,uM,% activity,0.2,-0.4,4.6
+hTTR,DTXSID50369896,"1H,1H,10H,10H-Perfluorodecane-1,10-diol",754-96-1,0.252,uM,% activity,6.4,3.4,7.9
+hTTR,DTXSID50369896,"1H,1H,10H,10H-Perfluorodecane-1,10-diol",754-96-1,0.561,uM,% activity,9.7,7.7,11.4
+hTTR,DTXSID50369896,"1H,1H,10H,10H-Perfluorodecane-1,10-diol",754-96-1,1.246,uM,% activity,32.6,28.1,33.3
+hTTR,DTXSID50369896,"1H,1H,10H,10H-Perfluorodecane-1,10-diol",754-96-1,2.768,uM,% activity,45.1,40.4,45.1
+hTTR,DTXSID50369896,"1H,1H,10H,10H-Perfluorodecane-1,10-diol",754-96-1,6.151,uM,% activity,74.7,74.3,75.2
+hTTR,DTXSID50369896,"1H,1H,10H,10H-Perfluorodecane-1,10-diol",754-96-1,13.669,uM,% activity,89.7,89.6,90.2
+hTTR,DTXSID50369896,"1H,1H,10H,10H-Perfluorodecane-1,10-diol",754-96-1,30.375,uM,% activity,96.5,96.4,97.0
+hTTR,DTXSID50369896,"1H,1H,10H,10H-Perfluorodecane-1,10-diol",754-96-1,67.5,uM,% activity,98.3,98.0,98.4
+hTTR,DTXSID50369896,"1H,1H,10H,10H-Perfluorodecane-1,10-diol",754-96-1,150.0,uM,% activity,99.6,99.5,100.0
+hTTR,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.051075943,uM,% activity,7.0,6.1,10.1
+hTTR,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.113502096,uM,% activity,8.9,7.1,10.6
+hTTR,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.252226881,uM,% activity,12.8,12.5,14.2
+hTTR,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.56050418,uM,% activity,35.8,34.8,36.2
+hTTR,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,1.245564844,uM,% activity,54.8,54.6,54.9
+hTTR,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,2.767921875,uM,% activity,74.3,73.7,74.3
+hTTR,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,6.1509375,uM,% activity,91.4,91.0,92.3
+hTTR,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,13.66875,uM,% activity,95.9,95.9,96.4
+hTTR,DTXSID50379814,Perfluoro(2-ethoxyethane)sulfonic acid,113507-82-7,0.023,uM,% activity,4.1,2.2,5.3
+hTTR,DTXSID50379814,Perfluoro(2-ethoxyethane)sulfonic acid,113507-82-7,0.051,uM,% activity,3.9,3.6,5.8
+hTTR,DTXSID50379814,Perfluoro(2-ethoxyethane)sulfonic acid,113507-82-7,0.114,uM,% activity,7.0,2.7,8.6
+hTTR,DTXSID50379814,Perfluoro(2-ethoxyethane)sulfonic acid,113507-82-7,0.252,uM,% activity,7.7,7.0,10.6
+hTTR,DTXSID50379814,Perfluoro(2-ethoxyethane)sulfonic acid,113507-82-7,0.561,uM,% activity,19.4,17.2,20.3
+hTTR,DTXSID50379814,Perfluoro(2-ethoxyethane)sulfonic acid,113507-82-7,1.246,uM,% activity,32.7,31.8,33.2
+hTTR,DTXSID50379814,Perfluoro(2-ethoxyethane)sulfonic acid,113507-82-7,2.768,uM,% activity,57.8,55.9,59.1
+hTTR,DTXSID50379814,Perfluoro(2-ethoxyethane)sulfonic acid,113507-82-7,6.151,uM,% activity,81.8,80.4,86.3
+hTTR,DTXSID50379814,Perfluoro(2-ethoxyethane)sulfonic acid,113507-82-7,13.669,uM,% activity,88.2,78.7,88.3
+hTTR,DTXSID50379814,Perfluoro(2-ethoxyethane)sulfonic acid,113507-82-7,30.375,uM,% activity,95.1,95.1,95.3
+hTTR,DTXSID50379814,Perfluoro(2-ethoxyethane)sulfonic acid,113507-82-7,67.5,uM,% activity,97.9,97.7,99.0
+hTTR,DTXSID50379814,Perfluoro(2-ethoxyethane)sulfonic acid,113507-82-7,150.0,uM,% activity,99.7,99.6,100.0
+hTTR,DTXSID50381073,"Perfluoro-3,6-dioxadecanoic acid",137780-69-9,0.0153,uM,% activity,3.7,2.2,4.8
+hTTR,DTXSID50381073,"Perfluoro-3,6-dioxadecanoic acid",137780-69-9,0.0341,uM,% activity,5.3,1.8,6.3
+hTTR,DTXSID50381073,"Perfluoro-3,6-dioxadecanoic acid",137780-69-9,0.0757,uM,% activity,6.1,-8.4,10.4
+hTTR,DTXSID50381073,"Perfluoro-3,6-dioxadecanoic acid",137780-69-9,0.168,uM,% activity,12.5,9.8,12.6
+hTTR,DTXSID50381073,"Perfluoro-3,6-dioxadecanoic acid",137780-69-9,0.374,uM,% activity,27.1,24.4,27.8
+hTTR,DTXSID50381073,"Perfluoro-3,6-dioxadecanoic acid",137780-69-9,0.83,uM,% activity,60.3,55.5,65.1
+hTTR,DTXSID50381073,"Perfluoro-3,6-dioxadecanoic acid",137780-69-9,1.845,uM,% activity,81.6,79.9,83.0
+hTTR,DTXSID50381073,"Perfluoro-3,6-dioxadecanoic acid",137780-69-9,4.1,uM,% activity,94.8,94.2,95.1
+hTTR,DTXSID50381073,"Perfluoro-3,6-dioxadecanoic acid",137780-69-9,9.113,uM,% activity,97.9,97.8,97.9
+hTTR,DTXSID50381073,"Perfluoro-3,6-dioxadecanoic acid",137780-69-9,20.25,uM,% activity,100.3,100.2,100.6
+hTTR,DTXSID50381073,"Perfluoro-3,6-dioxadecanoic acid",137780-69-9,45.0,uM,% activity,101.0,100.8,101.4
+hTTR,DTXSID50381073,"Perfluoro-3,6-dioxadecanoic acid",137780-69-9,100.0,uM,% activity,101.2,101.1,101.3
+hTTR,DTXSID50441560,"Methyl 2H,2H,3H,3H-perfluoroheptanoate",132424-36-3,0.023,uM,% activity,2.6,1.2,6.9
+hTTR,DTXSID50441560,"Methyl 2H,2H,3H,3H-perfluoroheptanoate",132424-36-3,0.051,uM,% activity,4.2,1.9,7.6
+hTTR,DTXSID50441560,"Methyl 2H,2H,3H,3H-perfluoroheptanoate",132424-36-3,0.114,uM,% activity,3.1,2.7,6.5
+hTTR,DTXSID50441560,"Methyl 2H,2H,3H,3H-perfluoroheptanoate",132424-36-3,0.252,uM,% activity,4.3,2.8,6.9
+hTTR,DTXSID50441560,"Methyl 2H,2H,3H,3H-perfluoroheptanoate",132424-36-3,0.561,uM,% activity,5.1,4.5,5.5
+hTTR,DTXSID50441560,"Methyl 2H,2H,3H,3H-perfluoroheptanoate",132424-36-3,1.246,uM,% activity,4.2,1.7,6.2
+hTTR,DTXSID50441560,"Methyl 2H,2H,3H,3H-perfluoroheptanoate",132424-36-3,2.768,uM,% activity,5.8,3.0,6.8
+hTTR,DTXSID50441560,"Methyl 2H,2H,3H,3H-perfluoroheptanoate",132424-36-3,6.151,uM,% activity,4.3,3.1,6.7
+hTTR,DTXSID50441560,"Methyl 2H,2H,3H,3H-perfluoroheptanoate",132424-36-3,13.669,uM,% activity,8.4,7.8,8.7
+hTTR,DTXSID50441560,"Methyl 2H,2H,3H,3H-perfluoroheptanoate",132424-36-3,30.375,uM,% activity,9.1,9.1,12.4
+hTTR,DTXSID50441560,"Methyl 2H,2H,3H,3H-perfluoroheptanoate",132424-36-3,67.5,uM,% activity,19.1,17.7,19.2
+hTTR,DTXSID50441560,"Methyl 2H,2H,3H,3H-perfluoroheptanoate",132424-36-3,150.0,uM,% activity,34.8,34.3,34.8
+hTTR,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,0.023,uM,% activity,11.3,9.0,11.7
+hTTR,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,0.051,uM,% activity,13.8,13.0,17.1
+hTTR,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,0.114,uM,% activity,29.2,26.4,30.7
+hTTR,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,0.252,uM,% activity,46.2,44.1,46.5
+hTTR,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,0.561,uM,% activity,56.3,55.5,56.7
+hTTR,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,1.246,uM,% activity,77.8,77.4,78.6
+hTTR,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,2.768,uM,% activity,89.0,88.2,89.5
+hTTR,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,6.151,uM,% activity,94.2,94.1,94.4
+hTTR,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,13.669,uM,% activity,98.3,98.0,98.9
+hTTR,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,30.375,uM,% activity,99.7,99.7,99.8
+hTTR,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,67.5,uM,% activity,100.9,99.9,101.1
+hTTR,DTXSID50469320,Perfluorohexanesulfonamide,41997-13-1,150.0,uM,% activity,101.5,101.5,101.6
+hTTR,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,0.023,uM,% activity,12.3,10.3,12.7
+hTTR,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,0.051,uM,% activity,12.3,9.9,12.8
+hTTR,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,0.114,uM,% activity,22.8,21.4,24.6
+hTTR,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,0.252,uM,% activity,44.3,42.6,45.0
+hTTR,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,0.561,uM,% activity,51.1,49.1,53.3
+hTTR,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,1.246,uM,% activity,72.9,72.0,73.8
+hTTR,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,2.768,uM,% activity,75.9,75.2,78.4
+hTTR,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,6.151,uM,% activity,84.7,83.3,85.2
+hTTR,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,13.669,uM,% activity,88.6,87.5,88.7
+hTTR,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,30.375,uM,% activity,90.5,89.6,91.1
+hTTR,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,67.5,uM,% activity,96.0,94.7,96.1
+hTTR,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,150.0,uM,% activity,98.4,97.1,98.8
+hTTR,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.023,uM,% activity,2.0,1.8,3.2
+hTTR,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.051,uM,% activity,3.9,2.1,13.1
+hTTR,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.114,uM,% activity,9.0,8.0,10.8
+hTTR,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.252,uM,% activity,13.7,12.0,14.6
+hTTR,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.561,uM,% activity,30.6,27.9,32.4
+hTTR,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,1.246,uM,% activity,61.5,56.3,62.2
+hTTR,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,2.768,uM,% activity,78.5,75.6,79.4
+hTTR,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,6.151,uM,% activity,94.7,94.1,95.3
+hTTR,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,13.669,uM,% activity,99.1,98.8,99.2
+hTTR,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,30.375,uM,% activity,101.1,100.9,101.4
+hTTR,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,67.5,uM,% activity,101.5,101.4,101.6
+hTTR,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,150.0,uM,% activity,101.2,101.0,101.5
+hTTR,DTXSID50892417,4H-Perfluorobutanoic acid,679-12-9,0.023,uM,% activity,5.0,-1.7,8.0
+hTTR,DTXSID50892417,4H-Perfluorobutanoic acid,679-12-9,0.051,uM,% activity,8.8,-0.4,13.5
+hTTR,DTXSID50892417,4H-Perfluorobutanoic acid,679-12-9,0.114,uM,% activity,7.3,0.3,17.8
+hTTR,DTXSID50892417,4H-Perfluorobutanoic acid,679-12-9,0.252,uM,% activity,9.9,3.5,15.6
+hTTR,DTXSID50892417,4H-Perfluorobutanoic acid,679-12-9,0.561,uM,% activity,15.0,7.7,18.6
+hTTR,DTXSID50892417,4H-Perfluorobutanoic acid,679-12-9,1.246,uM,% activity,17.0,11.5,23.2
+hTTR,DTXSID50892417,4H-Perfluorobutanoic acid,679-12-9,2.768,uM,% activity,17.9,12.6,25.6
+hTTR,DTXSID50892417,4H-Perfluorobutanoic acid,679-12-9,6.151,uM,% activity,28.4,22.6,32.6
+hTTR,DTXSID50892417,4H-Perfluorobutanoic acid,679-12-9,13.669,uM,% activity,34.3,30.7,38.2
+hTTR,DTXSID50892417,4H-Perfluorobutanoic acid,679-12-9,30.375,uM,% activity,44.0,41.6,46.3
+hTTR,DTXSID50892417,4H-Perfluorobutanoic acid,679-12-9,67.5,uM,% activity,59.3,57.2,62.0
+hTTR,DTXSID50892417,4H-Perfluorobutanoic acid,679-12-9,150.0,uM,% activity,68.1,67.9,69.2
+hTTR,DTXSID60195123,Perfluorooctanamide,423-54-1,0.023,uM,% activity,-2.1,-4.8,0.5
+hTTR,DTXSID60195123,Perfluorooctanamide,423-54-1,0.051,uM,% activity,1.9,-2.0,2.0
+hTTR,DTXSID60195123,Perfluorooctanamide,423-54-1,0.114,uM,% activity,1.2,-1.3,1.2
+hTTR,DTXSID60195123,Perfluorooctanamide,423-54-1,0.252,uM,% activity,2.6,1.5,3.7
+hTTR,DTXSID60195123,Perfluorooctanamide,423-54-1,0.561,uM,% activity,6.8,4.9,10.1
+hTTR,DTXSID60195123,Perfluorooctanamide,423-54-1,1.246,uM,% activity,12.9,11.5,13.6
+hTTR,DTXSID60195123,Perfluorooctanamide,423-54-1,2.768,uM,% activity,30.0,28.8,30.6
+hTTR,DTXSID60195123,Perfluorooctanamide,423-54-1,6.151,uM,% activity,51.3,50.9,52.5
+hTTR,DTXSID60195123,Perfluorooctanamide,423-54-1,13.669,uM,% activity,76.6,75.9,76.9
+hTTR,DTXSID60195123,Perfluorooctanamide,423-54-1,30.375,uM,% activity,91.2,91.2,91.3
+hTTR,DTXSID60195123,Perfluorooctanamide,423-54-1,67.5,uM,% activity,96.3,96.2,96.7
+hTTR,DTXSID60195123,Perfluorooctanamide,423-54-1,150.0,uM,% activity,98.7,98.5,99.3
+hTTR,DTXSID60238701,Perfluoropinacol,918-21-8,0.023,uM,% activity,1.8,-1.8,3.5
+hTTR,DTXSID60238701,Perfluoropinacol,918-21-8,0.051,uM,% activity,3.2,2.2,6.7
+hTTR,DTXSID60238701,Perfluoropinacol,918-21-8,0.114,uM,% activity,6.4,6.2,7.7
+hTTR,DTXSID60238701,Perfluoropinacol,918-21-8,0.252,uM,% activity,10.1,9.7,12.9
+hTTR,DTXSID60238701,Perfluoropinacol,918-21-8,0.561,uM,% activity,14.9,14.3,15.1
+hTTR,DTXSID60238701,Perfluoropinacol,918-21-8,1.246,uM,% activity,22.5,19.3,23.3
+hTTR,DTXSID60238701,Perfluoropinacol,918-21-8,2.768,uM,% activity,35.1,29.4,55.3
+hTTR,DTXSID60238701,Perfluoropinacol,918-21-8,6.151,uM,% activity,52.1,45.6,54.9
+hTTR,DTXSID60238701,Perfluoropinacol,918-21-8,13.669,uM,% activity,58.9,57.0,60.8
+hTTR,DTXSID60238701,Perfluoropinacol,918-21-8,30.375,uM,% activity,71.2,69.1,71.3
+hTTR,DTXSID60238701,Perfluoropinacol,918-21-8,67.5,uM,% activity,84.9,83.7,85.4
+hTTR,DTXSID60238701,Perfluoropinacol,918-21-8,150.0,uM,% activity,92.2,91.4,92.2
+hTTR,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,0.023,uM,% activity,0.2,-15.1,2.5
+hTTR,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,0.051,uM,% activity,2.8,2.4,10.0
+hTTR,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,0.114,uM,% activity,7.5,7.0,8.6
+hTTR,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,0.252,uM,% activity,20.6,20.6,21.4
+hTTR,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,0.561,uM,% activity,31.1,27.1,31.1
+hTTR,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,1.246,uM,% activity,47.5,46.1,47.7
+hTTR,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,2.768,uM,% activity,63.2,62.6,63.9
+hTTR,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,6.151,uM,% activity,76.8,76.2,77.3
+hTTR,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,13.669,uM,% activity,86.2,82.6,86.8
+hTTR,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,30.375,uM,% activity,91.3,91.3,91.4
+hTTR,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,67.5,uM,% activity,95.4,95.3,95.8
+hTTR,DTXSID60380390,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,150.0,uM,% activity,98.2,92.1,98.6
+hTTR,DTXSID60500450,Perfluoro(4-methoxybutanoic) acid,863090-89-5,0.023,uM,% activity,3.9,3.1,6.8
+hTTR,DTXSID60500450,Perfluoro(4-methoxybutanoic) acid,863090-89-5,0.051,uM,% activity,7.3,4.7,7.4
+hTTR,DTXSID60500450,Perfluoro(4-methoxybutanoic) acid,863090-89-5,0.114,uM,% activity,9.4,8.3,9.4
+hTTR,DTXSID60500450,Perfluoro(4-methoxybutanoic) acid,863090-89-5,0.252,uM,% activity,13.2,12.1,13.6
+hTTR,DTXSID60500450,Perfluoro(4-methoxybutanoic) acid,863090-89-5,0.561,uM,% activity,18.4,17.5,19.1
+hTTR,DTXSID60500450,Perfluoro(4-methoxybutanoic) acid,863090-89-5,1.246,uM,% activity,27.0,25.1,27.9
+hTTR,DTXSID60500450,Perfluoro(4-methoxybutanoic) acid,863090-89-5,2.768,uM,% activity,40.9,39.0,42.3
+hTTR,DTXSID60500450,Perfluoro(4-methoxybutanoic) acid,863090-89-5,6.151,uM,% activity,53.3,50.0,54.1
+hTTR,DTXSID60500450,Perfluoro(4-methoxybutanoic) acid,863090-89-5,13.669,uM,% activity,71.7,71.6,72.0
+hTTR,DTXSID60500450,Perfluoro(4-methoxybutanoic) acid,863090-89-5,30.375,uM,% activity,82.6,82.1,83.3
+hTTR,DTXSID60500450,Perfluoro(4-methoxybutanoic) acid,863090-89-5,67.5,uM,% activity,91.9,91.5,92.4
+hTTR,DTXSID60500450,Perfluoro(4-methoxybutanoic) acid,863090-89-5,150.0,uM,% activity,96.1,95.9,96.5
+hTTR,DTXSID6062599,Perfluoropentanoic acid,2706-90-3,0.023,uM,% activity,-3.2,-6.4,-2.1
+hTTR,DTXSID6062599,Perfluoropentanoic acid,2706-90-3,0.051,uM,% activity,-3.3,-5.0,-3.1
+hTTR,DTXSID6062599,Perfluoropentanoic acid,2706-90-3,0.114,uM,% activity,2.6,-2.9,4.0
+hTTR,DTXSID6062599,Perfluoropentanoic acid,2706-90-3,0.252,uM,% activity,2.2,-2.6,3.7
+hTTR,DTXSID6062599,Perfluoropentanoic acid,2706-90-3,0.561,uM,% activity,4.5,1.4,6.4
+hTTR,DTXSID6062599,Perfluoropentanoic acid,2706-90-3,1.246,uM,% activity,14.0,11.5,14.8
+hTTR,DTXSID6062599,Perfluoropentanoic acid,2706-90-3,2.768,uM,% activity,22.4,21.3,23.0
+hTTR,DTXSID6062599,Perfluoropentanoic acid,2706-90-3,6.151,uM,% activity,37.8,37.1,38.4
+hTTR,DTXSID6062599,Perfluoropentanoic acid,2706-90-3,13.669,uM,% activity,56.4,55.9,57.1
+hTTR,DTXSID6062599,Perfluoropentanoic acid,2706-90-3,30.375,uM,% activity,73.6,73.3,74.1
+hTTR,DTXSID6062599,Perfluoropentanoic acid,2706-90-3,67.5,uM,% activity,86.0,85.6,86.2
+hTTR,DTXSID6062599,Perfluoropentanoic acid,2706-90-3,150.0,uM,% activity,92.4,92.4,92.7
+hTTR,DTXSID60663110,Perfluoro-4-isopropoxybutanoic acid,801212-59-9,0.023,uM,% activity,6.2,4.5,9.8
+hTTR,DTXSID60663110,Perfluoro-4-isopropoxybutanoic acid,801212-59-9,0.051,uM,% activity,9.9,9.5,14.1
+hTTR,DTXSID60663110,Perfluoro-4-isopropoxybutanoic acid,801212-59-9,0.114,uM,% activity,22.4,21.2,33.2
+hTTR,DTXSID60663110,Perfluoro-4-isopropoxybutanoic acid,801212-59-9,0.252,uM,% activity,37.4,36.0,38.7
+hTTR,DTXSID60663110,Perfluoro-4-isopropoxybutanoic acid,801212-59-9,0.561,uM,% activity,66.5,66.0,67.1
+hTTR,DTXSID60663110,Perfluoro-4-isopropoxybutanoic acid,801212-59-9,1.246,uM,% activity,85.2,85.0,86.8
+hTTR,DTXSID60663110,Perfluoro-4-isopropoxybutanoic acid,801212-59-9,2.768,uM,% activity,92.7,92.6,94.5
+hTTR,DTXSID60663110,Perfluoro-4-isopropoxybutanoic acid,801212-59-9,6.151,uM,% activity,96.7,96.7,97.8
+hTTR,DTXSID60663110,Perfluoro-4-isopropoxybutanoic acid,801212-59-9,13.669,uM,% activity,98.6,98.6,99.5
+hTTR,DTXSID60663110,Perfluoro-4-isopropoxybutanoic acid,801212-59-9,30.375,uM,% activity,100.0,99.2,100.6
+hTTR,DTXSID60663110,Perfluoro-4-isopropoxybutanoic acid,801212-59-9,67.5,uM,% activity,100.2,99.7,101.2
+hTTR,DTXSID60663110,Perfluoro-4-isopropoxybutanoic acid,801212-59-9,150.0,uM,% activity,100.4,100.1,101.9
+hTTR,DTXSID6067331,6:2 Fluorotelomer sulfonic acid,27619-97-2,0.023,uM,% activity,-4.7,-6.1,-4.3
+hTTR,DTXSID6067331,6:2 Fluorotelomer sulfonic acid,27619-97-2,0.051,uM,% activity,-4.9,-5.0,7.1
+hTTR,DTXSID6067331,6:2 Fluorotelomer sulfonic acid,27619-97-2,0.114,uM,% activity,-5.6,-7.8,-5.6
+hTTR,DTXSID6067331,6:2 Fluorotelomer sulfonic acid,27619-97-2,0.252,uM,% activity,0.1,-1.5,0.7
+hTTR,DTXSID6067331,6:2 Fluorotelomer sulfonic acid,27619-97-2,0.561,uM,% activity,4.7,1.3,5.6
+hTTR,DTXSID6067331,6:2 Fluorotelomer sulfonic acid,27619-97-2,1.246,uM,% activity,16.4,12.1,16.6
+hTTR,DTXSID6067331,6:2 Fluorotelomer sulfonic acid,27619-97-2,2.768,uM,% activity,32.5,29.3,33.9
+hTTR,DTXSID6067331,6:2 Fluorotelomer sulfonic acid,27619-97-2,6.151,uM,% activity,54.4,50.8,54.8
+hTTR,DTXSID6067331,6:2 Fluorotelomer sulfonic acid,27619-97-2,13.669,uM,% activity,73.6,72.1,74.4
+hTTR,DTXSID6067331,6:2 Fluorotelomer sulfonic acid,27619-97-2,30.375,uM,% activity,85.2,84.1,85.5
+hTTR,DTXSID6067331,6:2 Fluorotelomer sulfonic acid,27619-97-2,67.5,uM,% activity,92.6,92.1,92.9
+hTTR,DTXSID6067331,6:2 Fluorotelomer sulfonic acid,27619-97-2,150.0,uM,% activity,98.3,97.7,98.3
+hTTR,DTXSID70191136,Perfluoro-3-methoxypropanoic acid,377-73-1,0.023,uM,% activity,-3.7,-3.7,-2.4
+hTTR,DTXSID70191136,Perfluoro-3-methoxypropanoic acid,377-73-1,0.051,uM,% activity,0.4,-0.4,1.4
+hTTR,DTXSID70191136,Perfluoro-3-methoxypropanoic acid,377-73-1,0.114,uM,% activity,0.6,-1.8,2.6
+hTTR,DTXSID70191136,Perfluoro-3-methoxypropanoic acid,377-73-1,0.252,uM,% activity,0.4,-1.2,3.9
+hTTR,DTXSID70191136,Perfluoro-3-methoxypropanoic acid,377-73-1,0.561,uM,% activity,3.8,0.8,4.2
+hTTR,DTXSID70191136,Perfluoro-3-methoxypropanoic acid,377-73-1,1.246,uM,% activity,3.2,2.5,4.9
+hTTR,DTXSID70191136,Perfluoro-3-methoxypropanoic acid,377-73-1,2.768,uM,% activity,8.3,6.1,8.6
+hTTR,DTXSID70191136,Perfluoro-3-methoxypropanoic acid,377-73-1,6.151,uM,% activity,15.3,14.1,16.6
+hTTR,DTXSID70191136,Perfluoro-3-methoxypropanoic acid,377-73-1,13.669,uM,% activity,28.3,26.9,28.4
+hTTR,DTXSID70191136,Perfluoro-3-methoxypropanoic acid,377-73-1,30.375,uM,% activity,41.4,41.3,42.4
+hTTR,DTXSID70191136,Perfluoro-3-methoxypropanoic acid,377-73-1,67.5,uM,% activity,62.9,60.7,63.4
+hTTR,DTXSID70191136,Perfluoro-3-methoxypropanoic acid,377-73-1,150.0,uM,% activity,78.6,78.5,80.0
+hTTR,DTXSID70366226,Perfluoropentanamide,355-81-7,0.023,uM,% activity,5.5,-1.2,11.4
+hTTR,DTXSID70366226,Perfluoropentanamide,355-81-7,0.051,uM,% activity,11.6,-2.9,13.0
+hTTR,DTXSID70366226,Perfluoropentanamide,355-81-7,0.114,uM,% activity,5.0,-3.9,11.1
+hTTR,DTXSID70366226,Perfluoropentanamide,355-81-7,0.252,uM,% activity,6.5,-3.3,13.5
+hTTR,DTXSID70366226,Perfluoropentanamide,355-81-7,0.561,uM,% activity,9.7,-1.8,13.6
+hTTR,DTXSID70366226,Perfluoropentanamide,355-81-7,1.246,uM,% activity,6.4,-0.3,16.4
+hTTR,DTXSID70366226,Perfluoropentanamide,355-81-7,2.768,uM,% activity,7.1,-0.7,14.8
+hTTR,DTXSID70366226,Perfluoropentanamide,355-81-7,6.151,uM,% activity,7.1,1.8,15.4
+hTTR,DTXSID70366226,Perfluoropentanamide,355-81-7,13.669,uM,% activity,10.6,3.3,18.9
+hTTR,DTXSID70366226,Perfluoropentanamide,355-81-7,30.375,uM,% activity,13.3,12.8,20.6
+hTTR,DTXSID70366226,Perfluoropentanamide,355-81-7,67.5,uM,% activity,30.1,28.8,35.3
+hTTR,DTXSID70366226,Perfluoropentanamide,355-81-7,150.0,uM,% activity,47.8,43.8,49.9
+hTTR,DTXSID70379917,"4,4,5,5,6,6,7,7,8,8,9,9,9-Tridecafluorononanoic acid",27854-30-4,0.023,uM,% activity,3.1,-5.0,3.8
+hTTR,DTXSID70379917,"4,4,5,5,6,6,7,7,8,8,9,9,9-Tridecafluorononanoic acid",27854-30-4,0.051,uM,% activity,3.8,3.6,5.5
+hTTR,DTXSID70379917,"4,4,5,5,6,6,7,7,8,8,9,9,9-Tridecafluorononanoic acid",27854-30-4,0.114,uM,% activity,9.1,6.3,12.5
+hTTR,DTXSID70379917,"4,4,5,5,6,6,7,7,8,8,9,9,9-Tridecafluorononanoic acid",27854-30-4,0.252,uM,% activity,11.0,10.6,13.7
+hTTR,DTXSID70379917,"4,4,5,5,6,6,7,7,8,8,9,9,9-Tridecafluorononanoic acid",27854-30-4,0.561,uM,% activity,14.9,13.0,18.7
+hTTR,DTXSID70379917,"4,4,5,5,6,6,7,7,8,8,9,9,9-Tridecafluorononanoic acid",27854-30-4,1.246,uM,% activity,23.8,23.5,30.1
+hTTR,DTXSID70379917,"4,4,5,5,6,6,7,7,8,8,9,9,9-Tridecafluorononanoic acid",27854-30-4,2.768,uM,% activity,37.0,36.7,48.4
+hTTR,DTXSID70379917,"4,4,5,5,6,6,7,7,8,8,9,9,9-Tridecafluorononanoic acid",27854-30-4,6.151,uM,% activity,61.7,60.2,61.9
+hTTR,DTXSID70379917,"4,4,5,5,6,6,7,7,8,8,9,9,9-Tridecafluorononanoic acid",27854-30-4,13.669,uM,% activity,79.7,78.9,80.4
+hTTR,DTXSID70379917,"4,4,5,5,6,6,7,7,8,8,9,9,9-Tridecafluorononanoic acid",27854-30-4,30.375,uM,% activity,88.6,88.3,89.9
+hTTR,DTXSID70379917,"4,4,5,5,6,6,7,7,8,8,9,9,9-Tridecafluorononanoic acid",27854-30-4,67.5,uM,% activity,94.4,93.5,95.1
+hTTR,DTXSID70379917,"4,4,5,5,6,6,7,7,8,8,9,9,9-Tridecafluorononanoic acid",27854-30-4,150.0,uM,% activity,98.1,97.9,98.3
+hTTR,DTXSID70381090,"1H,1H,8H,8H-Perfluoro-3,6-dioxaoctane-1,8-diol",129301-42-4,0.023,uM,% activity,5.5,-3.4,12.0
+hTTR,DTXSID70381090,"1H,1H,8H,8H-Perfluoro-3,6-dioxaoctane-1,8-diol",129301-42-4,0.051,uM,% activity,3.3,-6.0,14.0
+hTTR,DTXSID70381090,"1H,1H,8H,8H-Perfluoro-3,6-dioxaoctane-1,8-diol",129301-42-4,0.114,uM,% activity,5.3,-5.0,14.4
+hTTR,DTXSID70381090,"1H,1H,8H,8H-Perfluoro-3,6-dioxaoctane-1,8-diol",129301-42-4,0.252,uM,% activity,3.9,-4.6,12.2
+hTTR,DTXSID70381090,"1H,1H,8H,8H-Perfluoro-3,6-dioxaoctane-1,8-diol",129301-42-4,0.561,uM,% activity,2.0,-0.4,4.4
+hTTR,DTXSID70381090,"1H,1H,8H,8H-Perfluoro-3,6-dioxaoctane-1,8-diol",129301-42-4,1.246,uM,% activity,5.7,-0.6,15.5
+hTTR,DTXSID70381090,"1H,1H,8H,8H-Perfluoro-3,6-dioxaoctane-1,8-diol",129301-42-4,2.768,uM,% activity,4.3,-13.2,15.1
+hTTR,DTXSID70381090,"1H,1H,8H,8H-Perfluoro-3,6-dioxaoctane-1,8-diol",129301-42-4,6.151,uM,% activity,11.6,5.2,16.2
+hTTR,DTXSID70381090,"1H,1H,8H,8H-Perfluoro-3,6-dioxaoctane-1,8-diol",129301-42-4,13.669,uM,% activity,16.3,13.6,23.3
+hTTR,DTXSID70381090,"1H,1H,8H,8H-Perfluoro-3,6-dioxaoctane-1,8-diol",129301-42-4,30.375,uM,% activity,20.1,18.3,27.1
+hTTR,DTXSID70381090,"1H,1H,8H,8H-Perfluoro-3,6-dioxaoctane-1,8-diol",129301-42-4,67.5,uM,% activity,39.7,39.7,45.8
+hTTR,DTXSID70381090,"1H,1H,8H,8H-Perfluoro-3,6-dioxaoctane-1,8-diol",129301-42-4,150.0,uM,% activity,59.1,56.1,61.1
+hTTR,DTXSID70381151,Perfluorooctanamidine,307-31-3,0.023,uM,% activity,-0.5,-8.4,3.6
+hTTR,DTXSID70381151,Perfluorooctanamidine,307-31-3,0.051,uM,% activity,-0.9,-6.0,1.6
+hTTR,DTXSID70381151,Perfluorooctanamidine,307-31-3,0.114,uM,% activity,-2.7,-5.0,-1.6
+hTTR,DTXSID70381151,Perfluorooctanamidine,307-31-3,0.252,uM,% activity,-0.8,-4.5,0.3
+hTTR,DTXSID70381151,Perfluorooctanamidine,307-31-3,0.561,uM,% activity,0.6,-3.5,1.2
+hTTR,DTXSID70381151,Perfluorooctanamidine,307-31-3,1.246,uM,% activity,2.9,1.3,6.2
+hTTR,DTXSID70381151,Perfluorooctanamidine,307-31-3,2.768,uM,% activity,13.1,10.5,15.5
+hTTR,DTXSID70381151,Perfluorooctanamidine,307-31-3,6.151,uM,% activity,27.2,23.6,29.0
+hTTR,DTXSID70381151,Perfluorooctanamidine,307-31-3,13.669,uM,% activity,39.4,34.4,39.5
+hTTR,DTXSID70381151,Perfluorooctanamidine,307-31-3,30.375,uM,% activity,43.2,39.0,43.3
+hTTR,DTXSID70381151,Perfluorooctanamidine,307-31-3,67.5,uM,% activity,43.9,40.1,44.6
+hTTR,DTXSID70381151,Perfluorooctanamidine,307-31-3,150.0,uM,% activity,46.4,44.6,47.6
+hTTR,DTXSID7040150,Perfluorohexanesulfonic acid,355-46-4,0.023,uM,% activity,8.4,6.5,11.8
+hTTR,DTXSID7040150,Perfluorohexanesulfonic acid,355-46-4,0.051,uM,% activity,12.9,11.5,17.7
+hTTR,DTXSID7040150,Perfluorohexanesulfonic acid,355-46-4,0.114,uM,% activity,33.7,29.8,33.9
+hTTR,DTXSID7040150,Perfluorohexanesulfonic acid,355-46-4,0.252,uM,% activity,58.6,56.8,60.7
+hTTR,DTXSID7040150,Perfluorohexanesulfonic acid,355-46-4,0.561,uM,% activity,85.3,82.3,86.5
+hTTR,DTXSID7040150,Perfluorohexanesulfonic acid,355-46-4,1.246,uM,% activity,94.3,90.5,96.1
+hTTR,DTXSID7040150,Perfluorohexanesulfonic acid,355-46-4,2.768,uM,% activity,96.8,96.7,96.9
+hTTR,DTXSID7040150,Perfluorohexanesulfonic acid,355-46-4,6.151,uM,% activity,98.7,98.6,99.9
+hTTR,DTXSID7040150,Perfluorohexanesulfonic acid,355-46-4,13.669,uM,% activity,99.6,99.4,100.8
+hTTR,DTXSID7040150,Perfluorohexanesulfonic acid,355-46-4,30.375,uM,% activity,100.1,100.1,100.2
+hTTR,DTXSID7040150,Perfluorohexanesulfonic acid,355-46-4,67.5,uM,% activity,100.5,100.3,102.3
+hTTR,DTXSID7040150,Perfluorohexanesulfonic acid,355-46-4,150.0,uM,% activity,100.9,100.8,102.3
+hTTR,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,0.023,uM,% activity,12.2,11.5,16.8
+hTTR,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,0.051,uM,% activity,16.8,15.1,20.4
+hTTR,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,0.114,uM,% activity,25.7,19.7,29.9
+hTTR,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,0.252,uM,% activity,45.5,44.0,45.8
+hTTR,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,0.561,uM,% activity,69.5,67.2,70.7
+hTTR,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,1.246,uM,% activity,85.7,85.4,86.9
+hTTR,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,2.768,uM,% activity,93.5,93.3,93.7
+hTTR,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,6.151,uM,% activity,96.9,96.8,97.2
+hTTR,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,13.669,uM,% activity,98.7,98.6,98.8
+hTTR,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,30.375,uM,% activity,99.7,99.4,100.0
+hTTR,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,67.5,uM,% activity,100.9,99.7,101.0
+hTTR,DTXSID70565479,8H-Perfluorooctanoic acid,13973-14-3,150.0,uM,% activity,100.7,100.0,101.1
+hTTR,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,0.023,uM,% activity,18.4,17.3,21.5
+hTTR,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,0.051,uM,% activity,23.8,22.4,25.6
+hTTR,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,0.114,uM,% activity,33.8,33.1,36.7
+hTTR,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,0.252,uM,% activity,57.1,56.6,57.2
+hTTR,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,0.561,uM,% activity,78.1,78.0,79.1
+hTTR,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,1.246,uM,% activity,85.8,85.0,86.0
+hTTR,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,2.768,uM,% activity,93.4,93.0,93.7
+hTTR,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,6.151,uM,% activity,97.5,97.5,97.6
+hTTR,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,13.669,uM,% activity,99.7,99.7,99.7
+hTTR,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,30.375,uM,% activity,101.1,100.8,101.1
+hTTR,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,67.5,uM,% activity,101.7,101.4,101.8
+hTTR,DTXSID7060332,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,150.0,uM,% activity,102.5,102.5,102.6
+hTTR,DTXSID80310730,Octafluoroadipamide,355-66-8,0.023,uM,% activity,7.7,-2.1,9.3
+hTTR,DTXSID80310730,Octafluoroadipamide,355-66-8,0.051,uM,% activity,8.4,-5.7,10.0
+hTTR,DTXSID80310730,Octafluoroadipamide,355-66-8,0.114,uM,% activity,1.7,-5.4,8.5
+hTTR,DTXSID80310730,Octafluoroadipamide,355-66-8,0.252,uM,% activity,5.0,-3.8,13.8
+hTTR,DTXSID80310730,Octafluoroadipamide,355-66-8,0.561,uM,% activity,4.8,-8.2,9.7
+hTTR,DTXSID80310730,Octafluoroadipamide,355-66-8,1.246,uM,% activity,6.1,-4.4,11.4
+hTTR,DTXSID80310730,Octafluoroadipamide,355-66-8,2.768,uM,% activity,2.1,-4.9,11.6
+hTTR,DTXSID80310730,Octafluoroadipamide,355-66-8,6.151,uM,% activity,10.4,-2.4,11.4
+hTTR,DTXSID80310730,Octafluoroadipamide,355-66-8,13.669,uM,% activity,7.6,3.7,14.3
+hTTR,DTXSID80310730,Octafluoroadipamide,355-66-8,30.375,uM,% activity,14.7,9.9,19.6
+hTTR,DTXSID80310730,Octafluoroadipamide,355-66-8,67.5,uM,% activity,25.9,24.1,31.1
+hTTR,DTXSID80310730,Octafluoroadipamide,355-66-8,150.0,uM,% activity,39.9,39.6,45.6
+hTTR,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.022984175,uM,% activity,9.2,7.1,11.9
+hTTR,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.051075943,uM,% activity,14.9,13.5,15.0
+hTTR,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.113502096,uM,% activity,17.5,17.1,17.9
+hTTR,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.252226881,uM,% activity,26.1,24.6,26.3
+hTTR,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.56050418,uM,% activity,59.5,58.8,60.9
+hTTR,DTXSID8031863,Perfluorononanoic acid,375-95-1,1.245564844,uM,% activity,79.1,78.8,79.3
+hTTR,DTXSID8031863,Perfluorononanoic acid,375-95-1,2.767921875,uM,% activity,93.6,93.3,93.9
+hTTR,DTXSID8031863,Perfluorononanoic acid,375-95-1,6.1509375,uM,% activity,98.1,97.5,98.5
+hTTR,DTXSID8031865,Perfluorooctanoic acid,335-67-1,0.022984175,uM,% activity,8.2,7.9,9.8
+hTTR,DTXSID8031865,Perfluorooctanoic acid,335-67-1,0.051075943,uM,% activity,12.8,11.1,15.8
+hTTR,DTXSID8031865,Perfluorooctanoic acid,335-67-1,0.113502096,uM,% activity,17.5,-8.4,18.5
+hTTR,DTXSID8031865,Perfluorooctanoic acid,335-67-1,0.252226881,uM,% activity,28.9,26.9,30.0
+hTTR,DTXSID8031865,Perfluorooctanoic acid,335-67-1,0.56050418,uM,% activity,67.4,65.9,70.9
+hTTR,DTXSID8031865,Perfluorooctanoic acid,335-67-1,1.245564844,uM,% activity,83.7,83.2,84.2
+hTTR,DTXSID8031865,Perfluorooctanoic acid,335-67-1,2.767921875,uM,% activity,95.3,95.3,96.4
+hTTR,DTXSID8031865,Perfluorooctanoic acid,335-67-1,6.1509375,uM,% activity,98.7,98.6,99.4
+hTTR,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.022984175,uM,% activity,9.3,8.3,9.8
+hTTR,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.051075943,uM,% activity,14.7,12.9,17.4
+hTTR,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.113502096,uM,% activity,18.7,17.4,19.4
+hTTR,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.252226881,uM,% activity,24.0,23.9,26.0
+hTTR,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.56050418,uM,% activity,56.9,55.3,58.5
+hTTR,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,1.245564844,uM,% activity,88.4,85.8,89.4
+hTTR,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,2.767921875,uM,% activity,96.8,96.5,97.9
+hTTR,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,6.1509375,uM,% activity,100.6,100.6,101.4
+hTTR,DTXSID8037708,Ammonium perfluorooctanoate,3825-26-1,0.022984175,uM,% activity,8.4,7.8,24.1
+hTTR,DTXSID8037708,Ammonium perfluorooctanoate,3825-26-1,0.051075943,uM,% activity,11.1,10.6,13.7
+hTTR,DTXSID8037708,Ammonium perfluorooctanoate,3825-26-1,0.113502096,uM,% activity,13.3,11.7,15.0
+hTTR,DTXSID8037708,Ammonium perfluorooctanoate,3825-26-1,0.252226881,uM,% activity,22.1,-22.1,39.5
+hTTR,DTXSID8037708,Ammonium perfluorooctanoate,3825-26-1,0.56050418,uM,% activity,57.5,54.5,58.1
+hTTR,DTXSID8037708,Ammonium perfluorooctanoate,3825-26-1,1.245564844,uM,% activity,82.4,82.3,84.0
+hTTR,DTXSID8037708,Ammonium perfluorooctanoate,3825-26-1,2.767921875,uM,% activity,94.4,94.4,95.7
+hTTR,DTXSID8037708,Ammonium perfluorooctanoate,3825-26-1,6.1509375,uM,% activity,98.2,98.1,99.1
+hTTR,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.023,uM,% activity,-3.5,-3.7,-3.1
+hTTR,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.051,uM,% activity,1.0,-0.7,2.0
+hTTR,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.114,uM,% activity,7.4,6.6,7.5
+hTTR,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.252,uM,% activity,17.9,17.1,19.4
+hTTR,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.561,uM,% activity,35.2,34.1,35.9
+hTTR,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,1.246,uM,% activity,57.1,56.5,58.7
+hTTR,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,2.768,uM,% activity,81.9,81.3,82.0
+hTTR,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,6.151,uM,% activity,89.1,88.9,91.4
+hTTR,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,13.669,uM,% activity,93.5,92.2,96.2
+hTTR,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,30.375,uM,% activity,96.7,94.8,96.8
+hTTR,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,67.5,uM,% activity,97.8,97.4,98.1
+hTTR,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,150.0,uM,% activity,98.2,98.1,98.7
+hTTR,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,0.0153,uM,% activity,9.1,6.7,9.3
+hTTR,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,0.034,uM,% activity,15.8,10.8,18.4
+hTTR,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,0.0756,uM,% activity,26.4,20.2,30.3
+hTTR,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,0.168,uM,% activity,36.2,33.2,37.3
+hTTR,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,0.373,uM,% activity,65.4,65.1,66.6
+hTTR,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,0.83,uM,% activity,84.3,83.4,85.1
+hTTR,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,1.845,uM,% activity,94.7,93.5,95.0
+hTTR,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,4.1,uM,% activity,97.4,97.3,99.3
+hTTR,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,9.1125,uM,% activity,98.7,96.9,99.6
+hTTR,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,20.25,uM,% activity,100.4,100.2,100.9
+hTTR,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,45.0,uM,% activity,101.3,101.2,101.3
+hTTR,DTXSID80380837,"Perfluoro-3,6,9-trioxadecanoic acid",151772-59-7,100.0,uM,% activity,101.2,101.0,101.6
+hTTR,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,0.023,uM,% activity,10.5,8.0,10.7
+hTTR,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,0.051,uM,% activity,7.9,7.8,10.5
+hTTR,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,0.114,uM,% activity,14.1,11.4,15.9
+hTTR,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,0.252,uM,% activity,23.3,22.5,24.0
+hTTR,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,0.561,uM,% activity,42.4,39.4,44.2
+hTTR,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,1.246,uM,% activity,74.1,73.3,74.9
+hTTR,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,2.768,uM,% activity,88.5,88.0,89.0
+hTTR,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,6.151,uM,% activity,95.7,95.6,98.4
+hTTR,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,13.669,uM,% activity,98.1,98.0,98.4
+hTTR,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,30.375,uM,% activity,99.2,99.0,99.5
+hTTR,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,67.5,uM,% activity,100.1,99.8,100.5
+hTTR,DTXSID80382154,Perfluoroheptanoyl chloride,52447-22-0,150.0,uM,% activity,100.3,100.1,101.0
+hTTR,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.0076,uM,% activity,-4.9,-5.0,-2.8
+hTTR,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.017,uM,% activity,-1.2,-5.0,-0.7
+hTTR,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.0378,uM,% activity,-1.0,-1.5,0.4
+hTTR,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.084,uM,% activity,1.9,1.5,14.4
+hTTR,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.187,uM,% activity,11.4,10.9,13.7
+hTTR,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.415,uM,% activity,22.2,18.3,22.7
+hTTR,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.923,uM,% activity,50.1,39.0,50.1
+hTTR,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,2.05,uM,% activity,73.5,71.4,74.5
+hTTR,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,4.56,uM,% activity,86.7,84.7,87.1
+hTTR,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,10.125,uM,% activity,93.8,92.6,93.8
+hTTR,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,22.5,uM,% activity,97.2,97.1,97.6
+hTTR,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,50.0,uM,% activity,99.7,99.5,99.9
+hTTR,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.023,uM,% activity,-4.9,-7.7,-3.1
+hTTR,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.051,uM,% activity,-2.6,-3.6,-1.5
+hTTR,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.114,uM,% activity,-2.1,-4.8,-1.6
+hTTR,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.252,uM,% activity,2.7,0.9,3.0
+hTTR,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.561,uM,% activity,14.4,10.9,16.9
+hTTR,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,1.246,uM,% activity,28.4,24.8,31.0
+hTTR,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,2.768,uM,% activity,64.7,64.3,66.9
+hTTR,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,6.151,uM,% activity,77.2,73.2,81.2
+hTTR,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,13.669,uM,% activity,91.5,90.9,92.1
+hTTR,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,30.375,uM,% activity,94.7,94.3,95.0
+hTTR,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,67.5,uM,% activity,98.7,95.6,99.7
+hTTR,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,150.0,uM,% activity,99.7,99.6,99.9
+hTTR,DTXSID8051419,Perfluorooctanesulfonamido ammonium iodide,1652-63-7,0.023,uM,% activity,5.7,5.2,6.0
+hTTR,DTXSID8051419,Perfluorooctanesulfonamido ammonium iodide,1652-63-7,0.051,uM,% activity,9.2,7.5,10.1
+hTTR,DTXSID8051419,Perfluorooctanesulfonamido ammonium iodide,1652-63-7,0.114,uM,% activity,13.3,12.2,15.2
+hTTR,DTXSID8051419,Perfluorooctanesulfonamido ammonium iodide,1652-63-7,0.252,uM,% activity,20.6,20.0,36.1
+hTTR,DTXSID8051419,Perfluorooctanesulfonamido ammonium iodide,1652-63-7,0.561,uM,% activity,36.2,28.9,43.4
+hTTR,DTXSID8051419,Perfluorooctanesulfonamido ammonium iodide,1652-63-7,1.246,uM,% activity,41.7,40.7,49.5
+hTTR,DTXSID8051419,Perfluorooctanesulfonamido ammonium iodide,1652-63-7,2.768,uM,% activity,79.3,78.5,80.2
+hTTR,DTXSID8051419,Perfluorooctanesulfonamido ammonium iodide,1652-63-7,6.151,uM,% activity,82.3,81.7,83.6
+hTTR,DTXSID8051419,Perfluorooctanesulfonamido ammonium iodide,1652-63-7,13.669,uM,% activity,93.4,93.2,93.8
+hTTR,DTXSID8051419,Perfluorooctanesulfonamido ammonium iodide,1652-63-7,30.375,uM,% activity,95.9,95.6,96.3
+hTTR,DTXSID8051419,Perfluorooctanesulfonamido ammonium iodide,1652-63-7,67.5,uM,% activity,93.8,93.8,93.9
+hTTR,DTXSID8051419,Perfluorooctanesulfonamido ammonium iodide,1652-63-7,150.0,uM,% activity,88.0,87.2,88.4
+hTTR,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,0.023,uM,% activity,22.7,20.7,23.4
+hTTR,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,0.051,uM,% activity,32.6,29.8,33.4
+hTTR,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,0.114,uM,% activity,61.0,60.6,61.3
+hTTR,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,0.252,uM,% activity,83.0,80.6,84.0
+hTTR,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,0.561,uM,% activity,91.3,91.0,91.4
+hTTR,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,1.246,uM,% activity,97.6,97.6,97.8
+hTTR,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,2.768,uM,% activity,98.8,98.6,98.8
+hTTR,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,6.151,uM,% activity,99.7,99.4,99.8
+hTTR,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,13.669,uM,% activity,100.6,100.5,100.6
+hTTR,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,30.375,uM,% activity,100.8,100.7,101.0
+hTTR,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,67.5,uM,% activity,101.1,101.1,101.2
+hTTR,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,150.0,uM,% activity,101.6,101.5,101.6
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,0.023,uM,% activity,-6.2,-6.4,-1.4
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,0.023,uM,% activity,5.6,-7.2,5.8
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,0.051,uM,% activity,1.0,-0.9,2.3
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,0.051,uM,% activity,5.3,4.5,5.4
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,0.114,uM,% activity,1.9,-1.3,2.0
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,0.114,uM,% activity,11.3,10.8,16.3
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,0.252,uM,% activity,5.3,5.2,8.7
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,0.252,uM,% activity,14.1,14.0,14.4
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,0.561,uM,% activity,20.8,17.9,22.0
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,0.561,uM,% activity,17.8,16.3,19.3
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,1.246,uM,% activity,34.4,32.6,37.3
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,1.246,uM,% activity,32.5,29.0,33.8
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,2.768,uM,% activity,58.5,58.3,64.9
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,2.768,uM,% activity,56.7,55.6,59.8
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,6.151,uM,% activity,81.1,78.4,83.9
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,6.151,uM,% activity,83.4,80.6,85.0
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,13.669,uM,% activity,92.1,91.9,93.0
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,13.669,uM,% activity,92.8,92.7,92.9
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,30.375,uM,% activity,92.6,92.4,93.0
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,30.375,uM,% activity,93.8,93.6,93.8
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,67.5,uM,% activity,92.4,92.0,93.1
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,67.5,uM,% activity,93.3,92.7,94.0
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,150.0,uM,% activity,92.4,92.4,92.5
+hTTR,DTXSID90190949,"1,6-Diiodoperfluorohexane",375-80-4,150.0,uM,% activity,93.8,93.5,94.0
+hTTR,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,0.023,uM,% activity,14.0,11.8,14.1
+hTTR,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,0.051,uM,% activity,18.9,16.5,19.1
+hTTR,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,0.114,uM,% activity,31.5,31.1,33.1
+hTTR,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,0.252,uM,% activity,54.5,53.9,55.2
+hTTR,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,0.561,uM,% activity,58.3,55.3,59.4
+hTTR,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,1.246,uM,% activity,92.4,92.0,92.9
+hTTR,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,2.768,uM,% activity,97.4,97.3,97.5
+hTTR,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,6.151,uM,% activity,99.6,99.5,99.7
+hTTR,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,13.669,uM,% activity,100.6,100.5,100.8
+hTTR,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,30.375,uM,% activity,101.1,101.1,101.2
+hTTR,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,67.5,uM,% activity,101.4,99.2,101.6
+hTTR,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,150.0,uM,% activity,101.7,101.6,101.8
+hTTR,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,0.023,uM,% activity,-4.9,-6.7,-4.5
+hTTR,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,0.051,uM,% activity,-2.1,-5.1,-1.2
+hTTR,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,0.114,uM,% activity,-1.2,-2.4,0.4
+hTTR,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,0.252,uM,% activity,4.5,2.6,5.4
+hTTR,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,0.561,uM,% activity,12.0,11.0,26.7
+hTTR,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,1.246,uM,% activity,30.2,7.8,30.4
+hTTR,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,2.768,uM,% activity,47.8,43.5,48.9
+hTTR,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,6.151,uM,% activity,64.9,64.2,65.7
+hTTR,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,13.669,uM,% activity,80.9,80.4,82.3
+hTTR,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,30.375,uM,% activity,91.5,91.3,92.4
+hTTR,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,67.5,uM,% activity,96.8,96.4,97.5
+hTTR,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,150.0,uM,% activity,99.6,99.5,100.0
+hTTR,DTXSID9059832,"1H,1H,7H-Dodecafluoro-1-heptanol",335-99-9,0.023,uM,% activity,2.9,2.2,7.0
+hTTR,DTXSID9059832,"1H,1H,7H-Dodecafluoro-1-heptanol",335-99-9,0.051,uM,% activity,4.9,2.8,8.0
+hTTR,DTXSID9059832,"1H,1H,7H-Dodecafluoro-1-heptanol",335-99-9,0.114,uM,% activity,3.2,1.7,7.3
+hTTR,DTXSID9059832,"1H,1H,7H-Dodecafluoro-1-heptanol",335-99-9,0.252,uM,% activity,4.7,2.7,6.4
+hTTR,DTXSID9059832,"1H,1H,7H-Dodecafluoro-1-heptanol",335-99-9,0.561,uM,% activity,7.5,4.0,7.6
+hTTR,DTXSID9059832,"1H,1H,7H-Dodecafluoro-1-heptanol",335-99-9,1.246,uM,% activity,9.3,7.2,10.2
+hTTR,DTXSID9059832,"1H,1H,7H-Dodecafluoro-1-heptanol",335-99-9,2.768,uM,% activity,8.1,8.0,8.4
+hTTR,DTXSID9059832,"1H,1H,7H-Dodecafluoro-1-heptanol",335-99-9,6.151,uM,% activity,17.0,15.6,19.9
+hTTR,DTXSID9059832,"1H,1H,7H-Dodecafluoro-1-heptanol",335-99-9,13.669,uM,% activity,31.9,29.4,32.8
+hTTR,DTXSID9059832,"1H,1H,7H-Dodecafluoro-1-heptanol",335-99-9,30.375,uM,% activity,37.8,34.9,37.8
+hTTR,DTXSID9059832,"1H,1H,7H-Dodecafluoro-1-heptanol",335-99-9,67.5,uM,% activity,61.9,60.3,64.4
+hTTR,DTXSID9059832,"1H,1H,7H-Dodecafluoro-1-heptanol",335-99-9,150.0,uM,% activity,81.8,79.9,82.3
+hTTR,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,0.023,uM,% activity,3.7,3.4,7.8
+hTTR,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,0.051,uM,% activity,4.8,4.3,7.5
+hTTR,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,0.114,uM,% activity,6.0,3.9,24.0
+hTTR,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,0.252,uM,% activity,6.2,5.4,10.2
+hTTR,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,0.561,uM,% activity,6.6,-0.2,7.4
+hTTR,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,1.246,uM,% activity,8.0,7.2,8.5
+hTTR,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,2.768,uM,% activity,7.0,6.9,9.4
+hTTR,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,6.151,uM,% activity,19.5,19.0,24.4
+hTTR,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,13.669,uM,% activity,37.2,36.2,39.6
+hTTR,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,30.375,uM,% activity,72.5,71.0,74.9
+hTTR,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,67.5,uM,% activity,96.9,96.7,97.5
+hTTR,DTXSID9061881,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,150.0,uM,% activity,102.2,102.1,102.3
+hTTR,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,0.015,uM,% activity,2.9,-1.2,3.1
+hTTR,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,0.034,uM,% activity,4.5,4.2,6.0
+hTTR,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,0.076,uM,% activity,4.5,-12.8,5.1
+hTTR,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,0.168,uM,% activity,6.8,6.1,31.6
+hTTR,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,0.37,uM,% activity,11.5,10.5,15.5
+hTTR,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,0.83,uM,% activity,17.4,16.4,21.4
+hTTR,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,1.85,uM,% activity,24.9,23.3,33.6
+hTTR,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,4.1,uM,% activity,34.9,32.7,37.9
+hTTR,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,9.1125,uM,% activity,47.2,45.1,47.6
+hTTR,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,20.25,uM,% activity,63.8,61.8,64.2
+hTTR,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,45.0,uM,% activity,84.6,84.3,85.6
+hTTR,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,100.0,uM,% activity,91.9,90.7,94.8
+hTTR,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,0.023,uM,% activity,5.8,3.4,19.7
+hTTR,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,0.051,uM,% activity,6.5,5.8,9.0
+hTTR,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,0.114,uM,% activity,8.4,7.3,8.9
+hTTR,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,0.252,uM,% activity,8.8,6.0,10.1
+hTTR,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,0.561,uM,% activity,5.0,4.0,12.5
+hTTR,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,1.246,uM,% activity,10.4,8.9,11.9
+hTTR,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,2.768,uM,% activity,11.2,7.7,11.7
+hTTR,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,6.151,uM,% activity,14.7,12.5,15.7
+hTTR,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,13.669,uM,% activity,26.1,25.8,26.3
+hTTR,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,30.375,uM,% activity,45.5,40.2,48.2
+hTTR,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,67.5,uM,% activity,63.2,62.6,63.7
+hTTR,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,150.0,uM,% activity,64.6,62.9,68.2
+hTTR,DTXSID90880156,"1-Iodo-1H,1H,2H,2H-perfluorononane",2043-52-9,0.00766,uM,% activity,-3.2,-5.5,-1.1
+hTTR,DTXSID90880156,"1-Iodo-1H,1H,2H,2H-perfluorononane",2043-52-9,0.017,uM,% activity,-0.6,-4.7,-0.4
+hTTR,DTXSID90880156,"1-Iodo-1H,1H,2H,2H-perfluorononane",2043-52-9,0.0378,uM,% activity,-0.9,-4.2,-0.1
+hTTR,DTXSID90880156,"1-Iodo-1H,1H,2H,2H-perfluorononane",2043-52-9,0.084,uM,% activity,-2.0,-3.0,-0.4
+hTTR,DTXSID90880156,"1-Iodo-1H,1H,2H,2H-perfluorononane",2043-52-9,0.187,uM,% activity,-2.1,-3.7,-1.9
+hTTR,DTXSID90880156,"1-Iodo-1H,1H,2H,2H-perfluorononane",2043-52-9,0.415,uM,% activity,-5.0,-20.2,-1.4
+hTTR,DTXSID90880156,"1-Iodo-1H,1H,2H,2H-perfluorononane",2043-52-9,0.932,uM,% activity,0.4,-1.6,7.2
+hTTR,DTXSID90880156,"1-Iodo-1H,1H,2H,2H-perfluorononane",2043-52-9,2.05,uM,% activity,0.8,-12.0,0.8
+hTTR,DTXSID90880156,"1-Iodo-1H,1H,2H,2H-perfluorononane",2043-52-9,4.56,uM,% activity,9.9,9.6,11.7
+hTTR,DTXSID90880156,"1-Iodo-1H,1H,2H,2H-perfluorononane",2043-52-9,10.125,uM,% activity,21.3,18.7,21.4
+hTTR,DTXSID90880156,"1-Iodo-1H,1H,2H,2H-perfluorononane",2043-52-9,22.5,uM,% activity,50.2,36.0,50.6
+hTTR,DTXSID90880156,"1-Iodo-1H,1H,2H,2H-perfluorononane",2043-52-9,50.0,uM,% activity,85.2,82.7,87.6
+xDIO3,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,0.032,uM,% activity,-0.3,-12.5,9.5
+xDIO3,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,0.16,uM,% activity,6.9,-11.0,7.5
+xDIO3,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,0.8,uM,% activity,15.1,11.7,22.9
+xDIO3,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,4.0,uM,% activity,20.6,10.6,23.5
+xDIO3,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,20.0,uM,% activity,28.1,24.4,34.0
+xDIO3,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,100.0,uM,% activity,50.6,42.9,51.8
+xDIO3,DTXSID00194615,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,200.0,uM,% activity,63.0,49.9,67.7
+xDIO3,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.032,uM,% activity,3.8,-10.8,16.9
+xDIO3,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.16,uM,% activity,14.5,7.1,49.2
+xDIO3,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.8,uM,% activity,13.6,-8.1,17.3
+xDIO3,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,4.0,uM,% activity,7.2,-6.1,11.7
+xDIO3,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,20.0,uM,% activity,8.8,-1.8,18.7
+xDIO3,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,100.0,uM,% activity,4.2,3.7,7.2
+xDIO3,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,200.0,uM,% activity,2.3,-8.1,13.5
+xDIO3,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,0.032,uM,% activity,11.1,-4.5,12.8
+xDIO3,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,0.16,uM,% activity,20.0,14.6,31.2
+xDIO3,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,0.8,uM,% activity,21.1,9.7,23.2
+xDIO3,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,4.0,uM,% activity,15.4,8.8,32.8
+xDIO3,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,20.0,uM,% activity,24.4,20.6,27.2
+xDIO3,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,100.0,uM,% activity,52.6,49.8,59.2
+xDIO3,DTXSID10224331,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,200.0,uM,% activity,59.4,52.3,74.0
+xDIO3,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,0.032,uM,% activity,9.7,6.0,9.9
+xDIO3,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,0.16,uM,% activity,14.1,7.0,22.4
+xDIO3,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,0.8,uM,% activity,13.3,2.7,19.5
+xDIO3,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,4.0,uM,% activity,12.8,5.9,22.6
+xDIO3,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,20.0,uM,% activity,22.9,21.7,32.4
+xDIO3,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,100.0,uM,% activity,54.5,52.3,73.5
+xDIO3,DTXSID1068772,2-(Perfluorobutyl)ethyl acrylate,52591-27-2,200.0,uM,% activity,70.2,57.5,70.4
+xDIO3,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.032,uM,% activity,-2.7,-3.4,0.6
+xDIO3,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.16,uM,% activity,-4.4,-13.0,-2.7
+xDIO3,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.8,uM,% activity,-2.4,-6.7,7.1
+xDIO3,DTXSID3031860,Perfluorodecanoic acid,335-76-2,4.0,uM,% activity,-2.4,-10.1,-1.6
+xDIO3,DTXSID3031860,Perfluorodecanoic acid,335-76-2,20.0,uM,% activity,-4.4,-8.8,8.3
+xDIO3,DTXSID3031860,Perfluorodecanoic acid,335-76-2,100.0,uM,% activity,17.3,5.7,30.8
+xDIO3,DTXSID3031860,Perfluorodecanoic acid,335-76-2,200.0,uM,% activity,77.4,59.3,81.2
+xDIO3,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.032,uM,% activity,7.1,3.5,26.0
+xDIO3,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.16,uM,% activity,10.6,8.8,25.2
+xDIO3,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.8,uM,% activity,22.4,12.7,33.1
+xDIO3,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,4.0,uM,% activity,6.0,-7.4,19.5
+xDIO3,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,20.0,uM,% activity,-0.7,-11.7,7.0
+xDIO3,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,100.0,uM,% activity,14.7,2.3,50.2
+xDIO3,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,200.0,uM,% activity,68.8,56.9,71.7
+xDIO3,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.032,uM,% activity,3.1,2.2,11.5
+xDIO3,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.16,uM,% activity,1.1,-3.6,11.9
+xDIO3,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.8,uM,% activity,0.4,-8.3,9.1
+xDIO3,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,4.0,uM,% activity,-5.5,-10.5,5.5
+xDIO3,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,20.0,uM,% activity,-11.5,-11.5,-7.6
+xDIO3,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,100.0,uM,% activity,-4.4,-11.7,4.8
+xDIO3,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,200.0,uM,% activity,25.2,14.6,35.3
+xDIO3,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.032,uM,% activity,-0.4,-3.2,1.3
+xDIO3,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.16,uM,% activity,5.5,0.6,30.0
+xDIO3,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.8,uM,% activity,2.9,-0.8,11.5
+xDIO3,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,4.0,uM,% activity,-3.4,-4.6,9.7
+xDIO3,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,20.0,uM,% activity,-1.1,-6.3,7.6
+xDIO3,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,100.0,uM,% activity,8.0,-4.5,10.1
+xDIO3,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,200.0,uM,% activity,9.1,4.8,10.6
+xDIO3,DTXSID3065586,"2,2,3,3,4,4,4-Heptafluorobutyl methacrylate",13695-31-3,0.032,uM,% activity,7.3,-1.6,9.5
+xDIO3,DTXSID3065586,"2,2,3,3,4,4,4-Heptafluorobutyl methacrylate",13695-31-3,0.16,uM,% activity,4.7,-7.4,16.6
+xDIO3,DTXSID3065586,"2,2,3,3,4,4,4-Heptafluorobutyl methacrylate",13695-31-3,0.8,uM,% activity,6.1,4.6,10.6
+xDIO3,DTXSID3065586,"2,2,3,3,4,4,4-Heptafluorobutyl methacrylate",13695-31-3,4.0,uM,% activity,-0.9,-1.3,12.6
+xDIO3,DTXSID3065586,"2,2,3,3,4,4,4-Heptafluorobutyl methacrylate",13695-31-3,20.0,uM,% activity,-1.6,-6.3,14.6
+xDIO3,DTXSID3065586,"2,2,3,3,4,4,4-Heptafluorobutyl methacrylate",13695-31-3,100.0,uM,% activity,-2.0,-6.7,1.3
+xDIO3,DTXSID3065586,"2,2,3,3,4,4,4-Heptafluorobutyl methacrylate",13695-31-3,200.0,uM,% activity,-2.7,-3.4,8.2
+xDIO3,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.032,uM,% activity,14.7,0.0,27.9
+xDIO3,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.16,uM,% activity,19.9,11.8,26.5
+xDIO3,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.8,uM,% activity,17.2,4.8,32.3
+xDIO3,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,4.0,uM,% activity,15.6,11.3,43.6
+xDIO3,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,20.0,uM,% activity,16.8,6.8,17.3
+xDIO3,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,100.0,uM,% activity,61.7,47.7,69.0
+xDIO3,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,200.0,uM,% activity,98.2,93.5,105.0
+xDIO3,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,0.032,uM,% activity,-0.5,-4.0,9.1
+xDIO3,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,0.16,uM,% activity,14.2,2.7,20.3
+xDIO3,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,0.8,uM,% activity,10.7,-0.6,12.1
+xDIO3,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,4.0,uM,% activity,18.1,17.5,23.0
+xDIO3,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,20.0,uM,% activity,37.5,33.3,45.5
+xDIO3,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,100.0,uM,% activity,76.0,73.5,78.0
+xDIO3,DTXSID5060986,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,200.0,uM,% activity,90.9,84.9,98.5
+xDIO3,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.032,uM,% activity,6.1,1.7,19.4
+xDIO3,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.16,uM,% activity,4.5,1.5,23.5
+xDIO3,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.8,uM,% activity,16.2,4.5,21.1
+xDIO3,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,4.0,uM,% activity,5.6,-5.6,15.7
+xDIO3,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,20.0,uM,% activity,-8.5,-21.9,-0.6
+xDIO3,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,100.0,uM,% activity,0.3,-4.5,13.9
+xDIO3,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,200.0,uM,% activity,67.0,54.7,67.0
+xDIO3,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.032,uM,% activity,14.3,9.9,15.7
+xDIO3,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.16,uM,% activity,13.6,13.2,20.2
+xDIO3,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.8,uM,% activity,10.4,10.3,11.8
+xDIO3,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,4.0,uM,% activity,8.0,6.4,12.7
+xDIO3,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,20.0,uM,% activity,-3.7,-6.3,15.0
+xDIO3,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,100.0,uM,% activity,12.1,5.2,15.4
+xDIO3,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,200.0,uM,% activity,68.4,59.8,80.0
+xDIO3,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.032,uM,% activity,3.3,-2.7,8.1
+xDIO3,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.16,uM,% activity,-1.1,-2.2,2.1
+xDIO3,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,0.8,uM,% activity,8.7,-2.4,23.5
+xDIO3,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,4.0,uM,% activity,18.8,7.8,22.8
+xDIO3,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,20.0,uM,% activity,57.8,56.2,59.1
+xDIO3,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,100.0,uM,% activity,88.9,83.0,89.5
+xDIO3,DTXSID80379721,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,200.0,uM,% activity,95.0,94.4,99.9
+xDIO3,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.0064,uM,% activity,12.6,9.9,14.8
+xDIO3,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.032,uM,% activity,4.6,-2.3,19.0
+xDIO3,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.16,uM,% activity,0.3,-0.5,10.8
+xDIO3,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,0.8,uM,% activity,9.7,6.8,22.9
+xDIO3,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,4.0,uM,% activity,28.4,28.0,29.2
+xDIO3,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,20.0,uM,% activity,65.7,44.8,74.1
+xDIO3,DTXSID8044969,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,100.0,uM,% activity,84.3,79.6,86.1
+xDIO3,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.032,uM,% activity,6.4,-9.0,13.4
+xDIO3,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.16,uM,% activity,-7.3,-8.7,3.5
+xDIO3,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.8,uM,% activity,-0.8,-1.0,8.2
+xDIO3,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,4.0,uM,% activity,4.1,2.6,9.6
+xDIO3,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,20.0,uM,% activity,13.7,-5.2,15.9
+xDIO3,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,100.0,uM,% activity,39.4,24.2,41.3
+xDIO3,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,200.0,uM,% activity,-8.1,-10.9,81.4
+xDIO3,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,0.032,uM,% activity,6.1,-2.9,20.4
+xDIO3,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,0.16,uM,% activity,0.1,-5.0,0.2
+xDIO3,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,0.8,uM,% activity,-1.0,-3.1,2.2
+xDIO3,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,4.0,uM,% activity,-3.6,-8.1,10.8
+xDIO3,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,20.0,uM,% activity,7.9,4.6,14.2
+xDIO3,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,100.0,uM,% activity,11.9,10.9,16.2
+xDIO3,DTXSID90868151,Perfluorotridecanoic acid,72629-94-8,200.0,uM,% activity,19.9,13.7,20.8
+xDIO3,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,0.032,uM,% activity,6.4,2.7,12.7
+xDIO3,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,0.16,uM,% activity,10.2,7.0,13.6
+xDIO3,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,0.8,uM,% activity,9.3,-11.0,19.1
+xDIO3,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,4.0,uM,% activity,12.3,-4.2,18.9
+xDIO3,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,20.0,uM,% activity,36.7,27.4,47.8
+xDIO3,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,100.0,uM,% activity,71.3,68.4,77.6
+xDIO3,DTXSID90880131,"1H,1H,5H-Perfluoropentyl methacrylate",355-93-1,200.0,uM,% activity,69.8,68.3,70.4
+xIYD,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.032,uM,% activity,4.9,-0.4,12.2
+xIYD,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.16,uM,% activity,14.4,6.3,16.6
+xIYD,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,0.8,uM,% activity,18.0,7.3,18.9
+xIYD,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,4.0,uM,% activity,4.6,-2.5,19.5
+xIYD,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,20.0,uM,% activity,10.0,1.5,19.1
+xIYD,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,100.0,uM,% activity,15.2,9.2,26.2
+xIYD,DTXSID00379925,Perfluorononanoyl chloride,52447-23-1,200.0,uM,% activity,24.0,21.3,24.9
+xIYD,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.032,uM,% activity,4.0,-11.9,4.2
+xIYD,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.16,uM,% activity,-10.0,-28.7,6.4
+xIYD,DTXSID3031860,Perfluorodecanoic acid,335-76-2,0.8,uM,% activity,-10.3,-12.4,1.1
+xIYD,DTXSID3031860,Perfluorodecanoic acid,335-76-2,4.0,uM,% activity,0.7,-7.8,5.4
+xIYD,DTXSID3031860,Perfluorodecanoic acid,335-76-2,20.0,uM,% activity,10.8,-2.5,15.8
+xIYD,DTXSID3031860,Perfluorodecanoic acid,335-76-2,100.0,uM,% activity,42.8,42.5,50.6
+xIYD,DTXSID3031860,Perfluorodecanoic acid,335-76-2,200.0,uM,% activity,70.8,65.0,72.1
+xIYD,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.032,uM,% activity,17.7,8.6,18.4
+xIYD,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.16,uM,% activity,9.1,-14.9,12.3
+xIYD,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,0.8,uM,% activity,0.2,-14.9,3.5
+xIYD,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,4.0,uM,% activity,-5.5,-30.6,10.6
+xIYD,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,20.0,uM,% activity,10.9,9.4,22.8
+xIYD,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,100.0,uM,% activity,33.6,19.7,38.4
+xIYD,DTXSID3031864,Perfluorooctanesulfonic acid,1763-23-1,200.0,uM,% activity,31.5,17.3,31.8
+xIYD,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.032,uM,% activity,6.7,5.9,13.2
+xIYD,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.16,uM,% activity,24.2,12.5,35.9
+xIYD,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,0.8,uM,% activity,12.9,8.5,15.7
+xIYD,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,4.0,uM,% activity,15.9,8.6,21.7
+xIYD,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,20.0,uM,% activity,23.5,18.9,27.5
+xIYD,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,100.0,uM,% activity,40.5,36.8,41.0
+xIYD,DTXSID30382104,9-Chloro-perfluorononanoic acid,865-79-2,200.0,uM,% activity,72.3,66.8,81.6
+xIYD,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,0.032,uM,% activity,2.8,0.3,9.1
+xIYD,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,0.16,uM,% activity,0.9,-5.0,8.5
+xIYD,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,0.8,uM,% activity,6.3,-16.7,6.5
+xIYD,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,4.0,uM,% activity,3.7,-6.5,5.5
+xIYD,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,20.0,uM,% activity,10.8,8.9,12.6
+xIYD,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,100.0,uM,% activity,51.8,48.4,56.4
+xIYD,DTXSID3038939,Perfluorooctanesulfonamide,754-91-6,200.0,uM,% activity,71.2,62.3,74.3
+xIYD,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.032,uM,% activity,5.9,0.2,23.5
+xIYD,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.16,uM,% activity,2.4,-10.3,2.4
+xIYD,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,0.8,uM,% activity,0.6,-8.1,7.0
+xIYD,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,4.0,uM,% activity,8.3,7.1,15.3
+xIYD,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,20.0,uM,% activity,8.6,3.2,23.0
+xIYD,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,100.0,uM,% activity,33.6,25.1,50.6
+xIYD,DTXSID30627108,((Perfluorooctyl)ethyl)phosphonic acid,80220-63-9,200.0,uM,% activity,55.6,50.4,69.9
+xIYD,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.032,uM,% activity,19.9,15.7,20.7
+xIYD,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.16,uM,% activity,11.1,4.9,21.3
+xIYD,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,0.8,uM,% activity,13.3,-4.3,16.2
+xIYD,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,4.0,uM,% activity,7.3,0.2,18.7
+xIYD,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,20.0,uM,% activity,17.7,5.2,22.8
+xIYD,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,100.0,uM,% activity,53.6,47.8,58.0
+xIYD,DTXSID50375114,"Perfluoro-3,6,9-trioxatridecanoic acid",330562-41-9,200.0,uM,% activity,104.3,98.3,112.6
+xIYD,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.032,uM,% activity,6.9,-1.1,7.7
+xIYD,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.16,uM,% activity,15.7,5.9,17.2
+xIYD,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,0.8,uM,% activity,7.7,-25.9,9.1
+xIYD,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,4.0,uM,% activity,5.6,-11.5,12.8
+xIYD,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,20.0,uM,% activity,9.7,3.0,17.3
+xIYD,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,100.0,uM,% activity,40.7,35.9,46.2
+xIYD,DTXSID5061954,11-H-Perfluoroundecanoic acid,1765-48-6,200.0,uM,% activity,56.7,49.1,73.2
+xIYD,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.032,uM,% activity,16.9,12.2,19.0
+xIYD,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.16,uM,% activity,6.5,-5.0,9.6
+xIYD,DTXSID8031863,Perfluorononanoic acid,375-95-1,0.8,uM,% activity,3.2,-0.6,5.3
+xIYD,DTXSID8031863,Perfluorononanoic acid,375-95-1,4.0,uM,% activity,6.8,6.2,10.0
+xIYD,DTXSID8031863,Perfluorononanoic acid,375-95-1,20.0,uM,% activity,9.6,-1.2,12.6
+xIYD,DTXSID8031863,Perfluorononanoic acid,375-95-1,100.0,uM,% activity,26.8,21.6,30.0
+xIYD,DTXSID8031863,Perfluorononanoic acid,375-95-1,200.0,uM,% activity,33.6,29.1,43.3
+xIYD,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.032,uM,% activity,15.2,-14.1,17.6
+xIYD,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.16,uM,% activity,-1.7,-9.9,5.9
+xIYD,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,0.8,uM,% activity,10.2,5.7,12.5
+xIYD,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,4.0,uM,% activity,4.5,3.2,8.8
+xIYD,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,20.0,uM,% activity,8.8,6.9,21.5
+xIYD,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,100.0,uM,% activity,27.3,17.5,35.6
+xIYD,DTXSID8037706,Potassium perfluorooctanesulfonate,2795-39-3,200.0,uM,% activity,28.6,24.6,38.1
+xIYD,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.032,uM,% activity,7.0,-0.5,31.8
+xIYD,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.16,uM,% activity,9.0,1.5,12.5
+xIYD,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,0.8,uM,% activity,2.9,-4.5,3.2
+xIYD,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,4.0,uM,% activity,5.7,-5.7,18.2
+xIYD,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,20.0,uM,% activity,13.1,8.6,21.7
+xIYD,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,100.0,uM,% activity,33.3,30.8,50.8
+xIYD,DTXSID8047553,Perfluoroundecanoic acid,2058-94-8,200.0,uM,% activity,28.2,25.4,35.9
+xIYD,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,0.032,uM,% activity,12.9,7.7,17.7
+xIYD,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,0.16,uM,% activity,9.4,-11.7,28.5
+xIYD,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,0.8,uM,% activity,14.3,-10.8,27.5
+xIYD,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,4.0,uM,% activity,13.7,-29.1,23.0
+xIYD,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,20.0,uM,% activity,8.5,-9.7,19.4
+xIYD,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,100.0,uM,% activity,38.0,9.8,47.6
+xIYD,DTXSID8059920,Perfluoroheptanesulfonic acid,375-92-8,200.0,uM,% activity,39.6,15.7,46.5
+xIYD,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,0.032,uM,% activity,8.9,5.7,11.1
+xIYD,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,0.16,uM,% activity,0.6,-2.5,0.8
+xIYD,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,0.8,uM,% activity,5.3,2.7,6.8
+xIYD,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,4.0,uM,% activity,-0.7,-3.1,10.8
+xIYD,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,20.0,uM,% activity,4.9,4.2,10.0
+xIYD,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,100.0,uM,% activity,8.5,7.7,30.6
+xIYD,DTXSID90315130,Perfluoro-1-octanesulfonyl chloride,423-60-9,200.0,uM,% activity,27.2,22.3,39.5
+xIYD,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,0.032,uM,% activity,3.8,-3.0,16.1
+xIYD,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,0.16,uM,% activity,6.4,-0.2,9.7
+xIYD,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,0.8,uM,% activity,5.2,-8.0,6.2
+xIYD,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,4.0,uM,% activity,5.4,1.6,15.7
+xIYD,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,20.0,uM,% activity,13.7,3.9,19.4
+xIYD,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,100.0,uM,% activity,14.5,0.7,15.6
+xIYD,DTXSID90382620,3-Perfluoroheptylpropanoic acid,812-70-4,200.0,uM,% activity,28.1,5.7,35.9

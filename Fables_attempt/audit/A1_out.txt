@@ -1,0 +1,47 @@
+matrix (13328, 239)  clusters 3577
+parsed 13328/13328
+
+DUPLICATE STRUCTURES THAT SURVIVED canonical-SMILES DEDUP
+  full InChIKey                                    distinct  13328  dup groups     0  redundant rows     0
+  InChIKey skeleton (ignores stereo/protonation)   distinct  12196  dup groups  1018  redundant rows  1132
+  desalted+neutralised InChIKey                    distinct  13328  dup groups     0  redundant rows     0
+  desalted+neutralised+flat SMILES                 distinct  12236  dup groups   980  redundant rows  1092
+  desalted+neutral+tautomer skeleton               distinct  11977  dup groups  1191  redundant rows  1351
+
+  multi-fragment (salt/mixture) SMILES in matrix: 0
+
+  by parent_flat: 980 duplicate groups
+      groups split across >1 cluster (LEAK): 12
+      |y| spread within group: median 0.000  mean 0.086  max 3.000
+      duplicate groups containing a fluorinated molecule: 58
+
+CROSS-CLUSTER SIMILARITY  (does sphere exclusion leave near-twins in different folds?)
+  molecules with a CROSS-cluster neighbour at Tanimoto >= 0.9 : 31/2500  (1.2%)
+  molecules with a CROSS-cluster neighbour at Tanimoto >= 0.8 : 82/2500  (3.3%)
+  molecules with a CROSS-cluster neighbour at Tanimoto >= 0.7 : 244/2500  (9.8%)
+  molecules with a CROSS-cluster neighbour at Tanimoto >= 0.6 : 606/2500  (24.2%)
+  molecules with a CROSS-cluster neighbour at Tanimoto >= 0.5 : 1143/2500  (45.7%)
+  molecules with a CROSS-cluster neighbour at Tanimoto >= 0.4 : 1766/2500  (70.6%)
+  median max cross-cluster Tanimoto 0.475
+
+  FLUORINATED subset (n=842):
+    cross-cluster neighbour >= 0.9 : 2  (0.2%)
+    cross-cluster neighbour >= 0.8 : 14  (1.7%)
+    cross-cluster neighbour >= 0.7 : 75  (8.9%)
+    cross-cluster neighbour >= 0.6 : 204  (24.2%)
+    cross-cluster neighbour >= 0.5 : 358  (42.5%)
+    median max cross-cluster Tanimoto 0.469
+
+WHAT IS ACTUALLY IN EACH EVALUATION SET
+  set                           n  clus  has_F   no_F     %F  nF>=4  cations
+  A_all                     13328  3577    842  12486   6.3%    156      252
+  B_fluorinated               842   345    842      0 100.0%    156        4
+  C_indomain_all_six          221    75    221      0 100.0%     62        0
+  D_indomain_partition        628   224    377    251  60.0%     97        4
+
+CHARGE CLASSES IN THE MATRIX
+formal_charge
+0    13076
+1      228
+2       22
+3        2

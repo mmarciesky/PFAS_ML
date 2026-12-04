@@ -1,0 +1,17 @@
+endpoint,model,subset,n,r2,pearson_r2,rmse,mae,split_origin
+thyroid_in_vitro,gnn,all,10,0.4427128957141412,0.443812200796059,32.549269535895554,24.18603750228882,OURS: random 75/25 seed 0
+thyroid_in_vitro,gnn,fluorinated,10,0.4427128957141412,0.443812200796059,32.549269535895554,24.18603750228882,OURS: random 75/25 seed 0
+thyroid_in_vitro,gnn,non-fluorinated,0,,,,,OURS: random 75/25 seed 0
+thyroid_in_vitro,gnn,run>=4 (PFAS),7,0.2992843757145256,0.3642698066916669,35.304205209185255,24.001241711207797,OURS: random 75/25 seed 0
+thyroid_in_vitro,gnn+bde,all,10,0.4065820270900977,0.4092818205596646,33.58784170535505,26.846435508728028,OURS: random 75/25 seed 0
+thyroid_in_vitro,gnn+bde,fluorinated,10,0.4065820270900977,0.4092818205596646,33.58784170535505,26.846435508728028,OURS: random 75/25 seed 0
+thyroid_in_vitro,gnn+bde,non-fluorinated,0,,,,,OURS: random 75/25 seed 0
+thyroid_in_vitro,gnn+bde,run>=4 (PFAS),7,0.3258024857771118,0.4117733834159926,34.629730491177604,25.095063509259905,OURS: random 75/25 seed 0
+thyroid_in_vitro,gnn+bdenode,all,10,0.2624500259431969,0.2865407554991634,37.44531393057821,29.255627498626712,OURS: random 75/25 seed 0
+thyroid_in_vitro,gnn+bdenode,fluorinated,10,0.2624500259431969,0.2865407554991634,37.44531393057821,29.255627498626712,OURS: random 75/25 seed 0
+thyroid_in_vitro,gnn+bdenode,non-fluorinated,0,,,,,OURS: random 75/25 seed 0
+thyroid_in_vitro,gnn+bdenode,run>=4 (PFAS),7,0.2654071685156715,0.4097489884037809,36.14755116741813,25.163189234052386,OURS: random 75/25 seed 0
+thyroid_in_vitro,gnn+bde+bdenode,all,10,0.28559205073231075,0.3156825115130871,36.8531732709943,26.943214092254642,OURS: random 75/25 seed 0
+thyroid_in_vitro,gnn+bde+bdenode,fluorinated,10,0.28559205073231075,0.3156825115130871,36.8531732709943,26.943214092254642,OURS: random 75/25 seed 0
+thyroid_in_vitro,gnn+bde+bdenode,non-fluorinated,0,,,,,OURS: random 75/25 seed 0
+thyroid_in_vitro,gnn+bde+bdenode,run>=4 (PFAS),7,0.27216032524796807,0.4413410900353549,35.981014215618956,23.102308845520017,OURS: random 75/25 seed 0

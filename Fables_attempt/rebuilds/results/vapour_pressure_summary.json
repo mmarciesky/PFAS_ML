@@ -1,0 +1,20 @@
+{
+ "all": {
+  "best_model": "C HistGB / wide+dft",
+  "n": 679,
+  "rmse": 0.9106,
+  "r2": 0.9341
+ },
+ "fluorinated": {
+  "best_model": "C HistGB / wide+dft",
+  "n": 50,
+  "rmse": 1.0743,
+  "r2": 0.9487
+ },
+ "run>=4 (PFAS)": {
+  "best_model": "B1 Morgan+8desc + DFT / RF",
+  "n": 4,
+  "rmse": 1.1474,
+  "r2": 0.8161
+ }
+}

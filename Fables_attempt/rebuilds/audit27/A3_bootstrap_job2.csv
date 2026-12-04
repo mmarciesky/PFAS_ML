@@ -1,0 +1,10 @@
+endpoint,n_c,n_g,rows_same_order,rows_same_set,classical_arm,gnn_arm,c_seedkeys,g_seedkeys,my_classical_rmse,tbl_classical_rmse,my_gnn_rmse,tbl_gnn_rmse,boot_gap_classical_minus_gnn,boot_ci_lo,boot_ci_hi,boot_p_two_sided,boot_ci_excludes_zero,tbl_winner_now,tbl_verdict,tbl_gap_vs_pooled_sd
+fraction_unbound,151,151,True,True,claude_blend,gnn+bde+pre(bde),3,5,0.4776,0.4776,0.4743,0.4743,0.0357,0.0048,0.0676,0.0235,True,tie,inside spread,0.11
+hlm_clearance,113,113,True,True,claude_blend,gnn+pre(patents),3,3,0.4946,0.4946,0.4865,0.4865,0.0288,-0.0298,0.0878,0.3035,False,tie,inside spread,0.9
+mdr1_efflux,97,97,True,True,claude_blend,gnn+bde+pre(patents),3,3,0.4748,0.4748,0.4867,0.4867,0.0121,-0.0292,0.0565,0.5625,False,tie,inside spread,0.64
+ppb_human,112,112,True,True,claude_blend,gnn+bde,3,3,0.416,0.416,0.42,0.42,0.0217,-0.0306,0.0732,0.416,False,tie,inside spread,0.4
+ppb_rat,48,48,True,True,claude_blend,gnn+bde+pre(bde),3,3,0.421,0.421,0.4712,0.4712,-0.0127,-0.0881,0.0714,0.7825,False,classical,win,1.85
+radiative_efficiency,52,52,True,True,claude_hgb,gnn+bdescalars,3,5,0.1439,0.1439,0.0996,0.0996,0.0454,0.0111,0.0851,0.003,True,GNN,win,6.85
+rlm_clearance,113,113,True,True,claude_blend,gnn+bde,3,3,0.5319,0.5319,0.475,0.475,0.0868,0.0249,0.1565,0.0025,True,GNN,win,4.58
+solubility_ph68,68,68,True,True,claude_xgb,gnn+pre(bde),3,3,0.6454,0.6454,0.5931,0.5931,0.0735,-0.0087,0.1583,0.0935,False,GNN,win,2.23
+vapour_pressure,50,50,True,True,claude_blend,gnn+dft,3,5,1.1199,1.1199,1.2022,1.2022,-0.0552,-0.2243,0.139,0.58,False,classical,win,1.32

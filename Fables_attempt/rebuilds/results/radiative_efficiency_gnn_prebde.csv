@@ -1,0 +1,9 @@
+endpoint,model,subset,n,r2,pearson_r2,rmse,mae,gf_cols,split_origin
+radiative_efficiency,gnn+bde+pre(bde),all,121,0.5756083415689819,0.7984892763855233,0.10926219889832677,0.06263433610217138,0,OURS: leave-family-out over 14 families
+radiative_efficiency,gnn+bde+pre(bde),fluorinated,52,0.37065094134638576,0.7017506874750746,0.1630640336299677,0.1122162186974631,0,OURS: leave-family-out over 14 families
+radiative_efficiency,gnn+bde+pre(bde),non-fluorinated,69,-3.5183364842547364,5.761033489881863e-06,0.029940010012460008,0.025268279653545736,0,OURS: leave-family-out over 14 families
+radiative_efficiency,gnn+bde+pre(bde),run>=4 (PFAS),10,-0.5088695465296451,0.5811409311622324,0.29739628554464737,0.25233954281711585,0,OURS: leave-family-out over 14 families
+radiative_efficiency,gnn+pre(bde),all,121,0.5538486523515314,0.7889521687866284,0.11202826794656844,0.061840472609858865,0,OURS: leave-family-out over 14 families
+radiative_efficiency,gnn+pre(bde),fluorinated,52,0.3282153375242203,0.6830388242541676,0.1684718828881636,0.11558414291391005,0,OURS: leave-family-out over 14 families
+radiative_efficiency,gnn+pre(bde),non-fluorinated,69,-2.1182475630961437,0.00012268207420120292,0.02487241480854137,0.02133799643868985,0,OURS: leave-family-out over 14 families
+radiative_efficiency,gnn+pre(bde),run>=4 (PFAS),10,-0.5617060540094474,0.5684282257626673,0.3025584873302216,0.25720033438110357,0,OURS: leave-family-out over 14 families

@@ -1,0 +1,14 @@
+endpoint,file,kind,n_total,n_measured,F_measured,F_run4,F_run_max,split_shipped,why_his_features_might_help,tier,F_pct_of_measured
+Acute oral rat LD50,CATMoS_QR50k.sdf,regression log mg/kg,50660,7947,522,13,9,Tr 8989 / Tst 2997,distal - whole-animal aggregate of many mechanisms,1,6.6
+Fraction unbound in plasma,FU_QR.sdf,regression,1613,1613,171,13,10,1225/388 (F 128/43),logKow: lipophilicity drives plasma protein binding,1,10.6
+Atmospheric OH rate constant,AOH_QR.sdf,regression log k,692,692,96,2,4,516/176 (F 75/21),C-H BDE and HOMO: gas-phase H-abstraction and OH addition,1,13.9
+pKa (acid and base),pKa_QR.sdf,regression,6503,6503,115,2,6,none shipped,deprotonation thermochemistry; his table already carries protonation states,2,1.8
+Intrinsic clearance,Clint_QR.sdf,regression,551,551,66,13,10,413/138 (F 43/23),BDE at the site of oxidation; the matched-pair build target,2,12.0
+Soil organic-carbon sorption,KOC_QR.sdf,regression logKOC,728,728,48,0,1,544/184 (F 39/9),logKow is the classical KOC descriptor,2,6.6
+Ready biodegradability,RBiodeg_QR.sdf,binary,1603,1603,30,8,13,1192/411 (F 20/10),C-F BDE and reduction potential; the only genuine PFAS persistence endpoint here,2,1.9
+Estrogen receptor binding,CERAPP_QR.sdf,binary + potency,32464,7281,445,23,14,none shipped,distal - receptor binding is shape and H-bonding led; dipole marginal,3,6.1
+Androgen receptor binding,CoMPARA_QR.sdf,binary + potency,47673,3524,195,8,14,none shipped,distal - as ER,3,5.5
+HPLC retention time,RT_QR.sdf,regression min,97,97,27,18,10,none shipped,logKow directly; HIGHEST PFAS FRACTION of any endpoint (18 of 27),3,27.8
+Bioconcentration factor,BCF_QR.sdf,regression logBCF,626,625,14,0,1,469/156 (F 8/6),logKow; coverage too thin,3,2.2
+Fish biotransformation half-life,KM_QR.sdf,regression logKmHL,541,541,14,0,1,405/136 (F 9/5),logKow; coverage too thin,3,2.6
+Biodegradation half-life,Biodeg_QR.sdf,regression,150,150,0,0,0,112/38,NO FLUORINE AT ALL - dead,4,0.0

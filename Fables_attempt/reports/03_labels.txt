@@ -1,0 +1,87 @@
+==============================================================================
+Acute_Oral_Toxicity.xlsx
+==============================================================================
+  shape                 16839 rows x 20 cols
+  columns               ['Formulation Name', 'Chemical Name', 'CASRN', 'DTXSID', 'Percent Active', 'Mixture', 'Data Type', 'Assay', 'Endpoint', 'Response Modifier', 'Response', 'Units', 'Species', 'Route', 'Sex', 'Reference', 'PMID', 'URL', 'Formulation ID', 'Record ID']
+  structure-like cols   []
+  label-like cols       []
+  Assay                top values {'Rat Acute Oral Toxicity': 16839}
+  Endpoint             top values {'LD50': 13624, 'GHS Classification': 1614, 'EPA Classification': 1601}
+  Species              top values {'Rat': 16616, 'nan': 223}
+  Route                top values {'Oral': 16839}
+
+==============================================================================
+MOES.xlsx
+==============================================================================
+  shape                 8476 rows x 35 cols
+  columns               ['Unnamed: 0', 'Unnamed: 1', 'Unnamed: 2', 'logLD50 (mmol/kgbw)', 'Unnamed: 4', 'Unnamed: 5', 'Unnamed: 6', 'Unnamed: 7', 'Unnamed: 8', 'Unnamed: 9', '"Nontoxic" classification', 'Unnamed: 11', 'Unnamed: 12', 'Unnamed: 13', 'Unnamed: 14', 'Unnamed: 15', 'Unnamed: 16', '"Very toxic" classification', 'Unnamed: 18', 'Unnamed: 19', 'Unnamed: 20', 'Unnamed: 21', 'Unnamed: 22', 'Global Harmonized System (GHS) classification', 'Unnamed: 24', 'Unnamed: 25', 'Unnamed: 26', 'Unnamed: 27', 'Unnamed: 28', 'Environmental Protection Agency (EPA) classification']
+  structure-like cols   []
+  label-like cols       ['logLD50 (mmol/kgbw)', '"Nontoxic" classification', '"Very toxic" classification']
+      logLD50 (mmol/kgbw)                n=  6279  mean    0.442  sd   0.900  min    -4.663  max     2.709
+
+==============================================================================
+rats_dataset.xlsx
+==============================================================================
+  shape                 307 rows x 787 cols
+  columns               ['Reference study', 'CAS No.', 'SMILES', 'IUPAC Name', 'LD50 (mg/kg)', 'MW', 'LD50 (mol/kg)', 'pLD50', 'D001', 'D002', 'D003', 'D004', 'D005', 'D006', 'D007', 'D008', 'D009', 'D010', 'D011', 'D012', 'D013', 'D014', 'D015', 'D016', 'D017', 'D018', 'D019', 'D020', 'D021', 'D022']
+  structure-like cols   ['SMILES']
+  label-like cols       ['LD50 (mg/kg)', 'LD50 (mol/kg)', 'pLD50']
+      LD50 (mg/kg)                       n=   307  mean 1446.647  sd 3838.217  min     0.042  max 43000.000
+      LD50 (mol/kg)                      n=   307  mean    0.006  sd   0.018  min     0.000  max     0.229
+      pLD50                              n=   307  mean    3.371  sd   1.163  min     0.640  max     7.100
+  unique SMILES         307  (rows 307; 0 repeat rows)
+  replicate structures   0 with >=2 measurements of 'LD50 (mg/kg)'
+
+==============================================================================
+mice_dataset.xlsx
+==============================================================================
+  shape                 133 rows x 787 cols
+  columns               ['Reference study', 'CAS No.', 'SMILES', 'IUPAC Name', 'LD50 (mg/kg)', 'MW', 'LD50 (mol/kg)', 'pLD50', 'D001', 'D002', 'D003', 'D004', 'D005', 'D006', 'D007', 'D008', 'D009', 'D010', 'D011', 'D012', 'D013', 'D014', 'D015', 'D016', 'D017', 'D018', 'D019', 'D020', 'D021', 'D022']
+  structure-like cols   ['SMILES']
+  label-like cols       ['LD50 (mg/kg)', 'LD50 (mol/kg)', 'pLD50']
+      LD50 (mg/kg)                       n=   133  mean 1307.600  sd 1941.554  min     0.055  max 11500.000
+      LD50 (mol/kg)                      n=   133  mean    0.005  sd   0.011  min     0.000  max     0.068
+      pLD50                              n=   133  mean    2.855  sd   0.894  min     1.160  max     6.980
+  unique SMILES         133  (rows 133; 0 repeat rows)
+  replicate structures   0 with >=2 measurements of 'LD50 (mg/kg)'
+
+==============================================================================
+Data_3.xlsx
+==============================================================================
+  shape                 5826 rows x 6 cols
+  columns               ['RowID', 'CASRN', 'LD50_mgkg', 'log(LD50_mgkg)', 'EPA_category', 'GHS_category']
+  structure-like cols   []
+  label-like cols       ['LD50_mgkg', 'log(LD50_mgkg)']
+      LD50_mgkg                          n=  5826  mean 2038.417  sd 2037.241  min     0.020  max 10000.000
+      log(LD50_mgkg)                     n=  5826  mean    2.963  sd   0.731  min    -1.699  max     4.000
+
+==============================================================================
+ldtoxdb-classified.csv
+==============================================================================
+  shape                 13329 rows x 17 cols
+  columns               ['Chem_Name', 'SMI', 'INCHI', 'INCHIKEY', 'NeglogLD50', 'Source', 'InChIKey', 'Status', 'Kingdom', 'Superclass', 'Class', 'Subclass', 'Parent Level 1', 'Parent Level 2', 'Parent Level 3', 'Parent Level 4', 'Parent Level 5']
+  structure-like cols   []
+  label-like cols       ['NeglogLD50']
+      NeglogLD50                         n= 13329  mean    2.411  sd   0.882  min     0.291  max     7.826
+
+==============================================================================
+pfas8k-classified.csv
+==============================================================================
+  shape                 7882 rows x 17 cols
+  columns               ['Unnamed: 0', 'identifier', 'smiles', 'inchikey', 'kingdom', 'superclass', 'class', 'subclass', 'intermediate_nodes', 'direct_parent', 'alternative_parents', 'molecular_framework', 'substituents', 'external_descriptors', 'ancestors', 'predicted_chebi_terms', 'report']
+  structure-like cols   ['smiles']
+  label-like cols       []
+  unique smiles         7876  (rows 7882; 6 repeat rows)
+
+==============================================================================
+LD50_combined_smiles.csv
+==============================================================================
+  shape                 13737 rows x 7 cols
+  columns               ['SMILES', 'pLD50', 'LD50_mg_per_kg', 'n_records', 'pLD50_std', 'has_F', 'sources']
+  structure-like cols   ['SMILES']
+  label-like cols       ['pLD50', 'LD50_mg_per_kg', 'pLD50_std']
+      pLD50                              n= 13737  mean    2.437  sd   0.887  min     0.291  max     7.826
+      LD50_mg_per_kg                     n= 13737  mean 2758.912  sd 3754.497  min     0.010  max 99949.303
+      pLD50_std                          n=  7983  mean    0.044  sd   0.100  min     0.000  max     2.121
+  unique SMILES         13737  (rows 13737; 0 repeat rows)
+  replicate structures   0 with >=2 measurements of 'pLD50'

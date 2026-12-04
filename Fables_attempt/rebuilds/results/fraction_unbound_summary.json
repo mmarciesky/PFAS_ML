@@ -1,0 +1,20 @@
+{
+ "all": {
+  "best_model": "C HistGB / wide+dft",
+  "n": 807,
+  "rmse": 0.5121,
+  "r2": 0.5937
+ },
+ "fluorinated": {
+  "best_model": "C HistGB / base",
+  "n": 151,
+  "rmse": 0.4725,
+  "r2": 0.6404
+ },
+ "run>=4 (PFAS)": {
+  "best_model": "A2 RDKit descriptors / RF",
+  "n": 3,
+  "rmse": 0.2078,
+  "r2": 0.5581
+ }
+}

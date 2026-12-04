@@ -1,0 +1,11 @@
+{
+  "corpus": "bde_edge_level",
+  "n_graphs": 29999,
+  "label_source": "xgboost_distillation_over_PATENTS",
+  "hidden": 128,
+  "layers": 4,
+  "val_bond_rmse_kcal": 4.503883258494909,
+  "node_dim": 33,
+  "edge_dim": 21,
+  "note": "BDE held out of edge features; it is the label"
+}

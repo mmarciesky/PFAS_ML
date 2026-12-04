@@ -1,0 +1,28 @@
+k grid    : [0.0]
+seeds     : [0, 1, 2]  (dev [0, 1, 2], holdout [100, 101, 102, 103, 104])
+=== vapour_pressure: train=2032 test=679 split=shipped baseline=2056 cols  target IQR=5.492 log10 mmHg
+  dipole   k=0     3 seeds in   6.2s
+  redox    k=0     3 seeds in   6.5s
+  bde      k=0     3 seeds in   8.2s
+  all_dft  k=0     3 seeds in   9.8s
+--- vapour_pressure done in 40s
+=== boiling_point: train=4076 test=1358 split=shipped baseline=2056 cols  target IQR=113.5 degC
+  dipole   k=0     3 seeds in  14.4s
+  redox    k=0     3 seeds in  14.0s
+  bde      k=0     3 seeds in  18.1s
+  all_dft  k=0     3 seeds in  18.8s
+--- boiling_point done in 82s
+=== melting_point: train=6479 test=2150 split=shipped baseline=2056 cols  target IQR=138.6 degC
+  dipole   k=0     3 seeds in  29.5s
+  redox    k=0     3 seeds in  28.7s
+  bde      k=0     3 seeds in  38.7s
+  all_dft  k=0     3 seeds in  38.7s
+--- melting_point done in 171s
+=== mdr1_efflux: train=2113 test=528 split=shipped baseline=2056 cols  target IQR=1.068 log B-A/A-B
+  dipole   k=0     3 seeds in  14.6s
+  redox    k=0     3 seeds in  14.9s
+  bde      k=0     3 seeds in  17.0s
+  all_dft  k=0     3 seeds in  19.1s
+--- mdr1_efflux done in 82s
+wrote anchors_raw.csv  (240 rows)
+wrote feature_spreads.csv

@@ -1,0 +1,16 @@
+            endpoint  n_test                                            status
+       boiling_point  1358.0   pub RMSE 22.08 | ours 21.451 (-0.63) REPRODUCED
+       melting_point  2150.0       pub RMSE 52.27 | ours 44.844 (-7.43) BETTER
+     vapour_pressure   679.0      pub RMSE 1.0 | ours 1.016 (+0.02) REPRODUCED
+    water_solubility  1059.0     pub RMSE 0.86 | ours 0.815 (-0.05) REPRODUCED
+    fraction_unbound   807.0        no published metric - baseline established
+       hlm_clearance   618.0        no published metric - baseline established
+       rlm_clearance   611.0        no published metric - baseline established
+           ppb_human   359.0        no published metric - baseline established
+             ppb_rat   172.0        no published metric - baseline established
+         mdr1_efflux   528.0        no published metric - baseline established
+     solubility_ph68   435.0        no published metric - baseline established
+     acute_oral_ld50  2019.0 pub RMSE 0.47 | ours 0.582 (+0.11) not reproduced
+    thyroid_in_vitro    16.0                          pub R2 0.81 | ours 0.386
+ atmospheric_oh_rate     NaN                                           NOT RUN
+radiative_efficiency   142.0 pub RMSE 0.05 | ours 0.121 (+0.07) not reproduced

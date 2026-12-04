@@ -1,0 +1,9 @@
+endpoint,arm,n_train,n_test,n_feats,n_dft,rows_identical,sha_train,sha_test,split_origin
+boiling_point,asis,4076,1358,3425,0,True,24621800888e1646,05eb057d676198e3,shipped
+boiling_point,dft,4076,1358,3432,7,True,24621800888e1646,05eb057d676198e3,shipped
+boiling_point,dft_bde,4076,1358,3503,82,True,24621800888e1646,05eb057d676198e3,shipped
+boiling_point,logkaw,4076,1358,3426,1,True,24621800888e1646,05eb057d676198e3,shipped
+vapour_pressure,asis,2032,679,3363,0,True,08240200e23598ba,4136be38a4f64432,shipped
+vapour_pressure,dft,2032,679,3370,7,True,08240200e23598ba,4136be38a4f64432,shipped
+vapour_pressure,dft_bde,2032,679,3441,82,True,08240200e23598ba,4136be38a4f64432,shipped
+vapour_pressure,logkaw,2032,679,3364,1,True,08240200e23598ba,4136be38a4f64432,shipped

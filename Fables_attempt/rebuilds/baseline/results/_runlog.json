@@ -1,0 +1,93 @@
+[
+  {
+    "endpoint": "radiative_efficiency",
+    "ok": true,
+    "error": null,
+    "secs": 73.0,
+    "finished": "2026-12-03 14:59:30"
+  },
+  {
+    "endpoint": "ppb_rat",
+    "ok": true,
+    "error": null,
+    "secs": 77.4,
+    "finished": "2026-12-03 15:00:47"
+  },
+  {
+    "endpoint": "ppb_human",
+    "ok": true,
+    "error": null,
+    "secs": 1088.4,
+    "finished": "2026-12-03 15:18:56"
+  },
+  {
+    "endpoint": "solubility_ph68",
+    "ok": true,
+    "error": null,
+    "secs": 258.7,
+    "finished": "2026-12-03 15:23:15"
+  },
+  {
+    "endpoint": "mdr1_efflux",
+    "ok": true,
+    "error": null,
+    "secs": 282.7,
+    "finished": "2026-12-03 15:27:57"
+  },
+  {
+    "endpoint": "vapour_pressure",
+    "ok": true,
+    "error": null,
+    "secs": 509.7,
+    "finished": "2026-12-03 15:36:27"
+  },
+  {
+    "endpoint": "rlm_clearance",
+    "ok": true,
+    "error": null,
+    "secs": 528.4,
+    "finished": "2026-12-03 15:45:15"
+  },
+  {
+    "endpoint": "hlm_clearance",
+    "ok": true,
+    "error": null,
+    "secs": 456.8,
+    "finished": "2026-12-03 15:52:52"
+  },
+  {
+    "endpoint": "fraction_unbound",
+    "ok": true,
+    "error": null,
+    "secs": 522.8,
+    "finished": "2026-12-03 16:01:35"
+  },
+  {
+    "endpoint": "water_solubility",
+    "ok": true,
+    "error": null,
+    "secs": 395.8,
+    "finished": "2026-12-03 16:08:11"
+  },
+  {
+    "endpoint": "boiling_point",
+    "ok": true,
+    "error": null,
+    "secs": 2212.9,
+    "finished": "2026-12-03 16:45:04"
+  },
+  {
+    "endpoint": "melting_point",
+    "ok": true,
+    "error": null,
+    "secs": 1804.6,
+    "finished": "2026-12-03 17:15:08"
+  },
+  {
+    "endpoint": "acute_oral_ld50",
+    "ok": true,
+    "error": null,
+    "secs": 2229.4,
+    "finished": "2026-12-03 17:52:18"
+  }
+]

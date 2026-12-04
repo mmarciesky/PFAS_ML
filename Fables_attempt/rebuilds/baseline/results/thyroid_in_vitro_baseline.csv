@@ -1,0 +1,145 @@
+endpoint,model,track,subset,n,r2,pearson_r2,rmse,mae,n_leaked_removed,seed,agg,gf_cols,split_origin,seeds_run
+thyroid_in_vitro,gnn,as_shipped,all,20,0.048778663572380476,0.29307688718369934,0.6604798813623308,0.5215069008428986,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,fluorinated,20,0.048778663572380476,0.29307688718369934,0.6604798813623308,0.5215069008428986,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,non-fluorinated,0,,,,,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,run>=4 (PFAS),15,-0.13619267285583248,0.5146448637651883,0.579435031318837,0.47470018795633134,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,all,20,0.048778663572380476,0.29307688718369934,0.6604798813623308,0.5215069008428986,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,fluorinated,20,0.048778663572380476,0.29307688718369934,0.6604798813623308,0.5215069008428986,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,non-fluorinated,0,,,,,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,run>=4 (PFAS),15,-0.13619267285583248,0.5146448637651883,0.579435031318837,0.47470018795633134,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,all,20,0.3059492563471501,0.392463369643265,0.56417574831209,0.4202288999964203,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,fluorinated,20,0.3059492563471501,0.392463369643265,0.56417574831209,0.4202288999964203,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,non-fluorinated,0,,,,,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,run>=4 (PFAS),15,0.058406747243846424,0.4345717052509622,0.5274853773672464,0.378890799675354,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,all,20,0.3059492563471501,0.392463369643265,0.56417574831209,0.4202288999964203,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,fluorinated,20,0.3059492563471501,0.392463369643265,0.56417574831209,0.4202288999964203,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,non-fluorinated,0,,,,,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,run>=4 (PFAS),15,0.058406747243846424,0.4345717052509622,0.5274853773672464,0.378890799675354,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,all,20,0.39655139198594813,0.43272809481214225,0.5260644405943478,0.3790762971063095,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,fluorinated,20,0.39655139198594813,0.43272809481214225,0.5260644405943478,0.3790762971063095,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,non-fluorinated,0,,,,,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,run>=4 (PFAS),15,0.2488564686504423,0.4960716767984561,0.4711294166069923,0.345703711690505,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,all,20,0.39655139198594813,0.43272809481214225,0.5260644405943478,0.3790762971063095,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,fluorinated,20,0.39655139198594813,0.43272809481214225,0.5260644405943478,0.3790762971063095,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,non-fluorinated,0,,,,,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,run>=4 (PFAS),15,0.2488564686504423,0.4960716767984561,0.4711294166069923,0.345703711690505,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,all,20,0.29237197818063043,0.3511416240122613,0.5696673289648946,0.4199227847036255,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,fluorinated,20,0.29237197818063043,0.3511416240122613,0.5696673289648946,0.4199227847036255,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,non-fluorinated,0,,,,,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,run>=4 (PFAS),15,0.2803934117621135,0.5268150926980928,0.461133126036988,0.3500256788807007,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,all,20,0.29237197818063043,0.3511416240122613,0.5696673289648946,0.4199227847036255,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,fluorinated,20,0.29237197818063043,0.3511416240122613,0.5696673289648946,0.4199227847036255,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,non-fluorinated,0,,,,,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,run>=4 (PFAS),15,0.2803934117621135,0.5268150926980928,0.461133126036988,0.3500256788807007,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,all,20,0.10574660168445482,0.29823007283783715,0.6403967235499436,0.5327710346100158,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,fluorinated,20,0.10574660168445482,0.29823007283783715,0.6403967235499436,0.5327710346100158,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,non-fluorinated,0,,,,,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,run>=4 (PFAS),15,0.014373067375991533,0.5310531326796971,0.5396784010307342,0.45839525393152053,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,all,20,0.10574660168445482,0.29823007283783715,0.6403967235499436,0.5327710346100158,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,fluorinated,20,0.10574660168445482,0.29823007283783715,0.6403967235499436,0.5327710346100158,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,non-fluorinated,0,,,,,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,run>=4 (PFAS),15,0.014373067375991533,0.5310531326796971,0.5396784010307342,0.45839525393152053,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,all,20,0.280348642491831,0.3743303385145721,0.574486564286854,0.4435364704165963,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,fluorinated,20,0.280348642491831,0.3743303385145721,0.574486564286854,0.4435364704165963,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,non-fluorinated,0,,,,,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,as_shipped,run>=4 (PFAS),15,0.141324535850761,0.5082587220682626,0.5037247415930193,0.3885308927932668,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,all,20,0.280348642491831,0.3743303385145721,0.574486564286854,0.4435364704165963,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,fluorinated,20,0.280348642491831,0.3743303385145721,0.574486564286854,0.4435364704165963,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,non-fluorinated,0,,,,,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn,leak_free,run>=4 (PFAS),15,0.141324535850761,0.5082587220682626,0.5037247415930193,0.3885308927932668,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,all,20,0.3754928880962479,0.48362680430633675,0.5351647452412192,0.4366520889549027,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,fluorinated,20,0.3754928880962479,0.48362680430633675,0.5351647452412192,0.4366520889549027,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,non-fluorinated,0,,,,,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,run>=4 (PFAS),15,0.3360148089729885,0.5516595710251968,0.4429533113545278,0.33965728807842815,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,all,20,0.3754928880962479,0.48362680430633675,0.5351647452412192,0.4366520889549027,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,fluorinated,20,0.3754928880962479,0.48362680430633675,0.5351647452412192,0.4366520889549027,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,non-fluorinated,0,,,,,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,run>=4 (PFAS),15,0.3360148089729885,0.5516595710251968,0.4429533113545278,0.33965728807842815,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,all,20,0.28580250252285233,0.4022975266189865,0.5723055581366111,0.4513993338681869,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,fluorinated,20,0.28580250252285233,0.4022975266189865,0.5723055581366111,0.4513993338681869,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,non-fluorinated,0,,,,,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,run>=4 (PFAS),15,0.16007761119232333,0.4689681484881022,0.498193818897847,0.36581395700491126,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,all,20,0.28580250252285233,0.4022975266189865,0.5723055581366111,0.4513993338681869,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,fluorinated,20,0.28580250252285233,0.4022975266189865,0.5723055581366111,0.4513993338681869,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,non-fluorinated,0,,,,,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,run>=4 (PFAS),15,0.16007761119232333,0.4689681484881022,0.498193818897847,0.36581395700491126,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,all,20,0.22119206184591655,0.36146676758256513,0.5976321965677488,0.4694534488467942,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,fluorinated,20,0.22119206184591655,0.36146676758256513,0.5976321965677488,0.4694534488467942,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,non-fluorinated,0,,,,,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,run>=4 (PFAS),15,0.22130458094100836,0.5086038042444667,0.4796920996976233,0.3610133223572978,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,all,20,0.22119206184591655,0.36146676758256513,0.5976321965677488,0.4694534488467942,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,fluorinated,20,0.22119206184591655,0.36146676758256513,0.5976321965677488,0.4694534488467942,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,non-fluorinated,0,,,,,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,run>=4 (PFAS),15,0.22130458094100836,0.5086038042444667,0.4796920996976233,0.3610133223572978,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,all,20,0.33218567515380626,0.39099155090842197,0.553409572454976,0.4162695817992752,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,fluorinated,20,0.33218567515380626,0.39099155090842197,0.553409572454976,0.4162695817992752,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,non-fluorinated,0,,,,,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,run>=4 (PFAS),15,0.29460540907891797,0.5483806375181319,0.4565568031063848,0.3466666015686991,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,all,20,0.33218567515380626,0.39099155090842197,0.553409572454976,0.4162695817992752,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,fluorinated,20,0.33218567515380626,0.39099155090842197,0.553409572454976,0.4162695817992752,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,non-fluorinated,0,,,,,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,run>=4 (PFAS),15,0.29460540907891797,0.5483806375181319,0.4565568031063848,0.3466666015686991,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,all,20,0.18148991188930585,0.3101993562179444,0.6126759317121008,0.45636759479329686,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,fluorinated,20,0.18148991188930585,0.3101993562179444,0.6126759317121008,0.45636759479329686,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,non-fluorinated,0,,,,,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,run>=4 (PFAS),15,0.11805801149476247,0.5352384701758472,0.5105035491197345,0.3865755451559631,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,all,20,0.18148991188930585,0.3101993562179444,0.6126759317121008,0.45636759479329686,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,fluorinated,20,0.18148991188930585,0.3101993562179444,0.6126759317121008,0.45636759479329686,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,non-fluorinated,0,,,,,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,run>=4 (PFAS),15,0.11805801149476247,0.5352384701758472,0.5105035491197345,0.3865755451559631,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,all,20,0.3196102820940647,0.40461120945151313,0.5585958085435677,0.4453436539022694,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,fluorinated,20,0.3196102820940647,0.40461120945151313,0.5585958085435677,0.4453436539022694,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,non-fluorinated,0,,,,,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",as_shipped,run>=4 (PFAS),15,0.2608163689794296,0.5283743746306291,0.4673636447429712,0.3590323272188115,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,all,20,0.3196102820940647,0.40461120945151313,0.5585958085435677,0.4453436539022694,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,fluorinated,20,0.3196102820940647,0.40461120945151313,0.5585958085435677,0.4453436539022694,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,non-fluorinated,0,,,,,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,"gnn+bde+pre(patents,frozen)",leak_free,run>=4 (PFAS),15,0.2608163689794296,0.5283743746306291,0.4673636447429712,0.3590323272188115,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,all,20,0.06916219025130821,0.33571567957583465,0.6533649147868196,0.511607077761139,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,fluorinated,20,0.06916219025130821,0.33571567957583465,0.6533649147868196,0.511607077761139,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,non-fluorinated,0,,,,,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,run>=4 (PFAS),15,0.05795886511162718,0.5415065826973994,0.5276108153880976,0.3970181309008057,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,all,20,0.06916219025130821,0.33571567957583465,0.6533649147868196,0.511607077761139,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,fluorinated,20,0.06916219025130821,0.33571567957583465,0.6533649147868196,0.511607077761139,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,non-fluorinated,0,,,,,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,run>=4 (PFAS),15,0.05795886511162718,0.5415065826973994,0.5276108153880976,0.3970181309008057,0,0,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,all,20,0.034757924327624146,0.23976914394147983,0.6653297207438946,0.5412196100239304,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,fluorinated,20,0.034757924327624146,0.23976914394147983,0.6653297207438946,0.5412196100239304,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,non-fluorinated,0,,,,,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,run>=4 (PFAS),15,0.11666953374426392,0.6067337013131311,0.5109052445066524,0.42450796493287957,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,all,20,0.034757924327624146,0.23976914394147983,0.6653297207438946,0.5412196100239304,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,fluorinated,20,0.034757924327624146,0.23976914394147983,0.6653297207438946,0.5412196100239304,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,non-fluorinated,0,,,,,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,run>=4 (PFAS),15,0.11666953374426392,0.6067337013131311,0.5109052445066524,0.42450796493287957,0,1,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,all,20,-0.1573862369483121,0.14303779562873334,0.7285476446699055,0.5586359590773132,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,fluorinated,20,-0.1573862369483121,0.14303779562873334,0.7285476446699055,0.5586359590773132,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,non-fluorinated,0,,,,,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,run>=4 (PFAS),15,0.01944914317891433,0.5666800869088393,0.5382869086712854,0.4390356871326375,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,all,20,-0.1573862369483121,0.14303779562873334,0.7285476446699055,0.5586359590773132,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,fluorinated,20,-0.1573862369483121,0.14303779562873334,0.7285476446699055,0.5586359590773132,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,non-fluorinated,0,,,,,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,run>=4 (PFAS),15,0.01944914317891433,0.5666800869088393,0.5382869086712854,0.4390356871326375,0,2,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,all,20,0.05275882855019565,0.27009749180505915,0.6590966204531491,0.5036420890752228,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,fluorinated,20,0.05275882855019565,0.27009749180505915,0.6590966204531491,0.5036420890752228,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,non-fluorinated,0,,,,,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,run>=4 (PFAS),15,-0.039004815290056616,0.5822690122985424,0.5540992166019924,0.42029382231621093,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,all,20,0.05275882855019565,0.27009749180505915,0.6590966204531491,0.5036420890752228,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,fluorinated,20,0.05275882855019565,0.27009749180505915,0.6590966204531491,0.5036420890752228,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,non-fluorinated,0,,,,,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,run>=4 (PFAS),15,-0.039004815290056616,0.5822690122985424,0.5540992166019924,0.42029382231621093,0,3,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,all,20,-0.13643223010803518,0.18262160532344165,0.7219224919627663,0.5443909526352433,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,fluorinated,20,-0.13643223010803518,0.18262160532344165,0.7219224919627663,0.5443909526352433,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,non-fluorinated,0,,,,,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,run>=4 (PFAS),15,-0.08746209565023255,0.566022534698184,0.566873062570274,0.44068434365983883,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,all,20,-0.13643223010803518,0.18262160532344165,0.7219224919627663,0.5443909526352433,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,fluorinated,20,-0.13643223010803518,0.18262160532344165,0.7219224919627663,0.5443909526352433,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,non-fluorinated,0,,,,,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,run>=4 (PFAS),15,-0.08746209565023255,0.566022534698184,0.566873062570274,0.44068434365983883,0,4,single,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,all,20,0.04754918121944063,0.2528337265940898,0.6609065886373331,0.5190610811595467,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,fluorinated,20,0.04754918121944063,0.2528337265940898,0.6609065886373331,0.5190610811595467,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,non-fluorinated,0,,,,,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),as_shipped,run>=4 (PFAS),15,0.0824161454626442,0.6008783477507257,0.5207168575390948,0.41927480427817587,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,all,20,0.04754918121944063,0.2528337265940898,0.6609065886373331,0.5190610811595467,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,fluorinated,20,0.04754918121944063,0.2528337265940898,0.6609065886373331,0.5190610811595467,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,non-fluorinated,0,,,,,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5
+thyroid_in_vitro,gnn+pre(patents),leak_free,run>=4 (PFAS),15,0.0824161454626442,0.6008783477507257,0.5207168575390948,0.41927480427817587,0,-1,ensemble,0,published: Evangelista 2025 Table S2 (43 train / 20 test),5

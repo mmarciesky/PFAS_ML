@@ -1,0 +1,15 @@
+endpoint,n,sub,classical,graph,classical_arm,graph_arm
+vapour_pressure,50,fluorinated,0.0777546130450153,0.073241857646077,rich_dft|stack,gnn+bde
+boiling_point,115,fluorinated,0.11098103174764,0.0742395449993353,rich_dft|stack,gnn
+melting_point,149,fluorinated,0.144890241475745,0.1368545886962265,rich|xgb,gnn
+water_solubility,53,fluorinated,0.1957395102713661,0.176202318043554,morgan_d8_dft|xgb,gnn+bde+pre(patents_bde)
+thyroid_in_vitro,10,fluorinated,0.2196003953842151,0.2232190700414092,morgan|xgb,"gnn+bde+pre(patents,frozen)"
+radiative_efficiency,52,fluorinated,0.3164306901252624,0.2501750037042964,rich|enet,gnn+pre(multitask)
+ppb_human,112,fluorinated,0.3062956822386208,0.2849525907195464,rich_dft|stack,gnn+bde
+hlm_clearance,113,fluorinated,0.3442756720969451,0.2858613495847096,rich_dft|hgb,gnn+pre(patents)
+fraction_unbound,151,fluorinated,0.3129476782225341,0.2915669404162846,rich|stack,gnn+bde+pre(bde)
+mdr1_efflux,97,fluorinated,0.3156534926528027,0.2926533703458209,rich_dft|xgb,gnn+bde+pre(patents)
+rlm_clearance,113,fluorinated,0.3677580501256038,0.3034491596250167,rich|xgb,gnn+bde
+acute_oral_ld50,139,fluorinated,0.3467869698418869,0.3417809941941075,morgan_d8_dft|et,gnn+pre(bde)
+solubility_ph68,68,fluorinated,0.4184753070793351,0.3458171636407343,rich|xgb,gnn+bde+pre(multitask)
+ppb_rat,48,fluorinated,0.4972260185971091,0.5052230147700191,rich|ridge,gnn+bde+pre(bde)

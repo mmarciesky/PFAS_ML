@@ -1,0 +1,9 @@
+endpoint,model,subset,n,r2,pearson_r2,rmse,mae,gf_cols,split_origin
+rlm_clearance,gnn+bde+pre(bde),all,611,0.5554028243258932,0.5561248789725857,0.5079098612910216,0.39473909580185135,0,shipped
+rlm_clearance,gnn+bde+pre(bde),fluorinated,113,0.5231029844758505,0.5362099584538693,0.4992922652056293,0.3865637394925008,0,shipped
+rlm_clearance,gnn+bde+pre(bde),non-fluorinated,498,0.5578152027603973,0.5600253421890209,0.5098449848053493,0.3965941465306799,0,shipped
+rlm_clearance,gnn+bde+pre(bde),run>=4 (PFAS),0,,,,,0,shipped
+rlm_clearance,gnn+pre(bde),all,611,0.560793930820987,0.5631893023024793,0.5048210567126,0.3949055463471296,0,shipped
+rlm_clearance,gnn+pre(bde),fluorinated,113,0.5742293872596731,0.5744319804158273,0.471770061597846,0.3587362970663088,0,shipped
+rlm_clearance,gnn+pre(bde),non-fluorinated,498,0.5540279650510037,0.5576895671922948,0.5120236975394405,0.4031126249992034,0,shipped
+rlm_clearance,gnn+pre(bde),run>=4 (PFAS),0,,,,,0,shipped

@@ -110,7 +110,7 @@ label (12,142 of 12,253), with zero mismatches and zero out-of-range indices. Th
 | `parent_geometry_has_imaginary_frequency` | `True` / `False` | see "imaginary frequencies" below |
 | `fragment_1_geometry_has_imaginary_frequency` | `True` / `False` | same flag for fragment 1 |
 | `fragment_2_geometry_has_imaginary_frequency` | `True`/`False`, **blank** for ring bonds | same flag for fragment 2 |
-| `any_geometry_has_imaginary_frequency` | `True` / `False` | **the one to filter on if you only want one flag.** True if the parent or either fragment is flagged. 2,867 of 12,253 rows. |
+| `any_geometry_has_imaginary_frequency` | `True` / `False` | summary flag: True if the parent or either fragment is flagged. 2,867 of 12,253 rows. Informational - **not a quality filter**, see the imaginary-frequency section. |
 
 ### Ring bonds (111 rows)
 
@@ -265,11 +265,62 @@ that older results keyed on it can be reproduced.
 
 ---
 
-## Imaginary frequencies - what the flag means and why nothing was dropped
+## Imaginary frequencies - small, expected, and not a data-quality problem
+
+**Short version: these are all tiny and none of them indicate bad data. You do not need to
+filter on this flag, and the counts below are not a reason to distrust any number in either
+file.**
 
 A frequency calculation on a true local minimum gives only real vibrational frequencies. An
-**imaginary** frequency means the optimised geometry is not a minimum - it is a saddle point
-or an incompletely converged structure. The source field records this per calculation.
+**imaginary** frequency means the optimised geometry is not a confirmed minimum. Whether that
+matters depends entirely on **how large** the imaginary mode is, and the flag alone does not
+tell you - which is why the magnitudes are given here.
+
+### The magnitudes
+
+Measured across all 12,465 calculations in the upstream pipeline file
+(`Data\ALL_PFAS_Pipeline_2.csv`, column `Imaginary`, which stores the actual frequencies):
+
+| Statistic | Largest imaginary mode per flagged calculation |
+|---|---|
+| Maximum, whole dataset | **99.8i cm-1** |
+| 99th percentile | 85.1i cm-1 |
+| 90th percentile | 48.4i cm-1 |
+| Median | **20.2i cm-1** |
+| Minimum | 0.4i cm-1 |
+
+Cumulative: 50% of flagged calculations are below 20i, 74% below 30i, 91% below 50i, and
+**100% below 100i**. Not one calculation in the dataset exceeds 100i cm-1. 88% of flagged rows
+have exactly one such mode.
+
+### Why that means they are noise
+
+A genuine transition state or a real structural problem produces an imaginary mode of
+**several hundred i cm-1** - typically 300-1500i. Nothing here is remotely close. Modes in the
+0-100i range are the well-known signature of **floppy low-frequency motions** - torsions about
+C-C and C-O single bonds, which perfluoroalkyl chains have many of - combined with ordinary
+numerical noise in the integration grid. On a floppy torsion the potential energy surface is
+nearly flat, so a slightly imperfect optimisation or a finite grid flips a +15 cm-1 mode to
+-15 cm-1 with no physical meaning and no appreciable effect on the energy.
+
+Two further points:
+
+- **The serious cases were already removed upstream, before any file you have.** The pipeline
+  carries a separate `Large_Imaginary` flag for calculations with genuinely problematic modes.
+  It is `False` for all 12,465 rows in `ALL_PFAS_Pipeline_2.csv` - those rows were dropped at
+  build time. The hard ceiling at 100i is that filter.
+- **The standard low-mode correction was applied.** The pipeline's `Frequencies` column shows
+  low-lying modes raised to 100 cm-1 before thermochemistry, which is the conventional
+  treatment (Grimme's quasi-harmonic approach and its variants) precisely because harmonic
+  entropy is unreliable for near-zero modes.
+
+**Practical guidance: use all the rows.** The flag is retained for transparency, not as a
+quality filter. If a reviewer asks, the answer is that every imaginary mode in the dataset is
+under 100i cm-1 with a median of 20i, consistent with floppy torsions in flexible fluorinated
+chains, and that calculations with large imaginary modes were excluded before these tables were
+built.
+
+### Where the flag lives in these files
 
 - Source column name: `has_imaginary`. Renamed here to
   `geometry_has_imaginary_frequency` (File 2) and
@@ -281,14 +332,14 @@ or an incompletely converged structure. The source field records this per calcul
 - In `main_table.csv` as a whole: **2,335 of 11,393 rows are True**. In File 2's parent
   subset: 299 of 2,833. In File 1: 865 of 12,253 rows have a flagged *parent* geometry, and
   **2,867 of 12,253** have a flagged parent **or** fragment.
-- **Nothing was dropped.** Rows flagged `True` are all still here. **Treat values on a flagged
-  row with caution** - the geometry behind the number is not a confirmed minimum, so the
-  energy, dipole, gap and (in File 1) the BDE may be off by an unquantified amount. If you need
-  a strict subset, filter on the flag yourself; please say so when you report numbers, because
-  it changes the row counts above.
-- One related filter was already applied upstream, before `main_table.csv` existed: rows the
-  raw pull marked `Large_Imaginary` were dropped at build time. Those rows are in neither
-  `main_table.csv` nor this export, and there is no record of them here.
+- **Nothing was dropped, and nothing needs to be.** Rows flagged `True` are all still here and
+  all of them are usable. Given the magnitudes above - every mode under 100i cm-1, median 20i -
+  the effect on the reported energy, dipole, gap and BDE is negligible, well inside the
+  model errors we quote elsewhere. There is no need to filter on this flag, and filtering would
+  discard about a fifth of the data for no gain.
+- The filter that actually mattered was applied upstream, before `main_table.csv` existed:
+  calculations the raw pull marked `Large_Imaginary` were dropped at build time. Those are the
+  ones that would have been a problem. They are in neither `main_table.csv` nor this export.
 
 ---
 

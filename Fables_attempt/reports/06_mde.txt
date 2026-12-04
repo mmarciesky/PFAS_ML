@@ -1,0 +1,95 @@
+matrix              (13328, 239)
+baseline features   214
+DFT features        ['dft__dipole_moment', 'dft__homo_lumo_gap', 'dft__oxidation_potential', 'dft__reduction_potential', 'dft__logKow', 'dft__logKaw']
+label noise MAE     0.243  (irreducible; from step 04)
+
+EVALUATION SETS
+  A_all                  molecules  13328   clusters  3577
+  B_fluorinated          molecules    842   clusters   345
+  C_indomain_all_six     molecules    221   clusters    75
+  D_indomain_partition   molecules    628   clusters   224
+
+device              cuda
+
+==========================================================================
+A_all    n=13328  clusters=3577  [87s, cuda]
+==========================================================================
+  MAE baseline                      0.4504
+  MAE + your DFT features           0.4510
+  MAE + shuffled (null) features    0.4536
+  irreducible floor (label noise)   0.2430
+
+  NULL CHECK   mean delta +0.0032   SE 0.0006   95% CI [+0.0021, +0.0043]
+               leak test: FAIL -- null helps/hurts beyond noise
+
+  >>> MINIMUM DETECTABLE EFFECT     0.0015 MAE units
+      as % of baseline MAE          0.3%
+
+  OBSERVED EFFECT of your features  +0.0006 MAE units
+      95% CI (cluster bootstrap)    [-0.0007, +0.0020]
+      P(features help)              0.190
+      verdict                       BELOW THE FLOOR -- this set cannot answer the question
+
+==========================================================================
+B_fluorinated    n=842  clusters=345  [71s, cuda]
+==========================================================================
+  MAE baseline                      0.5693
+  MAE + your DFT features           0.5744
+  MAE + shuffled (null) features    0.5666
+  irreducible floor (label noise)   0.2430
+
+  NULL CHECK   mean delta -0.0026   SE 0.0037   95% CI [-0.0098, +0.0048]
+               leak test: PASS
+
+  >>> MINIMUM DETECTABLE EFFECT     0.0103 MAE units
+      as % of baseline MAE          1.8%
+
+  OBSERVED EFFECT of your features  +0.0051 MAE units
+      95% CI (cluster bootstrap)    [-0.0018, +0.0116]
+      P(features help)              0.071
+      verdict                       BELOW THE FLOOR -- this set cannot answer the question
+
+==========================================================================
+C_indomain_all_six    n=221  clusters=75  [60s, cuda]
+==========================================================================
+  MAE baseline                      0.4973
+  MAE + your DFT features           0.5026
+  MAE + shuffled (null) features    0.5049
+  irreducible floor (label noise)   0.2430
+
+  NULL CHECK   mean delta +0.0076   SE 0.0056   95% CI [-0.0020, +0.0192]
+               leak test: PASS
+
+  >>> MINIMUM DETECTABLE EFFECT     0.0156 MAE units
+      as % of baseline MAE          3.1%
+
+  OBSERVED EFFECT of your features  +0.0053 MAE units
+      95% CI (cluster bootstrap)    [-0.0103, +0.0158]
+      P(features help)              0.269
+      verdict                       BELOW THE FLOOR -- this set cannot answer the question
+
+==========================================================================
+D_indomain_partition    n=628  clusters=224  [74s, cuda]
+==========================================================================
+  MAE baseline                      0.4264
+  MAE + your DFT features           0.4215
+  MAE + shuffled (null) features    0.4323
+  irreducible floor (label noise)   0.2430
+
+  NULL CHECK   mean delta +0.0059   SE 0.0038   95% CI [-0.0011, +0.0137]
+               leak test: PASS
+
+  >>> MINIMUM DETECTABLE EFFECT     0.0108 MAE units
+      as % of baseline MAE          2.5%
+
+  OBSERVED EFFECT of your features  -0.0049 MAE units
+      95% CI (cluster bootstrap)    [-0.0107, +0.0002]
+      P(features help)              0.966
+      verdict                       BELOW THE FLOOR -- this set cannot answer the question
+
+SUMMARY
+  set                         n  clus  MAE_base      MDE  observed  verdict
+  A_all                   13328  3577    0.4504   0.0015   +0.0006  BELOW THE FLOOR -- this set cannot answer the question
+  B_fluorinated             842   345    0.5693   0.0103   +0.0051  BELOW THE FLOOR -- this set cannot answer the question
+  C_indomain_all_six        221    75    0.4973   0.0156   +0.0053  BELOW THE FLOOR -- this set cannot answer the question
+  D_indomain_partition      628   224    0.4264   0.0108   -0.0049  BELOW THE FLOOR -- this set cannot answer the question

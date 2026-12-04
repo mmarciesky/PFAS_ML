@@ -1,0 +1,9 @@
+endpoint,model,subset,n,r2,pearson_r2,rmse,mae,gf_cols,split_origin
+radiative_efficiency,gnn+bde+pre(patents_bde),all,121,0.8232500302106223,0.8459149168813119,0.07051251270711834,0.038869675706450106,0,OURS: leave-family-out over 14 families
+radiative_efficiency,gnn+bde+pre(patents_bde),fluorinated,52,0.739572767699372,0.7695901899033563,0.1048951927443178,0.06647641609799403,0,OURS: leave-family-out over 14 families
+radiative_efficiency,gnn+bde+pre(patents_bde),non-fluorinated,69,-1.1519096002152769,0.019929757573688006,0.02066210992626197,0.018064595991083673,0,OURS: leave-family-out over 14 families
+radiative_efficiency,gnn+bde+pre(patents_bde),run>=4 (PFAS),10,0.36789093799798755,0.61056139252961,0.19248890480082237,0.11881741784381865,0,OURS: leave-family-out over 14 families
+radiative_efficiency,gnn+pre(patents_bde),all,121,0.7721393152835844,0.823033174670392,0.08006103789752433,0.04324831078188479,0,OURS: leave-family-out over 14 families
+radiative_efficiency,gnn+pre(patents_bde),fluorinated,52,0.6630517958767588,0.7328895437858081,0.11931470191163235,0.07422624454306867,0,OURS: leave-family-out over 14 families
+radiative_efficiency,gnn+pre(patents_bde),non-fluorinated,69,-1.5794452355479836,0.03861839207147149,0.022621729869873257,0.019902621570557784,0,OURS: leave-family-out over 14 families
+radiative_efficiency,gnn+pre(patents_bde),run>=4 (PFAS),10,0.24414756568769125,0.5999580080304143,0.2104884166923698,0.14120140464210512,0,OURS: leave-family-out over 14 families

@@ -1,0 +1,5 @@
+endpoint,n_train,n_test,my_exact,csv_exact,my_canon,csv_canon,my_ikey,csv_ikey,match
+acute_oral_ld50,6734,2174,155,155,186,186,189,189,True
+boiling_point,4076,1358,0,0,0,0,0,0,True
+ppb_rat,708,177,5,5,5,5,5,5,True
+melting_point,6480,2166,16,16,19,19,19,19,True

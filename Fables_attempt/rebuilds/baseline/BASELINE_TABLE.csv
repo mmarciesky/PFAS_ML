@@ -1,0 +1,36 @@
+endpoint,tier,n,unit,best_arm,best_family,ours_leak_free_rmse,ours_leak_free_sd,ours_leak_free_r2,ours_ens_leak_free_rmse,ours_ens_as_shipped_rmse,control_ens_rmse,ours_as_shipped_rmse,ours_as_shipped_r2,control_rmse,control_sd,published_rmse,published_r2,beats_published,beats_control,seeds
+boiling_point,all,1358,degC,gnn+bde,GNN,14.3926,0.1919,0.9711,13.5121,13.5121,13.3319,14.3926,0.9711,14.4462,0.3219,22.08,0.93,True,False,5
+melting_point,all,2147,degC,claude_blend,independent,40.6027,,0.8398,,,40.552,41.9067,0.83,42.2305,0.9161,52.27,0.74,True,True,1
+vapour_pressure,all,679,log10 mmHg,claude_xgb,independent,0.9155,,0.9334,,,1.0793,0.9155,0.9334,1.1207,0.0286,1.0,0.92,True,True,1
+water_solubility,all,1058,log10 mol/L,claude_blend,independent,0.7271,,0.8993,,,0.7122,0.7268,0.9001,0.742,0.0227,0.86,0.86,True,False,1
+fraction_unbound,all,807,log10 fup,claude_blend,independent,0.4844,,0.6364,,,0.4711,0.4844,0.6364,0.4982,0.0167,,,,False,1
+hlm_clearance,all,618,log mL/min/kg,claude_blend,independent,0.4479,,0.4765,,,0.4471,0.4479,0.4765,0.4768,0.015,,,,True,1
+rlm_clearance,all,611,log mL/min/kg,gnn,GNN,0.5123,0.012,0.5474,0.4821,0.4821,0.4821,0.5123,0.5474,0.5123,0.012,,,,,3
+ppb_human,all,359,log % unbound,claude_blend,independent,0.4603,,0.6164,,,0.4555,0.4586,0.6241,0.4737,0.011,,,,True,1
+ppb_rat,all,172,log % unbound,claude_blend,independent,0.4954,,0.5278,,,0.5521,0.5034,0.5465,0.5638,0.0121,,,,True,1
+mdr1_efflux,all,528,log B-A/A-B,claude_xgb,independent,0.4345,,0.6238,,,0.4238,0.4343,0.6278,0.4434,0.0212,,,,False,1
+solubility_ph68,all,435,log ug/mL,gnn+pre(bde),GNN,0.5777,0.0222,0.4006,0.5529,0.5529,0.5815,0.5777,0.4006,0.604,0.0183,,,,True,3
+acute_oral_ld50,all,1985,log10 mg/kg,claude_blend,independent,0.5488,,0.5986,,,0.5709,0.539,0.6053,0.6009,0.012,0.47,0.67,False,True,1
+thyroid_in_vitro,all,20,log relative potency vs T4,"gnn+bde+pre(patents,frozen)",GNN,0.5742,0.0316,0.2792,0.5586,0.5586,0.5745,0.5742,0.2792,0.5922,0.0562,,0.81,,False,5
+radiative_efficiency,all,121,W m-2 ppb-1,gnn+bdescalars,GNN,0.0676,0.0037,0.8371,0.066,0.066,0.0664,0.0676,0.8371,0.0691,0.0031,0.05,0.9,False,False,5
+boiling_point,fluorinated,115,degC,gnn+bde,GNN,14.703,1.1753,0.9664,13.4024,13.4024,13.4779,14.703,0.9664,15.0849,0.5253,22.08,0.93,,False,5
+melting_point,fluorinated,149,degC,claude_xgb,independent,38.9851,,0.8984,,,37.3747,39.952,0.8926,39.594,1.284,52.27,0.74,,False,1
+vapour_pressure,fluorinated,50,log10 mmHg,claude_xgb,independent,1.0437,,0.9516,,,1.2036,1.0437,0.9516,1.2299,0.0496,1.0,0.92,,True,1
+water_solubility,fluorinated,53,log10 mol/L,claude_xgb,independent,0.8803,,0.8692,,,0.8884,0.8803,0.8692,0.924,0.0853,0.86,0.86,,False,1
+fraction_unbound,fluorinated,151,log10 fup,claude_blend,independent,0.4735,,0.639,,,0.4683,0.4735,0.639,0.4873,0.0161,,,,False,1
+hlm_clearance,fluorinated,113,log mL/min/kg,gnn+pre(patents),GNN,0.4865,0.0089,0.421,0.4634,0.4634,0.4878,0.4865,0.421,0.5094,0.028,,,,False,3
+rlm_clearance,fluorinated,113,log mL/min/kg,gnn+bde,GNN,0.475,0.012,0.5682,0.4423,0.4423,0.4519,0.475,0.5682,0.4824,0.033,,,,False,3
+ppb_human,fluorinated,112,log % unbound,claude_blend,independent,0.418,,0.6255,,,0.4133,0.4166,0.6365,0.4318,0.0226,,,,False,1
+ppb_rat,fluorinated,48,log % unbound,claude_blend,independent,0.4249,,0.5402,,,0.5089,0.4212,0.5638,0.5251,0.0282,,,,True,1
+mdr1_efflux,fluorinated,97,log B-A/A-B,claude_xgb,independent,0.4628,,0.5698,,,0.4838,0.4628,0.5698,0.5069,0.0305,,,,True,1
+solubility_ph68,fluorinated,68,log ug/mL,gnn+pre(bde),GNN,0.5931,0.0195,0.4406,0.5665,0.5665,0.651,0.5931,0.4406,0.6767,0.0277,,,,True,3
+acute_oral_ld50,fluorinated,139,log10 mg/kg,claude_blend,independent,0.6483,,0.5973,,,0.6624,0.6383,0.5973,0.6987,0.0258,0.47,0.67,,True,1
+thyroid_in_vitro,fluorinated,20,log relative potency vs T4,"gnn+bde+pre(patents,frozen)",GNN,0.5742,0.0316,0.2792,0.5586,0.5586,0.5745,0.5742,0.2792,0.5922,0.0562,,0.81,,False,5
+radiative_efficiency,fluorinated,52,W m-2 ppb-1,gnn+bdescalars,GNN,0.0996,0.0055,0.7645,0.0975,0.0975,0.0978,0.0996,0.7645,0.1018,0.0045,0.05,0.9,,False,5
+boiling_point,run>=4 (PFAS),15,degC,claude_ridge,independent,13.8883,,0.8856,,,18.5458,13.8883,0.8856,19.902,2.6255,22.08,0.93,,True,1
+melting_point,run>=4 (PFAS),5,degC,gnn+pre(patents),GNN,33.7331,2.7216,0.7828,32.9411,32.9411,38.5675,33.7331,0.7828,40.5967,6.6397,52.27,0.74,,True,3
+vapour_pressure,run>=4 (PFAS),4,log10 mmHg,claude_svr,independent,0.8818,,0.8914,,,2.1984,0.8818,0.8914,2.2075,0.1942,1.0,0.92,,True,1
+fraction_unbound,run>=4 (PFAS),3,log10 fup,claude_ridge,independent,0.177,,0.6792,,,0.29,0.177,0.6792,0.305,0.1058,,,,True,1
+acute_oral_ld50,run>=4 (PFAS),3,log10 mg/kg,claude_xgb,independent,0.1414,,0.5794,,,0.3407,0.1475,0.7898,0.3488,0.13,0.47,0.67,,True,1
+thyroid_in_vitro,run>=4 (PFAS),15,log relative potency vs T4,"gnn+bde+pre(patents,frozen)",GNN,0.4776,0.0281,0.226,0.4674,0.4674,0.5037,0.4776,0.226,0.5158,0.0493,,0.81,,False,5
+radiative_efficiency,run>=4 (PFAS),10,W m-2 ppb-1,gnn+bdescalars,GNN,0.1431,0.0278,0.6402,0.1402,0.1402,0.1479,0.1431,0.6402,0.1532,0.0218,0.05,0.9,,False,5

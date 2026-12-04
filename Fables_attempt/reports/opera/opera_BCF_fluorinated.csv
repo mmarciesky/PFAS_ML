@@ -1,0 +1,15 @@
+n_F,value,reference,cas,name,smiles,inchikey,dtxsid,train
+2,0.79,Dichlorodifluoromethane,75-71-8,Dichlorodifluoromethane,FC(F)(Cl)Cl,PXBRQCKWGAHEHS-UHFFFAOYSA-N,DTXSID6020436,0
+2,1.77,"1,2-Difluoro-1,1,2,2-tetrachloroethane",76-12-0,"1,2-Difluoro-1,1,2,2-tetrachloroethane",FC(Cl)(Cl)C(F)(Cl)Cl,UGCSPKPEHQEOSR-UHFFFAOYSA-N,DTXSID5026091,1
+3,1.7,"1,1,2-Trichloro-1,2,2-trifluoroethane",76-13-1,"1,1,2-Trichloro-1,2,2-trifluoroethane",FC(F)(Cl)C(F)(Cl)Cl,AJDIZQLSFPQPEY-UHFFFAOYSA-N,DTXSID6021377,0
+3,1.65,Benzotrifluoride,98-08-8,Benzotrifluoride,FC(F)(F)C1C=CC=CC=1,GETTZEONDQJALK-UHFFFAOYSA-N,DTXSID2024589,0
+3,2.35,3-Chlorobenzotrifluoride,98-15-7,3-Chlorobenzotrifluoride,FC(F)(F)C1C=C(Cl)C=CC=1,YTCGOUNVIAWCMG-UHFFFAOYSA-N,DTXSID4024773,1
+3,1.87,"5-Chloro-alpha,alpha,alpha-trifluoro-2-nitrotoluene",118-83-2,"5-Chloro-alpha,alpha,alpha-trifluoro-2-nitrotoluene",[O-][N+](=O)C1C=CC(Cl)=CC=1C(F)(F)F,CFPIGEXZPWTNOR-UHFFFAOYSA-N,DTXSID30151998,1
+3,3.37,"2,4-Dichlorobenzotrifluoride",320-60-5,"2,4-Dichlorobenzotrifluoride",FC(F)(F)C1=CC=C(Cl)C=C1Cl,KALSHRGEFLVFHE-UHFFFAOYSA-N,DTXSID0047959,1
+3,3.18,"1,2-Dichloro-4-(trifluoromethyl)benzene",328-84-7,"1,2-Dichloro-4-(trifluoromethyl)benzene",FC(F)(F)C1C=C(Cl)C(Cl)=CC=1,XILPLWOGHPSJBK-UHFFFAOYSA-N,DTXSID5027142,1
+6,0.4,"1,1,1,3,3,3-Hexafluoro-2-propanol",920-66-1,"1,1,1,3,3,3-Hexafluoro-2-propanol",OC(C(F)(F)F)C(F)(F)F,BYEAHWXPCBROCE-UHFFFAOYSA-N,DTXSID1022134,0
+8,4.35,"1,1'-Isopropylidenebis(4-(1,1,2,2-tetrafluoroethoxy)benzene)",1544-19-0,"1,1'-Isopropylidenebis(4-(1,1,2,2-tetrafluoroethoxy)benzene)",CC(C)(C1C=CC(=CC=1)OC(F)(F)C(F)F)C1C=CC(=CC=1)OC(F)(F)C(F)F,NILNWNGNABYYHH-UHFFFAOYSA-N,DTXSID20165620,1
+3,3.36,Trifluralin,1582-09-8,Trifluralin,CCCN(CCC)C1C(=CC(=CC=1[N+]([O-])=O)C(F)(F)F)[N+]([O-])=O,ZSDSQXJSNMTJDA-UHFFFAOYSA-N,DTXSID4021395,0
+2,2.2,Diflubenzuron,35367-38-5,Diflubenzuron,O=C(NC1C=CC(Cl)=CC=1)NC(=O)C1C(F)=CC=CC=1F,QQQYTWIFVNKMRW-UHFFFAOYSA-N,DTXSID1024049,1
+3,1.29,Flutolanil,66332-96-5,Flutolanil,CC(C)OC1=CC(=CC=C1)NC(=O)C1C=CC=CC=1C(F)(F)F,PTCGDEVVHUXTMP-UHFFFAOYSA-N,DTXSID8024109,0
+3,1.23,Haloxyfop-methyl,69806-40-2,Haloxyfop-methyl,COC(=O)C(C)OC1C=CC(=CC=1)OC1=NC=C(C=C1Cl)C(F)(F)F,MFSWTRQUCLNFOM-UHFFFAOYSA-N,DTXSID6024123,1

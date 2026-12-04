@@ -1,0 +1,346 @@
+InCHIKey,species,acronym,logKAW,logKOW,logKOA,name,CASRN,SMILES,ref
+ABFCFCPCGMHSRX-UHFFFAOYSA-N,neutral,5:3 FTCA,-2.75,4.08,6.84,"2H,2H,3H,3H-Perfluorooctanoic acid",914637-49-3,O=C(O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+ACEKLXZRZOWKRY-UHFFFAOYSA-N,neutral,Perfluoropentane sulfonic acid,-3.82,5.4361250000000005,8.75,Perfluoropentane sulfonic acid,2706-91-4,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"2,4"
+AFDRCEOKCOUICI-UHFFFAOYSA-N,neutral,DONA,-2.195,4.5350975,7.390000000000001,"2,2,3-trifluoro-3-[1,1,2,2,3,3-hexafluoro-3-(trifluoromethoxy)propoxy]-propanoic acid",919005-14-4,O=C(O)C(F)(F)C(F)OC(F)(F)C(F)(F)C(F)(F)OC(F)(F)F,"1,2,2,4"
+AFHPVXVEXINDFS-UHFFFAOYSA-N,neutral,,0.49,3.76,3.35,Heptafluorobutyl iodide,374-98-1,FC(F)(F)C(F)(F)C(F)(F)CI,4
+AFWOYEYXUDHGHF-UHFFFAOYSA-N,neutral,8:2 diPAP,-1.9749999999999999,12.648133333333334,13.45,"bis(3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-heptadecafluoro-1-decanol), hydrogen phosphate",678-41-1,O=P(O)(OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,4"
+AGCUFKNHQDVTAD-UHFFFAOYSA-N,neutral,PFHxPA,-7.94,3.48,11.42,"1,1,2,2,3,3,4,4,5,5,6,6,6-tridecafluorohexyl phosphonic acid",40143-76-8,O=P(O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+AGIMOOYNBDLMJV-UHFFFAOYSA-N,neutral,3-perfluoro-methoxypropanoic acid,-2.67,3.53209,6.14,3-perfluoro-methoxypropanoic acid,377-73-1,O=C(O)C(F)(F)C(F)(F)OC(F)(F)F,"2,4"
+AHUMDLIBMIYQMU-UHFFFAOYSA-N,neutral,PFHpI,3.36,6.355,3.105,"1,1,1,2,2,3,3,4,4,5,5,6,6,7,7-pentadecafluoro-7-iodo-heptane",335-58-0,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)I,"1,4"
+AJMAYLFJZQYRHN-UHFFFAOYSA-N,neutral,10:2 Acid sulfonic fluorotelomer,-3.95,7.526806666666666,10.99,10:2 Acid sulfonic fluorotelomer,120226-60-0,O=S(=O)(O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"2,3,4"
+ALCAXORSCPYXJC-UHFFFAOYSA-N,neutral,c7m1e1aPFHpA,-2.3,4.28,6.58,"2,3,4,4,5,5,5-heptafluoro-2,3-bis(trifluoromethyl)pentanoic acid",,O=C(O)C(F)(C(F)(F)F)C(F)(C(F)(F)F)C(F)(F)C(F)(F)F,1
+ALVYVCQIFHTIRD-UHFFFAOYSA-N,neutral,8:2 FTS,-4.623333333333333,6.0160475,10.299999999999999,"3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-heptadecafluorodecane-1-sulfonic acid",39108-34-4,O=S(=O)(O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,3,4"
+ASJXVGSUYQIIBC-UHFFFAOYSA-N,neutral,10:2 FTS,-4.045,5.135,9.184999999999999,"3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,12-henicosafluorododecane-1-sulfonic acid",34454-99-4 ,O=S(=O)(NCCO)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,1"
+AUBOIAPNLUHLAF-UHFFFAOYSA-N,neutral,PFBPA,-8.76,2.19,10.95,"1,1,2,2,3,3,4,4,4-nonafluorobutyl phosphonic acid",52299-24-8,O=P(O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+AVYKQOAMZCAHRG-UHFFFAOYSA-N,neutral,,1.72,7.55,6.0,Triethoxy((perfluorohexyl)ethyl)silane,51851-37-7,CCO[Si](CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)(OCC)OCC,4
+AYLOUUCBACYHAB-UHFFFAOYSA-N,neutral,Perfluorooctane sulfonamidoacetic acid,-5.41,6.335,11.2,Perfluorooctane sulfonamidoacetic acid,2806-24-8,O=C(O)CNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"2,4"
+AZJIYAIYELWMPL-UHFFFAOYSA-N,neutral,FOSE,-2.99,5.78,8.76,"1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluoro-N-(2-hydroxyethyl)-1-octanesulfonamide",10116-92-4,O=S(=O)(NCCO)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+BAMUEXIPKSRTBS-UHFFFAOYSA-N,neutral,"1,1-dichloro-1,2,2,2-tetrafluoroethane",,3.42463,,"1,1-dichloro-1,2,2,2-tetrafluoroethane",374-07-2,FC(F)(F)C(F)(Cl)Cl,2
+BBDDRBGAFBSXRZ-UHFFFAOYSA-N,neutral,8:2/10:2 diPAP,-1.76,12.35,14.1,"Phosphoric acid, mono(3,3,4,4,5,5,6,6,7,7,8,8, 9,9,10,10,11,11,12,12,12-heneicosafluorododecyl) mono(3,3,4,4,5,5,6,6,7,7,8,8, 9,9,10,10,10-heptadecafluorodecyl) ester",1158182-60-5,O=P(O)(OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+BBLFCNLVILKUEU-UHFFFAOYSA-N,neutral,4:2 monoPAP,-9.91,1.99,11.88,"3,3,4,4,5,5,6,6,6-nonafluoro-1-hexanol, 1-(dihydrogen phosphate)",150065-76-2,O=P(O)(O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+BCCOBQSFUDVTJQ-UHFFFAOYSA-N,neutral,octafluorocyclobutane,,3.64957,,octafluorocyclobutane,115-25-3,FC1(F)C(F)(F)C(F)(F)C1(F)F,2
+BELPOXSOCHBAEX-UHFFFAOYSA-N,neutral,C8/C8 PFPiA,-0.5,9.24,9.74,"P,P-bis(1,1,2,2,3,3,4,4,5,5,6,6,7, 7,8, 8,8-heptadecafluorooctyl)-phosphinic acid",40143-79-1,O=P(O)(C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+BFKJFAAPBSQJPD-UHFFFAOYSA-N,neutral,tetrafluoroethene,,2.21289,,tetrafluoroethene,116-14-3,FC(F)=C(F)F,2
+BFMDZOWJRVLYPB-UHFFFAOYSA-N,neutral,,-4.17,4.49,8.56,"1H,1H,11H,11H-Perfluorotetraethylene glycol",330562-44-2,OCC(F)(F)OC(F)(F)C(F)(F)OC(F)(F)C(F)(F)OC(F)(F)CO,4
+BHFJBHMTEDLICO-UHFFFAOYSA-N,neutral,PFOSF,4.43,7.43,3.25,Perfluorooctanesulfonyl fluoride,307-35-7,O=S(=O)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+BIFYNUVGIFCJSO-UHFFFAOYSA-N,neutral,c7m2aPFHpA,-2.89,3.61,6.5,"3,3,4,4,5,5,5-heptafluoro-2,2-bis(trifluoromethyl)pentanoic acid",,O=C(O)C(C(F)(F)F)(C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)F,1
+BJNCSIWIMCWIMS-UHFFFAOYSA-N,neutral,PFPeDA,1.42,10.48,9.43,Perfluoropentadecanoic acid,141074-63-7,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+BKKNDZBSSSAGIB-UHFFFAOYSA-N,neutral,MeFPeSA,-1.75,4.24,6.0,"1,1,2,2,3,3,4,4,5,5,5-undecafluoro-N-methyl-1-pentanesulfonamide",68298-13-5,CNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,3"
+BKOBFLVYTXYFQZ-UHFFFAOYSA-N,neutral,6:2 FTUCA,-1.96,4.553333333333334,6.54,"3,4,4,5,5,6,6,7,7,8,8,8-dodecafluorooct-2-enoic acid",70887-88-6,O=C(O)C=C(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,4,4"
+BKXKCZGEIQKTBI-UHFFFAOYSA-N,neutral,,0.38,4.01,3.68,"3-(Perfluoro-3-methylbutyl)-1,2-propenoxide",54009-81-3,FC(F)(F)C(F)(C(F)(F)F)C(F)(F)C(F)(F)CC1CO1,4
+BOUGCJDAQLKBQH-UHFFFAOYSA-N,neutral,"2-chloro-1,1,1,2-tetrafluoroethane",,2.52372,,"2-chloro-1,1,1,2-tetrafluoroethane",2837-89-0,FC(Cl)C(F)(F)F,2
+BPHQIXJDBIHMLT-UHFFFAOYSA-N,neutral,PFDF,5.825,7.77,2.085,"1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-docosafluoro-decane",307-45-9,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,4"
+BQAOCAJBGDDVSL-UHFFFAOYSA-N,neutral,,-5.11,1.4,6.36,"1H-Perfluoro-1,1-propanediol",422-63-9,OC(O)C(F)(F)C(F)(F)F,4
+BRBCKWCOTRPYGH-UHFFFAOYSA-N,neutral,MeFPeSE,-3.1950000000000003,4.4399999999999995,7.645,"1,1,2,2,3,3,4,4,5,5,5undecafluoro-N-(2-hydroxyethyl)N-methyl-1-pentanesulfonamide ",68555-74-8,CN(CCO)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,1"
+BRIQAVTVXOWEGR-UHFFFAOYSA-N,neutral,12:2 diPAP,-1.01,15.15,16.16,"bis(3,3,4,4,5,5,6,6,7,7,8,8,9,9, 10,10,11,11,12,12,13,13,14,14,14-pentacosafluoro-1-tetradecanol), hydrogen phosphate",57677-99-3,O=P(O)(OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+BULLJMKUVKYZDJ-UHFFFAOYSA-N,neutral,PFHxI,2.9850000000000003,5.71,2.8200000000000003,"1,1,1,2,2,3,3,4,4,5,5,6,6-tridecafluoro-6-iodo-hexane",355-43-1,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)I,"1,4"
+BWKKYAVQSDCSKK-UHFFFAOYSA-N,neutral,PFTeDAL,4.33,8.61,4.28,"2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,14,14,14-heptacosafluorotetradecanal",ï¿½,O=CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+BWTMTZBMAGYMOD-UHFFFAOYSA-N,neutral,,-1.94,4.63,6.51,"1H,1H,6H,6H-Perfluorohexane-1,6-diol diacrylate",2264-01-9,C=CC(=O)OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)COC(=O)C=C,4
+BYKNGMLDSIEFFG-UHFFFAOYSA-N,neutral,,-2.11,3.77,5.82,"1H,1H,7H-Dodecafluoro-1-heptanol",335-99-9,OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)F,4
+CAAQNKVBCKOIAP-UHFFFAOYSA-N,neutral,12:2 FTO,4.37,8.8,4.43,"3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,14,14,14-pentacosafluoro-1-tetradecene",67103-05-3,C=CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+CCEKAJIANROZEO-UHFFFAOYSA-N,neutral,EtFOSA,-0.54,7.204855,7.296666666666667,"N-ethyl-1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluorooctane-1-sulfonamide",4151-50-2,CCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,3,4"
+CCEVPOURSCMDRL-UHFFFAOYSA-N,neutral,P3MHpS,-3.04,6.53,9.74,Perfluoro-3-methylheptane sulfonic acid,,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+CDXFIRXEAJABAZ-UHFFFAOYSA-N,neutral,6:2 FTMAC,1.07,6.14,5.18,"1H,1H,2H,2H-Perfluorooctyl methacrylate",2144-53-8,C=C(C)C(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+CFCRODHVHXGTPC-UHFFFAOYSA-N,neutral,Perfluorododecane sulfonic acid,,11.374,,Perfluorododecane sulfonic acid,79780-39-5,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,2
+CKRXVVGETMYFIO-UHFFFAOYSA-N,neutral,N-Ethyl perfluorooctane sulfonamidoacetic acid,-3.98,7.167615,10.68,N-Ethyl perfluorooctane sulfonamidoacetic acid,1336-61-4,CCN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"2,4"
+CMFAKTRZLATJOA-UHFFFAOYSA-N,neutral,4:2 FTUCA,-2.6966666666666668,3.2399999999999998,5.93,"3,4,4,5,5,6,6,6-octafluorohex-2-enoic acid",70887-90-0,O=C(O)C=C(F)C(F)(F)C(F)(F)C(F)(F)F,"1,4,4"
+CMXKINNDZCNCEI-UHFFFAOYSA-N,neutral,,0.37,4.53,4.19,N-Methyl-N-trimethylsilylheptafluorobutyramide,53296-64-3,CN(C(=O)C(F)(F)C(F)(F)C(F)(F)F)[Si](C)(C)C,4
+CPOHLPPQNCULDC-UHFFFAOYSA-N,neutral,8:2 FTAce,1.37,6.37,5.1,"1H,1H,2H,2H-Perfluorodecyl acetate",37858-04-1,CC(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+CPRNWMZKNOIIML-UHFFFAOYSA-N,neutral,PFOPA,-7.37,4.73,12.1,"1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluorooctyl phosphonic acid",40143-78-0,O=P(O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+CQORQFOHIKVJET-UHFFFAOYSA-N,neutral,C6/C8 PFPiA,0.545,10.469999999999999,10.065,(heptadecafluorooctyl) (tridecafluorohexyl)-phosphinic acid,610800-34-5,O=P(O)(C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,4"
+CSEBNABAWMZWIF-UHFFFAOYSA-N,neutral,2-perfluoro-propoxypropanoic acid ,-1.43,5.300034999999999,6.39,2-perfluoro-propoxypropanoic acid ,13252-13-6,O=C(O)C(F)(OC(F)(F)C(F)(F)C(F)(F)F)C(F)(F)F,"2,4"
+CTGNCBOZEMOASL-UHFFFAOYSA-N,neutral,PFDPA,-6.95,5.98,12.93,(perfluorodecyl)phosphonic acid,52299-26-0,O=P(O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+CTJZQRLCFNWBQL-UHFFFAOYSA-N,neutral,P55DMHxS,-3.25,6.35,9.77,"Perfluoro-5,5-dimethylhexane sulfonic acid",,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(C(F)(F)F)(C(F)(F)F)C(F)(F)F,4
+CUXBFMXZUCCELK-UHFFFAOYSA-N,neutral,10:2 FTUAL,1.96,6.54,4.58,"3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,12-eicosafluoro-2-dodecenal",864551-40-6,O=CC=C(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+CWIAFBQLWOMNFY-UHFFFAOYSA-N,neutral,,-5.57,2.63,8.01,"1H,1H,8H,8H-Perfluoro-3,6-dioxaoctane-1,8-diol",129301-42-4,OCC(F)(F)OC(F)(F)C(F)(F)OC(F)(F)CO,4
+CXGONMQFMIYUJR-UHFFFAOYSA-N,neutral,PFDoDA,-0.27999999999999997,8.4378525,8.37,perfluorododecanoic acid,307-55-1,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,3,4"
+CXHFIVFPHDGZIS-UHFFFAOYSA-N,neutral,4:2 FTI,0.725,4.68,4.02,"1,1,1,2,2,3,3,4,4-nonafluoro-6-iodo-hexane",2043-55-2,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)CCI,"1,4"
+CXZGQIAOTKWCDB-UHFFFAOYSA-N,neutral,PFPeA,-2.8075,3.6650060000000004,6.3375,perfluoropentanoic acid,2706-90-3,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,1,2,3,4"
+CZTBTZZANBJSLY-UHFFFAOYSA-N,neutral,perfluoro-4-methoxybutanoic acid,-2.28,4.367145,6.46,perfluoro-4-methoxybutanoic acid,863090-89-5,O=C(O)C(F)(F)C(F)(F)C(F)(F)OC(F)(F)F,"2,4"
+DBTAMHSPOTZDDY-UHFFFAOYSA-N,neutral,PFOSt,3.05,8.83,6.06,4-(Perfluorooct-1-yl)styrene,106209-21-6,C=Cc1ccc(C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)cc1,4
+DDMOUSALMHHKOS-UHFFFAOYSA-N,neutral,"1,2-dichloro-1,1,2,2-tetrafluoroethane",,3.58937,,"1,2-dichloro-1,1,2,2-tetrafluoroethane",76-14-2,FC(F)(Cl)C(F)(F)Cl,2
+DFCYBFLXCKGZML-UHFFFAOYSA-N,neutral,PFOSi,-1.53,5.48,7.01,"1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluoro-1-octanesulfinic acid",647-29-0,O=S(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+DFKYJTGKLKVXAB-UHFFFAOYSA-N,neutral,10:2 FTAL,1.7,6.53,4.82,"3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,12-henicosafluorododecanal",864551-38-2,O=CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+DHZIKHSVLXMVQY-UHFFFAOYSA-N,neutral,12:2 FTCA,-0.58,7.65,8.23,"3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,14,14,14-pentacosafluorotetradecanoic acid",70887-93-3,O=C(O)CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+DOZNAYNLYNBXKE-UHFFFAOYSA-N,neutral,,-2.58,3.92,6.39,"1H,1H,5H,5H-Perfluoro-1,5-pentanediol diacrylate",678-95-5,C=CC(=O)OCC(F)(F)C(F)(F)C(F)(F)COC(=O)C=C,4
+DPOFHGRLDJWXKJ-UHFFFAOYSA-N,neutral,AFOE,2.63,6.73,4.27,"Allyl 1H,1H-perfluorooctyl ether",812-72-6,C=CCOCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+DSRUAYIFDCHEEV-UHFFFAOYSA-N,neutral,MeFBSE,-3.89,3.513333333333333,7.37,"1,1,2,2,3,3,4,4,4-nonafluoro-N-(2hydroxyethyl)-N-methyl-1butanesulfonamide ",34454-97-2,CN(CCO)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,1,4"
+DSXBFFPIBZRADQ-UHFFFAOYSA-N,neutral,PFTrI,5.03,9.9,4.86,"1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13-heptacosafluoro-13-iodo-tridecane",376-04-5,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)I,1
+DTQVDTLACAAQTR-UHFFFAOYSA-N,neutral,trifluoroacetic acid,-3.77,1.472,5.33,trifluoroacetic acid,76-05-1,O=C(O)C(F)(F)F,"2,4"
+FAQXMAJQQVDRQM-UHFFFAOYSA-N,neutral,"NFHp-1,2-diol",-4.51,2.4,6.74,"3-(Perfluoro-2-butyl)propane-1,2-diol",125070-38-4,OCC(O)CC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+FCUNXVAEXBQOQF-UHFFFAOYSA-N,neutral,c6m2cPFHxA,-2.42,3.73,6.15,"2,3,4,4,4-pentafluoro-2,3-bis(trifluoromethyl)butanoic acid",,O=C(O)C(F)(C(F)(F)F)C(F)(C(F)(F)F)C(F)(F)F,1
+FEDKHRQFPKHJEH-UHFFFAOYSA-N,neutral,P45DMHxS,-3.41,6.26,9.83,"Perfluoro-4,5-dimethylhexane sulfonic acid",,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(C(F)(F)F)C(F)(F)F,4
+FHENBBPEACDTCF-UHFFFAOYSA-N,neutral,10:2 diPAP,-2.44,12.88,15.31,"bis(3,3,4,4,5,5,6,6,7,7,8,8,9,9, 10, 10,11,11,12,12,12-heneicosafluoro-1-dodecanol),hydrogen phosphate",1895-26-7,O=P(O)(OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+FIAHOPQKBBASOY-UHFFFAOYSA-N,neutral,10:2 FTAC,3.04,8.56,5.74,"1H,1H,2H,2H-Perfluorododecyl acrylate",17741-60-5,C=CC(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+FJHZKRYJOILIGD-UHFFFAOYSA-N,neutral,,3.96,7.65,3.94,Perfluoro-1-octanesulfonyl chloride,423-60-9,O=S(=O)(Cl)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+FKFXPJZGLIFLGJ-UHFFFAOYSA-N,neutral,PFDAL,3.06,6.52,3.45,"2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-nonadecafluorodecanal",335-73-9,O=CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+FLXYIZWPNQYPIT-UHFFFAOYSA-N,neutral,10:2 FTOH,0.45999999999999996,7.549073333333333,6.3149999999999995,"3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10, 11,11,12,12,12henicosafluorododecan-1-ol",865-86-1,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,4"
+FQHLOOOXLDQLPF-UHFFFAOYSA-N,neutral,10:2 FTMAC,3.08,8.78,5.93,"1H,1H,2H,2H-Perfluorododecyl methacrylate",2144-54-9,C=C(C)C(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+FQTWAKFTSLUFFS-UHFFFAOYSA-N,neutral,,-0.43,5.96,6.48,3-(Perfluorooctyl)propanol,1651-41-8,OCCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+FROXCSGRCWYTIE-UHFFFAOYSA-N,neutral,4:4 FTOH,-2.22,3.68,5.86,4-(Perfluorobutyl)butan-1-ol,3792-02-7,OCCCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+FUGOJSZHPNUCLK-UHFFFAOYSA-N,neutral,P3MHpA,-1.62,5.56,7.33,Perfluoro-3-methylheptanoic acid,,O=C(O)C(F)(F)C(F)(C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+FUVKFLJWBHVMHX-UHFFFAOYSA-N,neutral,FBSA,-3.9966666666666666,3.0866666666666664,7.080000000000001,"1,1,2,2,3,3,4,4,4-nonafluoro-1-butanesulfonamide",30334-69-1,NS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,3,4"
+FXUHCQHWDACOKK-UHFFFAOYSA-N,neutral,APFIPE,1.99,4.12,2.22,Allyl perfluoroisopropyl ether,15242-17-8,C=CCOC(F)(C(F)(F)F)C(F)(F)F,4
+FYLNQBRDGGUBGA-UHFFFAOYSA-N,neutral,FHxSE,-3.49,4.71,8.2,"1,1,2,2,3,3,4,4,5,5,6,6,6-tridecafluoro-N-(2-hydroxyethyl)-1-hexanesulfonamide",106443-63-4,O=S(=O)(NCCO)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+FYQFWFHDPNXORA-UHFFFAOYSA-N,neutral,6:2 FTO,2.77,5.324999999999999,2.635,"3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluoro-1-octene",25291-17-2,C=CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,4"
+FZTRDYSPWWJCOF-UHFFFAOYSA-N,neutral,6:2 monoPAP,-9.645,3.79,13.285,"3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluoro-1-octanol, 1-(dihydrogen phosphate)",57678-01-0,O=P(O)(O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,4"
+GBDROMNKGSCMDH-UHFFFAOYSA-N,neutral,6:1 FTI,1.83,5.86,4.19,"1H,1H-Perfluoroheptyl iodide",212563-43-4,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)CI,4
+GCSHTDCBGCURHU-UHFFFAOYSA-N,neutral,"perfluoro-(3,5-dioxahexanoic) acid ",,3.87404,,"perfluoro-(3,5-dioxahexanoic) acid ",39492-88-1,O=C(O)C(F)(F)OC(F)(F)OC(F)(F)F,2
+GETTZEONDQJALK-UHFFFAOYSA-N,neutral,(trifluoromethyl)benzene,,3.18342,,(trifluoromethyl)benzene,98-08-8,FC(F)(F)c1ccccc1,2
+GFCAENPEZRYHBS-UHFFFAOYSA-N,neutral,,0.91,4.12,3.28,"Bis(1H,1H-perfluoropropyl)amine",883498-76-8,FC(F)(F)C(F)(F)CNCC(F)(F)C(F)(F)F,4
+GFZPUWKGPNHWHD-UHFFFAOYSA-N,neutral,MeFBSA,-2.3466666666666662,3.8777274999999998,5.920000000000001,"1,1,2,2,3,3,4,4,4-nonafluoro-N-methyl-1-butanesulfonamide",68298-12-4,CNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,3,4"
+GGOUUEMCWBTDMT-UHFFFAOYSA-N,neutral,Potassium 9-chlorohexadecafluoro-3-oxanonane-1-sulfonate,-2.45,4.465695,10.09,Potassium 9-chlorohexadecafluoro-3-oxanonane-1-sulfonate,73606-19-6,O=S(=O)(O)C(F)(F)C(F)(F)OC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)Cl,"2,4"
+GKNWQHIXXANPTN-UHFFFAOYSA-N,neutral,PFES,-4.98,2.69,7.68,Pentafluoroethanesulfonic acid,354-88-1,O=S(=O)(O)C(F)(F)C(F)(F)F,4
+GMZVAGIRWLYTGT-UHFFFAOYSA-N,neutral,c7m1bPFHpA,-2.54,4.31,6.85,"2,2,3,4,4,5,5,6,6,6-decafluoro-3-(trifluoromethyl)hexanoic acid",,O=C(O)C(F)(F)C(F)(C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)F,1
+GRJRKPMIRMSBNK-UHFFFAOYSA-N,neutral,6:2 FTOH,-1.17,4.5805766666666665,5.33,"3,3,4,4,5,5,6,6,7,7,8,8,8tridecafluorooctan-1-ol",647-42-7,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,4"
+GTHPUDUCLLCPLT-UHFFFAOYSA-N,neutral,P55DMHxA,-2.23,5.32,7.69,"Perfluoro-5,5-dimethylhexanoic acid",,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(C(F)(F)F)(C(F)(F)F)C(F)(F)F,4
+GVEUEBXMTMZVSD-UHFFFAOYSA-N,neutral,4:2 FTO,2.04,4.025,2.04,"3,3,4,4,5,5,6,6,6-nonafluoro-1-hexene",19430-93-4,C=CC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,4"
+GYUPEJSTJSFVRR-UHFFFAOYSA-N,neutral,4:2 FTAC,0.14,4.35,4.24,"1H,1H,2H,2H-Perfluorohexyl acrylate",52591-27-2,C=CC(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+HBZFBSFGXQBQTB-UHFFFAOYSA-N,neutral,8:2 FTMAC,1.79,7.34,5.69,"1H,1H,2H,2H-Perfluorodecyl methacrylate",1996-88-9,C=C(C)C(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+HCDGVLDPFQMKDK-UHFFFAOYSA-N,neutral,hexafluoroprop-1-ene,,3.0706,,hexafluoroprop-1-ene,116-15-4,FC(F)=C(F)C(F)(F)F,2
+HCJHRSAOUDIDIU-UHFFFAOYSA-N,neutral,c7m2dPFHpA,-2.56,4.04,6.6,"2,2,3,4,5,5,5-heptafluoro-3,4-bis(trifluoromethyl)pentanoic acid",,O=C(O)C(F)(F)C(F)(C(F)(F)F)C(F)(C(F)(F)F)C(F)(F)F,1
+HDVGMDBHTBNCLT-UHFFFAOYSA-N,neutral,,2.85,4.67,1.95,Perfluorocyclohexanecarbonyl fluoride,6588-63-2,O=C(F)C1(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C1(F)F,4
+HDWNCRCOUUAYQG-UHFFFAOYSA-N,neutral,P5MHpA,-1.84,5.53,7.54,Perfluoro-5-methylheptanoic acid,,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)C(F)(F)F,4
+HFHWKEZNQKNBEL-UHFFFAOYSA-N,neutral,4:2 FTUAL,0.19,2.86,2.68,"3,4,4,5,5,6,6,6-octafluoro-2-hexenal",864551-39-3,O=CC=C(F)C(F)(F)C(F)(F)C(F)(F)F,1
+HIEXNORFRSKMTO-UHFFFAOYSA-N,neutral,12:2 FTUCA,-0.04,8.07,8.11,"3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,14,14,14-tetracosafluorotetradec-2-enoic acid",70887-95-5,O=C(O)C=C(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+HJRBYMNKYKBKMR-UHFFFAOYSA-N,neutral,c7e1aPFHpA,-2.53,4.23,6.76,"2,2,3,4,4,5,5,5-octafluoro-3-(pentafluoroethyl)pentanoic acid",,O=C(O)C(F)(F)C(F)(C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)F,1
+HLBRGVKRZQSQHB-UHFFFAOYSA-N,neutral,7:3 FTCA,-1.81,5.5,7.38,"2H,2H,3H,3H-Perfluorodecanoic acid",812-70-4,O=C(O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+HPPDPHZGXWMRHN-UHFFFAOYSA-N,neutral,MeFHxSA,-1.64,4.87,6.526666666666666,"1,1,2,2,3,3,4,4,5,5,6,6,6-tridecafluoro-N-methyl-1-hexanesulfonamide",68259-15-4,CNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,3,4"
+HROXNRPVGFCRKZ-UHFFFAOYSA-N,neutral,12:2 FTS,-2.9000000000000004,7.95,10.84,"3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,14,14,14-pentacosafluorotetradecane-1-sulfonic acid",149246-64-0,O=S(=O)(O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,3"
+HSDJWNJDPDJOEV-UHFFFAOYSA-N,neutral,PFHxSF,3.5,6.05,2.74,Perfluorohexanesulfonyl fluoride,423-50-7,O=S(=O)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+HUFHNYZNTFSKCT-UHFFFAOYSA-N,neutral,"N-ethyl-1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluoro-N-(2-hydroxyethyl)octane-1-sulfonamide",-3.15,7.110765,9.13,"N-ethyl-1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluoro-N-(2-hydroxyethyl)octane-1-sulfonamide",1691-99-2,CCN(CCO)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"2,4"
+HVTQXQHCPONZQV-UHFFFAOYSA-N,neutral,P355TMHxA,-2.07,5.71,7.95,"Perfluoro-3,5,5-trimethylhexanoic acid",,O=C(O)C(F)(F)C(F)(C(F)(F)F)C(F)(F)C(C(F)(F)F)(C(F)(F)F)C(F)(F)F,4
+HVWXRMINOYZYCK-UHFFFAOYSA-N,neutral,10:2 FTI,3.16,8.63,5.63,"1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10-heneicosafluoro-12-iodo-dodecane",2043-54-1,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)CCI,"1,4"
+HVXXBBKSDWAEPB-UHFFFAOYSA-N,neutral,c7m1cPFHpA,-2.33,4.4,6.73,"2,2,3,3,4,5,5,6,6,6-decafluoro-4-(trifluoromethyl)hexanoic acid",,O=C(O)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)C(F)(F)F,1
+HYWZIAVPBSTISZ-UHFFFAOYSA-N,neutral,PFDS,-1.3699999999999999,8.369285,9.326666666666666,perfluorodecanesulfonic acid,335-77-3,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,3,4"
+ICKAEAFPESRWOT-UHFFFAOYSA-N,neutral,PFECHS,-4.1,5.78,10.03,Perfluoro-4-ethylcyclohexanesulfonic acid,646-83-3,O=S(=O)(O)C1(F)C(F)(F)C(F)(F)C(F)(C(F)(F)C(F)(F)F)C(F)(F)C1(F)F,4
+IELVMUPSWDZWSD-UHFFFAOYSA-N,neutral,,-6.74,1.01,7.47,"2,2,3,3,4,4-hexafluoropentane-1,5-diol",376-90-9,OCC(F)(F)C(F)(F)C(F)(F)CO,4
+IESBVSNCDNHMSL-UHFFFAOYSA-N,neutral,,0.57,4.35,3.79,tris(Trifluoroethoxy)methane,58244-27-2,FC(F)(F)COC(OCC(F)(F)F)OCC(F)(F)F,4
+IHYMJUVQLSNPPP-UHFFFAOYSA-N,neutral,perfluoro-2-methoxyacetic acid,,2.74129,,perfluoro-2-methoxyacetic acid,674-13-5,O=C(O)C(F)(F)OC(F)(F)F,2
+IKHNVATUHWDNGI-UHFFFAOYSA-N,neutral,10:2 FTCA,-1.1,6.94,8.105,"3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,12-henicosafluorododecanoic acid",53826-13-4,O=C(O)CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,4"
+ILSWGKFIWBVLDG-UHFFFAOYSA-N,neutral,PFPeAL,1.5,3.43,1.93,"2,2,3,3,4,4,5,5,5-nonafluoropentanal",375-53-1,O=CC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+IQJZGNJYXIIMGP-UHFFFAOYSA-N,neutral,PFBAL,1.15,2.825,1.69,"2,2,3,3,4,4,4-heptafluorobutanal",375-02-0,O=CC(F)(F)C(F)(F)C(F)(F)F,"1,4"
+IRFCYNBOXLFPAS-UHFFFAOYSA-N,neutral,6:2 FTUAL,0.84,4.1,3.26,"3,4,4,5,5,6,6,7,7,8,8,8-dodecafluoro-2-octenal",69534-12-9,O=CC=C(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+IRWCCLQZAKMYHY-UHFFFAOYSA-N,neutral,c6m1bPFHxA,-2.64,3.81,6.46,"2,2,3,4,4,5,5,5-octafluoro-3-(trifluoromethyl)pentanoic acid",,O=C(O)C(F)(F)C(F)(C(F)(F)F)C(F)(F)C(F)(F)F,1
+ISFKSWMQWIRDNC-UHFFFAOYSA-N,neutral,3:3 FTCA,-3.5,2.76,6.21,"2H,2H,3H,3H-Perfluorohexanoic acid",356-02-5,O=C(O)CCC(F)(F)C(F)(F)C(F)(F)F,4
+ITMCEJHCFYSIIV-UHFFFAOYSA-N,neutral,TFSA,-5.53,1.92,7.45,Trifluoromethanesulfonic acid,1493-13-6,O=S(=O)(O)C(F)(F)F,4
+IYYLVCKNCOIEJX-UHFFFAOYSA-N,neutral,PFHxSi,-2.18,4.23,6.41,"1,1,2,2,3,3,4,4,5,5,6,6,6-tridecafluoro-1-hexanesulfinic acid",115416-67-6,O=S(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+JAJLKEVKNDUJBG-UHFFFAOYSA-N,neutral,PFTPrA,5.51,7.34,2.08,Perfluorotripropyl amine,338-83-0,FC(F)(F)C(F)(F)C(F)(F)N(C(F)(F)C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)F,4
+JCMNMOBHVPONLD-UHFFFAOYSA-N,neutral,4:2 FTOH,-1.845,3.2029033333333334,4.665,"3,3,4,4,5,5,6,6,6-nonafluorohexan1-ol",2043-47-2,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,4"
+JCRVQXKRULILSR-UHFFFAOYSA-N,neutral,"1,8-DHPFO",2.51,5.69,3.28,"1H,8H-Perfluorooctane",307-99-3,FC(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)F,4
+JGTNAGYHADQMCM-UHFFFAOYSA-N,neutral,PFBS,-3.1366666666666667,4.2423275,7.126666666666668,perfluorobutanesulfonic acid,59933-66-3,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,3,4"
+JJLUWYULIBMDGF-UHFFFAOYSA-N,neutral,"1,8-DVPFO",2.68,7.09,4.62,"1,8-Divinylperfluorooctane",35192-44-0,C=CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C=C,4
+JJUBFBTUBACDHW-UHFFFAOYSA-N,neutral,8:2 FTOH,-0.36,5.9052966666666675,5.76,"3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10, 10-heptadecafluorodecan-1-ol",678-39-7,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,4"
+JMIXTHMPTMXARZ-UHFFFAOYSA-N,neutral,Perfluorotridecan sulfonic acid,,12.14778,,Perfluorotridecan sulfonic acid,999-99-9 (N/A),O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,2
+JPMHUDBOKDBBLG-UHFFFAOYSA-N,neutral,2:2 fluorotelomer alcohol,-2.26,1.986035,4.11,2:2 fluorotelomer alcohol,54949-74-5,OCCC(F)(F)C(F)(F)F,"2,4"
+JSHVKCHHCCUMHA-UHFFFAOYSA-N,neutral,c5m1aPFPeA,-2.98,3.24,6.21,"2,3,3,4,4,4-hexafluoro-2-(trifluoromethyl)butanoic acid",,O=C(O)C(F)(C(F)(F)F)C(F)(F)C(F)(F)F,1
+JUGSKHLZINSXPQ-UHFFFAOYSA-N,neutral,,-2.74,2.35,4.97,"1H,1H,5H-Perfluoropentanol",355-80-6,OCC(F)(F)C(F)(F)C(F)(F)C(F)F,4
+JZHDEEOTEUVLHR-UHFFFAOYSA-N,neutral,7-H-Perfluoroheptanoic acid,,4.976,,7-H-Perfluoroheptanoic acid,1546-95-8,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)F,2
+JZRCRCFPVAXHHQ-UHFFFAOYSA-N,neutral,8:3 Fluorotelomer carboxylic acid,,6.57546,,8:3 Fluorotelomer carboxylic acid,34598-33-9,O=C(O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,2
+KAGZSYAZMKNHJX-UHFFFAOYSA-N,neutral,c7m2fPFHpA,-2.11,4.34,6.45,"3,4,4,4-tetrafluoro-2,2,3-tris(trifluoromethyl)butanoic acid",,O=C(O)C(C(F)(F)F)(C(F)(F)F)C(F)(C(F)(F)F)C(F)(F)F,1
+KAVGMUDTWQVPDF-UHFFFAOYSA-N,neutral,PFBF,3.44,4.208065,0.29,"1,1,1,2,2,3,3,4,4,4-decafluoro-butane",355-25-9,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2"
+KBBZBYXDZKXNIN-UHFFFAOYSA-N,neutral,c7m2ePFHpA,-2.47,4.02,6.49,"2,4,4,4-tetrafluoro-2,3,3-tris(trifluoromethyl)butanoic acid",,O=C(O)C(F)(C(F)(F)F)C(C(F)(F)F)(C(F)(F)F)C(F)(F)F,1
+KBDMGVIUNQWTND-UHFFFAOYSA-N,neutral,6:2 fluorotelomer sulfonamide aminoxide,,3.25588,,6:2 fluorotelomer sulfonamide aminoxide,80475-32-7,C[N+](C)([O-])CCCNS(=O)(=O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,2
+KCEJJSGJNCSQFI-UHFFFAOYSA-N,neutral,PFPeI,2.51,4.93,2.43,"1,1,1,2,2,3,3,4,4,5,5-undecafluoro-5-iodo-pentane",638-79-9,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)I,1
+KDGIOTBLYAPNRR-UHFFFAOYSA-N,neutral,8:2 FTAL,0.99,5.24,4.25,"3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-heptadecafluorodecanal",135984-68-8,O=CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+KDHCALLFPWZTPN-UHFFFAOYSA-N,neutral,MeFHpSA,-1.06,5.529999999999999,6.58,"1,1,2,2,3,3,4,4,5,5,6,6,7,7,7-pentadecafluoro-N-methyl-1-heptanesulfonamide",68259-14-3,CNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,3"
+KEHJVWWDDAAVHB-UHFFFAOYSA-N,neutral,,1.29,5.51,4.39,"1-Iodo-1H,1H,2H,2H-perfluoroheptane",1682-31-1,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)CCI,4
+KENSSLIXPGVLRV-UHFFFAOYSA-N,neutral,,-3.41,1.61,4.85,2-Aminohexafluoropropan-2-ol,31253-34-6,NC(O)(C(F)(F)F)C(F)(F)F,4
+KEOAYKXOFFZNSD-UHFFFAOYSA-N,neutral,c7m1e1bPFHpA,-2.36,4.2,6.57,"2,3,4,4,4-pentafluoro-2-(pentafluoroethyl)-3-(trifluoromethyl)butanoic acid",,O=C(O)C(F)(C(F)(F)C(F)(F)F)C(F)(C(F)(F)F)C(F)(F)F,1
+KGYUZRBIQCDOCN-UHFFFAOYSA-N,neutral,,1.09,4.82,3.81,"3-(Perfluorohexyl)-1,2-epoxypropane",38565-52-5,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)CC1CO1,4
+KHLRYLUKBJEYFH-UHFFFAOYSA-N,neutral,6:2/8:2 diPAP,-2.475,10.535,13.059999999999999,"Phosphoric acid, mono(3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-heptadecafluoro-decyl) mono(3,3,4,4,5,5,6,6, 7,7,8,8,8-tridecafluorooctyl) ester",943913-15-3,O=P(O)(OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,4"
+KJGYBFLEIPDFNQ-UHFFFAOYSA-N,neutral,,1.46,5.39,4.03,"2,2,2-Trifluoroethyl perfluorobutanesulfonate",79963-95-4,O=S(=O)(OCC(F)(F)F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+KMQLYRRZBFLHAE-UHFFFAOYSA-N,neutral,c7e1bPFHpA,-2.04,4.59,6.63,"2,3,3,4,4,5,5,5-octafluoro-2-(pentafluoroethyl)pentanoic acid",,O=C(O)C(F)(C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)F,1
+KPBOPOXIOBBZTR-UHFFFAOYSA-N,neutral,P6MHpA,-1.74,5.65,7.55,Perfluoro-6-methylheptanoic acid,,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)F,4
+KTCODRNGNIXYDE-UHFFFAOYSA-N,neutral,FPESA,-3.2,3.79,6.98,"1,1,2,2,3,3,4,4,5,5,5-undecafluoro-1-pentanesulfonamide",82765-76-2,NS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,3"
+KVBKAPANDHPRDG-UHFFFAOYSA-N,neutral,"1,2-dibromo-1,1,2,2-tetrafluoroethane",,3.55243,,"1,2-dibromo-1,1,2,2-tetrafluoroethane",124-73-2,FC(F)(Br)C(F)(F)Br,2
+KWXGJTSJUKTDQU-UHFFFAOYSA-N,neutral,PFOI,3.75,7.0,3.375,"1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8-heptadecafluoro-8-iodo-octane",507-63-1,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)I,"1,4"
+KYPWHXRHVCYESU-UHFFFAOYSA-N,neutral,c5m1bPFPeA,-2.75,3.42,6.17,"2,2,3,4,4,4-hexafluoro-3-(trifluoromethyl)butanoic acid",,O=C(O)C(F)(F)C(F)(C(F)(F)F)C(F)(F)F,1
+KZUSAXRVIONPJU-UHFFFAOYSA-N,neutral,"Perfluoro-3,7-dimethyloctanoic acid",-1.15,7.359525,8.02,"Perfluoro-3,7-dimethyloctanoic acid",172155-07-6,O=C(O)C(F)(F)C(F)(C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)F,"2,4"
+LGUZHRODIJCVOC-UHFFFAOYSA-N,neutral,hexadecafluoroheptane,4.93,6.510225,1.3,hexadecafluoroheptane,335-57-9,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"2,4"
+LJJUSVBJKZXMCP-UHFFFAOYSA-N,neutral,FHpSE,-3.35,5.25,8.59,"1,1,2,2,3,3,4,4,5,5,6,6,7,7,7-pentadecafluoro-N-(2-hydroxyethyl)-1-heptanesulfonamide",167398-54-1,O=S(=O)(NCCO)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+LQERGGUGOIACQD-UHFFFAOYSA-N,neutral,8:2 FTUAL,1.5,5.34,3.84,"3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-hexadecafluoro-2-decenal",58544-13-1,O=CC=C(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+LRMSQVBRUNSOJL-UHFFFAOYSA-N,neutral,PFPrA,-3.35,2.32,5.69,Perfluoropropionic acid,422-64-0,O=C(O)C(F)(F)C(F)(F)F,4
+LRWIIEJPCFNNCZ-UHFFFAOYSA-N,neutral,6:2 FTCA,-2.5949999999999998,4.34,6.9350000000000005,"3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluorooctanoic acid",53826-12-3,O=C(O)CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,4"
+LUYQYZLEHLTPBH-UHFFFAOYSA-N,neutral,PFBSF,2.58,4.64,2.19,Perfluorobutanesulfonyl fluoride,375-72-4,O=S(=O)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+LVDGGZAZAYHXEY-UHFFFAOYSA-N,neutral,PFTrDA,-0.033333333333333326,9.0461575,8.693333333333333,perfluorotridecanoic acid,72629-94-8,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,3,4"
+LWKNIRKCYPKSGM-UHFFFAOYSA-N,neutral,7:2s FTOH,-0.13,5.33,5.53,"1H,1H,1H,2H-Perfluorononan-2-ol",24015-83-6,CC(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+LYZNUCXUQHMFTA-UHFFFAOYSA-N,neutral,P1MHpS,-2.92,6.75,9.86,Perfluoro-1-methylheptane sulfonic acid,,O=S(=O)(O)C(F)(C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+MCYKSXMNSXNCIY-UHFFFAOYSA-N,neutral,10:2 monoPAP,-7.17,5.92,13.09,"3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,12-",57678-05-4,O=P(O)(O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+MDEVHGNTMAPDQA-UHFFFAOYSA-N,neutral,P4MHpS,-2.98,6.56,9.72,Perfluoro-4-methylheptane sulfonic acid,,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)F,4
+MEXQRXXROOSHGK-UHFFFAOYSA-N,neutral,FE-E5,9.7,13.07,3.83,"1,1,1,2,4,4,5,7,7,8,10,10,11,13,13,14,16,16,17,17,18,18,18-Tricosafluoro-5,8,11,14-tetrakis(trifluoromethyl)-3,6,9,12,15-pentaoxaoctadecane",37486-69-4,FC(OC(F)(F)C(F)(OC(F)(F)C(F)(OC(F)(F)C(F)(OC(F)(F)C(F)(OC(F)(F)C(F)(F)C(F)(F)F)C(F)(F)F)C(F)(F)F)C(F)(F)F)C(F)(F)F)C(F)(F)F,4
+MGKBKOFWQWACLM-UHFFFAOYSA-N,neutral,,0.67,3.47,2.79,"3H,3H-Perfluoro-2,4-hexanedione",20825-07-4,O=C(CC(=O)C(F)(F)C(F)(F)F)C(F)(F)F,4
+MHIPPKXKESHCIO-UHFFFAOYSA-N,neutral,PFTeI,5.35,10.51,5.16,"1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,14,14-nonacosafluoro-14-iodo-tetradecane",307-63-1,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)I,1
+MIABSAQIFYEDJP-UHFFFAOYSA-N,neutral,8:2 monoPAP,-8.76,5.16,13.79,"3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-heptadecafluoro-1-decanol, 1-(dihydrogen phosphate)",57678-03-2,O=P(O)(O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,4"
+MLMPJIZPFXGYRO-UHFFFAOYSA-N,neutral,P5MHpS,-3.02,6.55,9.75,Perfluoro-5-methylheptane sulfonic acid,,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)C(F)(F)F,4
+MNEXVZFQQPKDHC-UHFFFAOYSA-N,neutral,Perfluorononan sulfonic acid,-2.18,8.27499,9.94,Perfluorononan sulfonic acid,68259-12-1,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"2,4"
+MWGSZQXKIYWSFS-UHFFFAOYSA-N,neutral,,-1.03,2.81,3.76,Ethyl pentafluoropropionyl acetate,663-35-4,CCOC(=O)CC(=O)C(F)(F)C(F)(F)F,4
+NBUKAOOFKZFCGD-UHFFFAOYSA-N,neutral,"2,2,3,3-tetrafluoropropan-1-ol",,1.1388,,"2,2,3,3-tetrafluoropropan-1-ol",76-37-9,OCC(F)(F)C(F)F,2
+NFBMVXZEDAQQOH-UHFFFAOYSA-N,neutral,,-1.26,7.72,9.18,4-(Heptadecafluorooctyl)phenol,80804-82-6,Oc1ccc(C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)cc1,4
+NIKYAXWJPSOKTP-UHFFFAOYSA-N,neutral,P6MHpS,-3.0,6.66,9.84,Perfluoro-6-methylheptane sulfonic acid,,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)F,4
+NKAMGQZDVMQEJL-UHFFFAOYSA-N,neutral,8:2 FTO,3.58,6.62,3.1550000000000002,"3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-heptadecafluoro-1-decene",21652-58-4,C=CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,4"
+NKHVPWOARFMIPG-UHFFFAOYSA-N,neutral,C6/C6 PFPiA,-1.105,8.575,9.785,"P,P-bis(1,1,2,2,3,3,4,4,5,5,6,6,6-tridecafluorohexyl)-phosphinic acid",40143-77-9,O=P(O)(C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,4"
+NKULBUOBGILEAR-UHFFFAOYSA-N,neutral,,-1.28,2.6,3.85,"2,2-Difluoroethyl triflate",74427-22-8,O=S(=O)(OCC(F)F)C(F)(F)F,4
+NOCLWIPRQIWFMR-UHFFFAOYSA-N,neutral,FE-E4,8.24,11.02,3.15,"1,1,1,2,4,4,5,7,7,8,10,10,11,13,13,14,14,15,15,15-Eicosafluoro-5,8,11-tris(trifluoromethyl)-3,6,9,12-tetraoxapentadecane",26738-51-2,FC(OC(F)(F)C(F)(OC(F)(F)C(F)(OC(F)(F)C(F)(OC(F)(F)C(F)(F)C(F)(F)F)C(F)(F)F)C(F)(F)F)C(F)(F)F)C(F)(F)F,4
+NSKCTPBWPZPFHW-UHFFFAOYSA-N,neutral,,-5.33,4.44,9.64,"1H,1H,10H,10H-Perfluorodecane-1,10-diol",754-96-1,OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)CO,4
+NVVZEKTVIXIUKW-UHFFFAOYSA-N,neutral,6:2 FTI,1.5550000000000002,6.029999999999999,4.574999999999999,"1,1,1,2,2,3,3,4,4,5,5,6,6-tridecafluoro-8-iodo-octane",2043-57-4,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)CCI,"1,4"
+NZCXKNVJJQJKKN-UHFFFAOYSA-N,neutral,,-8.52,2.07,10.38,"3H-Perfluoro-2,2,4,4-tetrahydroxypentane",77953-71-0,OC(O)(C(F)C(O)(O)C(F)(F)F)C(F)(F)F,4
+OFHYKJHONPWSJU-UHFFFAOYSA-N,neutral,12:2 FTAL,2.33,7.74,5.41,"3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,14,14,14-pentacosafluorotetradecanal",,O=CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+OGNPKTMXAFCAFU-UHFFFAOYSA-N,neutral,10:2 FTUCA,-0.44333333333333336,7.196666666666666,7.753333333333333,"3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,12-icosafluorododec-2-enoic acid",70887-94-4,O=C(O)C=C(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,4,4"
+OIWSLZLRJPXISB-UHFFFAOYSA-N,neutral,c6m2bPFHxA,-2.44,3.77,6.21,"2,2,4,4,4-pentafluoro-3,3-bis(trifluoromethyl)butanoic acid",,O=C(O)C(F)(F)C(C(F)(F)F)(C(F)(F)F)C(F)(F)F,1
+OJMBMWRMTMHMSZ-UHFFFAOYSA-N,neutral,Perfluorohexadecanoic acid (PFHxDA),1.92,11.99342,9.64,Perfluorohexadecanoic acid (PFHxDA),67905-19-5,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"2,4"
+OJUUDWYPNQALHZ-UHFFFAOYSA-N,neutral,"1-chloro-1,1,3,3,3-pentafluoropropan-2-one",,3.40773,,"1-chloro-1,1,3,3,3-pentafluoropropan-2-one",79-53-8,O=C(C(F)(F)F)C(F)(F)Cl,2
+OKOCIUJVPQKDLL-UHFFFAOYSA-O,neutral,6:2 fluorotelomer sulfonamide alkylbetanin,,0.83215,,6:2 fluorotelomer sulfonamide alkylbetanin,34455-29-3,C[N+](C)(CCCNS(=O)(=O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)CC(=O)O,2
+OLALBODTPKELPY-UHFFFAOYSA-N,neutral,PFNAL,2.75,5.89,3.13,"2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,9-heptadecafluorononanal",63967-40-8,O=CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+OMBYOPNOROKVEG-UHFFFAOYSA-N,neutral,PFHxAL,1.78,4.05,2.26,"2,2,3,3,4,4,5,5,6,6,6-undecafluorohexana",754-79-0,O=CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+OOIOCQXPBHHQGB-UHFFFAOYSA-N,neutral,PFNDA,3.28,12.95,10.12,Perfluorononadecanoic acid,133921-38-7,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+OVAULROCPRKKJF-UHFFFAOYSA-N,neutral,,3.04,6.03,3.13,Methyl perfluoro(3-(1-ethenyloxypropan-2-yloxy)propanoate),63863-43-4,COC(=O)C(F)(F)C(F)(F)OC(F)(C(F)(F)F)C(F)(F)OC(F)=C(F)F,4
+OWNHYDYPDXFYLS-UHFFFAOYSA-N,neutral,c6m1aPFHxA,-2.77,3.8,6.57,"2,3,3,4,4,5,5,5-octafluoro-2-(trifluoromethyl)pentanoic acid",,O=C(O)C(F)(C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)F,1
+OXJVZWUUXGCJLH-UHFFFAOYSA-N,neutral,,-2.54,6.16,8.68,"1H,1H,7H-Perfluoroheptyl 4-methylbenzenesulfonate",424-16-8,Cc1ccc(S(=O)(=O)OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)F)cc1,4
+OYGQVDSRYXATEL-UHFFFAOYSA-N,neutral,Perfluoroheptane sulfonic acid,-3.02,6.89714,9.32,Perfluoroheptane sulfonic acid,375-92-8,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"2,4"
+PCIUEQPBYFRTEM-UHFFFAOYSA-N,neutral,PFDA,-1.0166666666666666,7.2515374999999995,7.853333333333333,perfluorodecanoic acid,335-76-2,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,3,4"
+PGRFXXCKHGIFSV-UHFFFAOYSA-N,neutral,PFBI,2.215,4.385,2.25,"1,1,1,2,2,3,3,4,4-nonafluoro-4-iodo-butane",423-39-2,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)I,"1,4"
+PGUFRYZQAPBGDW-UHFFFAOYSA-N,neutral,,1.1,5.55,4.52,"1H,1H-Perfluoro-3,6,9-trioxadecan-1-ol",147492-57-7,OCC(F)(F)OC(F)(F)C(F)(F)OC(F)(F)C(F)(F)OC(F)(F)F,4
+PISDRBMXQBSCIP-UHFFFAOYSA-N,neutral,,2.93,7.51,4.84,Trichloro((perfluorohexyl)ethyl)silane,78560-45-9,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)CC[Si](Cl)(Cl)Cl,4
+PJDOLCGOTSNFJM-UHFFFAOYSA-N,neutral,7:1 FTOH,-0.36,4.97,5.38,"1H,1H-Perfluorooctan-1-ol",307-30-2,OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+PKLASFRWKXWKII-UHFFFAOYSA-N,neutral,,2.31,4.57,2.37,(Heptafluoropropyl)trimethylsilane,3834-42-2,C[Si](C)(C)C(F)(F)C(F)(F)C(F)(F)F,4
+PLGACQRCZCVKGK-UHFFFAOYSA-N,neutral,MeFOSE,-2.513333333333333,6.435885,8.553333333333333,"1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8heptadecafluoro-N-(2hydroxyethyl)-N-methyloctane-1sulfonamide ",24448-09-7,CN(CCO)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,1,2,4"
+PLXBWBKXCKSJRL-UHFFFAOYSA-N,neutral,4:2 FTAL,-0.35,2.76,3.11,"3,3,4,4,5,5,6,6,6-nonafluorohexanal",135984-67-7,O=CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+PMNVMTIBUIRJHZ-UHFFFAOYSA-N,neutral,4:2 FTCA,-3.335,3.045,6.345,"3,3,4,4,5,5,6,6,6-nonafluoro-hexanoic acid",70887-89-7,O=C(O)CC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,4"
+PPWRLPJIHGWGFH-UHFFFAOYSA-N,neutral,NFDHA,-1.81,4.62,6.54,"Perfluoro-3,6-dioxaheptanoic acid",151772-58-6,O=C(O)C(F)(F)OC(F)(F)C(F)(F)OC(F)(F)F,4
+PPYGPIUHPNDMME-UHFFFAOYSA-N,neutral,P35DMHxS,-3.38,6.31,9.87,"Perfluoro-3,5-dimethylhexane sulfonic acid",,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)F,4
+PXUULQAPEKKVAH-UHFFFAOYSA-N,neutral,PFHxA,-2.4333333333333336,4.1866666666666665,6.656666666666666,perfluorohexanoic acid,307-24-4,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,3,4"
+QAEDZJGFFMLHHQ-UHFFFAOYSA-N,neutral,"2,2,2-trifluoroacetyl 2,2,2-trifluoroacetate",,3.54206,,"2,2,2-trifluoroacetyl 2,2,2-trifluoroacetate",407-25-0,O=C(OC(=O)C(F)(F)F)C(F)(F)F,2
+QBBJBWKVSJWYQK-UHFFFAOYSA-N,neutral,12:2 fluorotelomer alcohol,1.26,9.240465,7.3,12:2 fluorotelomer alcohol,39239-77-5,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"2,4"
+QCMDKROLEDJSMF-UHFFFAOYSA-N,neutral,12:2 FTI,3.58,10.21,6.63,"1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13-heptacosafluoro-15-iodo-pentadecane",146983-96-2,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)CCI,1
+QHOQGOZSTQAYRH-UHFFFAOYSA-N,neutral,,-2.7,3.94,6.59,(Perfluorobutyryl)-2-thenoylmethane,559-94-4,O=C(CC(=O)C(F)(F)C(F)(F)C(F)(F)F)c1cccs1,4
+QIYBNKVPACGQCB-UHFFFAOYSA-N,neutral,PFOAL,2.43,5.28,2.85,"2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-pentadecafluorooctanal",335-60-4,O=CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+QNDHIRFIMVNHBN-UHFFFAOYSA-N,neutral,N-Methyl perfluorooctane sulfonamidoacetic acid,-3.85,6.6318,10.14,N-Methyl perfluorooctane sulfonamidoacetic acid,2355-31-9,CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"2,4"
+QOLALWJWCONGMG-UHFFFAOYSA-N,neutral,,1.47,4.49,3.13,Hexafluoroglutaryl chloride,678-77-3,O=C(Cl)C(F)(F)C(F)(F)C(F)(F)C(=O)Cl,4
+QOYNEVFKTZVANM-UHFFFAOYSA-N,neutral,5:2s FTOH,-0.87,4.01,4.89,"1H,1H,1H,2H-Perfluoroheptan-2-ol",914637-05-1,CC(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+QQOXLXCRWFHIBD-UHFFFAOYSA-N,neutral,c7m2bPFHpA,-2.1,4.4,6.49,"2,2,4,4,5,5,5-heptafluoro-3,3-bis(trifluoromethyl)pentanoic acid",,O=C(O)C(F)(F)C(C(F)(F)F)(C(F)(F)F)C(F)(F)C(F)(F)F,1
+QRLOKTBZZPZAMX-UHFFFAOYSA-N,neutral,FE-E3,6.58,8.91,2.61,"1,1,1,2,2,3,3-Heptafluoro-3-[(1,1,1,2,3,3-hexafluoro-3-{[1,1,1,2,3,3-hexafluoro-3-(1,2,2,2-tetrafluoroethoxy)-2-propanyl]oxy}-2-propanyl)oxy]propane",3330-16-3,FC(OC(F)(F)C(F)(OC(F)(F)C(F)(OC(F)(F)C(F)(F)C(F)(F)F)C(F)(F)F)C(F)(F)F)C(F)(F)F,4
+QTDMKZFMFHHSLJ-UHFFFAOYSA-N,neutral,c7m1dPFHpA,-2.0,4.64,6.64,"2,2,3,3,4,4,5,6,6,6-decafluoro-5-(trifluoromethyl)hexanoic acid",,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)F,1
+QUKRIOLKOHUUBM-UHFFFAOYSA-N,neutral,8:2 FTAC,2.0,7.02,5.17,"1H,1H,2H,2H-Perfluorodecyl acrylate",27905-45-9,C=CC(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+QXDKTLFTMZTCKT-UHFFFAOYSA-N,neutral,,1.05,6.47,5.5,"1H,1H,9H-Perfluorononyl acrylate",4180-26-1,C=CC(=O)OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)F,4
+QYSGYZVSCZSLHT-UHFFFAOYSA-N,neutral,octafluoropropane,,3.82259,,octafluoropropane,76-19-7,FC(F)(F)C(F)(F)C(F)(F)F,2
+QZHDEAJFRJCDMF-UHFFFAOYSA-N,neutral,PFHxS,-2.6999999999999997,5.6586625,8.020000000000001,perfluorohexanesulfonic acid,355-46-4,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,3,4"
+RCVKPKVLBNNSMW-UHFFFAOYSA-N,neutral,P35DMHxA,-1.98,5.34,7.47,"Perfluoro-3,5-dimethylhexanoic acid",,O=C(O)C(F)(F)C(F)(C(F)(F)F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)F,4
+RFCAUADVODFSLZ-UHFFFAOYSA-N,neutral,"1-chloro-1,1,2,2,2-pentafluoroethane",,3.29276,,"1-chloro-1,1,2,2,2-pentafluoroethane",76-15-3,FC(F)(F)C(F)(F)Cl,2
+RGXLMLZPWKONOH-UHFFFAOYSA-N,neutral,P4MHpA,-1.89,5.51,7.55,Perfluoro-4-methylheptanoic acid,,O=C(O)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)F,4
+RJGUAQKOHAABLK-UHFFFAOYSA-N,neutral,PFEESA,-3.49,4.48,8.06,Perfluoro(2-ethoxyethane)sulfonic acid,113507-82-7,O=S(=O)(O)C(F)(F)C(F)(F)OC(F)(F)C(F)(F)F,4
+RKIMETXDACNTIE-UHFFFAOYSA-N,neutral,dodecafluorocyclohexane,,5.52406,,dodecafluorocyclohexane,355-68-0,FC1(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C1(F)F,2
+RLSOMCPWHPIDNS-UHFFFAOYSA-N,neutral,FPeSE,-4.04,3.89,7.93,"1,1,2,2,3,3,4,4,5,5,5-undecafluoro-N-(2-hydroxyethyl)pentane-1-sulfonamide",ï¿½,O=S(=O)(NCCO)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+ROMANKLNHMETAK-UHFFFAOYSA-N,neutral,c7m1aPFHpA,-2.42,4.43,6.85,"2,3,3,4,4,5,5,6,6,6-decafluoro-2-(trifluoromethyl)hexanoic acid",,O=C(O)C(F)(C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+ROUGOWJCVFOXHO-UHFFFAOYSA-N,neutral,12:2 monoPAP,-6.53,7.21,13.74,"3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,heneicosafluoro-1-dodecanol, 1-(dihydrogen phosphate)",57678-07-6,O=P(O)(O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+RRNBSSJKJGCWHS-UHFFFAOYSA-N,neutral,c6e1PFHxA,-2.47,4.01,6.48,"2,3,3,4,4,4-hexafluoro-2-(pentafluoroethyl)butanoic acid",,O=C(O)C(F)(C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)F,1
+RRRXPPIDPYTNJG-UHFFFAOYSA-N,neutral,PFOS,-2.17,6.357667999999999,8.235,perfluorooctanesulfonic acid,754-91-6,NS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,1,2,3,4"
+RTWBXVKDNXSYBW-UHFFFAOYSA-N,neutral,4:2/6:2 diPAP,-4.83,7.34,12.17,"Phosphoric acid, mono(3,3,4,4,5,5,6,6,6-nonafluorohexyl) mono(3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluorooctyl) ester",1158182-59-2,O=P(O)(OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+RUDINRUXCKIXAJ-UHFFFAOYSA-N,neutral,PFTeDA,0.3666666666666667,9.73171,8.946666666666665,perfluorotetradecanoic acid,376-06-7,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,3,4"
+RUIVGYDYVAXAHW-UHFFFAOYSA-N,neutral,EtFPeSA,-1.32,4.9399999999999995,6.25,"N-ethyl-1,1,2,2,3,3,4,4,5,5,5-undecafluoro-1-pentanesulfonamide",162682-16-8,CCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,3"
+RVMKCACFKFAJPS-UHFFFAOYSA-N,neutral,"perfluoro(3,5,7,9-tetraoxadecanoic)acid",,6.32351,,"perfluoro(3,5,7,9-tetraoxadecanoic)acid",39492-90-5,O=C(O)C(F)(F)OC(F)(F)OC(F)(F)OC(F)(F)OC(F)(F)F,2
+RVZRBWKZFJCCIB-UHFFFAOYSA-N,neutral,"tris(1,1,2,2,3,3,4,4,4-nonafluorobutyl)amine",7.0,10.373925,2.73,"tris(1,1,2,2,3,3,4,4,4-nonafluorobutyl)amine",311-89-7,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)N(C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"2,4"
+RZOWBTUTXFOGCW-UHFFFAOYSA-N,neutral,PFDSi,-0.78,6.77,7.55,"1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-heneicosafluoro-1-decanesulfinic acid",558-98-5,O=S(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+SAIYGCOTLRCBJP-UHFFFAOYSA-N,neutral,,1.29,6.7,5.54,(Perfluoro-5-methylhexyl)ethyl 2-methylprop-2-enoate,50836-66-3,C=C(C)C(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)F,4
+SIBWNSUYVDSFHF-UHFFFAOYSA-N,neutral,P44DMHxS,-3.54,6.21,9.91,"Perfluoro-4,4-dimethylhexane sulfonic acid",,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(C(F)(F)F)(C(F)(F)F)C(F)(F)C(F)(F)F,4
+SIDINRCMMRKXGQ-UHFFFAOYSA-N,neutral,PFUnDA,-0.6566666666666666,7.9703525,8.12,perfluoroundecanoic acid,2058-94-8,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,3,4"
+SIGVLQANXAPTLB-UHFFFAOYSA-N,neutral,PFUnDAL,3.43,6.85,3.42,"2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,11-heneicosafluoroundecanal",63967-42-0,O=CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+SJKDXZGLKADOQD-UHFFFAOYSA-N,neutral,"perfluoro(3,5,7-trioxaoctanoic)acid",,5.11079,,"perfluoro(3,5,7-trioxaoctanoic)acid",39492-89-2,O=C(O)C(F)(F)OC(F)(F)OC(F)(F)OC(F)(F)F,2
+SKGBGOQHXBAKKO-UHFFFAOYSA-N,neutral,"N-methyl perfluorobutane sulfonamido acetic acid, n=4",,3.82169,,"N-methyl perfluorobutane sulfonamido acetic acid, n=4",159381-10-9,CN(CC(=O)O)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,2
+SNGREZUHAYWORS-UHFFFAOYSA-N,neutral,PFOA,-1.7633333333333334,5.8323825,7.296666666666667,perfluorooctanoic acid,335-67-1,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,3,4"
+SQNZLBOJCWQLGQ-UHFFFAOYSA-N,neutral,,-1.01,3.74,4.72,(Heptafluorobutanoyl)pivaloylmethane,17587-22-3,CC(C)(C)C(=O)CC(=O)C(F)(F)C(F)(F)C(F)(F)F,4
+SRDQTCUHAMDAMG-UHFFFAOYSA-N,neutral,"1,8-DIPFO",2.62,7.71,5.35,"1,8-Diiodoperfluorooctane",335-70-6,FC(F)(I)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)I,4
+SRMWNTGHXHOWBT-UHFFFAOYSA-N,neutral,MeFOSA,-0.7799999999999999,6.5664125,6.919999999999999,"1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluoro-N-methyloctane-1-sulfonamide",31506-32-8,CNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,3,4"
+SSGYCIQAXNQIBC-UHFFFAOYSA-N,neutral,EtFHxSE,-3.98,4.74,8.71,N-Ethyl perfluorohexane sulfonamidoethanol,34455-03-3,CCN(CCO)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+SSTPSALUCQWOOV-UHFFFAOYSA-N,neutral,EtFBSA,-2.4966666666666666,4.38,6.88,"N-ethyl-1,1,2,2,3,3,4,4,4-nonafluoro-1-butanesulfonamide",40630-67-9,CCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,3,4"
+SSWJUMWKQPCAEB-UHFFFAOYSA-N,neutral,6:1 FTI-7H,0.39,5.26,4.95,"1H,1H,7H-Perfluoroheptyl iodide",376-32-9,FC(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)CI,4
+STLNAVFVCIRZLL-UHFFFAOYSA-N,neutral,,-0.67,4.34,5.05,6:1 Fluorotelomer alcohol,375-82-6,OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+SZVGIJOITCPDPM-UHFFFAOYSA-N,neutral,11Cl-PF3OUdS,-1.58,8.91,10.77,11-Chloroeicoafluoro-3-oxaundecane-1-sulfonic acid,83329-89-9,O=S(=O)(O)C(F)(F)C(F)(F)OC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)Cl,4
+TVTFWTYOCUDNRL-UHFFFAOYSA-N,neutral,PFDoDAL,3.77,7.78,4.02,"2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,12-tricosafluorododecanal",179799-68-9,O=CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+TWIYDBQRYCWOAU-UHFFFAOYSA-N,neutral,PFBSi,-2.83,3.02,5.85,"1,1,2,2,3,3,4,4,4-nonafluoro-1-butanesulfinic acid",34642-43-8,O=S(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+TWRHWDHUEHAXHU-UHFFFAOYSA-N,neutral,12:2 FTUAL,2.6,7.78,5.18,"3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,14,14,14-tetracosafluorotetradec-2-enal",ï¿½,O=CC=C(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+TXEYQDLBPFQVAA-UHFFFAOYSA-N,neutral,tetrafluoromethane,,1.86952,,tetrafluoromethane,75-73-0,FC(F)(F)F,2
+TXGIGTRUEITPSC-UHFFFAOYSA-N,neutral,4:2 FTS,-6.0633333333333335,3.2946400000000002,9.173333333333334,"3,3,4,4,5,5,6,6,6-nonafluorohexane-1-sulfonic acid",757124-72-4,O=S(=O)(O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,3,4"
+TYNRPOFACABVSI-UHFFFAOYSA-N,neutral,4:2 FTMAC,0.35,4.89,4.59,"1H,1H,2H,2H-Perfluorohexyl methacrylate",1799-84-4,C=C(C)C(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+TZOCNIUPCRBERM-UHFFFAOYSA-N,neutral,PFUnI,4.53,8.66,4.13,"1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11-tricosafluoro-11-iodo-undecane",307-50-6,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)I,1
+UCHSAVGOZUCXHC-UHFFFAOYSA-N,neutral,10:2 FTO,4.285,7.8950000000000005,3.75,"3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,12-heneicosafluoro-1-dodecene",30389-25-4,C=CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,4"
+UDFRHYDOIIBODA-UHFFFAOYSA-N,neutral,P44DMHxA,-2.34,5.21,7.7,"Perfluoro-4,4-dimethylhexanoic acid",,O=C(O)C(F)(F)C(F)(F)C(C(F)(F)F)(C(F)(F)F)C(F)(F)C(F)(F)F,4
+UDWBMXSQHOHKOI-UHFFFAOYSA-N,neutral,PFDI,4.545,8.335,3.94,"1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10-heneicosafluoro-10-iodo-decane",423-62-1,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)I,"1,4"
+UIZUTEDYGNRNSW-UHFFFAOYSA-N,neutral,MeFHpSE,-2.59,5.654999999999999,8.245000000000001,"1,1,2,2,3,3,4,4,5,5,6,6,7,7,7pentadecafluoro-N-(2hydroxyethyl)-N-methyl-1heptanesulfonamide ",68555-76-0,CN(CCO)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,1"
+UKHUPOMCGUFNAP-UHFFFAOYSA-N,neutral,Perfluoroundecane sulfonic acid,,10.70308,,Perfluoroundecane sulfonic acid,749786-16-1,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,2
+UNBXLINXSUCFBI-UHFFFAOYSA-N,neutral,2:2 FTAL,-0.97,1.53,2.5,"3,3,4,4,4-pentafluorobutanal",239437-47-9,O=CCC(F)(F)C(F)(F)F,1
+UPRLRVYBTHGWJH-UHFFFAOYSA-N,neutral,,1.73,3.73,2.05,5H-Octafluoropentanoyl fluoride,813-03-6,O=C(F)C(F)(F)C(F)(F)C(F)(F)C(F)F,4
+UQDUPHDELLQMOV-UHFFFAOYSA-N,neutral,,-0.44,6.62,7.29,Perfluoro-1-octanol,114292-89-6,OC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+URJIJZCEKHSLHA-UHFFFAOYSA-N,neutral,,2.66,7.07,4.65,2-(Perfluorooctyl)ethanthiol,34143-74-3,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)CCS,4
+URKPVRNLWSKUDD-UHFFFAOYSA-N,neutral,ipPFNS,-2.55,7.34,10.11,Perfluoro-7-methyloctane sulfonic acid,,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)F,4
+USPWUOFNOTUBAD-UHFFFAOYSA-N,neutral,"1,2,3,4,5-pentafluoro-6-(trifluoromethyl)benzene",,2.52372,,"1,2,3,4,5-pentafluoro-6-(trifluoromethyl)benzene",434-64-0,Fc1c(F)c(F)c(C(F)(F)F)c(F)c1F,2
+UVLNQGHDUGHTGV-UHFFFAOYSA-N,neutral,2:2 FTCA,-4.11,1.68,5.79,"3,3,4,4,4-pentafluorobutanoic acid",380-60-9,O=C(O)CC(F)(F)C(F)(F)F,1
+UVWPNDVAQBNQBG-UHFFFAOYSA-N,neutral,PFN,5.79,7.38,1.85,Perfluorononane,375-96-2,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+UWZZATWXHUNWJV-UHFFFAOYSA-N,neutral,,1.68,6.23,4.68,Dimethoxymethyl((perfluorohexyl)ethyl)silane,85857-17-6,CO[Si](C)(CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)OC,4
+UYIBZOUSVFOPJK-UHFFFAOYSA-N,neutral,MeFHxSE,-3.283333333333333,4.763333333333333,8.026666666666666,"1,1,2,2,3,3,4,4,5,5,6,6,6tridecafluoro-N-(2-hydroxyethyl)N-methyl-1-hexanesulfonamide ",68555-75-9,CN(CCO)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,1,4"
+UZUFPBIDKMEQEQ-UHFFFAOYSA-N,neutral,PFNA,-1.37,6.4710025,7.57,perfluorononanoic acid,375-95-1,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,3,4"
+VACKBPFJJWRSAO-UHFFFAOYSA-N,neutral,3:3 FTOH,-2.39,2.7,5.04,3-(Perfluoropropyl)propan-1-ol,679-02-7,OCCCC(F)(F)C(F)(F)C(F)(F)F,4
+VBDMVWQNRXVEGC-UHFFFAOYSA-N,neutral,,2.78,7.2,4.64,Dichloromethyl((perfluorohexyl)ethyl)silane,73609-36-6,C[Si](Cl)(Cl)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+VBZWSGALLODQNC-UHFFFAOYSA-N,neutral,hexafluoropropan-2-one,,3.06043,,hexafluoropropan-2-one,684-16-2,O=C(C(F)(F)F)C(F)(F)F,2
+VCIVYCHKSHULON-UHFFFAOYSA-N,neutral,PFUnD,6.65,8.73,2.39,perfluoroundacane,307-49-3,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+VEFCHCPMBZHMQH-UHFFFAOYSA-N,neutral,PFTrDAL,4.07,8.37,4.29,"2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,13-pentacosafluorotridecanal",ï¿½,O=CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+VHJHZYSXJKREEE-UHFFFAOYSA-N,neutral,,-1.2,2.38,3.47,"2,2,3,3-Tetrafluoropropyl acrylate",7383-71-3,C=CC(=O)OCC(F)(F)C(F)F,4
+VIEHKBXCWMMOOU-UHFFFAOYSA-N,neutral,,0.63,4.16,3.57,"2,2,3,3,4,4,4-Heptafluorobutyl methacrylate",13695-31-3,C=C(C)C(=O)OCC(F)(F)C(F)(F)C(F)(F)F,4
+VIONGDJUYAYOPU-UHFFFAOYSA-N,neutral,6:2 FTS,-5.113333333333333,4.6731125,9.506666666666666,"3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluorooctane-1-sulfonic acid",27619-97-2,O=S(=O)(O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,3,4"
+VIUDTWATMPPKEL-UHFFFAOYSA-N,neutral,3-(trifluoromethyl)aniline,,3.1405,,3-(trifluoromethyl)aniline,98-16-8,Nc1cccc(C(F)(F)F)c1,2
+VLLYHFSAJNIONB-UHFFFAOYSA-N,neutral,PFEiA,3.73,13.85,10.64,Perfluoroeicosanoic acid,68310-12-3,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+VPKQPPJQTZJZDB-UHFFFAOYSA-N,neutral,6:2 FTAC,1.0,5.71,4.81,"1H,1H,2H,2H-Perfluorooctyl acrylate",17527-29-6,C=CC(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+VPQQZKWYZYVTMU-UHFFFAOYSA-N,neutral,,4.06,6.39,2.54,1-Bromopentadecafluoroheptane,375-88-2,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)Br,4
+VWCCNJKABGONRR-UHFFFAOYSA-N,neutral,4:2 diPAP,-4.4,6.16,10.56,"bis(3,3,4,4,5,5,6,6,6-",135098-69-0,O=P(O)(OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+WBYCUETVRCXUPE-UHFFFAOYSA-N,neutral,PFDoI,4.86,9.25,4.39,"1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12-pentacosafluoro-12-iodo-dodecane",307-60-8,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)I,1
+WDZLGCSJJWEQJO-UHFFFAOYSA-N,neutral,FHXSA,-3.3000000000000003,4.406666666666666,7.703333333333333,"1,1,2,2,3,3,4,4,5,5,6,6,6-tridecafluoro-1-hexanesulfonamide",41997-13-1,NS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,3,4"
+WHZXTVOEGZRRJM-UHFFFAOYSA-N,neutral,8:2 FTUCA,-1.1433333333333333,5.99859,7.116666666666667,"3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-hexadecafluorodec-2-enoic acid",70887-84-2,O=C(O)C=C(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,4,4"
+WIXVASFEKZIRFM-UHFFFAOYSA-N,neutral,ipPFNA,-1.33,6.3,7.82,Perfluoro-7-methyloctanoic acid,,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)F,4
+WJSFZGPTEQNWCB-UHFFFAOYSA-N,neutral,6:2 FTAL,0.32,4.02,3.7,"3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluorooctanal",56734-81-7,O=CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+WKAYWQKZZYEPTI-UHFFFAOYSA-N,neutral,2:2 FTUCA,-3.49,1.68,5.17,"3,4,4,4-tetrafluorobut-2-enoic acid",70887-91-1,O=C(O)C=C(F)C(F)(F)F,1
+WMIYKQLTONQJES-UHFFFAOYSA-N,neutral,hexafluoroethane,,2.931,,hexafluoroethane,76-16-4,FC(F)(F)C(F)(F)F,2
+WMOMXEHEPXLIAV-UHFFFAOYSA-N,neutral,EtFHpSA,-0.64,6.2,6.82,"N-ethyl-1,1,2,2,3,3,4,4,5,5,6,6,7,7,7-pentadecafluoro-1-heptanesulfonamide",68957-62-0,CCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,3"
+WNZGTRLARPEMIG-UHFFFAOYSA-N,neutral,PFDoD,7.12,9.41,2.63,Perfluorododecane,307-59-5,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+WQPPEHKAAZYMBL-UHFFFAOYSA-N,neutral,c7m2cPFHpA,-2.29,4.22,6.51,"2,2,3,3,5,5,5-heptafluoro-4,4-bis(trifluoromethyl)pentanoic acid",,O=C(O)C(F)(F)C(F)(F)C(C(F)(F)F)(C(F)(F)F)C(F)(F)F,1
+WRDBFXLGIKNQFY-UHFFFAOYSA-N,neutral,c6m1cPFHxA,-2.36,4.04,6.4,"2,2,3,3,4,5,5,5-octafluoro-4-(trifluoromethyl)pentanoic acid",,O=C(O)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)F,1
+WRKQZDBSTSTEFG-UHFFFAOYSA-N,neutral,c6m2aPFHxA,-2.11,3.54,5.65,"3,3,4,4,4-pentafluoro-2,2-bis(trifluoromethyl)butanoic acid",,O=C(O)C(C(F)(F)F)(C(F)(F)F)C(F)(F)C(F)(F)F,1
+WRYIIOKOQSICTB-UHFFFAOYSA-N,neutral,,4.06,8.96,5.2,1-(Perfluorohexyl)octane,133331-77-8,CCCCCCCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+WSJULBMCKQTTIG-UHFFFAOYSA-N,neutral,(2E)-octafluorobut-2-ene,,3.89625,,(2E)-octafluorobut-2-ene,360-89-4,FC(=C(F)C(F)(F)F)C(F)(F)F,2
+WXGLHUFWWLOFCN-UHFFFAOYSA-N,neutral,FE-E1-I,3.35,5.43,2.25,"1-(Heptafluoropropoxy)-1,2,2,2-tetrafluoro-1-iodoethane",107432-46-2,FC(F)(F)C(F)(I)OC(F)(F)C(F)(F)C(F)(F)F,4
+WXJFKAZDSQLPBX-UHFFFAOYSA-N,neutral,"2,2,3,3,4,4,4-heptafluorobutan-1-ol",-1.83,2.580905,4.08,"2,2,3,3,4,4,4-heptafluorobutan-1-ol",375-01-9,OCC(F)(F)C(F)(F)C(F)(F)F,"2,4"
+WZQRMZSLIAFYFJ-UHFFFAOYSA-N,neutral,c5m2PFPeA,-2.78,3.24,6.01,"3,3,3-trifluoro-2,2-bis(trifluoromethyl)propanoic acid",,O=C(O)C(C(F)(F)F)(C(F)(F)F)C(F)(F)F,1
+XAKMJUAGVWKMOB-UHFFFAOYSA-N,neutral,,2.23,3.8,1.65,Perfluoroglutaryl fluoride,678-78-4,O=C(F)C(F)(F)C(F)(F)C(F)(F)C(=O)F,4
+XBWQFDNGNOOMDZ-UHFFFAOYSA-N,neutral,PFPrS,-4.65,3.38,8.07,Perfluoropropanesulfonic acid,423-41-6,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)F,4
+XETRHNFRKCNWAJ-UHFFFAOYSA-N,neutral,PFPrAnhy,2.89,4.68,1.88,Pentafluoropropanoic anhydride,356-42-3,O=C(OC(=O)C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)F,4
+XNNJMXBWUMKLRR-UHFFFAOYSA-N,neutral,,-1.2,3.46,4.71,2-(Trifluoromethoxy)ethyl trifluoromethanesulfonate,329710-76-1,O=S(=O)(OCCOC(F)(F)F)C(F)(F)F,4
+XNPUIKGMNMTLOL-UHFFFAOYSA-N,neutral,,-0.1,3.89,4.01,"Methyl 2H,2H,3H,3H-perfluoroheptanoate",132424-36-3,COC(=O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+XSCXGBGLEZMUEH-UHFFFAOYSA-N,neutral,,-0.92,7.28,8.35,[4-(Heptadecafluorooctyl)phenyl]methanol,163114-33-8,OCc1ccc(C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)cc1,4
+XTBXSCIWOVSSGB-UHFFFAOYSA-N,neutral,8:2 FTCA,-1.835,5.68,7.55,"3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-heptadecafluorodecanoic acid",27854-31-5,O=C(O)CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,4"
+XUXUDURMFGXHCP-UHFFFAOYSA-N,neutral,10:2/12:2 diPAP,-0.72,14.58,15.3,"Phosphoric acid, mono(3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,12-heneicosafluorododecyl) mono(3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,14,14,14-pentacosafluoro-tetradecyl) ester",1158182-61-6,O=P(O)(OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+XVKJSLBVVRCOIT-UHFFFAOYSA-N,neutral,8:2 FTI,2.34,7.324999999999999,5.11,"1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8-heptadecafluoro-10-iodo-decane",2043-53-0,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)CCI,"1,4"
+XZJPYETUABEQFI-UHFFFAOYSA-N,neutral,,-6.05,3.04,8.89,"1H,1H,8H,8H-Perfluorooctane-1,8-diol",90177-96-1,OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)CO,4
+YCBPKOZNGFQMPB-UHFFFAOYSA-N,neutral,,4.54,6.2,1.86,Perfluorooct-1-ene,559-14-8,FC(F)=C(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+YFSUTJLHUFNCNZ-UHFFFAOYSA-N,neutral,Perfluorooctane sulfonic acid,-2.335,6.879133333333333,8.66,Perfluorooctane sulfonic acid,1763-23-1,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"2,3,4"
+YJDMCDWHXOSSHI-UHFFFAOYSA-N,neutral,LinearPFBA,-3.23,2.82,6.04,"2,2,3,3,4,4,4-heptafluorobutanoic acid",,O=C(O)C(F)(C(F)(F)F)C(F)(F)F,1
+YPJUNDFVDDCYIH-UHFFFAOYSA-N,neutral,PFBA,-3.1175,2.9891639999999997,6.0075,perfluorobutanoic acid,375-22-4,O=C(O)C(F)(F)C(F)(F)C(F)(F)F,"1,1,2,3,4"
+YQPBELLZGQBWJP-UHFFFAOYSA-N,neutral,P45DMHxA,-2.18,5.24,7.57,"Perfluoro-4,5-dimethylhexanoic acid",,O=C(O)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(C(F)(F)F)C(F)(F)F,4
+YSQGYEYXKXGAQA-UHFFFAOYSA-N,neutral,,2.11,6.4,4.42,"1H,1H-Perfluorooctyl acrylate",307-98-2,C=CC(=O)OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+YVBBRRALBYAZBM-UHFFFAOYSA-N,neutral,PFOF,5.07,6.470000000000001,1.51,"1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-octadecafluoro-octane",307-34-6,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,4"
+YVCGTNUSJFOHIW-UHFFFAOYSA-N,neutral,DiMeFOSA,0.93,6.51,5.72,"N,N-Dimethyl perfluorooctane sulfonamide",213181-78-3,CN(C)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+YXNWXQYDINSHJC-UHFFFAOYSA-N,neutral,,-0.17,2.84,3.01,"1H,1H-Heptafluorobutyl epoxide",1765-92-0,FC(F)(F)C(F)(F)C(F)(F)CC1CO1,4
+YYCFEDCTRHSPLB-UHFFFAOYSA-N,neutral,PFNI,3.81,7.38,3.57,"1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9-nonadecafluoro-9-iodo-nonane",558-97-4,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)I,1
+YYXWJNBPHDUWJP-UHFFFAOYSA-N,neutral,,2.71,3.5,0.86,Octafluorobutan-1-one,335-42-2,O=C(F)C(F)(F)C(F)(F)C(F)(F)F,4
+YYYONDXERNIFKX-UHFFFAOYSA-N,neutral,PFHpAL,2.11,4.6,2.49,"2,2,3,3,4,4,5,5,6,6,7,7,7-tridecafluoroheptanal",63967-41-9,O=CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,1
+ZAWWKRYRIHWWDN-UHFFFAOYSA-N,neutral,PFHpDA,2.32,11.72,9.81,Perfluoroheptadecanoic acid,57475-95-3,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+ZAZJGBCGMUKZEL-UHFFFAOYSA-N,neutral,"2-(N-ethyl1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluorooctanesulfonamido)ethyl prop-2-enoate",,10.1092,,"2-(N-ethyl1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluorooctanesulfonamido)ethyl prop-2-enoate",423-82-5,C=CC(=O)OCCN(CC)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,2
+ZDUOTHMDVYXZBS-UHFFFAOYSA-N,neutral,14:2 fluorotelomer alcohol,,11.63712,,14:2 fluorotelomer alcohol,60699-51-6,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,2
+ZDYYWMSLMLTXDM-UHFFFAOYSA-N,neutral,6:2 diPAP,-3.76,9.73123,12.705,"bis(3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluoro-1-octanol), hydrogen phosphate",57677-95-9,O=P(O)(OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2,4"
+ZIUMOXWDLICQQC-UHFFFAOYSA-N,neutral,EtFHxSA,-1.2966666666666666,5.43,6.743333333333333,"N-ethyl-1,1,2,2,3,3,4,4,5,5,6,6,6-tridecafluoro-1-hexanesulfonamide",87988-56-5,CCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,3,4"
+ZJIJAJXFLBMLCK-UHFFFAOYSA-N,neutral,PFHxF,4.08,5.68058,0.87,"1,1,1,2,2,3,3,4,4,5,5,6,6,6-tetradecafluoro-hexane",355-42-0,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,2"
+ZLZILVFJEAYPNQ-UHFFFAOYSA-N,neutral,6:2 FTBnOH,-2.54,6.21,8.73,"4-(1H,1H,2H,2H-Perfluorooctyl)benzyl alcohol",356055-76-0,OCc1ccc(CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)cc1,4
+ZQBFAOFFOQMSGJ-UHFFFAOYSA-N,neutral,hexafluorobenzene,,3.64683,,hexafluorobenzene,392-56-3,Fc1c(F)c(F)c(F)c(F)c1F,2
+ZSBJCNVMTCMOBW-UHFFFAOYSA-N,neutral,,-3.67,2.69,6.33,"3,3-Bis(trifluoromethyl)-2-propenoic acid",1763-28-6,O=C(O)C=C(C(F)(F)F)C(F)(F)F,4
+ZSBOIPHQFKYRMG-UHFFFAOYSA-N,neutral,EtFBSE,-4.43,3.6,7.99,N-Ethyl perfluorobutane sulfonamidoethanol,34449-89-3,CCN(CCO)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,4
+ZTSDOGSKTICNPQ-UHFFFAOYSA-N,neutral,Perfluorooctadecanoic acid (PFODA),2.69,13.446885,10.29,Perfluorooctadecanoic acid (PFODA),16517-11-6,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"2,4"
+ZWBAMYVPMDSJGQ-UHFFFAOYSA-N,neutral,PFHpA,-2.2199999999999998,4.85714,6.892,perfluorohepanoic acid,375-85-9,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,1,1,2,3,4"
+ZYBNLNNCZHCXAC-UHFFFAOYSA-N,neutral,FHpSA,-2.2800000000000002,5.02,7.29,"1,1,2,2,3,3,4,4,5,5,6,6,7,7,7-pentadecafluoro-1-heptanesulfonamide",82765-77-3,NS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,"1,3"

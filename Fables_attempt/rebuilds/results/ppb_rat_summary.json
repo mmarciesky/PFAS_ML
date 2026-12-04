@@ -1,0 +1,14 @@
+{
+ "all": {
+  "best_model": "C HistGB / wide+dft",
+  "n": 172,
+  "rmse": 0.5165,
+  "r2": 0.4866
+ },
+ "fluorinated": {
+  "best_model": "A1 Morgan+8desc / RF",
+  "n": 48,
+  "rmse": 0.4647,
+  "r2": 0.45
+ }
+}

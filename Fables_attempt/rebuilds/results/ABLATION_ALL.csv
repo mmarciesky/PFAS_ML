@@ -1,0 +1,456 @@
+subset,feature,n,n_added,baseline,with_feature,delta,pct,endpoint
+all,logKow ALONE,2019,1,0.582,0.5844,0.0024,0.4,acute_oral_ld50
+all,logKaw ALONE,2019,1,0.582,0.5815,-0.0005,-0.1,acute_oral_ld50
+all,dipole ALONE,2019,1,0.582,0.5831,0.0011,0.2,acute_oral_ld50
+all,gap_neutral ALONE,2019,1,0.582,0.5837,0.0017,0.3,acute_oral_ld50
+all,gap_anionic ALONE,2019,1,0.582,0.5836,0.0016,0.3,acute_oral_ld50
+all,oxidation ALONE,2019,1,0.582,0.5842,0.0022,0.4,acute_oral_ld50
+all,reduction ALONE,2019,1,0.582,0.585,0.003,0.5,acute_oral_ld50
+all,gap (both states),2019,2,0.582,0.5836,0.0016,0.3,acute_oral_ld50
+all,redox (ox + red),2019,2,0.582,0.5868,0.0048,0.8,acute_oral_ld50
+all,partition (Kow + Kaw),2019,2,0.582,0.5854,0.0034,0.6,acute_oral_ld50
+all,BDE scalars ONLY,2019,75,0.582,0.5998,0.0178,3.1,acute_oral_ld50
+all,all 7 scalars (no BDE),2019,7,0.582,0.5902,0.0082,1.4,acute_oral_ld50
+all,EVERYTHING,2019,82,0.582,0.6036,0.0216,3.7,acute_oral_ld50
+fluorinated,logKow ALONE,140,1,0.6217,0.6383,0.0166,2.7,acute_oral_ld50
+fluorinated,logKaw ALONE,140,1,0.6217,0.6165,-0.0052,-0.8,acute_oral_ld50
+fluorinated,dipole ALONE,140,1,0.6217,0.6317,0.01,1.6,acute_oral_ld50
+fluorinated,gap_neutral ALONE,140,1,0.6217,0.6372,0.0155,2.5,acute_oral_ld50
+fluorinated,gap_anionic ALONE,140,1,0.6217,0.6419,0.0202,3.2,acute_oral_ld50
+fluorinated,oxidation ALONE,140,1,0.6217,0.6344,0.0127,2.0,acute_oral_ld50
+fluorinated,reduction ALONE,140,1,0.6217,0.6237,0.002,0.3,acute_oral_ld50
+fluorinated,gap (both states),140,2,0.6217,0.6393,0.0176,2.8,acute_oral_ld50
+fluorinated,redox (ox + red),140,2,0.6217,0.6368,0.0151,2.4,acute_oral_ld50
+fluorinated,partition (Kow + Kaw),140,2,0.6217,0.631,0.0093,1.5,acute_oral_ld50
+fluorinated,BDE scalars ONLY,140,75,0.6217,0.6543,0.0326,5.2,acute_oral_ld50
+fluorinated,all 7 scalars (no BDE),140,7,0.6217,0.6539,0.0322,5.2,acute_oral_ld50
+fluorinated,EVERYTHING,140,82,0.6217,0.6654,0.0437,7.0,acute_oral_ld50
+run>=4 (PFAS),logKow ALONE,3,1,0.2198,0.2039,-0.0159,-7.2,acute_oral_ld50
+run>=4 (PFAS),logKaw ALONE,3,1,0.2198,0.2091,-0.0107,-4.9,acute_oral_ld50
+run>=4 (PFAS),dipole ALONE,3,1,0.2198,0.2026,-0.0172,-7.8,acute_oral_ld50
+run>=4 (PFAS),gap_neutral ALONE,3,1,0.2198,0.2009,-0.0189,-8.6,acute_oral_ld50
+run>=4 (PFAS),gap_anionic ALONE,3,1,0.2198,0.1946,-0.0252,-11.5,acute_oral_ld50
+run>=4 (PFAS),oxidation ALONE,3,1,0.2198,0.1233,-0.0965,-43.9,acute_oral_ld50
+run>=4 (PFAS),reduction ALONE,3,1,0.2198,0.1455,-0.0743,-33.8,acute_oral_ld50
+run>=4 (PFAS),gap (both states),3,2,0.2198,0.2033,-0.0165,-7.5,acute_oral_ld50
+run>=4 (PFAS),redox (ox + red),3,2,0.2198,0.0908,-0.129,-58.7,acute_oral_ld50
+run>=4 (PFAS),partition (Kow + Kaw),3,2,0.2198,0.2084,-0.0114,-5.2,acute_oral_ld50
+run>=4 (PFAS),BDE scalars ONLY,3,75,0.2198,0.2839,0.0641,29.2,acute_oral_ld50
+run>=4 (PFAS),all 7 scalars (no BDE),3,7,0.2198,0.1468,-0.073,-33.2,acute_oral_ld50
+run>=4 (PFAS),EVERYTHING,3,82,0.2198,0.2428,0.023,10.5,acute_oral_ld50
+all,logKow ALONE,1358,1,22.5149,22.7009,0.186,0.8,boiling_point
+all,logKaw ALONE,1358,1,22.5149,22.4372,-0.0777,-0.3,boiling_point
+all,dipole ALONE,1358,1,22.5149,22.7776,0.2627,1.2,boiling_point
+all,gap_neutral ALONE,1358,1,22.5149,22.3171,-0.1978,-0.9,boiling_point
+all,gap_anionic ALONE,1358,1,22.5149,22.3288,-0.1861,-0.8,boiling_point
+all,oxidation ALONE,1358,1,22.5149,22.4583,-0.0566,-0.3,boiling_point
+all,reduction ALONE,1358,1,22.5149,22.6329,0.118,0.5,boiling_point
+all,gap (both states),1358,2,22.5149,22.3804,-0.1345,-0.6,boiling_point
+all,redox (ox + red),1358,2,22.5149,22.6145,0.0996,0.4,boiling_point
+all,partition (Kow + Kaw),1358,2,22.5149,22.5169,0.002,0.0,boiling_point
+all,BDE scalars ONLY,1358,75,22.5149,22.3461,-0.1688,-0.7,boiling_point
+all,all 7 scalars (no BDE),1358,7,22.5149,22.686,0.1711,0.8,boiling_point
+all,EVERYTHING,1358,82,22.5149,22.4912,-0.0237,-0.1,boiling_point
+fluorinated,logKow ALONE,115,1,35.4664,35.9708,0.5044,1.4,boiling_point
+fluorinated,logKaw ALONE,115,1,35.4664,31.9722,-3.4942,-9.9,boiling_point
+fluorinated,dipole ALONE,115,1,35.4664,36.3013,0.8349,2.4,boiling_point
+fluorinated,gap_neutral ALONE,115,1,35.4664,35.3587,-0.1077,-0.3,boiling_point
+fluorinated,gap_anionic ALONE,115,1,35.4664,35.0952,-0.3712,-1.0,boiling_point
+fluorinated,oxidation ALONE,115,1,35.4664,35.0704,-0.396,-1.1,boiling_point
+fluorinated,reduction ALONE,115,1,35.4664,35.4841,0.0177,0.0,boiling_point
+fluorinated,gap (both states),115,2,35.4664,35.2455,-0.2209,-0.6,boiling_point
+fluorinated,redox (ox + red),115,2,35.4664,34.7397,-0.7267,-2.0,boiling_point
+fluorinated,partition (Kow + Kaw),115,2,35.4664,31.999,-3.4674,-9.8,boiling_point
+fluorinated,BDE scalars ONLY,115,75,35.4664,27.642,-7.8244,-22.1,boiling_point
+fluorinated,all 7 scalars (no BDE),115,7,35.4664,32.4334,-3.033,-8.6,boiling_point
+fluorinated,EVERYTHING,115,82,35.4664,27.3571,-8.1093,-22.9,boiling_point
+run>=4 (PFAS),logKow ALONE,15,1,28.3391,28.6981,0.359,1.3,boiling_point
+run>=4 (PFAS),logKaw ALONE,15,1,28.3391,25.784,-2.5551,-9.0,boiling_point
+run>=4 (PFAS),dipole ALONE,15,1,28.3391,28.103,-0.2361,-0.8,boiling_point
+run>=4 (PFAS),gap_neutral ALONE,15,1,28.3391,27.6935,-0.6456,-2.3,boiling_point
+run>=4 (PFAS),gap_anionic ALONE,15,1,28.3391,28.542,0.2029,0.7,boiling_point
+run>=4 (PFAS),oxidation ALONE,15,1,28.3391,27.5431,-0.796,-2.8,boiling_point
+run>=4 (PFAS),reduction ALONE,15,1,28.3391,26.9437,-1.3954,-4.9,boiling_point
+run>=4 (PFAS),gap (both states),15,2,28.3391,28.2354,-0.1037,-0.4,boiling_point
+run>=4 (PFAS),redox (ox + red),15,2,28.3391,26.0015,-2.3376,-8.2,boiling_point
+run>=4 (PFAS),partition (Kow + Kaw),15,2,28.3391,25.9169,-2.4222,-8.5,boiling_point
+run>=4 (PFAS),BDE scalars ONLY,15,75,28.3391,31.3386,2.9995,10.6,boiling_point
+run>=4 (PFAS),all 7 scalars (no BDE),15,7,28.3391,26.8666,-1.4725,-5.2,boiling_point
+run>=4 (PFAS),EVERYTHING,15,82,28.3391,31.6358,3.2967,11.6,boiling_point
+all,logKow ALONE,807,1,0.5357,0.5365,0.0008,0.1,fraction_unbound
+all,logKaw ALONE,807,1,0.5357,0.5344,-0.0013,-0.2,fraction_unbound
+all,dipole ALONE,807,1,0.5357,0.5369,0.0012,0.2,fraction_unbound
+all,gap_neutral ALONE,807,1,0.5357,0.5375,0.0018,0.3,fraction_unbound
+all,gap_anionic ALONE,807,1,0.5357,0.5376,0.0019,0.4,fraction_unbound
+all,oxidation ALONE,807,1,0.5357,0.5368,0.0011,0.2,fraction_unbound
+all,reduction ALONE,807,1,0.5357,0.5358,0.0001,0.0,fraction_unbound
+all,gap (both states),807,2,0.5357,0.5367,0.001,0.2,fraction_unbound
+all,redox (ox + red),807,2,0.5357,0.5365,0.0008,0.1,fraction_unbound
+all,partition (Kow + Kaw),807,2,0.5357,0.5344,-0.0013,-0.2,fraction_unbound
+all,BDE scalars ONLY,807,75,0.5357,0.5353,-0.0004,-0.1,fraction_unbound
+all,all 7 scalars (no BDE),807,7,0.5357,0.5361,0.0004,0.1,fraction_unbound
+all,EVERYTHING,807,82,0.5357,0.539,0.0033,0.6,fraction_unbound
+fluorinated,logKow ALONE,151,1,0.5277,0.5274,-0.0003,-0.1,fraction_unbound
+fluorinated,logKaw ALONE,151,1,0.5277,0.5225,-0.0052,-1.0,fraction_unbound
+fluorinated,dipole ALONE,151,1,0.5277,0.527,-0.0007,-0.1,fraction_unbound
+fluorinated,gap_neutral ALONE,151,1,0.5277,0.5298,0.0021,0.4,fraction_unbound
+fluorinated,gap_anionic ALONE,151,1,0.5277,0.5292,0.0015,0.3,fraction_unbound
+fluorinated,oxidation ALONE,151,1,0.5277,0.5315,0.0038,0.7,fraction_unbound
+fluorinated,reduction ALONE,151,1,0.5277,0.5315,0.0038,0.7,fraction_unbound
+fluorinated,gap (both states),151,2,0.5277,0.5282,0.0005,0.1,fraction_unbound
+fluorinated,redox (ox + red),151,2,0.5277,0.5332,0.0055,1.0,fraction_unbound
+fluorinated,partition (Kow + Kaw),151,2,0.5277,0.5227,-0.005,-0.9,fraction_unbound
+fluorinated,BDE scalars ONLY,151,75,0.5277,0.52,-0.0077,-1.5,fraction_unbound
+fluorinated,all 7 scalars (no BDE),151,7,0.5277,0.5298,0.0021,0.4,fraction_unbound
+fluorinated,EVERYTHING,151,82,0.5277,0.5247,-0.003,-0.6,fraction_unbound
+run>=4 (PFAS),logKow ALONE,3,1,0.3522,0.3339,-0.0183,-5.2,fraction_unbound
+run>=4 (PFAS),logKaw ALONE,3,1,0.3522,0.3321,-0.0201,-5.7,fraction_unbound
+run>=4 (PFAS),dipole ALONE,3,1,0.3522,0.335,-0.0172,-4.9,fraction_unbound
+run>=4 (PFAS),gap_neutral ALONE,3,1,0.3522,0.3491,-0.0031,-0.9,fraction_unbound
+run>=4 (PFAS),gap_anionic ALONE,3,1,0.3522,0.3463,-0.0059,-1.7,fraction_unbound
+run>=4 (PFAS),oxidation ALONE,3,1,0.3522,0.3166,-0.0356,-10.1,fraction_unbound
+run>=4 (PFAS),reduction ALONE,3,1,0.3522,0.3541,0.0019,0.5,fraction_unbound
+run>=4 (PFAS),gap (both states),3,2,0.3522,0.3573,0.0051,1.4,fraction_unbound
+run>=4 (PFAS),redox (ox + red),3,2,0.3522,0.3511,-0.0011,-0.3,fraction_unbound
+run>=4 (PFAS),partition (Kow + Kaw),3,2,0.3522,0.3349,-0.0173,-4.9,fraction_unbound
+run>=4 (PFAS),BDE scalars ONLY,3,75,0.3522,0.2615,-0.0907,-25.8,fraction_unbound
+run>=4 (PFAS),all 7 scalars (no BDE),3,7,0.3522,0.336,-0.0162,-4.6,fraction_unbound
+run>=4 (PFAS),EVERYTHING,3,82,0.3522,0.2532,-0.099,-28.1,fraction_unbound
+all,logKow ALONE,618,1,0.4839,0.4895,0.0056,1.2,hlm_clearance
+all,logKaw ALONE,618,1,0.4839,0.4848,0.0009,0.2,hlm_clearance
+all,dipole ALONE,618,1,0.4839,0.4859,0.002,0.4,hlm_clearance
+all,gap_neutral ALONE,618,1,0.4839,0.4836,-0.0003,-0.1,hlm_clearance
+all,gap_anionic ALONE,618,1,0.4839,0.4836,-0.0003,-0.1,hlm_clearance
+all,oxidation ALONE,618,1,0.4839,0.4839,0.0,0.0,hlm_clearance
+all,reduction ALONE,618,1,0.4839,0.4857,0.0018,0.4,hlm_clearance
+all,gap (both states),618,2,0.4839,0.4836,-0.0003,-0.1,hlm_clearance
+all,redox (ox + red),618,2,0.4839,0.4857,0.0018,0.4,hlm_clearance
+all,partition (Kow + Kaw),618,2,0.4839,0.4892,0.0053,1.1,hlm_clearance
+all,BDE scalars ONLY,618,75,0.4839,0.4875,0.0036,0.7,hlm_clearance
+all,all 7 scalars (no BDE),618,7,0.4839,0.4934,0.0095,2.0,hlm_clearance
+all,EVERYTHING,618,82,0.4839,0.495,0.0111,2.3,hlm_clearance
+fluorinated,logKow ALONE,113,1,0.5245,0.5355,0.011,2.1,hlm_clearance
+fluorinated,logKaw ALONE,113,1,0.5245,0.5315,0.007,1.3,hlm_clearance
+fluorinated,dipole ALONE,113,1,0.5245,0.5286,0.0041,0.8,hlm_clearance
+fluorinated,gap_neutral ALONE,113,1,0.5245,0.5231,-0.0014,-0.3,hlm_clearance
+fluorinated,gap_anionic ALONE,113,1,0.5245,0.5255,0.001,0.2,hlm_clearance
+fluorinated,oxidation ALONE,113,1,0.5245,0.5245,0.0,0.0,hlm_clearance
+fluorinated,reduction ALONE,113,1,0.5245,0.5282,0.0037,0.7,hlm_clearance
+fluorinated,gap (both states),113,2,0.5245,0.5248,0.0003,0.1,hlm_clearance
+fluorinated,redox (ox + red),113,2,0.5245,0.5272,0.0027,0.5,hlm_clearance
+fluorinated,partition (Kow + Kaw),113,2,0.5245,0.5367,0.0122,2.3,hlm_clearance
+fluorinated,BDE scalars ONLY,113,75,0.5245,0.5211,-0.0034,-0.6,hlm_clearance
+fluorinated,all 7 scalars (no BDE),113,7,0.5245,0.5408,0.0163,3.1,hlm_clearance
+fluorinated,EVERYTHING,113,82,0.5245,0.5346,0.0101,1.9,hlm_clearance
+all,logKow ALONE,528,1,0.4945,0.4952,0.0007,0.1,mdr1_efflux
+all,logKaw ALONE,528,1,0.4945,0.482,-0.0125,-2.5,mdr1_efflux
+all,dipole ALONE,528,1,0.4945,0.4946,0.0001,0.0,mdr1_efflux
+all,gap_neutral ALONE,528,1,0.4945,0.4952,0.0007,0.1,mdr1_efflux
+all,gap_anionic ALONE,528,1,0.4945,0.4956,0.0011,0.2,mdr1_efflux
+all,oxidation ALONE,528,1,0.4945,0.4917,-0.0028,-0.6,mdr1_efflux
+all,reduction ALONE,528,1,0.4945,0.4934,-0.0011,-0.2,mdr1_efflux
+all,gap (both states),528,2,0.4945,0.4968,0.0023,0.5,mdr1_efflux
+all,redox (ox + red),528,2,0.4945,0.4915,-0.003,-0.6,mdr1_efflux
+all,partition (Kow + Kaw),528,2,0.4945,0.4833,-0.0112,-2.3,mdr1_efflux
+all,BDE scalars ONLY,528,75,0.4945,0.5001,0.0056,1.1,mdr1_efflux
+all,all 7 scalars (no BDE),528,7,0.4945,0.4848,-0.0097,-2.0,mdr1_efflux
+all,EVERYTHING,528,82,0.4945,0.4905,-0.004,-0.8,mdr1_efflux
+fluorinated,logKow ALONE,97,1,0.5018,0.5031,0.0013,0.3,mdr1_efflux
+fluorinated,logKaw ALONE,97,1,0.5018,0.4903,-0.0115,-2.3,mdr1_efflux
+fluorinated,dipole ALONE,97,1,0.5018,0.5044,0.0026,0.5,mdr1_efflux
+fluorinated,gap_neutral ALONE,97,1,0.5018,0.5048,0.003,0.6,mdr1_efflux
+fluorinated,gap_anionic ALONE,97,1,0.5018,0.5046,0.0028,0.6,mdr1_efflux
+fluorinated,oxidation ALONE,97,1,0.5018,0.4953,-0.0065,-1.3,mdr1_efflux
+fluorinated,reduction ALONE,97,1,0.5018,0.5046,0.0028,0.6,mdr1_efflux
+fluorinated,gap (both states),97,2,0.5018,0.5063,0.0045,0.9,mdr1_efflux
+fluorinated,redox (ox + red),97,2,0.5018,0.4967,-0.0051,-1.0,mdr1_efflux
+fluorinated,partition (Kow + Kaw),97,2,0.5018,0.4898,-0.012,-2.4,mdr1_efflux
+fluorinated,BDE scalars ONLY,97,75,0.5018,0.5283,0.0265,5.3,mdr1_efflux
+fluorinated,all 7 scalars (no BDE),97,7,0.5018,0.4879,-0.0139,-2.8,mdr1_efflux
+fluorinated,EVERYTHING,97,82,0.5018,0.4969,-0.0049,-1.0,mdr1_efflux
+all,logKow ALONE,2150,1,47.3624,47.3831,0.0207,0.0,melting_point
+all,logKaw ALONE,2150,1,47.3624,46.4873,-0.8751,-1.8,melting_point
+all,dipole ALONE,2150,1,47.3624,47.0754,-0.287,-0.6,melting_point
+all,gap_neutral ALONE,2150,1,47.3624,47.4293,0.0669,0.1,melting_point
+all,gap_anionic ALONE,2150,1,47.3624,47.4791,0.1167,0.2,melting_point
+all,oxidation ALONE,2150,1,47.3624,47.387,0.0246,0.1,melting_point
+all,reduction ALONE,2150,1,47.3624,47.2827,-0.0797,-0.2,melting_point
+all,gap (both states),2150,2,47.3624,47.4434,0.081,0.2,melting_point
+all,redox (ox + red),2150,2,47.3624,47.3964,0.034,0.1,melting_point
+all,partition (Kow + Kaw),2150,2,47.3624,46.4713,-0.8911,-1.9,melting_point
+all,BDE scalars ONLY,2150,75,47.3624,47.9779,0.6155,1.3,melting_point
+all,all 7 scalars (no BDE),2150,7,47.3624,46.4185,-0.9439,-2.0,melting_point
+all,EVERYTHING,2150,82,47.3624,46.3907,-0.9717,-2.1,melting_point
+fluorinated,logKow ALONE,149,1,46.2008,46.2091,0.0083,0.0,melting_point
+fluorinated,logKaw ALONE,149,1,46.2008,45.406,-0.7948,-1.7,melting_point
+fluorinated,dipole ALONE,149,1,46.2008,46.226,0.0252,0.1,melting_point
+fluorinated,gap_neutral ALONE,149,1,46.2008,46.1629,-0.0379,-0.1,melting_point
+fluorinated,gap_anionic ALONE,149,1,46.2008,46.2624,0.0616,0.1,melting_point
+fluorinated,oxidation ALONE,149,1,46.2008,47.0845,0.8837,1.9,melting_point
+fluorinated,reduction ALONE,149,1,46.2008,46.1966,-0.0042,-0.0,melting_point
+fluorinated,gap (both states),149,2,46.2008,46.1095,-0.0913,-0.2,melting_point
+fluorinated,redox (ox + red),149,2,46.2008,47.0058,0.805,1.7,melting_point
+fluorinated,partition (Kow + Kaw),149,2,46.2008,45.7422,-0.4586,-1.0,melting_point
+fluorinated,BDE scalars ONLY,149,75,46.2008,48.3469,2.1461,4.6,melting_point
+fluorinated,all 7 scalars (no BDE),149,7,46.2008,47.348,1.1472,2.5,melting_point
+fluorinated,EVERYTHING,149,82,46.2008,48.0929,1.8921,4.1,melting_point
+run>=4 (PFAS),logKow ALONE,5,1,50.9539,49.8921,-1.0618,-2.1,melting_point
+run>=4 (PFAS),logKaw ALONE,5,1,50.9539,49.5305,-1.4234,-2.8,melting_point
+run>=4 (PFAS),dipole ALONE,5,1,50.9539,43.988,-6.9659,-13.7,melting_point
+run>=4 (PFAS),gap_neutral ALONE,5,1,50.9539,51.7099,0.756,1.5,melting_point
+run>=4 (PFAS),gap_anionic ALONE,5,1,50.9539,61.7225,10.7686,21.1,melting_point
+run>=4 (PFAS),oxidation ALONE,5,1,50.9539,47.8784,-3.0755,-6.0,melting_point
+run>=4 (PFAS),reduction ALONE,5,1,50.9539,49.8901,-1.0638,-2.1,melting_point
+run>=4 (PFAS),gap (both states),5,2,50.9539,52.2397,1.2858,2.5,melting_point
+run>=4 (PFAS),redox (ox + red),5,2,50.9539,48.8086,-2.1453,-4.2,melting_point
+run>=4 (PFAS),partition (Kow + Kaw),5,2,50.9539,51.2367,0.2828,0.6,melting_point
+run>=4 (PFAS),BDE scalars ONLY,5,75,50.9539,48.2874,-2.6665,-5.2,melting_point
+run>=4 (PFAS),all 7 scalars (no BDE),5,7,50.9539,49.8043,-1.1496,-2.3,melting_point
+run>=4 (PFAS),EVERYTHING,5,82,50.9539,46.2352,-4.7187,-9.3,melting_point
+all,logKow ALONE,359,1,0.4972,0.5001,0.0029,0.6,ppb_human
+all,logKaw ALONE,359,1,0.4972,0.5008,0.0036,0.7,ppb_human
+all,dipole ALONE,359,1,0.4972,0.5004,0.0032,0.6,ppb_human
+all,gap_neutral ALONE,359,1,0.4972,0.5036,0.0064,1.3,ppb_human
+all,gap_anionic ALONE,359,1,0.4972,0.5031,0.0059,1.2,ppb_human
+all,oxidation ALONE,359,1,0.4972,0.4994,0.0022,0.4,ppb_human
+all,reduction ALONE,359,1,0.4972,0.4983,0.0011,0.2,ppb_human
+all,gap (both states),359,2,0.4972,0.5043,0.0071,1.4,ppb_human
+all,redox (ox + red),359,2,0.4972,0.4992,0.002,0.4,ppb_human
+all,partition (Kow + Kaw),359,2,0.4972,0.5015,0.0043,0.9,ppb_human
+all,BDE scalars ONLY,359,75,0.4972,0.4999,0.0027,0.5,ppb_human
+all,all 7 scalars (no BDE),359,7,0.4972,0.5059,0.0087,1.7,ppb_human
+all,EVERYTHING,359,82,0.4972,0.5034,0.0062,1.2,ppb_human
+fluorinated,logKow ALONE,112,1,0.4447,0.4437,-0.001,-0.2,ppb_human
+fluorinated,logKaw ALONE,112,1,0.4447,0.4474,0.0027,0.6,ppb_human
+fluorinated,dipole ALONE,112,1,0.4447,0.4506,0.0059,1.3,ppb_human
+fluorinated,gap_neutral ALONE,112,1,0.4447,0.4502,0.0055,1.2,ppb_human
+fluorinated,gap_anionic ALONE,112,1,0.4447,0.4498,0.0051,1.1,ppb_human
+fluorinated,oxidation ALONE,112,1,0.4447,0.4464,0.0017,0.4,ppb_human
+fluorinated,reduction ALONE,112,1,0.4447,0.4459,0.0012,0.3,ppb_human
+fluorinated,gap (both states),112,2,0.4447,0.45,0.0053,1.2,ppb_human
+fluorinated,redox (ox + red),112,2,0.4447,0.4452,0.0005,0.1,ppb_human
+fluorinated,partition (Kow + Kaw),112,2,0.4447,0.4452,0.0005,0.1,ppb_human
+fluorinated,BDE scalars ONLY,112,75,0.4447,0.4358,-0.0089,-2.0,ppb_human
+fluorinated,all 7 scalars (no BDE),112,7,0.4447,0.449,0.0043,1.0,ppb_human
+fluorinated,EVERYTHING,112,82,0.4447,0.4355,-0.0092,-2.1,ppb_human
+all,logKow ALONE,172,1,0.5304,0.5293,-0.0011,-0.2,ppb_rat
+all,logKaw ALONE,172,1,0.5304,0.5324,0.002,0.4,ppb_rat
+all,dipole ALONE,172,1,0.5304,0.5337,0.0033,0.6,ppb_rat
+all,gap_neutral ALONE,172,1,0.5304,0.5337,0.0033,0.6,ppb_rat
+all,gap_anionic ALONE,172,1,0.5304,0.5323,0.0019,0.4,ppb_rat
+all,oxidation ALONE,172,1,0.5304,0.5348,0.0044,0.8,ppb_rat
+all,reduction ALONE,172,1,0.5304,0.5318,0.0014,0.3,ppb_rat
+all,gap (both states),172,2,0.5304,0.5331,0.0027,0.5,ppb_rat
+all,redox (ox + red),172,2,0.5304,0.5358,0.0054,1.0,ppb_rat
+all,partition (Kow + Kaw),172,2,0.5304,0.5303,-0.0001,-0.0,ppb_rat
+all,BDE scalars ONLY,172,75,0.5304,0.548,0.0176,3.3,ppb_rat
+all,all 7 scalars (no BDE),172,7,0.5304,0.5382,0.0078,1.5,ppb_rat
+all,EVERYTHING,172,82,0.5304,0.5494,0.019,3.6,ppb_rat
+fluorinated,logKow ALONE,48,1,0.4647,0.4576,-0.0071,-1.5,ppb_rat
+fluorinated,logKaw ALONE,48,1,0.4647,0.4753,0.0106,2.3,ppb_rat
+fluorinated,dipole ALONE,48,1,0.4647,0.4632,-0.0015,-0.3,ppb_rat
+fluorinated,gap_neutral ALONE,48,1,0.4647,0.4677,0.003,0.6,ppb_rat
+fluorinated,gap_anionic ALONE,48,1,0.4647,0.4653,0.0006,0.1,ppb_rat
+fluorinated,oxidation ALONE,48,1,0.4647,0.4683,0.0036,0.8,ppb_rat
+fluorinated,reduction ALONE,48,1,0.4647,0.4696,0.0049,1.1,ppb_rat
+fluorinated,gap (both states),48,2,0.4647,0.4636,-0.0011,-0.2,ppb_rat
+fluorinated,redox (ox + red),48,2,0.4647,0.4748,0.0101,2.2,ppb_rat
+fluorinated,partition (Kow + Kaw),48,2,0.4647,0.4649,0.0002,0.0,ppb_rat
+fluorinated,BDE scalars ONLY,48,75,0.4647,0.4847,0.02,4.3,ppb_rat
+fluorinated,all 7 scalars (no BDE),48,7,0.4647,0.4675,0.0028,0.6,ppb_rat
+fluorinated,EVERYTHING,48,82,0.4647,0.4921,0.0274,5.9,ppb_rat
+all,logKow ALONE,142,1,0.1276,0.1287,0.0011,0.9,radiative_efficiency
+all,logKaw ALONE,142,1,0.1276,0.1257,-0.0019,-1.5,radiative_efficiency
+all,dipole ALONE,142,1,0.1276,0.1266,-0.001,-0.8,radiative_efficiency
+all,gap_neutral ALONE,142,1,0.1276,0.1357,0.0081,6.3,radiative_efficiency
+all,gap_anionic ALONE,142,1,0.1276,0.1355,0.0079,6.2,radiative_efficiency
+all,oxidation ALONE,142,1,0.1276,0.144,0.0164,12.9,radiative_efficiency
+all,reduction ALONE,142,1,0.1276,0.1347,0.0071,5.6,radiative_efficiency
+all,gap (both states),142,2,0.1276,0.1352,0.0076,6.0,radiative_efficiency
+all,redox (ox + red),142,2,0.1276,0.1463,0.0187,14.7,radiative_efficiency
+all,partition (Kow + Kaw),142,2,0.1276,0.127,-0.0006,-0.5,radiative_efficiency
+all,BDE scalars ONLY,142,75,0.1276,0.1292,0.0016,1.3,radiative_efficiency
+all,all 7 scalars (no BDE),142,7,0.1276,0.1487,0.0211,16.5,radiative_efficiency
+all,EVERYTHING,142,82,0.1276,0.1391,0.0115,9.0,radiative_efficiency
+fluorinated,logKow ALONE,65,1,0.1862,0.1875,0.0013,0.7,radiative_efficiency
+fluorinated,logKaw ALONE,65,1,0.1862,0.1834,-0.0028,-1.5,radiative_efficiency
+fluorinated,dipole ALONE,65,1,0.1862,0.1843,-0.0019,-1.0,radiative_efficiency
+fluorinated,gap_neutral ALONE,65,1,0.1862,0.1982,0.012,6.4,radiative_efficiency
+fluorinated,gap_anionic ALONE,65,1,0.1862,0.1979,0.0117,6.3,radiative_efficiency
+fluorinated,oxidation ALONE,65,1,0.1862,0.2101,0.0239,12.8,radiative_efficiency
+fluorinated,reduction ALONE,65,1,0.1862,0.1954,0.0092,4.9,radiative_efficiency
+fluorinated,gap (both states),65,2,0.1862,0.1975,0.0113,6.1,radiative_efficiency
+fluorinated,redox (ox + red),65,2,0.1862,0.2124,0.0262,14.1,radiative_efficiency
+fluorinated,partition (Kow + Kaw),65,2,0.1862,0.185,-0.0012,-0.6,radiative_efficiency
+fluorinated,BDE scalars ONLY,65,75,0.1862,0.189,0.0028,1.5,radiative_efficiency
+fluorinated,all 7 scalars (no BDE),65,7,0.1862,0.2159,0.0297,16.0,radiative_efficiency
+fluorinated,EVERYTHING,65,82,0.1862,0.2035,0.0173,9.3,radiative_efficiency
+run>=4 (PFAS),logKow ALONE,12,1,0.3444,0.3467,0.0023,0.7,radiative_efficiency
+run>=4 (PFAS),logKaw ALONE,12,1,0.3444,0.3367,-0.0077,-2.2,radiative_efficiency
+run>=4 (PFAS),dipole ALONE,12,1,0.3444,0.3412,-0.0032,-0.9,radiative_efficiency
+run>=4 (PFAS),gap_neutral ALONE,12,1,0.3444,0.3638,0.0194,5.6,radiative_efficiency
+run>=4 (PFAS),gap_anionic ALONE,12,1,0.3444,0.3645,0.0201,5.8,radiative_efficiency
+run>=4 (PFAS),oxidation ALONE,12,1,0.3444,0.3789,0.0345,10.0,radiative_efficiency
+run>=4 (PFAS),reduction ALONE,12,1,0.3444,0.3578,0.0134,3.9,radiative_efficiency
+run>=4 (PFAS),gap (both states),12,2,0.3444,0.3628,0.0184,5.3,radiative_efficiency
+run>=4 (PFAS),redox (ox + red),12,2,0.3444,0.3828,0.0384,11.1,radiative_efficiency
+run>=4 (PFAS),partition (Kow + Kaw),12,2,0.3444,0.338,-0.0064,-1.9,radiative_efficiency
+run>=4 (PFAS),BDE scalars ONLY,12,75,0.3444,0.33,-0.0144,-4.2,radiative_efficiency
+run>=4 (PFAS),all 7 scalars (no BDE),12,7,0.3444,0.3884,0.044,12.8,radiative_efficiency
+run>=4 (PFAS),EVERYTHING,12,82,0.3444,0.3609,0.0165,4.8,radiative_efficiency
+all,logKow ALONE,611,1,0.5889,0.5851,-0.0038,-0.6,rlm_clearance
+all,logKaw ALONE,611,1,0.5889,0.5895,0.0006,0.1,rlm_clearance
+all,dipole ALONE,611,1,0.5889,0.591,0.0021,0.4,rlm_clearance
+all,gap_neutral ALONE,611,1,0.5889,0.5911,0.0022,0.4,rlm_clearance
+all,gap_anionic ALONE,611,1,0.5889,0.5921,0.0032,0.5,rlm_clearance
+all,oxidation ALONE,611,1,0.5889,0.589,0.0001,0.0,rlm_clearance
+all,reduction ALONE,611,1,0.5889,0.5919,0.003,0.5,rlm_clearance
+all,gap (both states),611,2,0.5889,0.5905,0.0016,0.3,rlm_clearance
+all,redox (ox + red),611,2,0.5889,0.5911,0.0022,0.4,rlm_clearance
+all,partition (Kow + Kaw),611,2,0.5889,0.5839,-0.005,-0.8,rlm_clearance
+all,BDE scalars ONLY,611,75,0.5889,0.588,-0.0009,-0.2,rlm_clearance
+all,all 7 scalars (no BDE),611,7,0.5889,0.5916,0.0027,0.5,rlm_clearance
+all,EVERYTHING,611,82,0.5889,0.5861,-0.0028,-0.5,rlm_clearance
+fluorinated,logKow ALONE,113,1,0.5953,0.6012,0.0059,1.0,rlm_clearance
+fluorinated,logKaw ALONE,113,1,0.5953,0.5962,0.0009,0.2,rlm_clearance
+fluorinated,dipole ALONE,113,1,0.5953,0.5984,0.0031,0.5,rlm_clearance
+fluorinated,gap_neutral ALONE,113,1,0.5953,0.5975,0.0022,0.4,rlm_clearance
+fluorinated,gap_anionic ALONE,113,1,0.5953,0.5974,0.0021,0.4,rlm_clearance
+fluorinated,oxidation ALONE,113,1,0.5953,0.5998,0.0045,0.8,rlm_clearance
+fluorinated,reduction ALONE,113,1,0.5953,0.5983,0.003,0.5,rlm_clearance
+fluorinated,gap (both states),113,2,0.5953,0.598,0.0027,0.5,rlm_clearance
+fluorinated,redox (ox + red),113,2,0.5953,0.5979,0.0026,0.4,rlm_clearance
+fluorinated,partition (Kow + Kaw),113,2,0.5953,0.5967,0.0014,0.2,rlm_clearance
+fluorinated,BDE scalars ONLY,113,75,0.5953,0.5867,-0.0086,-1.4,rlm_clearance
+fluorinated,all 7 scalars (no BDE),113,7,0.5953,0.6054,0.0101,1.7,rlm_clearance
+fluorinated,EVERYTHING,113,82,0.5953,0.5899,-0.0054,-0.9,rlm_clearance
+all,logKow ALONE,435,1,0.621,0.6243,0.0033,0.5,solubility_ph68
+all,logKaw ALONE,435,1,0.621,0.6238,0.0028,0.5,solubility_ph68
+all,dipole ALONE,435,1,0.621,0.6189,-0.0021,-0.3,solubility_ph68
+all,gap_neutral ALONE,435,1,0.621,0.6231,0.0021,0.3,solubility_ph68
+all,gap_anionic ALONE,435,1,0.621,0.6222,0.0012,0.2,solubility_ph68
+all,oxidation ALONE,435,1,0.621,0.6257,0.0047,0.8,solubility_ph68
+all,reduction ALONE,435,1,0.621,0.6232,0.0022,0.4,solubility_ph68
+all,gap (both states),435,2,0.621,0.6225,0.0015,0.2,solubility_ph68
+all,redox (ox + red),435,2,0.621,0.6247,0.0037,0.6,solubility_ph68
+all,partition (Kow + Kaw),435,2,0.621,0.6255,0.0045,0.7,solubility_ph68
+all,BDE scalars ONLY,435,75,0.621,0.6217,0.0007,0.1,solubility_ph68
+all,all 7 scalars (no BDE),435,7,0.621,0.626,0.005,0.8,solubility_ph68
+all,EVERYTHING,435,82,0.621,0.621,0.0,0.0,solubility_ph68
+fluorinated,logKow ALONE,68,1,0.6961,0.7039,0.0078,1.1,solubility_ph68
+fluorinated,logKaw ALONE,68,1,0.6961,0.698,0.0019,0.3,solubility_ph68
+fluorinated,dipole ALONE,68,1,0.6961,0.7029,0.0068,1.0,solubility_ph68
+fluorinated,gap_neutral ALONE,68,1,0.6961,0.7008,0.0047,0.7,solubility_ph68
+fluorinated,gap_anionic ALONE,68,1,0.6961,0.7028,0.0067,1.0,solubility_ph68
+fluorinated,oxidation ALONE,68,1,0.6961,0.702,0.0059,0.8,solubility_ph68
+fluorinated,reduction ALONE,68,1,0.6961,0.6978,0.0017,0.2,solubility_ph68
+fluorinated,gap (both states),68,2,0.6961,0.7,0.0039,0.6,solubility_ph68
+fluorinated,redox (ox + red),68,2,0.6961,0.6983,0.0022,0.3,solubility_ph68
+fluorinated,partition (Kow + Kaw),68,2,0.6961,0.7033,0.0072,1.0,solubility_ph68
+fluorinated,BDE scalars ONLY,68,75,0.6961,0.724,0.0279,4.0,solubility_ph68
+fluorinated,all 7 scalars (no BDE),68,7,0.6961,0.7097,0.0136,2.0,solubility_ph68
+fluorinated,EVERYTHING,68,82,0.6961,0.7222,0.0261,3.7,solubility_ph68
+all,logKow ALONE,16,1,32.7294,31.7822,-0.9472,-2.9,thyroid_in_vitro
+all,logKaw ALONE,16,1,32.7294,33.5317,0.8023,2.5,thyroid_in_vitro
+all,dipole ALONE,16,1,32.7294,33.5248,0.7954,2.4,thyroid_in_vitro
+all,gap_neutral ALONE,16,1,32.7294,33.0539,0.3245,1.0,thyroid_in_vitro
+all,gap_anionic ALONE,16,1,32.7294,32.704,-0.0254,-0.1,thyroid_in_vitro
+all,oxidation ALONE,16,1,32.7294,31.6896,-1.0398,-3.2,thyroid_in_vitro
+all,reduction ALONE,16,1,32.7294,33.3349,0.6055,1.9,thyroid_in_vitro
+all,gap (both states),16,2,32.7294,32.988,0.2586,0.8,thyroid_in_vitro
+all,redox (ox + red),16,2,32.7294,32.0771,-0.6523,-2.0,thyroid_in_vitro
+all,partition (Kow + Kaw),16,2,32.7294,31.7408,-0.9886,-3.0,thyroid_in_vitro
+all,BDE scalars ONLY,16,75,32.7294,37.4958,4.7664,14.6,thyroid_in_vitro
+all,all 7 scalars (no BDE),16,7,32.7294,31.9893,-0.7401,-2.3,thyroid_in_vitro
+all,EVERYTHING,16,82,32.7294,36.9561,4.2267,12.9,thyroid_in_vitro
+fluorinated,logKow ALONE,16,1,32.7294,31.7822,-0.9472,-2.9,thyroid_in_vitro
+fluorinated,logKaw ALONE,16,1,32.7294,33.5317,0.8023,2.5,thyroid_in_vitro
+fluorinated,dipole ALONE,16,1,32.7294,33.5248,0.7954,2.4,thyroid_in_vitro
+fluorinated,gap_neutral ALONE,16,1,32.7294,33.0539,0.3245,1.0,thyroid_in_vitro
+fluorinated,gap_anionic ALONE,16,1,32.7294,32.704,-0.0254,-0.1,thyroid_in_vitro
+fluorinated,oxidation ALONE,16,1,32.7294,31.6896,-1.0398,-3.2,thyroid_in_vitro
+fluorinated,reduction ALONE,16,1,32.7294,33.3349,0.6055,1.9,thyroid_in_vitro
+fluorinated,gap (both states),16,2,32.7294,32.988,0.2586,0.8,thyroid_in_vitro
+fluorinated,redox (ox + red),16,2,32.7294,32.0771,-0.6523,-2.0,thyroid_in_vitro
+fluorinated,partition (Kow + Kaw),16,2,32.7294,31.7408,-0.9886,-3.0,thyroid_in_vitro
+fluorinated,BDE scalars ONLY,16,75,32.7294,37.4958,4.7664,14.6,thyroid_in_vitro
+fluorinated,all 7 scalars (no BDE),16,7,32.7294,31.9893,-0.7401,-2.3,thyroid_in_vitro
+fluorinated,EVERYTHING,16,82,32.7294,36.9561,4.2267,12.9,thyroid_in_vitro
+run>=4 (PFAS),logKow ALONE,14,1,34.8053,33.8314,-0.9739,-2.8,thyroid_in_vitro
+run>=4 (PFAS),logKaw ALONE,14,1,34.8053,35.7082,0.9029,2.6,thyroid_in_vitro
+run>=4 (PFAS),dipole ALONE,14,1,34.8053,35.5084,0.7031,2.0,thyroid_in_vitro
+run>=4 (PFAS),gap_neutral ALONE,14,1,34.8053,35.012,0.2067,0.6,thyroid_in_vitro
+run>=4 (PFAS),gap_anionic ALONE,14,1,34.8053,34.6319,-0.1734,-0.5,thyroid_in_vitro
+run>=4 (PFAS),oxidation ALONE,14,1,34.8053,33.7344,-1.0709,-3.1,thyroid_in_vitro
+run>=4 (PFAS),reduction ALONE,14,1,34.8053,35.4767,0.6714,1.9,thyroid_in_vitro
+run>=4 (PFAS),gap (both states),14,2,34.8053,34.9338,0.1285,0.4,thyroid_in_vitro
+run>=4 (PFAS),redox (ox + red),14,2,34.8053,34.1395,-0.6658,-1.9,thyroid_in_vitro
+run>=4 (PFAS),partition (Kow + Kaw),14,2,34.8053,33.7791,-1.0262,-2.9,thyroid_in_vitro
+run>=4 (PFAS),BDE scalars ONLY,14,75,34.8053,38.166,3.3607,9.7,thyroid_in_vitro
+run>=4 (PFAS),all 7 scalars (no BDE),14,7,34.8053,33.5437,-1.2616,-3.6,thyroid_in_vitro
+run>=4 (PFAS),EVERYTHING,14,82,34.8053,37.5421,2.7368,7.9,thyroid_in_vitro
+all,logKow ALONE,679,1,1.066,1.0655,-0.0005,-0.0,vapour_pressure
+all,logKaw ALONE,679,1,1.066,1.0177,-0.0483,-4.5,vapour_pressure
+all,dipole ALONE,679,1,1.066,1.0589,-0.0071,-0.7,vapour_pressure
+all,gap_neutral ALONE,679,1,1.066,1.0584,-0.0076,-0.7,vapour_pressure
+all,gap_anionic ALONE,679,1,1.066,1.0542,-0.0118,-1.1,vapour_pressure
+all,oxidation ALONE,679,1,1.066,1.0674,0.0014,0.1,vapour_pressure
+all,reduction ALONE,679,1,1.066,1.07,0.004,0.4,vapour_pressure
+all,gap (both states),679,2,1.066,1.0555,-0.0105,-1.0,vapour_pressure
+all,redox (ox + red),679,2,1.066,1.0691,0.0031,0.3,vapour_pressure
+all,partition (Kow + Kaw),679,2,1.066,1.0203,-0.0457,-4.3,vapour_pressure
+all,BDE scalars ONLY,679,75,1.066,1.0677,0.0017,0.2,vapour_pressure
+all,all 7 scalars (no BDE),679,7,1.066,1.0229,-0.0431,-4.0,vapour_pressure
+all,EVERYTHING,679,82,1.066,1.0436,-0.0224,-2.1,vapour_pressure
+fluorinated,logKow ALONE,50,1,1.6838,1.6658,-0.018,-1.1,vapour_pressure
+fluorinated,logKaw ALONE,50,1,1.6838,1.4568,-0.227,-13.5,vapour_pressure
+fluorinated,dipole ALONE,50,1,1.6838,1.67,-0.0138,-0.8,vapour_pressure
+fluorinated,gap_neutral ALONE,50,1,1.6838,1.6094,-0.0744,-4.4,vapour_pressure
+fluorinated,gap_anionic ALONE,50,1,1.6838,1.5992,-0.0846,-5.0,vapour_pressure
+fluorinated,oxidation ALONE,50,1,1.6838,1.3042,-0.3796,-22.5,vapour_pressure
+fluorinated,reduction ALONE,50,1,1.6838,1.7257,0.0419,2.5,vapour_pressure
+fluorinated,gap (both states),50,2,1.6838,1.6014,-0.0824,-4.9,vapour_pressure
+fluorinated,redox (ox + red),50,2,1.6838,1.3225,-0.3613,-21.5,vapour_pressure
+fluorinated,partition (Kow + Kaw),50,2,1.6838,1.4314,-0.2524,-15.0,vapour_pressure
+fluorinated,BDE scalars ONLY,50,75,1.6838,1.3219,-0.3619,-21.5,vapour_pressure
+fluorinated,all 7 scalars (no BDE),50,7,1.6838,1.2475,-0.4363,-25.9,vapour_pressure
+fluorinated,EVERYTHING,50,82,1.6838,1.2425,-0.4413,-26.2,vapour_pressure
+run>=4 (PFAS),logKow ALONE,4,1,3.3528,3.3272,-0.0256,-0.8,vapour_pressure
+run>=4 (PFAS),logKaw ALONE,4,1,3.3528,2.12,-1.2328,-36.8,vapour_pressure
+run>=4 (PFAS),dipole ALONE,4,1,3.3528,3.032,-0.3208,-9.6,vapour_pressure
+run>=4 (PFAS),gap_neutral ALONE,4,1,3.3528,3.4713,0.1185,3.5,vapour_pressure
+run>=4 (PFAS),gap_anionic ALONE,4,1,3.3528,3.4367,0.0839,2.5,vapour_pressure
+run>=4 (PFAS),oxidation ALONE,4,1,3.3528,1.0857,-2.2671,-67.6,vapour_pressure
+run>=4 (PFAS),reduction ALONE,4,1,3.3528,3.4789,0.1261,3.8,vapour_pressure
+run>=4 (PFAS),gap (both states),4,2,3.3528,3.4007,0.0479,1.4,vapour_pressure
+run>=4 (PFAS),redox (ox + red),4,2,3.3528,1.0222,-2.3306,-69.5,vapour_pressure
+run>=4 (PFAS),partition (Kow + Kaw),4,2,3.3528,2.0588,-1.294,-38.6,vapour_pressure
+run>=4 (PFAS),BDE scalars ONLY,4,75,3.3528,1.5283,-1.8245,-54.4,vapour_pressure
+run>=4 (PFAS),all 7 scalars (no BDE),4,7,3.3528,0.8143,-2.5385,-75.7,vapour_pressure
+run>=4 (PFAS),EVERYTHING,4,82,3.3528,1.1474,-2.2054,-65.8,vapour_pressure
+all,logKow ALONE,1059,1,0.8394,0.8447,0.0053,0.6,water_solubility
+all,logKaw ALONE,1059,1,0.8394,0.8373,-0.0021,-0.3,water_solubility
+all,dipole ALONE,1059,1,0.8394,0.8425,0.0031,0.4,water_solubility
+all,gap_neutral ALONE,1059,1,0.8394,0.8342,-0.0052,-0.6,water_solubility
+all,gap_anionic ALONE,1059,1,0.8394,0.8321,-0.0073,-0.9,water_solubility
+all,oxidation ALONE,1059,1,0.8394,0.8364,-0.003,-0.4,water_solubility
+all,reduction ALONE,1059,1,0.8394,0.8442,0.0048,0.6,water_solubility
+all,gap (both states),1059,2,0.8394,0.8343,-0.0051,-0.6,water_solubility
+all,redox (ox + red),1059,2,0.8394,0.8431,0.0037,0.4,water_solubility
+all,partition (Kow + Kaw),1059,2,0.8394,0.8442,0.0048,0.6,water_solubility
+all,BDE scalars ONLY,1059,75,0.8394,0.8705,0.0311,3.7,water_solubility
+all,all 7 scalars (no BDE),1059,7,0.8394,0.8409,0.0015,0.2,water_solubility
+all,EVERYTHING,1059,82,0.8394,0.8647,0.0253,3.0,water_solubility
+fluorinated,logKow ALONE,53,1,1.0983,1.1116,0.0133,1.2,water_solubility
+fluorinated,logKaw ALONE,53,1,1.0983,1.0927,-0.0056,-0.5,water_solubility
+fluorinated,dipole ALONE,53,1,1.0983,1.0997,0.0014,0.1,water_solubility
+fluorinated,gap_neutral ALONE,53,1,1.0983,1.1006,0.0023,0.2,water_solubility
+fluorinated,gap_anionic ALONE,53,1,1.0983,1.1112,0.0129,1.2,water_solubility
+fluorinated,oxidation ALONE,53,1,1.0983,1.0793,-0.019,-1.7,water_solubility
+fluorinated,reduction ALONE,53,1,1.0983,1.1092,0.0109,1.0,water_solubility
+fluorinated,gap (both states),53,2,1.0983,1.108,0.0097,0.9,water_solubility
+fluorinated,redox (ox + red),53,2,1.0983,1.0914,-0.0069,-0.6,water_solubility
+fluorinated,partition (Kow + Kaw),53,2,1.0983,1.0845,-0.0138,-1.3,water_solubility
+fluorinated,BDE scalars ONLY,53,75,1.0983,1.0828,-0.0155,-1.4,water_solubility
+fluorinated,all 7 scalars (no BDE),53,7,1.0983,1.089,-0.0093,-0.8,water_solubility
+fluorinated,EVERYTHING,53,82,1.0983,1.082,-0.0163,-1.5,water_solubility

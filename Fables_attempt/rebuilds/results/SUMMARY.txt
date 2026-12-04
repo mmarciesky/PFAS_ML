@@ -1,0 +1,41 @@
+            endpoint        subset    n  best_A  best_B  B_vs_A_pct  best_C  C_vs_A_pct  dft_in_winner
+     acute_oral_ld50           all 2019  0.5820  0.5815        -0.1  0.5693        -2.2           True
+     acute_oral_ld50   fluorinated  140  0.6217  0.6165        -0.8  0.6613         6.4          False
+     acute_oral_ld50 run>=4 (PFAS)    3  0.1831  0.0908       -50.4  0.1853         1.2          False
+       boiling_point           all 1358 21.4508 22.3171         4.0 17.6977       -17.5           True
+       boiling_point   fluorinated  115 29.3797 27.3571        -6.9 17.2143       -41.4           True
+       boiling_point run>=4 (PFAS)   15 28.3391 25.7840        -9.0 15.1289       -46.6           True
+    fraction_unbound           all  807  0.5202  0.5344         2.7  0.5121        -1.6           True
+    fraction_unbound   fluorinated  151  0.5122  0.5200         1.5  0.4725        -7.8          False
+    fraction_unbound run>=4 (PFAS)    3  0.2078  0.2532        21.8  0.3228        55.3          False
+       hlm_clearance           all  618  0.4839  0.4836        -0.1  0.4686        -3.2           True
+       hlm_clearance   fluorinated  113  0.5245  0.5211        -0.6  0.5277         0.6          False
+         mdr1_efflux           all  528  0.4918  0.4820        -2.0  0.4513        -8.2          False
+         mdr1_efflux   fluorinated   97  0.5018  0.4879        -2.8  0.4732        -5.7           True
+       melting_point           all 2150 44.8443 46.3907         3.4 41.7230        -7.0           True
+       melting_point   fluorinated  149 43.2706 45.4060         4.9 40.6630        -6.0           True
+       melting_point run>=4 (PFAS)    5 48.6276 43.9880        -9.5 34.5637       -28.9          False
+           ppb_human           all  359  0.4914  0.4972         1.2  0.4684        -4.7          False
+           ppb_human   fluorinated  112  0.4447  0.4355        -2.1  0.3945       -11.3          False
+             ppb_rat           all  172  0.5235  0.5293         1.1  0.5165        -1.3           True
+             ppb_rat   fluorinated   48  0.4647  0.4576        -1.5  0.4653         0.1          False
+radiative_efficiency           all  142  0.1215  0.1257         3.5  0.1145        -5.8          False
+radiative_efficiency   fluorinated   65  0.1779  0.1834         3.1  0.1661        -6.6          False
+radiative_efficiency run>=4 (PFAS)   12  0.3093  0.3300         6.7  0.3039        -1.7          False
+       rlm_clearance           all  611  0.5889  0.5839        -0.8  0.5382        -8.6          False
+       rlm_clearance   fluorinated  113  0.5953  0.5867        -1.4  0.5239       -12.0          False
+     solubility_ph68           all  435  0.6210  0.6189        -0.3  0.5907        -4.9          False
+     solubility_ph68   fluorinated   68  0.6952  0.6961         0.1  0.6734        -3.1          False
+    thyroid_in_vitro           all   16 32.7294 31.6896        -3.2 28.4545       -13.1          False
+    thyroid_in_vitro   fluorinated   16 32.7294 31.6896        -3.2 28.4545       -13.1          False
+    thyroid_in_vitro run>=4 (PFAS)   14 34.8053 33.5437        -3.6 28.7220       -17.5          False
+     vapour_pressure           all  679  1.0164  1.0177         0.1  0.9106       -10.4           True
+     vapour_pressure   fluorinated   50  1.2291  1.2425         1.1  1.0743       -12.6           True
+     vapour_pressure run>=4 (PFAS)    4  1.3817  0.8143       -41.1  1.1921       -13.7          False
+    water_solubility           all 1059  0.8146  0.8321         2.1  0.7596        -6.8           True
+    water_solubility   fluorinated   53  1.0336  1.0793         4.4  0.9272       -10.3           True
+
+=== DID THE DFT FEATURES HELP? (negative % = lower error) ===
+all              endpoints=14  median B-vs-A   +0.6%  helped 6/14  DFT in overall winner 8/14
+fluorinated      endpoints=14  median B-vs-A   -0.7%  helped 8/14  DFT in overall winner 5/14
+run>=4 (PFAS)    endpoints= 7  median B-vs-A   -9.0%  helped 5/7  DFT in overall winner 1/7

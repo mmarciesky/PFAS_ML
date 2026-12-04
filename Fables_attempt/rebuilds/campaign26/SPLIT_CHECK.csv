@@ -1,0 +1,38 @@
+uid,prio,n_train,n_test,leaked,test_iqr,full_iqr,note
+boiling_point__shipped__shipped,1.0,4076,1358,0.0,113.5,112.0,shipped: shipped
+melting_point__shipped__shipped,1.0,6480,2166,19.0,139.875,135.5,shipped: shipped
+vapour_pressure__shipped__shipped,1.0,2032,679,0.0,5.4923,5.7115,shipped: shipped
+water_solubility__shipped__shipped,1.0,3156,1067,9.0,2.9911,2.956,shipped: shipped
+fraction_unbound__shipped__shipped,1.0,2422,807,0.0,1.2514,1.2523,shipped: shipped
+hlm_clearance__shipped__shipped,1.0,2469,618,0.0,1.1228,1.126,shipped: shipped
+rlm_clearance__shipped__shipped,1.0,2443,611,0.0,1.1879,1.1505,shipped: shipped
+ppb_human__shipped__shipped,1.0,1446,362,3.0,1.1007,1.0452,shipped: shipped
+ppb_rat__shipped__shipped,1.0,708,177,5.0,1.0257,1.0455,shipped: shipped
+mdr1_efflux__shipped__shipped,1.0,2113,529,1.0,1.0857,1.0659,shipped: shipped
+solubility_ph68__shipped__shipped,1.0,1738,435,0.0,0.4917,0.5394,shipped: shipped
+acute_oral_ld50__shipped__shipped,1.0,6734,2174,189.0,1.0,1.0,shipped: shipped
+thyroid_in_vitro__shipped__shipped,1.0,29,10,0.0,92.175,80.35,"shipped: OURS: random 75/25, seed 0"
+atmospheric_oh_rate__shipped__shipped,,-1,-1,,,,NotImplementedError: Vreact requires the Zenodo deposit 10.5281/zenodo.17141364 (
+radiative_efficiency__shipped__shipped,1.0,324,121,0.0,0.1102,0.1143,shipped: OURS: leave-family-out over 14 families
+boiling_point__loso__PFCA,2.0,5424,10,0.0,64.75,112.0,"leave-one-subclass-out: PFCA held out (10 of 5434 rows), trained on th"
+boiling_point__loso__PFECA,2.0,5423,11,0.0,40.125,112.0,"leave-one-subclass-out: PFECA held out (11 of 5434 rows), trained on t"
+melting_point__loso__FTS,2.0,8681,16,0.0,239.825,135.5,"leave-one-subclass-out: FTS held out (16 of 8698 rows), trained on the"
+melting_point__loso__PFCA,2.0,8677,20,0.0,90.5525,135.5,"leave-one-subclass-out: PFCA held out (20 of 8698 rows), trained on th"
+vapour_pressure__loso__PFCA,2.0,2809,10,0.0,2.8309,5.7115,"leave-one-subclass-out: PFCA held out (10 of 2819 rows), trained on th"
+water_solubility__loso__PFCA,2.0,5254,15,0.0,2.8883,2.956,"leave-one-subclass-out: PFCA held out (15 of 5269 rows), trained on th"
+acute_oral_ld50__loso__FTS,2.0,8888,19,0.0,0.38,1.0,"leave-one-subclass-out: FTS held out (19 of 8908 rows), trained on the"
+acute_oral_ld50__loso__PFCA,2.0,8897,10,0.0,0.5937,1.0,"leave-one-subclass-out: PFCA held out (10 of 8908 rows), trained on th"
+boiling_point__cluster_out__fold0,3.0,4347,1087,0.0,111.35,112.0,"cluster-out: Butina cutoff 0.60 ECFP4 2048, 5 folds, fold 0 held out ("
+melting_point__cluster_out__fold0,3.0,6958,1740,0.0,139.425,135.5,"cluster-out: Butina cutoff 0.60 ECFP4 2048, 5 folds, fold 0 held out ("
+vapour_pressure__cluster_out__fold0,3.0,2255,564,0.0,5.5109,5.7115,"cluster-out: Butina cutoff 0.60 ECFP4 2048, 5 folds, fold 0 held out ("
+water_solubility__cluster_out__fold0,3.0,4215,1054,0.0,3.2791,2.956,"cluster-out: Butina cutoff 0.60 ECFP4 2048, 5 folds, fold 0 held out ("
+fraction_unbound__cluster_out__fold0,3.0,2583,646,0.0,1.1792,1.2523,"cluster-out: Butina cutoff 0.60 ECFP4 2048, 5 folds, fold 0 held out ("
+hlm_clearance__cluster_out__fold0,3.0,2469,618,0.0,1.1517,1.126,"cluster-out: Butina cutoff 0.60 ECFP4 2048, 5 folds, fold 0 held out ("
+rlm_clearance__cluster_out__fold0,3.0,2443,611,0.0,1.1467,1.1505,"cluster-out: Butina cutoff 0.60 ECFP4 2048, 5 folds, fold 0 held out ("
+ppb_human__cluster_out__fold0,3.0,1446,362,0.0,1.109,1.0452,"cluster-out: Butina cutoff 0.60 ECFP4 2048, 5 folds, fold 0 held out ("
+ppb_rat__cluster_out__fold0,3.0,708,177,0.0,0.968,1.0455,"cluster-out: Butina cutoff 0.60 ECFP4 2048, 5 folds, fold 0 held out ("
+mdr1_efflux__cluster_out__fold0,3.0,2113,529,0.0,0.9529,1.0659,"cluster-out: Butina cutoff 0.60 ECFP4 2048, 5 folds, fold 0 held out ("
+solubility_ph68__cluster_out__fold0,3.0,1738,435,0.0,0.6093,0.5394,"cluster-out: Butina cutoff 0.60 ECFP4 2048, 5 folds, fold 0 held out ("
+acute_oral_ld50__cluster_out__fold0,3.0,7126,1782,1.0,1.0055,1.0,"cluster-out: Butina cutoff 0.60 ECFP4 2048, 5 folds, fold 0 held out ("
+atmospheric_oh_rate__cluster_out__fold0,,-1,-1,,,,NotImplementedError: Vreact requires the Zenodo deposit 10.5281/zenodo.17141364 (
+radiative_efficiency__cluster_out__fold0,3.0,356,89,0.0,0.0881,0.1143,"cluster-out: Butina cutoff 0.60 ECFP4 2048, 5 folds, fold 0 held out ("

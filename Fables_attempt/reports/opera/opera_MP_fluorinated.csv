@@ -1,0 +1,628 @@
+n_F,value,reference,cas,name,smiles,inchikey,dtxsid,train
+1,247.5,Dexamethasone,50-02-2|378-44-9,Dexamethasone,CC1CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1(O)C(=O)CO,UREBDLICKHMUKA-UHFFFAOYSA-N,DTXSID3020384|DTXSID3022667,1
+1,150.5,Floxuridine,50-91-9,Floxuridine,OC1CC(OC1CO)N1C=C(F)C(=O)NC1=O,ODKNJVUHOIMIIZ-UHFFFAOYSA-N,DTXSID3023057,1
+1,283.0,5-Fluorouracil,51-21-8,5-Fluorouracil,O=C1NC(=O)N=CC1F,XXJVAECJPJFQAQ-UHFFFAOYSA-N,DTXSID2020634,1
+1,151.5,Haloperidol,52-86-8,Haloperidol,OC1(CCN(CCCC(=O)C2C=CC(F)=CC=2)CC1)C1C=CC(Cl)=CC=1,LNEPOXFFQSENCJ-UHFFFAOYSA-N,DTXSID4034150,1
+1,210.5,Fluprednisolone,53-34-9,Fluprednisolone,CC12C=CC(=O)C=C1C(F)CC1C2C(O)CC2(C)C1CCC2(O)C(=O)CO,MYYIMZRZXIQBGI-UHFFFAOYSA-N,DTXSID5046067,1
+3,316.0,Trifluorothymine,54-20-6,Trifluorothymine,O=C1NC(=O)N=CC1C(F)(F)F,MRXNHQUYKAKAAG-UHFFFAOYSA-N,DTXSID40202304,1
+1,-82.0,Diisopropyl fluorophosphate,55-91-4,Diisopropyl fluorophosphate,CC(C)OP(=O)(F)OC(C)C,MUCZHBLJLSDCSD-UHFFFAOYSA-N,DTXSID1040667,1
+1,201.0,Sodium fluoroacetate,62-74-8,Sodium fluoroacetate,OC(=O)CF,QEWYKACRFQMRMB-UHFFFAOYSA-N,DTXSID8024311,1
+2,265.5,Fluocinolone acetonide,67-73-2,Fluocinolone acetonide,CC1(C)OC2(C(CC3C4CC(F)C5=CC(=O)C=CC5(C)C4(F)C(O)CC23C)O1)C(=O)CO,FEBLZLNTKCEFIT-UHFFFAOYSA-N,DTXSID0040674,0
+1,235.0,Triamcinolone diacetate,67-78-7,Triamcinolone diacetate,CC12C=CC(=O)C=C1CCC1C3CC(OC(C)=O)C(O)(C(=O)COC(C)=O)C3(C)CC(O)C21F,XGMPVBXKDAHORN-UHFFFAOYSA-N,DTXSID0048713,1
+3,187.5,Trifluridine,70-00-8,Trifluridine,OC1CC(OC1CO)N1C=C(C(=O)NC1=O)C(F)(F)F,VSQQQLOSPVPRAZ-UHFFFAOYSA-N,DTXSID4046602,1
+1,25.8,"1-Fluoro-2,4-dinitrobenzene",70-34-8,"1-Fluoro-2,4-dinitrobenzene",[O-][N+](=O)C1=CC(=CC=C1F)[N+]([O-])=O,LOTKRQAVGJMPNV-UHFFFAOYSA-N,DTXSID8025331,0
+3,222.0,Bendroflumethiazide,73-48-3,Bendroflumethiazide,NS(=O)(=O)C1C=C2C(=CC=1C(F)(F)F)NC(CC1=CC=CC=C1)NS2(=O)=O,HDWIHXWEUNVBIY-UHFFFAOYSA-N,DTXSID5022647,1
+1,-160.5,Vinyl fluoride,75-02-5,Vinyl fluoride,C=CF,XUCNUKMRBVNAPB-UHFFFAOYSA-N,DTXSID3021435,0
+2,-136.0,"Methane, difluoro-",75-10-5,"Methane, difluoro-",FCF,RWRIWBAIICGTTQ-UHFFFAOYSA-N,DTXSID6029597,1
+2,-117.0,"1,1-Difluoroethane",75-37-6,"1,1-Difluoroethane",CC(F)F,NPNPZTNLOVBDOC-UHFFFAOYSA-N,DTXSID0024050,1
+2,-144.0,Vinylidene fluoride,75-38-7,Vinylidene fluoride,C=C(F)F,BQCIDUSAKPWEOX-UHFFFAOYSA-N,DTXSID3021439,1
+1,-135.0,Dichlorofluoromethane,75-43-4,Dichlorofluoromethane,FC(Cl)Cl,UMNKXPULIDJLSU-UHFFFAOYSA-N,DTXSID7052498,0
+2,-158.7,Chlorodifluoromethane,75-45-6,Chlorodifluoromethane,FC(F)Cl,VOPWNXZWBYDODV-UHFFFAOYSA-N,DTXSID6020301,1
+3,-157.55,Trifluoromethane,75-46-7,Trifluoromethane,FC(F)F,XPDWGBQVDMORPB-UHFFFAOYSA-N,DTXSID0026410,1
+2,-125.55,Dibromodifluoromethane,75-61-6,Dibromodifluoromethane,FC(F)(Br)Br,AZSZCFSOHXEJQE-UHFFFAOYSA-N,DTXSID9058789,1
+3,-170.0,Bromotrifluoromethane,75-63-8,Bromotrifluoromethane,FC(F)(F)Br,RJCQBQGAPKAMLL-UHFFFAOYSA-N,DTXSID5026415,1
+2,-130.8,"1-Chloro-1,1-difluoroethane",75-68-3,"1-Chloro-1,1-difluoroethane",CC(F)(F)Cl,BHNZEZWIUMJCGF-UHFFFAOYSA-N,DTXSID9023960,1
+1,-111.05,Trichlorofluoromethane,75-69-4,Trichlorofluoromethane,FC(Cl)(Cl)Cl,CYRMSUTZVYGINF-UHFFFAOYSA-N,DTXSID5021384,1
+2,-158.0,Dichlorodifluoromethane,75-71-8,Dichlorodifluoromethane,FC(F)(Cl)Cl,PXBRQCKWGAHEHS-UHFFFAOYSA-N,DTXSID6020436,1
+3,-181.0,Chlorotrifluoromethane,75-72-9,Chlorotrifluoromethane,FC(F)(F)Cl,AFYPFACVUDMOHA-UHFFFAOYSA-N,DTXSID4052500,0
+4,-183.65,Carbon tetrafluoride,75-73-0,Carbon tetrafluoride,FC(F)(F)F,TXEYQDLBPFQVAA-UHFFFAOYSA-N,DTXSID2041757,1
+3,-105.5,"2-Chloro-1,1,1-trifluoroethane",75-88-7,"2-Chloro-1,1,1-trifluoroethane",FC(F)(F)CCl,CYXIKYKBLDZZNW-UHFFFAOYSA-N,DTXSID5020289,1
+3,-43.5,"2,2,2-Trifluoroethanol",75-89-8,"2,2,2-Trifluoroethanol",OCC(F)(F)F,RHQDFWAXVIIEBN-UHFFFAOYSA-N,DTXSID0021751,1
+2,25.0,"Acetic acid, chlorodifluoro-",76-04-0,"Acetic acid, chlorodifluoro-",OC(=O)C(F)(F)Cl,OAWAZQITIZDJRB-UHFFFAOYSA-N,DTXSID8058792,1
+3,-15.433333333333334,"Acetic acid, trifluoro-|Trifluoroacetic acid",76-05-1,"Acetic acid, trifluoro-|Trifluoroacetic acid",OC(=O)C(F)(F)F,DTQVDTLACAAQTR-UHFFFAOYSA-N,DTXSID9041578,0
+2,40.6,"1,1,1,2-Tetrachloro-2,2-difluoroethane",76-11-9,"1,1,1,2-Tetrachloro-2,2-difluoroethane",FC(F)(Cl)C(Cl)(Cl)Cl,SLGOCMATMKJJCE-UHFFFAOYSA-N,DTXSID90861622,0
+2,24.9,"1,2-Difluoro-1,1,2,2-tetrachloroethane",76-12-0,"1,2-Difluoro-1,1,2,2-tetrachloroethane",FC(Cl)(Cl)C(F)(Cl)Cl,UGCSPKPEHQEOSR-UHFFFAOYSA-N,DTXSID5026091,1
+3,-35.0,"1,1,2-Trichloro-1,2,2-trifluoroethane",76-13-1,"1,1,2-Trichloro-1,2,2-trifluoroethane",FC(F)(Cl)C(F)(Cl)Cl,AJDIZQLSFPQPEY-UHFFFAOYSA-N,DTXSID6021377,1
+4,-94.0,"1,2-Dichloro-1,1,2,2-tetrafluoroethane",76-14-2,"1,2-Dichloro-1,1,2,2-tetrafluoroethane",FC(F)(Cl)C(F)(F)Cl,DDMOUSALMHHKOS-UHFFFAOYSA-N,DTXSID8026434,1
+5,-101.04999999999998,Chloropentafluoroethane,76-15-3,Chloropentafluoroethane,FC(F)(F)C(F)(F)Cl,RFCAUADVODFSLZ-UHFFFAOYSA-N,DTXSID3026435,0
+6,-114.4,"Ethane, hexafluoro-|Perfluoroethane",76-16-4,"Ethane, hexafluoro-|Perfluoroethane",FC(F)(F)C(F)(F)F,WMIYKQLTONQJES-UHFFFAOYSA-N,DTXSID2041915,1
+5,-72.0,"Propane, 1,2,3-trichloro-1,1,2,3,3-pentafluoro-",76-17-5,"Propane, 1,2,3-trichloro-1,1,2,3,3-pentafluoro-",FC(Cl)(C(F)(F)Cl)C(F)(F)Cl,AIDLQDHQDQZVQM-UHFFFAOYSA-N,DTXSID8058794,1
+8,-156.55,Perflutren,76-19-7,Perflutren,FC(F)(C(F)(F)F)C(F)(F)F,QYSGYZVSCZSLHT-UHFFFAOYSA-N,DTXSID9052503,1
+1,293.0,Triamcinolone acetonide,76-25-5,Triamcinolone acetonide,CC1(C)OC2(C(CC3C4CCC5=CC(=O)C=CC5(C)C4(F)C(O)CC23C)O1)C(=O)CO,YNDXUCZADRHECN-UHFFFAOYSA-N,DTXSID6021371,1
+4,-15.0,"1-Propanol, 2,2,3,3-tetrafluoro-|2,2,3,3-Tetrafluoro-1-propanol",76-37-9,"1-Propanol, 2,2,3,3-tetrafluoro-|2,2,3,3-Tetrafluoro-1-propanol",OCC(F)(F)C(F)F,NBUKAOOFKZFCGD-UHFFFAOYSA-N,DTXSID8058796,1
+2,-35.0,Methoxyflurane,76-38-0,Methoxyflurane,COC(F)(F)C(Cl)Cl,RFKMCNOHBTXSMU-UHFFFAOYSA-N,DTXSID7025556,0
+1,270.0,Fluoxymestrone,76-43-7,Fluoxymestrone,CC1(O)CCC2C3CCC4=CC(=O)CCC4(C)C3(F)C(O)CC12C,YLRFCQOZQXIBAB-UHFFFAOYSA-N,DTXSID8033512,0
+2,-116.0,"Ethene, 1,1-dichloro-2,2-difluoro-",79-35-6,"Ethene, 1,1-dichloro-2,2-difluoro-",FC(F)=C(Cl)Cl,QDGONURINHVBEW-UHFFFAOYSA-N,DTXSID6073150,1
+3,-158.0,Chlorotrifluoroethylene,79-38-9,Chlorotrifluoroethylene,FC(F)=C(F)Cl,UUAGAQFQZIEFAH-UHFFFAOYSA-N,DTXSID3026485,1
+5,-133.0,"2-Propanone, 1-chloro-1,1,3,3,3-pentafluoro-",79-53-8,"2-Propanone, 1-chloro-1,1,3,3,3-pentafluoro-",O=C(C(F)(F)Cl)C(F)(F)F,OJUUDWYPNQALHZ-UHFFFAOYSA-N,DTXSID6073152,1
+3,-6.0,2-Chlorobenzotrifluoride,88-16-4,2-Chlorobenzotrifluoride,FC(F)(F)C1=CC=CC=C1Cl,DGRVQOKCSKDWIH-UHFFFAOYSA-N,DTXSID9024774,1
+3,35.5,o-(Trifluoromethyl)aniline,88-17-5,o-(Trifluoromethyl)aniline,NC1C=CC=CC=1C(F)(F)F,VBLXCTYLWZJBKA-UHFFFAOYSA-N,DTXSID7058961,1
+3,76.0,3-Trifluoromethyl-4-nitrophenol,88-30-2,3-Trifluoromethyl-4-nitrophenol,[O-][N+](=O)C1C=CC(O)=CC=1C(F)(F)F,ZEFMBAFMCSYJOO-UHFFFAOYSA-N,DTXSID7021788,1
+3,189.0,"10H-Phenothiazine, 2-(trifluoromethyl)-",92-30-8,"10H-Phenothiazine, 2-(trifluoromethyl)-",FC(F)(F)C1=CC2NC3=CC=CC=C3SC=2C=C1,RKGYJVASTMCSHZ-UHFFFAOYSA-N,DTXSID3059050,1
+1,-62.0,2-Fluorotoluene,95-52-3,2-Fluorotoluene,CC1C=CC=CC=1F,MMZYCBHLNZVROM-UHFFFAOYSA-N,DTXSID7021811,0
+1,-42.0,Pinacolyl methylphosphonofluoridate,96-64-0,Pinacolyl methylphosphonofluoridate,CC(OP(C)(=O)F)C(C)(C)C,GRXKLBBBQUKJJZ-UHFFFAOYSA-N,DTXSID2031906,1
+3,-29.1,Benzotrifluoride,98-08-8,Benzotrifluoride,FC(F)(F)C1C=CC=CC=1,GETTZEONDQJALK-UHFFFAOYSA-N,DTXSID2024589,0
+3,-56.0,3-Chlorobenzotrifluoride,98-15-7,3-Chlorobenzotrifluoride,FC(F)(F)C1C=C(Cl)C=CC=1,YTCGOUNVIAWCMG-UHFFFAOYSA-N,DTXSID4024773,1
+3,5.5,3-(Trifluoromethyl)aniline,98-16-8,3-(Trifluoromethyl)aniline,NC1=CC(=CC=C1)C(F)(F)F,VIUDTWATMPPKEL-UHFFFAOYSA-N,DTXSID9024512,1
+3,-1.8,3-(Trifluoromethyl)phenol,98-17-9,3-(Trifluoromethyl)phenol,OC1=CC(=CC=C1)C(F)(F)F,UGEJOEBBMPOJMT-UHFFFAOYSA-N,DTXSID7052658,1
+3,-2.4,1-Nitro-3-(trifluoromethyl)benzene,98-46-4,1-Nitro-3-(trifluoromethyl)benzene,[O-][N+](=O)C1=CC(=CC=C1)C(F)(F)F,WHNAMGUAXHGCHH-UHFFFAOYSA-N,DTXSID9025794,1
+3,-33.0,1-Chloro-4-(trifluoromethyl)benzene,98-56-6,1-Chloro-4-(trifluoromethyl)benzene,FC(F)(F)C1C=CC(Cl)=CC=1,QULYNCCPRWKEMF-UHFFFAOYSA-N,DTXSID7024821,1
+1,68.5,"Benzenesulfonyl fluoride, 4-amino-",98-62-4,"Benzenesulfonyl fluoride, 4-amino-",NC1=CC=C(C=C1)S(=O)(=O)F,BPUKPIBWYZWYQV-UHFFFAOYSA-N,DTXSID4059176,1
+1,-57.0,Sarin,107-44-8,Sarin,CC(C)OP(C)(=O)F,DYAHQFWOVKZOOW-UHFFFAOYSA-N,DTXSID0042371,1
+8,-40.06666666666666,"Cyclobutane, octafluoro-|Octafluorocyclobutane",115-25-3,"Cyclobutane, octafluoro-|Octafluorocyclobutane",FC1(F)C(F)(F)C(F)(F)C1(F)F,BCCOBQSFUDVTJQ-UHFFFAOYSA-N,DTXSID9041811,1
+4,-142.66666666666666,Tetrafluoroethylene,116-14-3,Tetrafluoroethylene,FC(F)=C(F)F,BFKJFAAPBSQJPD-UHFFFAOYSA-N,DTXSID6021325,1
+6,-156.66666666666666,"1,1,2,3,3,3-Hexafluoro-1-propene",116-15-4,"1,1,2,3,3,3-Hexafluoro-1-propene",FC(F)=C(F)C(F)(F)F,HCDGVLDPFQMKDK-UHFFFAOYSA-N,DTXSID2026949,0
+3,-2.5,1-Chloro-2-nitro-4-(trifluoromethyl)benzene,121-17-5,1-Chloro-2-nitro-4-(trifluoromethyl)benzene,[O-][N+](=O)C1C=C(C=CC=1Cl)C(F)(F)F,TZGFQIXRVUHDLE-UHFFFAOYSA-N,DTXSID2024799,1
+4,-80.0,"2-Bromo-1,1,1,2-tetrafluoroethane",124-72-1,"2-Bromo-1,1,1,2-tetrafluoroethane",FC(Br)C(F)(F)F,RZXZIZDRFQFCTA-UHFFFAOYSA-N,DTXSID10861765,1
+4,-110.32499999999999,"1,2-Dibromo-1,1,2,2-tetrafluoroethane",124-73-2,"1,2-Dibromo-1,1,2,2-tetrafluoroethane",FC(F)(Br)C(F)(F)Br,KVBKAPANDHPRDG-UHFFFAOYSA-N,DTXSID0041226,1
+1,270.0,Triamcinolone,124-94-7,Triamcinolone,CC12C=CC(=O)C=C1CCC1C3CC(O)C(O)(C(=O)CO)C3(C)CC(O)C21F,GFNANZIMVAIWHM-UHFFFAOYSA-N,DTXSID1040742,1
+3,270.5,Hydroflumethiazide,135-09-1,Hydroflumethiazide,NS(=O)(=O)C1C=C2C(=CC=1C(F)(F)F)NCNS2(=O)=O,DMDGGSIALPNSEE-UHFFFAOYSA-N,DTXSID3023132,1
+1,35.2,Fluoroacetic acid,144-49-0,Fluoroacetic acid,OC(=O)CF,QEWYKACRFQMRMB-UHFFFAOYSA-N,DTXSID0041981,0
+3,-118.0,Halothane,151-67-7,Halothane,FC(F)(F)C(Cl)Br,BCQZXOMGPXTTIC-UHFFFAOYSA-N,DTXSID4025371,0
+1,188.0,Fluocortolone,152-97-6,Fluocortolone,CC1CC2C3CC(F)C4=CC(=O)C=CC4(C)C3C(O)CC2(C)C1C(=O)CO,GAKMQHDJQHZUTJ-UHFFFAOYSA-N,DTXSID00861835,1
+6,-67.3,"2-Butene, 2,3-dichloro-1,1,1,4,4,4-hexafluoro-",303-04-8,"2-Butene, 2,3-dichloro-1,1,1,4,4,4-hexafluoro-",FC(F)(F)C(Cl)=C(Cl)C(F)(F)F,XDIDQEGAKCWQQP-UHFFFAOYSA-N,DTXSID5073161,0
+3,-107.0,"2,2-Dichloro-1,1,1-trifluoroethane",306-83-2,"2,2-Dichloro-1,1,1-trifluoroethane",FC(F)(F)C(Cl)Cl,OHMHBGPWCHTMQE-UHFFFAOYSA-N,DTXSID7020712,0
+24,-20.0,Tetracosafluorotetradecahydrophenanthrene,306-91-2,Tetracosafluorotetradecahydrophenanthrene,FC1(F)C2(F)C(F)(C(F)(F)C(F)(F)C3(F)C2(F)C(F)(F)C(F)(F)C(F)(F)C3(F)F)C(F)(F)C(F)(F)C1(F)F,QKENRHXGDUPTEM-UHFFFAOYSA-N,DTXSID1047029,1
+18,-10.0,Perflunafene,306-94-5,Perflunafene,FC1(F)C2(F)C(F)(C(F)(F)C(F)(F)C1(F)F)C(F)(F)C(F)(F)C(F)(F)C2(F)F,UWEYRJFJVCLAGH-UHFFFAOYSA-N,DTXSID0046511,1
+18,-46.93333333333333,"Octane, octadecafluoro-|Perfluorooctane",307-34-6,"Octane, octadecafluoro-|Perfluorooctane",FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,YVBBRRALBYAZBM-UHFFFAOYSA-N,DTXSID0059794,1
+23,110.52000000000001,PFDOA|Perfluorododecanoic acid,307-55-1,PFDOA|Perfluorododecanoic acid,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,CXGONMQFMIYUJR-UHFFFAOYSA-N,DTXSID8031861,0
+18,-100.0,"Ether, bis(nonafluorobutyl)",308-48-5,"Ether, bis(nonafluorobutyl)",FC(F)(F)C(F)(F)C(F)(F)C(F)(F)OC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,LOJJTTDNNWYSGX-UHFFFAOYSA-N,DTXSID60184810,1
+27,-50.0,Perfluorotributylamine,311-89-7,Perfluorotributylamine,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)N(C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,RVZRBWKZFJCCIB-UHFFFAOYSA-N,DTXSID0027141,1
+2,193.5,"Benzene, 1,1'-sulfonylbis[4-fluoro-3-nitro-",312-30-1,"Benzene, 1,1'-sulfonylbis[4-fluoro-3-nitro-",[O-][N+](=O)C1C=C(C=CC=1F)S(=O)(=O)C1=CC(=C(F)C=C1)[N+]([O-])=O,KHAWDEWNXJIVCJ-UHFFFAOYSA-N,DTXSID7059800,1
+3,209.5,"1H-Benzimidazole, 2-(trifluoromethyl)- (9CI)",312-73-2,"1H-Benzimidazole, 2-(trifluoromethyl)- (9CI)",FC(F)(F)C1NC2=CC=CC=C2N=1,MXFMPTXDHSDMTI-UHFFFAOYSA-N,DTXSID00185129,1
+8,87.5,Octafluoronaphthalene,313-72-4,Octafluoronaphthalene,FC1C2=C(C(F)=C(F)C=1F)C(F)=C(F)C(F)=C2F,JDCMOHAFGDQQJX-UHFFFAOYSA-N,DTXSID60185221,1
+3,3.5,"1,3,5-Trifluoro-2-nitrobenzene",315-14-0,"1,3,5-Trifluoro-2-nitrobenzene",[O-][N+](=O)C1C(F)=CC(F)=CC=1F,PWRFDGYYJWQIAB-UHFFFAOYSA-N,DTXSID80185400,1
+3,-26.0,"2,4-Dichlorobenzotrifluoride",320-60-5,"2,4-Dichlorobenzotrifluoride",FC(F)(F)C1=CC=C(Cl)C=C1Cl,KALSHRGEFLVFHE-UHFFFAOYSA-N,DTXSID0047959,1
+1,-39.0,2-Fluoroanisole,321-28-8,2-Fluoroanisole,COC1=CC=CC=C1F,JIXDOBAQOWOUPA-UHFFFAOYSA-N,DTXSID50185891,1
+1,-9.0,1-Fluoronaphthalene,321-38-0,1-Fluoronaphthalene,FC1C=CC=C2C=CC=CC2=1,CWLKTJOTWITYSI-UHFFFAOYSA-N,DTXSID7059808,1
+1,73.5,2-Fluorobiphenyl,321-60-8,2-Fluorobiphenyl,FC1=CC=CC=C1C1C=CC=CC=1,KLECYOQFQXJYBC-UHFFFAOYSA-N,DTXSID5047744,1
+3,121.0,Triflusal,322-79-2,Triflusal,CC(=O)OC1C=C(C=CC=1C(O)=O)C(F)(F)F,RMWVZGDJPAKBDE-UHFFFAOYSA-N,DTXSID8045305,1
+3,267.5,7-(Trifluorophenyl)quinolin-4-ol,322-97-4,7-(Trifluorophenyl)quinolin-4-ol,O=C1CC=NC2C=C(C=CC=21)C(F)(F)F,YNDISTORRZSQAG-UHFFFAOYSA-N,DTXSID10185973,0
+1,61.0,2-Fluoronaphthalene,323-09-1,2-Fluoronaphthalene,FC1=CC2=CC=CC=C2C=C1,BAGQBTMEEISJLK-UHFFFAOYSA-N,DTXSID80186033,1
+1,74.2,4-Fluorobiphenyl,324-74-3,4-Fluorobiphenyl,FC1C=CC(=CC=1)C1C=CC=CC=1,RUYZJEIKQYLEGZ-UHFFFAOYSA-N,DTXSID00186111,1
+3,42.0,"1,3-Butanedione, 4,4,4-trifluoro-1-(2-thienyl)-",326-91-0,"1,3-Butanedione, 4,4,4-trifluoro-1-(2-thienyl)-",O=C(CC(=O)C1=CC=CS1)C(F)(F)F,TXBBUSUXYMIVOS-UHFFFAOYSA-N,DTXSID1059812,0
+4,4.5,"1,2,4,5-Tetrafluorobenzene",327-54-8,"1,2,4,5-Tetrafluorobenzene",FC1C=C(F)C(F)=CC=1F,SDXUIOOHCIQXRP-UHFFFAOYSA-N,DTXSID90186367,1
+2,73.0,"Benzene, 1,5-difluoro-2,4-dinitro-",327-92-4,"Benzene, 1,5-difluoro-2,4-dinitro-",[O-][N+](=O)C1C=C(C(F)=CC=1F)[N+]([O-])=O,VILFTWLXLYIEMV-UHFFFAOYSA-N,DTXSID6059813,1
+3,-12.5,"1,2-Dichloro-4-(trifluoromethyl)benzene",328-84-7,"1,2-Dichloro-4-(trifluoromethyl)benzene",FC(F)(F)C1C=C(Cl)C(Cl)=CC=1,XILPLWOGHPSJBK-UHFFFAOYSA-N,DTXSID5027142,0
+1,93.0,Benzenemethanesulfonyl fluoride,329-98-6,Benzenemethanesulfonyl fluoride,O=S(=O)(F)CC1C=CC=CC=1,YBYRMVIVWMBXKQ-UHFFFAOYSA-N,DTXSID6059819,1
+1,-30.0,Cyclosarin,329-99-7,Cyclosarin,CP(=O)(F)OC1CCCCC1,SNTRKUOVAPUGAY-UHFFFAOYSA-N,DTXSID00861875,0
+1,43.0,"Benzeneacetic acid, 3-fluoro-",331-25-9,"Benzeneacetic acid, 3-fluoro-",OC(=O)CC1C=C(F)C=CC=1,YEAUYVGUXSZCFI-UHFFFAOYSA-N,DTXSID0059821,0
+1,-35.0,"Decane, 1-fluoro-",334-56-5,"Decane, 1-fluoro-",CCCCCCCCCCF,LHLRHWJTTUCDQA-UHFFFAOYSA-N,DTXSID5059826,1
+1,49.0,"Decanoic acid, 10-fluoro-",334-59-8,"Decanoic acid, 10-fluoro-",OC(=O)CCCCCCCCCF,LXJHQFGNWFLQTR-UHFFFAOYSA-N,DTXSID90187036,0
+1,22.0,"Decanol, 10-fluoro-",334-64-5,"Decanol, 10-fluoro-",OCCCCCCCCCCF,MEGBNFNBKNPNQO-UHFFFAOYSA-N,DTXSID80187040,1
+16,-70.0,"Perfluoro-1,3-dimethylcyclohexane",335-27-3,"Perfluoro-1,3-dimethylcyclohexane",FC1(F)C(F)(C(F)(F)C(F)(F)C(F)(F)C1(F)C(F)(F)F)C(F)(F)F,LOQGSOTUHASIHI-UHFFFAOYSA-N,DTXSID0036926,1
+7,4.0,"Butane, 2,2,3-trichloro-1,1,1,3,4,4,4-heptafluoro-",335-44-4,"Butane, 2,2,3-trichloro-1,1,1,3,4,4,4-heptafluoro-",FC(Cl)(C(Cl)(Cl)C(F)(F)F)C(F)(F)F,ZPGMWBFCBUKITA-UHFFFAOYSA-N,DTXSID20871633,1
+16,-78.0,Perfluoroheptane,335-57-9,Perfluoroheptane,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,LGUZHRODIJCVOC-UHFFFAOYSA-N,DTXSID8052019,0
+15,54.266666666666666,PFOA|Perfluorooctanoic acid,335-67-1,PFOA|Perfluorooctanoic acid,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,SNGREZUHAYWORS-UHFFFAOYSA-N,DTXSID8031865,1
+8,134.0,"Hexanedioic acid, 2,2,3,3,4,4,5,5-octafluoro-|Octafluoroadipic acid",336-08-3,"Hexanedioic acid, 2,2,3,3,4,4,5,5-octafluoro-|Octafluoroadipic acid",OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(O)=O,AXRSOGFYDSXLQX-UHFFFAOYSA-N,DTXSID4059833,1
+8,-70.0,"Cyclohexene, 1,2-dichlorooctafluoro-",336-19-6,"Cyclohexene, 1,2-dichlorooctafluoro-",FC1(F)C(Cl)=C(Cl)C(F)(F)C(F)(F)C1(F)F,BICOGOBTBGYGFA-UHFFFAOYSA-N,DTXSID30187297,1
+14,-43.0,Heptafluorobutanoic anhydride,336-59-4,Heptafluorobutanoic anhydride,O=C(OC(=O)C(F)(F)C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)F,UFFSXJKVKBQEHC-UHFFFAOYSA-N,DTXSID10861881,0
+21,-52.0,"1-Propanamine, 1,1,2,2,3,3,3-heptafluoro-N,N-bis(heptafluoropropyl)-|Perfluamine",338-83-0,"1-Propanamine, 1,1,2,2,3,3,3-heptafluoro-N,N-bis(heptafluoropropyl)-|Perfluamine",FC(F)(F)C(F)(F)C(F)(F)N(C(F)(F)C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)F,JAJLKEVKNDUJBG-UHFFFAOYSA-N,DTXSID9059834,1
+5,-31.0,Bromopentafluorobenzene,344-04-7,Bromopentafluorobenzene,FC1=C(Br)C(F)=C(F)C(F)=C1F,XEKTVXADUPBFOA-UHFFFAOYSA-N,DTXSID3047136,0
+3,186.5,"Ethyl 2-amino-4-(trifluoromethyl)-1,3-thiazole-5-carboxylate",344-72-9,"Ethyl 2-amino-4-(trifluoromethyl)-1,3-thiazole-5-carboxylate",CCOC(=O)C1SC(N)=NC=1C(F)(F)F,XJRPTMORGOIMMI-UHFFFAOYSA-N,DTXSID0051491,1
+2,103.5,"4,4'-Difluorobenzophenone",345-92-6,"4,4'-Difluorobenzophenone",O=C(C1C=CC(F)=CC=1)C1C=CC(F)=CC=1,LSQARZALBDFYQZ-UHFFFAOYSA-N,DTXSID30188062,1
+3,214.0,Polythiazide,346-18-9,Polythiazide,CN1C(CSCC(F)(F)F)NC2C=C(Cl)C(=CC=2S1(=O)=O)S(N)(=O)=O,CYLWJCABXYDINA-UHFFFAOYSA-N,DTXSID6025939,1
+1,-43.0,o-Chlorofluorobenzene,348-51-6,o-Chlorofluorobenzene,FC1C=CC=CC=1Cl,ZCJAYDKWZAWMPR-UHFFFAOYSA-N,DTXSID8059841,0
+1,-41.5,o-Fluoroiodobenzene,348-52-7,o-Fluoroiodobenzene,FC1C=CC=CC=1I,TYHUGKGZNOULKD-UHFFFAOYSA-N,DTXSID3059842,1
+1,-34.6,o-Fluoroaniline,348-54-9,o-Fluoroaniline,NC1C=CC=CC=1F,FTZQXOJYPFINKJ-UHFFFAOYSA-N,DTXSID8059843,1
+1,30.0,"Benzenesulfonyl chloride, 4-fluoro-",349-88-2,"Benzenesulfonyl chloride, 4-fluoro-",O=S(=O)(Cl)C1C=CC(F)=CC=1,BFXHJFKKRGVUMU-UHFFFAOYSA-N,DTXSID3059846,1
+1,21.0,1-Fluoro-4-nitrobenzene,350-46-9,1-Fluoro-4-nitrobenzene,[O-][N+](=O)C1C=CC(F)=CC=1,WFQDTOYDVUWQMS-UHFFFAOYSA-N,DTXSID9022025,1
+1,-35.0,Benzyl fluoride,350-50-5,Benzyl fluoride,FCC1C=CC=CC=1,MBXXQYJBFRRFCK-UHFFFAOYSA-N,DTXSID8059847,1
+1,157.5,,NOCAS_870508,,OC(=O)C(F)=CC1C=CC=CC=1,QONCEXMULRJPPY-UHFFFAOYSA-N,DTXSID00870508,0
+1,83.0,N-(3-Fluorophenyl)acetamide,351-28-0,N-(3-Fluorophenyl)acetamide,CC(=O)NC1C=CC=C(F)C=1,AQLLDCFUQXGLHM-UHFFFAOYSA-N,DTXSID00188594,1
+3,104.5,"Acetamide, N-(3-(trifluoromethyl)phenyl)- (9CI)",351-36-0,"Acetamide, N-(3-(trifluoromethyl)phenyl)- (9CI)",CC(=O)NC1C=C(C=CC=1)C(F)(F)F,HNIPNANLYHXYDE-UHFFFAOYSA-N,DTXSID60188595,1
+1,154.0,4-Fluoroacetanilide,351-83-7,4-Fluoroacetanilide,CC(=O)NC1C=CC(F)=CC=1,JHEFOJNPLXSWNZ-UHFFFAOYSA-N,DTXSID40188598,0
+1,-56.0,p-Fluorotoluene,352-32-9,p-Fluorotoluene,CC1=CC=C(F)C=C1,WRWPPGUCZBJXKX-UHFFFAOYSA-N,DTXSID7059852,1
+1,-26.8,"Benzene, 1-chloro-4-fluoro-",352-33-0,"Benzene, 1-chloro-4-fluoro-",FC1=CC=C(Cl)C=C1,RJCGZNCCVKIBHO-UHFFFAOYSA-N,DTXSID2059853,1
+1,-27.0,p-Fluoroiodobenzene,352-34-1,p-Fluoroiodobenzene,FC1=CC=C(I)C=C1,KGNQDBQYEBMPFZ-UHFFFAOYSA-N,DTXSID7059854,1
+1,-87.0,m-Fluorotoluene,352-70-5,m-Fluorotoluene,CC1=CC(F)=CC=C1,BTQZKHUEUDPRST-UHFFFAOYSA-N,DTXSID2059855,0
+1,35.0,8-Fluorooctanoic acid,353-25-3,8-Fluorooctanoic acid,OC(=O)CCCCCCCF,SAEPUDOYZJDXEX-UHFFFAOYSA-N,DTXSID70188804,1
+1,-143.2,HFC-161,353-36-6,HFC-161,CCF,UHCBBWUQDAVSMS-UHFFFAOYSA-N,DTXSID2059857,1
+2,-111.2,Carbonic difluoride,353-50-4,Carbonic difluoride,O=C(F)F,IYRWEQXVUNLMAY-UHFFFAOYSA-N,DTXSID7059858,0
+1,-74.05,"Methane, tribromofluoro-",353-54-8,"Methane, tribromofluoro-",FC(Br)(Br)Br,IHZAEIHJPNTART-UHFFFAOYSA-N,DTXSID2059859,1
+1,-106.0,Dichlorobromofluoromethane,353-58-2,Dichlorobromofluoromethane,FC(Cl)(Cl)Br,ARBYBCHKMDUXNE-UHFFFAOYSA-N,DTXSID2074291,1
+2,-160.0,"Methane, bromochlorodifluoro-",353-59-3,"Methane, bromochlorodifluoro-",FC(F)(Cl)Br,MEXUFEQDCXZEON-UHFFFAOYSA-N,DTXSID0027147,1
+1,-110.0,,NOCAS_870509,,N#CC(F)(Cl)Cl,IUHXUTRMGQCBPC-UHFFFAOYSA-N,DTXSID60870509,0
+1,-95.4,"1,1,1,2-tetrachloro-2-fluoroethane",354-11-0,"1,1,1,2-tetrachloro-2-fluoroethane",FC(Cl)C(Cl)(Cl)Cl,SRCNPEKLEHSVCL-UHFFFAOYSA-N,DTXSID6042020,1
+1,-82.6,HCFC-121,354-14-3,HCFC-121,FC(Cl)(Cl)C(Cl)Cl,LUBCGHUOCJOIJA-UHFFFAOYSA-N,DTXSID6059863,1
+3,-78.0,"1,2-dichloro-1,1,2-trifluoroethane",354-23-4,"1,2-dichloro-1,1,2-trifluoroethane",FC(Cl)C(F)(F)Cl,YMRMDGSNYHCUCL-UHFFFAOYSA-N,DTXSID1042021,1
+4,-117.0,"1-chloro-1,1,2,2-tetrafluoroethane",354-25-6,"1-chloro-1,1,2,2-tetrafluoroethane",FC(F)C(F)(F)Cl,JQZFYIGAYWLRCC-UHFFFAOYSA-N,DTXSID1042023,0
+3,48.666666666666664,Trifluoroacetyl chloride,354-32-5,Trifluoroacetyl chloride,O=C(Cl)C(F)(F)F,PNQBEPDZQUOCNY-UHFFFAOYSA-N,DTXSID1029176,1
+5,-102.99999999999999,Pentafluoroethane,354-33-6,Pentafluoroethane,FC(F)C(F)(F)F,GTLACDSXYULKMZ-UHFFFAOYSA-N,DTXSID1024251,1
+3,72.5,"Acetamide, 2,2,2-trifluoro-",354-38-1,"Acetamide, 2,2,2-trifluoro-",NC(=O)C(F)(F)F,NRKYWOKHZRQRJR-UHFFFAOYSA-N,DTXSID1059868,1
+1,100.9,CFC-111,354-56-3,CFC-111,FC(Cl)(Cl)C(Cl)(Cl)Cl,KQKBWZDTYSQPMD-UHFFFAOYSA-N,DTXSID6059869,1
+3,14.133333333333331,"1,1,1-Trichloro-2,2,2-trifluoroethane",354-58-5,"1,1,1-Trichloro-2,2,2-trifluoroethane",FC(F)(F)C(Cl)(Cl)Cl,BOSAWIQFTJIYIS-UHFFFAOYSA-N,DTXSID5027148,1
+14,-44.7,"Cyclohexane, 1,1,2,2,3,3,4,4,5,5,6-undecafluoro-6-(trifluoromethyl)-|Perfluoromethylcyclohexane",355-02-2,"Cyclohexane, 1,1,2,2,3,3,4,4,5,5,6-undecafluoro-6-(trifluoromethyl)-|Perfluoromethylcyclohexane",FC(F)(F)C1(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C1(F)F,QIROQPWSJUXOJC-UHFFFAOYSA-N,DTXSID5059874,1
+14,-119.0,Perfluoroisohexane,355-04-4,Perfluoroisohexane,FC(C(F)(F)C(F)(F)C(F)(F)F)(C(F)(F)F)C(F)(F)F,ROVMKEZVKFJNBD-UHFFFAOYSA-N,DTXSID40188992,0
+8,-68.0,"2,3-Dichlorooctafluorobutane",355-20-4,"2,3-Dichlorooctafluorobutane",FC(F)(F)C(F)(Cl)C(F)(Cl)C(F)(F)F,LXANZHXWGZWFAC-UHFFFAOYSA-N,DTXSID90870512,1
+10,-128.13333333333333,Perfluorobutane,355-25-9,Perfluorobutane,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,KAVGMUDTWQVPDF-UHFFFAOYSA-N,DTXSID5059876,1
+14,-86.94999999999999,Perflexane,355-42-0,Perflexane,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,ZJIJAJXFLBMLCK-UHFFFAOYSA-N,DTXSID7046548,1
+13,-46.0,Perfluorohexyl iodide,355-43-1,Perfluorohexyl iodide,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)I,BULLJMKUVKYZDJ-UHFFFAOYSA-N,DTXSID7047566,0
+2,309.0,Fluocinonide,356-12-7,Fluocinonide,CC1(C)OC2(C(CC3C4CC(F)C5=CC(=O)C=CC5(C)C4(F)C(O)CC23C)O1)C(=O)COC(C)=O,WJOHZNCJWYWUJD-UHFFFAOYSA-N,DTXSID8045307,1
+4,-41.5,,NOCAS_870513,,[O-][N+](=O)C(F)(F)C(F)(F)[N+]([O-])=O,NELYAMNMZQGYAJ-UHFFFAOYSA-N,DTXSID50870513,1
+6,-24.2,,356-18-3,,FC1(F)C(F)(Cl)C(F)(Cl)C1(F)F,LMHAGAHDHRQIMB-UHFFFAOYSA-N,DTXSID10870514,1
+7,-86.0,Methyl heptafluorobutyrate,356-24-1,Methyl heptafluorobutyrate,COC(=O)C(F)(F)C(F)(F)C(F)(F)F,MRPUVAKBXDBGJQ-UHFFFAOYSA-N,DTXSID4059881,0
+2,-78.7,"Silane, diethyldifluoro-",358-06-5,"Silane, diethyldifluoro-",CC[Si](F)(F)CC,OJBGGLLCYJYHPG-UHFFFAOYSA-N,DTXSID60189325,1
+2,-75.0,"Ethane, 2-bromo-1,1-difluoro-",359-07-9,"Ethane, 2-bromo-1,1-difluoro-",FC(F)CBr,JVYROUWXXSWCMI-UHFFFAOYSA-N,DTXSID2074403,1
+2,-138.5,"Ethene, 2-chloro-1,1-difluoro-",359-10-4,"Ethene, 2-chloro-1,1-difluoro-",FC(F)=CCl,HTHNTJCVPNKCPZ-UHFFFAOYSA-N,DTXSID3073898,1
+2,-28.2,Difluoroethanol,359-13-7,Difluoroethanol,OCC(F)F,VOGSDFLJZPNWHY-UHFFFAOYSA-N,DTXSID90189459,1
+1,-108.9,Trichlorofluoroethylene,359-29-5,Trichlorofluoroethylene,FC(Cl)=C(Cl)Cl,LFMIQNJMJJKICW-UHFFFAOYSA-N,DTXSID60189461,0
+4,-89.0,"Poly(tetrafluoroethylene)|Ethane, 1,1,2,2-tetrafluoro-",9002-84-0|359-35-3,"Poly(tetrafluoroethylene)|Ethane, 1,1,2,2-tetrafluoro-",FC(F)C(F)F,WXGNWUVNYMJENI-UHFFFAOYSA-N,DTXSID7047724|DTXSID60883371,1
+15,-110.0,Perfluorotriethylamine,359-70-6,Perfluorotriethylamine,FC(F)(F)C(F)(F)N(C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)F,CBEFDCMSEZEGCX-UHFFFAOYSA-N,DTXSID40189464,1
+8,-129.0,"2-Butene, 1,1,1,2,3,4,4,4-octafluoro-|Perfluorobut-2-ene",360-89-4,"2-Butene, 1,1,1,2,3,4,4,4-octafluoro-|Perfluorobut-2-ene",FC(F)(F)C(F)=C(F)C(F)(F)F,WSJULBMCKQTTIG-UHFFFAOYSA-N,DTXSID3059890,0
+5,-47.3,Pentafluorobenzene,363-72-4,Pentafluorobenzene,FC1=CC(F)=C(F)C(F)=C1F,WACNXHCZHTVBJM-UHFFFAOYSA-N,DTXSID8059893,0
+3,35.0,"2,4,6-Trifluoroaniline",363-81-5,"2,4,6-Trifluoroaniline",NC1C(F)=CC(F)=CC=1F,BJSVKBGQDHUBHZ-UHFFFAOYSA-N,DTXSID80189842,1
+2,-11.7,"2,5-Difluoronitrobenzene",364-74-9,"2,5-Difluoronitrobenzene",[O-][N+](=O)C1C=C(F)C=CC=1F,XNJAYQHWXYJBBD-UHFFFAOYSA-N,DTXSID60189921,1
+1,97.5,4-Fluoro-3-nitroaniline,364-76-1,4-Fluoro-3-nitroaniline,NC1=CC(=C(F)C=C1)[N+]([O-])=O,LLIOADBCFIXIEU-UHFFFAOYSA-N,DTXSID5052042,0
+2,-34.0,"Benzene, 1,2-difluoro-",367-11-3,"Benzene, 1,2-difluoro-",FC1C=CC=CC=1F,GOYDNIKZWGIXJT-UHFFFAOYSA-N,DTXSID2075390,1
+1,16.1,2-Fluorophenol,367-12-4,2-Fluorophenol,OC1C=CC=CC=1F,HFHFGHLXUCOHLN-UHFFFAOYSA-N,DTXSID0047745,1
+1,45.5,3-Chloro-4-fluoroaniline,367-21-5,3-Chloro-4-fluoroaniline,NC1C=C(Cl)C(F)=CC=1,YSEMCVGMNUUNRK-UHFFFAOYSA-N,DTXSID0038754,1
+2,-7.5,"2,4-Difluoroaniline",367-25-9,"2,4-Difluoroaniline",NC1=CC=C(F)C=C1F,CEPCPXLLFXPZGW-UHFFFAOYSA-N,DTXSID6025064,0
+3,-18.0,"Silane, phenyltrifluoro-",368-47-8,"Silane, phenyltrifluoro-",F[Si](F)(F)C1C=CC=CC=1,KGWNTHHPMKEAIK-UHFFFAOYSA-N,DTXSID90190267,1
+9,-24.8,"2,4,6-Tris(trifluoromethyl)-sym-triazine",368-66-1,"2,4,6-Tris(trifluoromethyl)-sym-triazine",FC(F)(F)C1N=C(N=C(N=1)C(F)(F)F)C(F)(F)F,LSGBKABSSSIRJF-UHFFFAOYSA-N,DTXSID20190270,0
+3,14.5,"alpha,alpha,alpha-Trifluoro-m-tolunitrile",368-77-4,"alpha,alpha,alpha-Trifluoro-m-tolunitrile",N#CC1C=C(C=CC=1)C(F)(F)F,OGOBINRVCUWLGN-UHFFFAOYSA-N,DTXSID4022026,1
+2,42.0,"Arsine, difluorophenyl-",368-97-8,"Arsine, difluorophenyl-",F[As](F)C1C=CC=CC=1,VFMMEYOORMCMRV-UHFFFAOYSA-N,DTXSID00190278,1
+2,-36.2,,NOCAS_870519,,FB(F)C1C=CC=CC=1,WATLWUFSKRFBOD-UHFFFAOYSA-N,DTXSID10870519,1
+3,214.5,Cloflucarban,369-77-7,Cloflucarban,O=C(NC1=CC(=C(Cl)C=C1)C(F)(F)F)NC1C=CC(Cl)=CC=1,ZFSXZJXLKAJIGS-UHFFFAOYSA-N,DTXSID0048684,0
+1,-0.8,4-Fluoroaniline,371-40-4,4-Fluoroaniline,NC1=CC=C(F)C=C1,KRZCOLNOCZKSDF-UHFFFAOYSA-N,DTXSID9022027,1
+1,48.0,4-Fluorophenol,371-41-5,4-Fluorophenol,OC1=CC=C(F)C=C1,RHMPLDJJXGPMEX-UHFFFAOYSA-N,DTXSID0052047,1
+1,-26.4,2-Fluoroethanol,371-62-0,2-Fluoroethanol,OCCF,GGDYAKVUZMZKRV-UHFFFAOYSA-N,DTXSID0059902,0
+1,65.0,Mipafox,371-86-8,Mipafox,CC(C)NP(=O)(F)NC(C)C,UOSHUBFBCPGQAY-UHFFFAOYSA-N,DTXSID5042160,1
+2,-69.0,"1,3-Difluorobenzene",372-18-9,"1,3-Difluorobenzene",FC1=CC(F)=CC=C1,UEMGWPRHOOEKTA-UHFFFAOYSA-N,DTXSID50190682,1
+1,-5.0,3-Fluoroaniline,372-19-0,3-Fluoroaniline,NC1=CC(F)=CC=C1,QZVQQUVWFIZUBQ-UHFFFAOYSA-N,DTXSID10190683,0
+1,13.7,3-Fluorophenol,372-20-3,3-Fluorophenol,OC1=CC(F)=CC=C1,SJTBRFHBXDZMPS-UHFFFAOYSA-N,DTXSID70190684,1
+3,-5.5,"1,3,5-Trifluorobenzene",372-38-3,"1,3,5-Trifluorobenzene",FC1C=C(F)C=C(F)C=1,JXUKFFRPLNTYIV-UHFFFAOYSA-N,DTXSID90190686,1
+1,13.0,"Cyclohexane, fluoro-",372-46-3,"Cyclohexane, fluoro-",FC1CCCCC1,GOBGVVAHHOUMDK-UHFFFAOYSA-N,DTXSID5059907,1
+1,-103.0,"Hexane, 1-fluoro-",373-14-8,"Hexane, 1-fluoro-",CCCCCCF,OFERIJCSHDJMSA-UHFFFAOYSA-N,DTXSID4059910,1
+8,-87.0,"Sulfur, pentafluoro(trifluoromethyl)-",373-80-8,"Sulfur, pentafluoro(trifluoromethyl)-",FC(F)(F)S(F)(F)(F)(F)F,QIYZKVMAFMDRTP-UHFFFAOYSA-N,DTXSID60190759,0
+3,195.0,"Ethanamine, 2,2,2-trifluoro-, hydrochloride",373-88-6,"Ethanamine, 2,2,2-trifluoro-, hydrochloride",NCC(F)(F)F,KIPSRYDSZQRPEA-UHFFFAOYSA-N,DTXSID9059911,1
+4,-56.6,"Ethane, 1,1-dichloro-1,2,2,2-tetrafluoro-|1,1-Dichlorotetrafluoroethane",374-07-2,"Ethane, 1,1-dichloro-1,2,2,2-tetrafluoro-|1,1-Dichlorotetrafluoroethane",FC(F)(F)C(F)(Cl)Cl,BAMUEXIPKSRTBS-UHFFFAOYSA-N,DTXSID9027150,1
+7,-17.89,Heptafluorobutyric acid|Perfluorobutanoic acid,375-22-4,Heptafluorobutyric acid|Perfluorobutanoic acid,OC(=O)C(F)(F)C(F)(F)C(F)(F)F,YPJUNDFVDDCYIH-UHFFFAOYSA-N,DTXSID4059916,1
+6,83.5,"Butane, 2,2,3,3-tetrachlorohexafluoro-|Hexafluoro-2,2,3,3-tetrachlorobutane",375-34-8,"Butane, 2,2,3,3-tetrachlorohexafluoro-|Hexafluoro-2,2,3,3-tetrachlorobutane",FC(F)(F)C(Cl)(Cl)C(Cl)(Cl)C(F)(F)F,BZBLUUDREZEDDJ-UHFFFAOYSA-N,DTXSID70190947,0
+8,-9.0,"1,1,2,2,3,3,4,4-Octafluoro-1,4-diiodobutane",375-50-8,"1,1,2,2,3,3,4,4-Octafluoro-1,4-diiodobutane",FC(F)(I)C(F)(F)C(F)(F)C(F)(F)I,JILAKKYYZPDQBE-UHFFFAOYSA-N,DTXSID30190948,1
+20,-16.0,Perfluorononane,375-96-2,Perfluorononane,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,UVWPNDVAQBNQBG-UHFFFAOYSA-N,DTXSID60334479,1
+16,56.0,"1-Nonanol, 2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9-hexadecafluoro-|1H,1H,9H-Hexadecafluoro-1-nonanol",376-18-1,"1-Nonanol, 2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9-hexadecafluoro-|1H,1H,9H-Hexadecafluoro-1-nonanol",OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)F,MSXVQELLSMPBFD-UHFFFAOYSA-N,DTXSID3059923,1
+6,80.0,"Pentanedioic acid, hexafluoro-",376-73-8,"Pentanedioic acid, hexafluoro-",OC(=O)C(F)(F)C(F)(F)C(F)(F)C(O)=O,CCUWGJDGLACFQT-UHFFFAOYSA-N,DTXSID8059926,0
+6,79.5,"1,5-Pentanediol, 2,2,3,3,4,4-hexafluoro-|Hexafluoroamylene glycol",376-90-9,"1,5-Pentanediol, 2,2,3,3,4,4-hexafluoro-|Hexafluoroamylene glycol",OCC(F)(F)C(F)(F)C(F)(F)CO,IELVMUPSWDZWSD-UHFFFAOYSA-N,DTXSID3059927,1
+4,119.0,"Butanedioic acid, 2,2,3,3-tetrafluoro-|Tetrafluorosuccinic acid",377-38-8,"Butanedioic acid, 2,2,3,3-tetrafluoro-|Tetrafluorosuccinic acid",OC(=O)C(F)(F)C(F)(F)C(O)=O,YUDUFRYTKFGQCL-UHFFFAOYSA-N,DTXSID8059928,1
+2,-1.0,"Acetic acid, difluoro-",381-73-7,"Acetic acid, difluoro-",OC(=O)C(F)F,PBWZKZYHONABLN-UHFFFAOYSA-N,DTXSID2059932,1
+3,51.5,2-(Trifluoromethyl)acrylic acid,381-98-6,2-(Trifluoromethyl)acrylic acid,C=C(C(O)=O)C(F)(F)F,VLSRKCIBHNJFHA-UHFFFAOYSA-N,DTXSID70343138,0
+11,-80.0,"Morpholine, 2,2,3,3,5,5,6,6-octafluoro-4-(trifluoromethyl)-",382-28-5,"Morpholine, 2,2,3,3,5,5,6,6-octafluoro-4-(trifluoromethyl)-",FC(F)(F)N1C(F)(F)C(F)(F)OC(F)(F)C1(F)F,PQMAKJUXOOVROI-UHFFFAOYSA-N,DTXSID7059933,1
+1,217.0,Desoximetasone,382-67-2,Desoximetasone,CC1CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1C(=O)CO,VWVSBHGCDBMOOT-UHFFFAOYSA-N,DTXSID3045647,1
+1,-44.3,"Boranediamine, 1-fluoro-N,N,N',N'-tetramethyl-",383-90-4,"Boranediamine, 1-fluoro-N,N,N',N'-tetramethyl-",CN(C)B(F)N(C)C,CLSACQGNYHQMIT-UHFFFAOYSA-N,DTXSID50191674,1
+3,32.5,1-Nitro-2-(trifluoromethyl)benzene,384-22-5,1-Nitro-2-(trifluoromethyl)benzene,[O-][N+](=O)C1=CC=CC=C1C(F)(F)F,NDZJSUCUYPZXPR-UHFFFAOYSA-N,DTXSID4025793,0
+2,159.0,"2,6-Difluorobenzoic acid",385-00-2,"2,6-Difluorobenzoic acid",OC(=O)C1C(F)=CC=CC=1F,ONOTYLMNTZNAQZ-UHFFFAOYSA-N,DTXSID7075391,1
+5,-37.0,Pentafluoromethoxybenzene,389-40-2,Pentafluoromethoxybenzene,COC1C(F)=C(F)C(F)=C(F)C=1F,ZRQUIRABLIQJRI-UHFFFAOYSA-N,DTXSID2059938,1
+6,5.3,Hexafluorobenzene,392-56-3,Hexafluorobenzene,FC1C(F)=C(F)C(F)=C(F)C=1F,ZQBFAOFFOQMSGJ-UHFFFAOYSA-N,DTXSID5043924,1
+3,63.0,"Benzene, 2-chloro-1,5-dinitro-3-(trifluoromethyl)-",392-95-0,"Benzene, 2-chloro-1,5-dinitro-3-(trifluoromethyl)-",[O-][N+](=O)C1=CC(=C(Cl)C(=C1)C(F)(F)F)[N+]([O-])=O,RLXKADBMLQPLDV-UHFFFAOYSA-N,DTXSID9073177,1
+1,4.0,2-Fluorobenzoyl chloride,393-52-2,2-Fluorobenzoyl chloride,O=C(Cl)C1=CC=CC=C1F,RAAGZOYMEQDCTD-UHFFFAOYSA-N,DTXSID3025330,1
+3,57.0,"2-Chloro-1,3-dinitro-5-(trifluoromethyl)benzene",393-75-9,"2-Chloro-1,3-dinitro-5-(trifluoromethyl)benzene",[O-][N+](=O)C1=CC(=CC(=C1Cl)[N+]([O-])=O)C(F)(F)F,HFHAVERNVFNSHL-UHFFFAOYSA-N,DTXSID8024781,0
+2,94.5,"4,4'-Difluorodiphenyl",398-23-2,"4,4'-Difluorodiphenyl",FC1C=CC(=CC=1)C1C=CC(F)=CC=1,PZDAAZQDQJGXSW-UHFFFAOYSA-N,DTXSID20192870,1
+1,78.0,N-(2-Fluorophenyl)acetamide,399-31-5,N-(2-Fluorophenyl)acetamide,CC(=O)NC1=CC=CC=C1F,AUZPZBPZWHEIDY-UHFFFAOYSA-N,DTXSID40192938,0
+3,1.0,3-Bromobenzotrifluoride,401-78-5,3-Bromobenzotrifluoride,FC(F)(F)C1C=CC=C(Br)C=1,NNMBNYHMJRJUBC-UHFFFAOYSA-N,DTXSID1059947,1
+4,-81.5,"alpha,alpha,alpha,3-Tetrafluorotoluene",401-80-9,"alpha,alpha,alpha,3-Tetrafluorotoluene",FC1C=C(C=CC=1)C(F)(F)F,GBOWGKOVMBDPJF-UHFFFAOYSA-N,DTXSID20193140,1
+4,-41.7,4-Fluorobenzotrifluoride,402-44-8,4-Fluorobenzotrifluoride,FC1C=CC(=CC=1)C(F)(F)F,UNNNAIWPDLRVRN-UHFFFAOYSA-N,DTXSID5059951,1
+3,46.0,4-(Trifluoromethyl)phenol,402-45-9,4-(Trifluoromethyl)phenol,OC1=CC=C(C=C1)C(F)(F)F,BAYGVMXZJBFEMB-UHFFFAOYSA-N,DTXSID2075392,0
+3,39.0,"Benzene, 1-nitro-4-(trifluoromethyl)-",402-54-0,"Benzene, 1-nitro-4-(trifluoromethyl)-",[O-][N+](=O)C1C=CC(=CC=1)C(F)(F)F,XKYLCLMYQDFGKO-UHFFFAOYSA-N,DTXSID0075281,1
+1,41.0,1-Fluoro-3-nitrobenzene,402-67-5,1-Fluoro-3-nitrobenzene,[O-][N+](=O)C1C=CC=C(F)C=1,WMASLRCNNKMRFP-UHFFFAOYSA-N,DTXSID20193201,1
+1,121.0,2-Fluoro-4-nitrophenol,403-19-0,2-Fluoro-4-nitrophenol,[O-][N+](=O)C1C=CC(O)=C(F)C=1,ORPHLVJBJOCHBR-UHFFFAOYSA-N,DTXSID7075393,1
+1,9.0,"Benzoyl chloride, 4-fluoro-",403-43-0,"Benzoyl chloride, 4-fluoro-",O=C(Cl)C1C=CC(F)=CC=1,CZKLEJHVLCMVQR-UHFFFAOYSA-N,DTXSID5059953,1
+1,-16.0,"Benzonitrile, 3-fluoro-",403-54-3,"Benzonitrile, 3-fluoro-",N#CC1C=C(F)C=CC=1,JZTPKAROPNTQQV-UHFFFAOYSA-N,DTXSID0059954,1
+1,86.0,"Benzeneacetic acid, 4-fluoro-",405-50-5,"Benzeneacetic acid, 4-fluoro-",OC(=O)CC1C=CC(F)=CC=1,MGKPFALCNDRSQD-UHFFFAOYSA-N,DTXSID0059956,1
+1,104.25,4-Fluorophenoxyacetic acid,405-79-8,4-Fluorophenoxyacetic acid,OC(=O)COC1C=CC(F)=CC=1,ZBIULCVFFJJYTN-UHFFFAOYSA-N,DTXSID30193510,1
+1,-34.5,4-Fluorostyrene,405-99-2,4-Fluorostyrene,C=CC1C=CC(F)=CC=1,JWVTWJNGILGLAT-UHFFFAOYSA-N,DTXSID50193512,1
+6,-65.0,Trifluoroacetic anhydride,407-25-0,Trifluoroacetic anhydride,O=C(OC(=O)C(F)(F)F)C(F)(F)F,QAEDZJGFFMLHHQ-UHFFFAOYSA-N,DTXSID90861920,0
+2,-29.7,"Arsine, difluoromethyl",420-24-6,"Arsine, difluoromethyl",C[As](F)F,ZXGHMKKZOQXXKB-UHFFFAOYSA-N,DTXSID10194808,0
+2,-104.8,"2,2-Difluoropropane",420-45-1,"2,2-Difluoropropane",CC(C)(F)F,YZXSQDNPKVBDOG-UHFFFAOYSA-N,DTXSID60870529,1
+3,-111.19999999999999,"1,1,1-trifluoroethane|1,1,1-Trifluoroethane",420-46-2,"1,1,1-trifluoroethane|1,1,1-Trifluoroethane",CC(F)(F)F,UJPMYEOUBPIPHQ-UHFFFAOYSA-N,DTXSID9042047,1
+1,-107.0,PUBCHEM_23001916,420-48-4,PUBCHEM_23001916,FC(Cl)(Cl)I,GOKDNAMGHVQFQQ-UHFFFAOYSA-N,DTXSID00629513,1
+1,-91.7,,420-97-3,,CC(F)(Cl)CCl,OTKOPXLUNRNYCD-UHFFFAOYSA-N,DTXSID70870530,0
+2,-56.2,"Propane, 1-chloro-2,2-difluoro-",420-99-5,"Propane, 1-chloro-2,2-difluoro-",CC(F)(F)CCl,OOXYGJSMTMPTFW-UHFFFAOYSA-N,DTXSID40194811,1
+2,-76.0,"2-Bromo-1-chloro-1,1-difluoroethane",421-01-2,"2-Bromo-1-chloro-1,1-difluoroethane",FC(F)(Cl)CBr,KORUNPLQGRLDSJ-UHFFFAOYSA-N,DTXSID6074255,1
+3,-93.9,"Bromotrifluoroethane|2-Bromo-1,1,1-trifluoroethane",421-06-7,"Bromotrifluoroethane|2-Bromo-1,1,1-trifluoroethane",FC(F)(F)CBr,TZNJHEHAYZJBHR-UHFFFAOYSA-N,DTXSID2074324,1
+1,-95.0,"Fluorosulfuric acid, methyl ester",421-20-5,"Fluorosulfuric acid, methyl ester",COS(=O)(=O)F,MBXNQZHITVCSLJ-UHFFFAOYSA-N,DTXSID8073180,0
+5,-94.0,"3,3-dichloro-1,1,1,2,2-pentafluoropropane|3,3-Dichloro-1,1,1,2,2-pentafluoropropane",422-56-0,"3,3-dichloro-1,1,1,2,2-pentafluoropropane|3,3-Dichloro-1,1,1,2,2-pentafluoropropane",FC(F)(F)C(F)(F)C(Cl)Cl,COAUHYBSXMIJDK-UHFFFAOYSA-N,DTXSID1042027,1
+9,-68.0,Nonafluoro-1-iodobutane,423-39-2,Nonafluoro-1-iodobutane,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)I,PGRFXXCKHGIFSV-UHFFFAOYSA-N,DTXSID0047583,1
+21,65.83333333333333,"Decane, 1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10-heneicosafluoro-10-iodo-|Perfluorodecyl iodide",423-62-1,"Decane, 1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10-heneicosafluoro-10-iodo-|Perfluorodecyl iodide",FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)I,UDWBMXSQHOHKOI-UHFFFAOYSA-N,DTXSID8059974,1
+26,-90.0,"1,1,1,2,2,3,3,4,4,5,5,6,6-tridecafluoro-6-[(tridecafluorohexyl)oxy]hexane",424-20-4,"1,1,1,2,2,3,3,4,4,5,5,6,6-tridecafluoro-6-[(tridecafluorohexyl)oxy]hexane",FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)OC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,SZSAPIBCGOJGHD-UHFFFAOYSA-N,DTXSID10291866,0
+1,297.0,Fluorometholone,426-13-1,Fluorometholone,CC(=O)C1(O)CCC2C3CC(C)C4=CC(=O)C=CC4(C)C3(F)C(O)CC12C,FAOZLTXFLGPHNG-UHFFFAOYSA-N,DTXSID7047435,1
+5,75.5,Ethyl perfluoropropionate,426-65-3,Ethyl perfluoropropionate,CCOC(=O)C(F)(F)C(F)(F)F,DBOFMRQAMAZKQY-UHFFFAOYSA-N,DTXSID2059980,1
+1,-60.0,,430-57-9,,FC(Cl)CCl,NDKGUMMLYBINOC-UHFFFAOYSA-N,DTXSID50861926,1
+3,-84.0,HFC-143,430-66-0,HFC-143,FCC(F)F,WGZYQOSEVSXDNI-UHFFFAOYSA-N,DTXSID8073182,0
+3,-109.2,431-27-6,431-27-6,431-27-6,FC(F)(F)C(Cl)=CCl,ZHJBJVPTRJNNIK-UHFFFAOYSA-N,DTXSID70334561,1
+4,-137.0,431-53-8,431-53-8,431-53-8,FC(Cl)=C(Cl)C(F)(F)F,BJDGSGIFQVXSGD-UHFFFAOYSA-N,DTXSID90334563,1
+6,-119.6,HCFC-226da,431-87-8,HCFC-226da,FC(F)(F)C(Cl)C(F)(F)F,BKWAVXQSZLEURV-UHFFFAOYSA-N,DTXSID4075033,1
+7,-127.82499999999999,"1,1,1,2,3,3,3-heptafluoropropane|2H-Perfluoropropane",431-89-0,"1,1,1,2,3,3,3-heptafluoropropane|2H-Perfluoropropane",FC(C(F)(F)F)C(F)(F)F,YFMFNYKEUDLDTL-UHFFFAOYSA-N,DTXSID4042048,1
+3,111.0,,433-97-6,,OC(=O)C1=CC=CC=C1C(F)(F)F,FBRJYBGLCHWYOE-UHFFFAOYSA-N,DTXSID90870537,1
+3,-40.0,"Ethanone, 2,2,2-trifluoro-1-phenyl-",434-45-7,"Ethanone, 2,2,2-trifluoro-1-phenyl-",O=C(C1C=CC=CC=1)C(F)(F)F,KZJRKRQSDZGHEC-UHFFFAOYSA-N,DTXSID6059992,0
+8,-65.6,Octafluorotoluene,434-64-0,Octafluorotoluene,FC1=C(C(F)=C(F)C(F)=C1F)C(F)(F)F,USPWUOFNOTUBAD-UHFFFAOYSA-N,DTXSID1059993,1
+1,160.0,2-Chloro-6-fluorobenzoic acid,434-75-3,2-Chloro-6-fluorobenzoic acid,OC(=O)C1=C(F)C=CC=C1Cl,XNTIGDVFBDJLTQ-UHFFFAOYSA-N,DTXSID20195841,1
+10,67.5,Decafluorobiphenyl,434-90-2,Decafluorobiphenyl,FC1C(C2=C(F)C(F)=C(F)C(F)=C2F)=C(F)C(F)=C(F)C=1F,ONUFSRWQCKNVSL-UHFFFAOYSA-N,DTXSID7075341,1
+3,240.0,Fluoperazine dihydrochloride,440-17-5,Fluoperazine dihydrochloride,CN1CCN(CCCN2C3C=CC=CC=3SC3C=CC(=CC2=3)C(F)(F)F)CC1,ZEWQUBUPAILYHI-UHFFFAOYSA-N,DTXSID1045085,1
+5,37.5,"2,3,4,5,6-Pentafluorobenzyl alcohol",440-60-8,"2,3,4,5,6-Pentafluorobenzyl alcohol",OCC1C(F)=C(F)C(F)=C(F)C=1F,PGJYYCIOYBZTPU-UHFFFAOYSA-N,DTXSID00196013,1
+3,45.5,2-(Trifluoromethyl)phenol,444-30-4,2-(Trifluoromethyl)phenol,OC1=CC=CC=C1C(F)(F)F,ZOQOPXVJANRGJZ-UHFFFAOYSA-N,DTXSID0074849,0
+1,118.0,"Benzamide, 2-fluoro-",445-28-3,"Benzamide, 2-fluoro-",NC(=O)C1C=CC=CC=1F,KGGHWIKBOIQEAJ-UHFFFAOYSA-N,DTXSID4075407,1
+1,126.5,"Benzoic acid, 2-fluoro-",445-29-4,"Benzoic acid, 2-fluoro-",OC(=O)C1=CC=CC=C1F,NSTREUWFTAOOKS-UHFFFAOYSA-N,DTXSID1060001,1
+1,27.0,4-Fluoro-2-nitrotoluene,446-10-6,4-Fluoro-2-nitrotoluene,CC1C=CC(F)=CC=1[N+]([O-])=O,SKWTUNAAJNDEIK-UHFFFAOYSA-N,DTXSID80196233,1
+3,100.0,"2,4,5-Trifluorobenzoic acid",446-17-3,"2,4,5-Trifluorobenzoic acid",OC(=O)C1=CC(F)=C(F)C=C1F,AKAMNXFLKYKFOJ-UHFFFAOYSA-N,DTXSID20334571,0
+1,53.2,3-Fluoro-4-nitrotoluene,446-34-4,3-Fluoro-4-nitrotoluene,CC1C=CC(=C(F)C=1)[N+]([O-])=O,WZMOWQCNPFDWPA-UHFFFAOYSA-N,DTXSID6060002,1
+2,9.8,"2,4-Difluoronitrobenzene",446-35-5,"2,4-Difluoronitrobenzene",[O-][N+](=O)C1=CC=C(F)C=C1F,RJXOVESYJFXCGI-UHFFFAOYSA-N,DTXSID0032869,1
+1,36.0,5-Fluoro-2-nitrophenol,446-36-6,5-Fluoro-2-nitrophenol,[O-][N+](=O)C1C=CC(F)=CC=1O,QQURWFRNETXFTN-UHFFFAOYSA-N,DTXSID40196239,1
+1,-44.5,2-Fluorobenzaldehyde,446-52-6,2-Fluorobenzaldehyde,O=CC1C=CC=CC=1F,ZWDVQMVZZYIAHO-UHFFFAOYSA-N,DTXSID8022030,0
+3,18.0,"alpha,alpha,alpha-Trifluoro-o-tolunitrile",447-60-9,"alpha,alpha,alpha-Trifluoro-o-tolunitrile",N#CC1C=CC=CC=1C(F)(F)F,SOZGHDCEWOLLHV-UHFFFAOYSA-N,DTXSID3022031,1
+1,29.0,"Acetophenone, 2-fluoro-",450-95-3,"Acetophenone, 2-fluoro-",O=C(CF)C1C=CC=CC=1,YOMBUJAFGMOIGS-UHFFFAOYSA-N,DTXSID90196360,1
+1,26.0,"Benzoic acid, 4-fluoro-, ethyl ester",451-46-7,"Benzoic acid, 4-fluoro-, ethyl ester",CCOC(=O)C1C=CC(F)=CC=1,UMPRJGKLMUDRHL-UHFFFAOYSA-N,DTXSID6060006,1
+1,179.0,"2-Propenoic acid, 3-(2-fluorophenyl)-",451-69-4,"2-Propenoic acid, 3-(2-fluorophenyl)-",OC(=O)C=CC1=CC=CC=C1F,IOUDZAFBPDDAMK-UHFFFAOYSA-N,DTXSID9075408,1
+1,-16.7,o-Fluorophenatole,451-80-9,o-Fluorophenatole,CCOC1C=CC=CC=1F,SQSJADMOVKSAQY-UHFFFAOYSA-N,DTXSID7075345,1
+1,63.0,"Benzeneacetic acid, 2-fluoro-",451-82-1,"Benzeneacetic acid, 2-fluoro-",OC(=O)CC1C=CC=CC=1F,RPTRFSADOICSSK-UHFFFAOYSA-N,DTXSID1060007,0
+1,14.2,4-Fluoro-2-methylaniline,452-71-1,4-Fluoro-2-methylaniline,CC1=CC(F)=CC=C1N,KMHLGVTVACLEJE-UHFFFAOYSA-N,DTXSID6060008,1
+1,31.0,"Benzenamine, 3-fluoro-4-methyl- (9CI)",452-77-7,"Benzenamine, 3-fluoro-4-methyl- (9CI)",CC1C=CC(N)=CC=1F,MGRHBBRSAFPBIN-UHFFFAOYSA-N,DTXSID80196430,1
+1,-35.0,"Acetic acid, fluoro-, methyl ester",453-18-9,"Acetic acid, fluoro-, methyl ester",COC(=O)CF,RJBYSQHLLIHSLT-UHFFFAOYSA-N,DTXSID3073185,1
+3,105.5,3-(Trifluoromethyl)benzoic acid,454-92-2,3-(Trifluoromethyl)benzoic acid,OC(=O)C1=CC(=CC=C1)C(F)(F)F,FQXQBFUUVCDIRK-UHFFFAOYSA-N,DTXSID2041460,1
+3,38.0,4-(Trifluoromethyl)aniline,455-14-1,4-(Trifluoromethyl)aniline,NC1=CC=C(C=C1)C(F)(F)F,ODGIMMLDVSWADK-UHFFFAOYSA-N,DTXSID5060013,0
+1,41.5,"Benzenesulfonyl fluoride, 4-methyl-",455-16-3,"Benzenesulfonyl fluoride, 4-methyl-",CC1=CC=C(C=C1)S(=O)(=O)F,IZZYABADQVQHLC-UHFFFAOYSA-N,DTXSID0060014,1
+3,219.5,"Benzoic acid, 4-(trifluoromethyl)-",455-24-3,"Benzoic acid, 4-(trifluoromethyl)-",OC(=O)C1C=CC(=CC=1)C(F)(F)F,SWKPKONEIZGROQ-UHFFFAOYSA-N,DTXSID0060018,1
+1,-28.0,Benzoyl fluoride,455-32-3,Benzoyl fluoride,O=C(F)C1C=CC=CC=1,HPMLGNIUXVXALD-UHFFFAOYSA-N,DTXSID5060019,1
+1,124.0,"Benzoic acid, 3-fluoro-",455-38-9,"Benzoic acid, 3-fluoro-",OC(=O)C1C=CC=C(F)C=1,MXNBDFWNYRNIBH-UHFFFAOYSA-N,DTXSID4060020,0
+2,122.0,"Benzoic acid, 3,5-difluoro-",455-40-3,"Benzoic acid, 3,5-difluoro-",OC(=O)C1C=C(F)C=C(F)C=1,GONAVIHGXFBTOZ-UHFFFAOYSA-N,DTXSID80196536,1
+2,123.0,"3,4-Difluorobenzoic acid",455-86-7,"3,4-Difluorobenzoic acid",OC(=O)C1=CC(F)=C(F)C=C1,FPENCTDAQQQKNY-UHFFFAOYSA-N,DTXSID60196539,1
+1,185.0,"Benzoic acid, 4-fluoro-",456-22-4,"Benzoic acid, 4-fluoro-",OC(=O)C1C=CC(F)=CC=1,BBYDXOIZLAWGSL-UHFFFAOYSA-N,DTXSID9060023,1
+1,-35.0,3-Fluoroanisole,456-49-5,3-Fluoroanisole,COC1C=CC=C(F)C=1,MFJNOXOAIFNSBX-UHFFFAOYSA-N,DTXSID90196567,0
+3,-50.0,(Trifluoromethoxy)benzene,456-55-3,(Trifluoromethoxy)benzene,FC(F)(F)OC1C=CC=CC=1,GQHWSLKNULCZGI-UHFFFAOYSA-N,DTXSID4060028,1
+1,-27.5,"Benzene, 1-ethoxy-3-fluoro-",458-03-7,"Benzene, 1-ethoxy-3-fluoro-",CCOC1C=CC=C(F)C=1,UWWCZZMOTBWUAB-UHFFFAOYSA-N,DTXSID70196621,1
+1,83.5,,459-23-4,,ON=CC1C=CC(F)=CC=1,FSKSLWXDUJVTHE-UHFFFAOYSA-N,,0
+1,-8.5,4-Fluorophenetole,459-26-7,4-Fluorophenetole,CCOC1C=CC(F)=CC=1,PURLWQWDGIIYBG-UHFFFAOYSA-N,DTXSID90196643,1
+1,23.0,"Benzenemethanol, 4-fluoro-",459-56-3,"Benzenemethanol, 4-fluoro-",OCC1C=CC(F)=CC=1,GEZMEIHVFSWOCA-UHFFFAOYSA-N,DTXSID4075409,1
+1,-10.0,4-Fluorobenzaldehyde,459-57-4,4-Fluorobenzaldehyde,O=CC1C=CC(F)=CC=1,UOQXIWFBQSVDPP-UHFFFAOYSA-N,DTXSID0038756,1
+1,-45.0,p-Fluoroanisole,459-60-9,p-Fluoroanisole,COC1C=CC(F)=CC=1,VIPWUFMFHBIKQI-UHFFFAOYSA-N,DTXSID3060033,0
+1,-17.4,1-Bromo-4-fluorobenzene,460-00-4,1-Bromo-4-fluorobenzene,FC1=CC=C(Br)C=C1,AITNMTXHTIIIBB-UHFFFAOYSA-N,DTXSID4027153,1
+1,-159.0,1-Fluoropropane,460-13-9,1-Fluoropropane,CCCF,JRHNUZCXXOTJCA-UHFFFAOYSA-N,DTXSID00196679,1
+3,-106.5,"3-chloro-1,1,1-trifluoropropane",460-35-5,"3-chloro-1,1,1-trifluoropropane",FC(F)(F)CCCl,ZPIFKCVYZBVZIV-UHFFFAOYSA-N,DTXSID5042033,1
+5,-102.05,"1,1,1,3,3-Pentafluoropropane",460-73-1,"1,1,1,3,3-Pentafluoropropane",FC(F)CC(F)(F)F,MSSNHSVIGIHOJA-UHFFFAOYSA-N,DTXSID6052110,1
+1,-42.2,Fluorobenzene,462-06-6,Fluorobenzene,FC1C=CC=CC=1,PYLWMHQQBFSUBP-UHFFFAOYSA-N,DTXSID4025329,0
+1,36.0,"Undecanoic acid, 11-fluoro-",463-17-2,"Undecanoic acid, 11-fluoro-",OC(=O)CCCCCCCCCCF,DDQFXHFWYQQUSR-UHFFFAOYSA-N,DTXSID30196788,1
+1,1.0,"Nonane, 1-fluoro-",463-18-3,"Nonane, 1-fluoro-",CCCCCCCCCF,ITPAUTYYXIENLO-UHFFFAOYSA-N,DTXSID90196789,1
+2,44.5,"p,p'-Difluorodiphenyltrichloroethane",475-26-3,"p,p'-Difluorodiphenyltrichloroethane",FC1C=CC(=CC=1)C(C1C=CC(F)=CC=1)C(Cl)(Cl)Cl,CLSXNIPAOWPLFR-UHFFFAOYSA-N,DTXSID9042253,1
+1,-26.8,(Dichlorofluoromethyl)benzene,498-67-9,(Dichlorofluoromethyl)benzene,FC(Cl)(Cl)C1C=CC=CC=1,OMEURKZGLJYCGS-UHFFFAOYSA-N,DTXSID7060099,1
+17,24.849999999999998,"Octane, 1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8-heptadecafluoro-8-iodo-|Perfluorooctyl iodide",507-63-1,"Octane, 1,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8-heptadecafluoro-8-iodo-|Perfluorooctyl iodide",FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)I,KWXGJTSJUKTDQU-UHFFFAOYSA-N,DTXSID0060147,1
+4,184.0,Fluoranil,527-21-9,Fluoranil,O=C1C(F)=C(F)C(=O)C(F)=C1F,JKLYZOGJWVAIQS-UHFFFAOYSA-N,DTXSID20200661,1
+3,133.5,Flufenamic acid,530-78-9,Flufenamic acid,OC(=O)C1C=CC=CC=1NC1=CC(=CC=C1)C(F)(F)F,LPEPZBJOKDYZAD-UHFFFAOYSA-N,DTXSID7023063,1
+2,-13.0,"1,4-Difluorobenzene",540-36-3,"1,4-Difluorobenzene",FC1C=CC(F)=CC=1,QUGUFLJIAFISSW-UHFFFAOYSA-N,DTXSID1075432,1
+1,145.75,Droperidol,548-73-2,Droperidol,O=C1NC2=CC=CC=C2N1C1CCN(CC=1)CCCC(=O)C1C=CC(F)=CC=1,RMEDXOLNCUSCGS-UHFFFAOYSA-N,DTXSID6022973,1
+4,-42.0,,551-62-2,,FC1=CC=C(F)C(F)=C1F,SOZFIIXUNAKEJP-UHFFFAOYSA-N,DTXSID60870605,1
+1,-84.0,Acetyl fluoride,557-99-3,Acetyl fluoride,CC(=O)F,JUCMRTZQCZRJDC-UHFFFAOYSA-N,DTXSID3060326,1
+1,-120.0,"Pentane, 1-fluoro-",592-50-7,"Pentane, 1-fluoro-",CCCCCF,OEPRBXUJOQLYID-UHFFFAOYSA-N,DTXSID7060463,1
+1,-128.3,HFC-41,593-53-3,HFC-41,CF,NBVXSUQYWXRMNV-UHFFFAOYSA-N,DTXSID6060474,0
+1,-133.0,Chlorofluoromethane,593-70-4,Chlorofluoromethane,FCCl,XWCDCDSDNJVCLO-UHFFFAOYSA-N,DTXSID6020305,1
+1,-115.0,,NOCAS_870651,,FC(Cl)Br,YNKZSBSRKWVMEZ-UHFFFAOYSA-N,DTXSID70870651,0
+2,-130.5,"Ethene, 1,2-dichloro-1,2-difluoro-",598-88-9,"Ethene, 1,2-dichloro-1,2-difluoro-",FC(Cl)=C(F)Cl,UPVJEODAZWTJKZ-UHFFFAOYSA-N,DTXSID9073206,1
+5,101.0,"Benzoic acid, pentafluoro-",602-94-8,"Benzoic acid, pentafluoro-",OC(=O)C1C(F)=C(F)C(F)=C(F)C=1F,YZERDTREOUSUHF-UHFFFAOYSA-N,DTXSID4060527,1
+11,-50.0,"Pentane, 1,1,1,2,2,3,3,4,4,5,5-undecafluoro-5-iodo-",638-79-9,"Pentane, 1,1,1,2,2,3,3,4,4,5,5-undecafluoro-5-iodo-",FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)I,KCEJJSGJNCSQFI-UHFFFAOYSA-N,DTXSID5060936,0
+1,108.0,2-Fluoroacetamide,640-19-7,2-Fluoroacetamide,NC(=O)CF,FVTWJXMFYOXOKK-UHFFFAOYSA-N,DTXSID2034255,0
+4,163.0,"3,4,5,6-Tetrafluorophthalic acid",652-03-9,"3,4,5,6-Tetrafluorophthalic acid",OC(=O)C1=C(C(F)=C(F)C(F)=C1F)C(O)=O,YJLVXRPNNDKMMO-UHFFFAOYSA-N,DTXSID10215502,1
+4,95.0,Tetrafluorophthalic anhydride,652-12-0,Tetrafluorophthalic anhydride,O=C1OC(=O)C2=C1C(F)=C(F)C(F)=C2F,BJDDKZDZTHIIJB-UHFFFAOYSA-N,DTXSID30215504,0
+4,151.0,"2,3,5,6-Tetrafluorobenzoic acid",652-18-6,"2,3,5,6-Tetrafluorobenzoic acid",OC(=O)C1=C(F)C(F)=CC(F)=C1F,KVLBXIOFJUWSJQ-UHFFFAOYSA-N,DTXSID20340798,1
+5,130.5,"2',3',4',5',6'-Pentafluoroacetophenone",652-29-9,"2',3',4',5',6'-Pentafluoroacetophenone",CC(=O)C1C(F)=C(F)C(F)=C(F)C=1F,FBGHCYZBCMDEOX-UHFFFAOYSA-N,DTXSID50215506,1
+5,147.0,"2,3,4,5,6-Pentafluorobenzamide",652-31-3,"2,3,4,5,6-Pentafluorobenzamide",NC(=O)C1C(F)=C(F)C(F)=C(F)C=1F,WPWWHXPRJFDTTJ-UHFFFAOYSA-N,DTXSID10215507,1
+4,174.0,"p-Toluic acid, 2,3,5,6-tetrafluoro-",652-32-4,"p-Toluic acid, 2,3,5,6-tetrafluoro-",CC1C(F)=C(F)C(C(O)=O)=C(F)C=1F,COOULIOYEXBFDT-UHFFFAOYSA-N,DTXSID70215508,0
+4,92.0,"2,3,5,6-Tetrafluorophenylhydrazine",653-11-2,"2,3,5,6-Tetrafluorophenylhydrazine",NNC1=C(F)C(F)=CC(F)=C1F,TYMFVEOXNZYYTF-UHFFFAOYSA-N,DTXSID90215641,1
+5,109.0,(Pentafluorophenyl)acetic acid,653-21-4,(Pentafluorophenyl)acetic acid,OC(=O)CC1C(F)=C(F)C(F)=C(F)C=1F,LGCODSNZJOVMHV-UHFFFAOYSA-N,DTXSID50215642,1
+5,20.0,Pentafluorobenzaldehyde,653-37-2,Pentafluorobenzaldehyde,O=CC1C(F)=C(F)C(F)=C(F)C=1F,QJXCFMJTJYCLFG-UHFFFAOYSA-N,DTXSID4022101,1
+1,-73.0,"Heptane, 1-fluoro-",661-11-0,"Heptane, 1-fluoro-",CCCCCCCF,BITLXSQYFZTQGC-UHFFFAOYSA-N,DTXSID7060964,1
+3,-38.0,Cyanuric fluoride,675-14-9,Cyanuric fluoride,FC1N=C(F)N=C(F)N=1,VMKJWLXVLHBJNK-UHFFFAOYSA-N,DTXSID6060975,1
+4,-42.9,,NOCAS_865482,,FC(F)(Cl)C(Cl)(Cl)C(F)(F)Cl,LVULLLDMOZXHRF-UHFFFAOYSA-N,DTXSID30865482,1
+12,-100.0,Perflenapent,678-26-2,Perflenapent,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,NJCBUSHGCBERSK-UHFFFAOYSA-N,DTXSID3046613,1
+5,-82.0,"HFC-245ca|1,1,2,2,3-Pentafluoropropane",679-86-7,"HFC-245ca|1,1,2,2,3-Pentafluoropropane",FCC(F)(F)C(F)F,AWTOFSDLNREIFS-UHFFFAOYSA-N,DTXSID3073925,1
+5,85.0,,679-99-2,,FC(F)C(F)(F)C(F)Cl,FXSNEEBOGAOVIM-UHFFFAOYSA-N,DTXSID80870748,0
+6,-125.0,Hexafluoroacetone,684-16-2,Hexafluoroacetone,O=C(C(F)(F)F)C(F)(F)F,VBZWSGALLODQNC-UHFFFAOYSA-N,DTXSID9043778,1
+6,-132.0,"Hexafluoro-1,3-butadiene",685-63-2,"Hexafluoro-1,3-butadiene",FC(F)=C(F)C(F)=C(F)F,LGPPATCNSOSOQH-UHFFFAOYSA-N,DTXSID4060991,0
+6,-94.19999999999999,"1,1,1,3,3,3-Hexafluoropropane",690-39-1,"1,1,1,3,3,3-Hexafluoropropane",FC(F)(F)CC(F)(F)F,NSGXIBWMJZWTPY-UHFFFAOYSA-N,DTXSID8052435,1
+6,-117.26666666666667,"2-Butyne, 1,1,1,4,4,4-hexafluoro-",692-50-2,"2-Butyne, 1,1,1,4,4,4-hexafluoro-",FC(F)(F)C#CC(F)(F)F,WBCLXFIDEDJGCC-UHFFFAOYSA-N,DTXSID3061003,1
+4,-118.0,"Oxirane, tetrafluoro-",694-17-7,"Oxirane, tetrafluoro-",FC1(F)OC1(F)F,LOUICXNAWQPGSU-UHFFFAOYSA-N,DTXSID7073228,1
+6,-60.0,"Cyclobutene, hexafluoro-|Hexafluorocyclobutene",697-11-0,"Cyclobutene, hexafluoro-|Hexafluorocyclobutene",FC1(F)C(F)=C(F)C1(F)F,QVHWOZCZUNPZPW-UHFFFAOYSA-N,DTXSID2073229,0
+4,31.5,"2,3,5,6-Tetrafluoroaniline",700-17-4,"2,3,5,6-Tetrafluoroaniline",NC1=C(F)C(F)=CC(F)=C1F,SPSWJTZNOXMMMV-UHFFFAOYSA-N,DTXSID30220259,0
+4,36.0,"2,3,5,6-Tetrafluoro-p-xylene",703-87-7,"2,3,5,6-Tetrafluoro-p-xylene",CC1C(F)=C(F)C(C)=C(F)C=1F,IWKPBYPUIPVYNZ-UHFFFAOYSA-N,DTXSID30220572,1
+6,-105.86666666666666,"Cyclopentene, 1,2-dichloro-3,3,4,4,5,5-hexafluoro-",706-79-6,"Cyclopentene, 1,2-dichloro-3,3,4,4,5,5-hexafluoro-",FC1(F)C(F)(F)C(Cl)=C(Cl)C1(F)F,ABPBVCKGWWGZDP-UHFFFAOYSA-N,DTXSID0061038,1
+3,31.0,1-(4-(Trifluoromethyl)phenyl)ethan-1-one,709-63-7,1-(4-(Trifluoromethyl)phenyl)ethan-1-one,CC(=O)C1C=CC(=CC=1)C(F)(F)F,HHAISVSEJFEWBZ-UHFFFAOYSA-N,DTXSID80221130,0
+3,61.0,2-(Trifluoromethyl)benzophenone,727-99-1,2-(Trifluoromethyl)benzophenone,O=C(C1=CC=CC=C1C(F)(F)F)C1C=CC=CC=1,JXIWJBWMQXDALU-UHFFFAOYSA-N,DTXSID70223002,0
+3,52.5,3-(Trifluoromethyl)benzophenone,728-81-4,3-(Trifluoromethyl)benzophenone,O=C(C1=CC(=CC=C1)C(F)(F)F)C1C=CC=CC=1,IOXDAYKKVHAKSX-UHFFFAOYSA-N,DTXSID50223121,1
+3,115.0,4-(Trifluoromethyl)benzophenone,728-86-9,4-(Trifluoromethyl)benzophenone,O=C(C1C=CC=CC=1)C1C=CC(=CC=1)C(F)(F)F,OHTYZZYAMUVKQS-UHFFFAOYSA-N,DTXSID10223122,1
+1,96.0,Tolylfluanid,731-27-1,Tolylfluanid,CN(C)S(=O)(=O)N(SC(F)(Cl)Cl)C1C=CC(C)=CC=1,HYVWIQDYBVKITD-UHFFFAOYSA-N,DTXSID8042478,1
+1,141.8,Spiperone,749-02-0,Spiperone,O=C1NCN(C2C=CC=CC=2)C21CCN(CCCC(=O)C1C=CC(F)=CC=1)CC2,DKGZKTPJOSAWFA-UHFFFAOYSA-N,DTXSID5045205,1
+7,-95.0,"Propane, 1,1,1,2,2,3,3-heptafluoro-3-iodo-|Heptafluoropropyl iodide",754-34-7,"Propane, 1,1,1,2,2,3,3-heptafluoro-3-iodo-|Heptafluoropropyl iodide",FC(F)(F)C(F)(F)C(F)(F)I,XTGYEAXBNRVNQU-UHFFFAOYSA-N,DTXSID1061073,1
+1,-50.0,HCFC-151,762-50-5,HCFC-151,FCCCl,VEZJSKSPVQQGIS-UHFFFAOYSA-N,DTXSID1073234,1
+4,38.0,"2,3,5,6-Tetrafluorophenol",769-39-1,"2,3,5,6-Tetrafluorophenol",OC1=C(F)C(F)=CC(F)=C1F,PBYIIRLNRCVTMQ-UHFFFAOYSA-N,DTXSID60227695,1
+5,-29.8,Pentafluoromethylbenzene,771-56-2,Pentafluoromethylbenzene,CC1C(F)=C(F)C(F)=C(F)C=1F,SXPRVMIZFRCAGC-UHFFFAOYSA-N,DTXSID0061119,1
+5,35.5,"2,3,4,5,6-Pentafluoroaniline",771-60-8,"2,3,4,5,6-Pentafluoroaniline",NC1C(F)=C(F)C(F)=C(F)C=1F,NOXLGCOSAFGMDV-UHFFFAOYSA-N,DTXSID8022119,1
+5,32.8,Pentafluorophenol,771-61-9,Pentafluorophenol,OC1C(F)=C(F)C(F)=C(F)C=1F,XBNGYFFABRKICK-UHFFFAOYSA-N,DTXSID9061120,1
+5,-24.0,"Benzenethiol, pentafluoro-",771-62-0,"Benzenethiol, pentafluoro-",FC1=C(S)C(F)=C(F)C(F)=C1F,UVAMFBJPMUMURT-UHFFFAOYSA-N,DTXSID10227887,0
+5,2.4,Pentafluorobenzonitrile,773-82-0,Pentafluorobenzonitrile,N#CC1C(F)=C(F)C(F)=C(F)C=1F,YXWJGZQOGXGSSC-UHFFFAOYSA-N,DTXSID9061126,1
+3,22.0,2-Chloro-5-nitrobenzotrifluoride,777-37-7,2-Chloro-5-nitrobenzotrifluoride,[O-][N+](=O)C1C=C(C(Cl)=CC=1)C(F)(F)F,HQROXDLWVGFPDE-UHFFFAOYSA-N,DTXSID3061130,1
+3,136.0,3-[3-(Trifluoromethyl)phenyl]acrylic acid,779-89-5,3-[3-(Trifluoromethyl)phenyl]acrylic acid,OC(=O)C=CC1C=C(C=CC=1)C(F)(F)F,KSBWHDDGWSYETA-UHFFFAOYSA-N,DTXSID8061135,1
+1,163.5,Loflucarban,790-69-2,Loflucarban,FC1C=CC(=CC=1)NC(=S)NC1C=C(Cl)C=C(Cl)C=1,ZHNUMLOCJMCLIT-UHFFFAOYSA-N,DTXSID60229492,0
+1,98.5,Aceperone,807-31-8,Aceperone,CC(=O)NCC1(CCN(CCCC(=O)C2C=CC(F)=CC=2)CC1)C1C=CC=CC=1,VDGZERMDPAAZEJ-UHFFFAOYSA-N,DTXSID30230510,1
+1,-122.5,"1,1,2-Trichloro-1-fluoroethane",811-95-0,"1,1,2-Trichloro-1-fluoroethane",FC(Cl)(Cl)CCl,ZKVMMSGRDBQIOQ-UHFFFAOYSA-N,DTXSID70230897,1
+4,-101.0,"1,1,1,2-Tetrafluoroethane",811-97-2,"1,1,1,2-Tetrafluoroethane",FCC(F)(F)F,LVGUZGTVOIAKKC-UHFFFAOYSA-N,DTXSID1021324,1
+1,155.5,4-Fluorobenzamide,824-75-9,4-Fluorobenzamide,NC(=O)C1C=CC(F)=CC=1,VNDHYTGVCGVETQ-UHFFFAOYSA-N,DTXSID60231717,1
+4,12.0,"1,2-Dibromo-3,4,5,6-tetrafluorobenzene",827-08-7,"1,2-Dibromo-3,4,5,6-tetrafluorobenzene",FC1=C(Br)C(Br)=C(F)C(F)=C1F,IPLUWQPTPKNBRD-UHFFFAOYSA-N,DTXSID50231968,1
+5,-29.0,Pentafluoroiodobenzene,827-15-6,Pentafluoroiodobenzene,FC1=C(I)C(F)=C(F)C(F)=C1F,OPYHNLNYCRZOGY-UHFFFAOYSA-N,DTXSID10231969,0
+5,75.0,(Pentafluorophenyl)hydrazine,828-73-9,(Pentafluorophenyl)hydrazine,NNC1C(F)=C(F)C(F)=C(F)C=1F,BYCUWCJUPSUFBX-UHFFFAOYSA-N,DTXSID20232003,1
+14,-115.0,"1,1,1,2,2,3,4,4,5,5,5-Undecafluoro-3-(trifluoromethyl)pentane",865-71-4,"1,1,1,2,2,3,4,4,5,5,5-Undecafluoro-3-(trifluoromethyl)pentane",FC(C(F)(F)C(F)(F)F)(C(F)(F)C(F)(F)F)C(F)(F)F,GXSFAIDPYIEIEF-UHFFFAOYSA-N,DTXSID50235603,1
+6,-4.0,"1,1,1,3,3,3-Hexafluoro-2-propanol|2H-Perfluoro-2-propanol",920-66-1,"1,1,1,3,3,3-Hexafluoro-2-propanol|2H-Perfluoro-2-propanol",OC(C(F)(F)F)C(F)(F)F,BYEAHWXPCBROCE-UHFFFAOYSA-N,DTXSID1022134,0
+1,120.0,Fluindione,957-56-2,Fluindione,O=C1C(C2C=CC(F)=CC=2)C(=O)C2=CC=CC=C12,NASXCEITKQITLD-UHFFFAOYSA-N,DTXSID1046211,1
+3,206.5,,987-18-8,,CC(=O)OC1(CCC2C3CC(C4=CC(=O)CCC4(C)C3CCC12C)C(F)(F)F)C(C)=O,MXZYUFNILISKBC-UHFFFAOYSA-N,,0
+1,247.5,Betamethasone acetate,987-24-6|1177-87-3,Betamethasone acetate,CC(=O)OCC(=O)C1(O)C(C)CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC12C,AKUJBENLRBOFTD-UHFFFAOYSA-N,DTXSID8022668|DTXSID8022901,1
+10,87.0,"Bis(2,3,4,5,6-pentafluorophenyl) sulphide",1043-50-1,"Bis(2,3,4,5,6-pentafluorophenyl) sulphide",FC1C(SC2=C(F)C(F)=C(F)C(F)=C2F)=C(F)C(F)=C(F)C=1F,ZOUZMRQINDFFOK-UHFFFAOYSA-N,DTXSID20146378,1
+1,106.0,Dichlofluanid,1085-98-9,Dichlofluanid,CN(C)S(=O)(=O)N(SC(F)(Cl)Cl)C1C=CC=CC=1,WURGXGVFSMYFCG-UHFFFAOYSA-N,DTXSID5041851,1
+1,34.8,4-Fluorobenzonitrile,1194-02-1,4-Fluorobenzonitrile,N#CC1C=CC(F)=CC=1,AEKVBBNGWBBYLL-UHFFFAOYSA-N,DTXSID6061600,1
+4,86.0,"2,3,4,5-Tetrafluorobenzoic acid",1201-31-6,"2,3,4,5-Tetrafluorobenzoic acid",OC(=O)C1=CC(F)=C(F)C(F)=C1F,SFKRXQKJTIYUAG-UHFFFAOYSA-N,DTXSID80304992,1
+1,69.0,"2,4-Dibromo-1-fluorobenzene",1435-53-6,"2,4-Dibromo-1-fluorobenzene",FC1C=CC(Br)=CC=1Br,MKHDDTWHDFVYDQ-UHFFFAOYSA-N,DTXSID70162447,1
+6,162.0,Bisphenol AF,1478-61-1,Bisphenol AF,OC1C=CC(=CC=1)C(C1C=CC(O)=CC=1)(C(F)(F)F)C(F)(F)F,ZFVMWEVVKGLCIJ-UHFFFAOYSA-N,DTXSID7037717,1
+1,68.0,Fluanisone,1480-19-9,Fluanisone,COC1=CC=CC=C1N1CCN(CCCC(=O)C2C=CC(F)=CC=2)CC1,IRYFCWPNDIUQOW-UHFFFAOYSA-N,DTXSID4045711,1
+1,-34.5,"Methane, fluorodiiodo-",1493-01-2,"Methane, fluorodiiodo-",FC(I)I,RIHYOLCRHKZJPJ-UHFFFAOYSA-N,DTXSID70473843,1
+1,-142.2,Formyl fluoride,1493-02-3,Formyl fluoride,O=CF,NHGVZTMBVDFPHJ-UHFFFAOYSA-N,DTXSID6073946,0
+2,-122.0,Difluoroiodomethane,1493-03-4,Difluoroiodomethane,FC(F)I,YSLFMGDEEXOKHF-UHFFFAOYSA-N,DTXSID90379419,1
+1,-6.0,"Benzene, 1-fluoro-2-nitro-",1493-27-2,"Benzene, 1-fluoro-2-nitro-",[O-][N+](=O)C1C=CC=CC=1F,PWKNBLFSJAVFAB-UHFFFAOYSA-N,DTXSID1061730,1
+2,-145.0,Bromodifluoromethane,1511-62-2,Bromodifluoromethane,FC(F)Br,GRCDJFHYVYUNHM-UHFFFAOYSA-N,DTXSID5061740,0
+5,37.0,"2,3,4,5,6-Pentafluorobenzophenone",1536-23-8,"2,3,4,5,6-Pentafluorobenzophenone",O=C(C1C(F)=C(F)C(F)=C(F)C=1F)C1C=CC=CC=1,HCCPWBWOSASKLG-UHFFFAOYSA-N,DTXSID20165367,1
+1,27.0,p-Fluorophenyl isothiocyanate,1544-68-9,p-Fluorophenyl isothiocyanate,FC1=CC=C(C=C1)N=C=S,NFIUJHJMCQQYDL-UHFFFAOYSA-N,DTXSID3061768,1
+12,34.0,"Heptanoic acid, 2,2,3,3,4,4,5,5,6,6,7,7-dodecafluoro-|7H-Perfluoroheptanoic acid",1546-95-8,"Heptanoic acid, 2,2,3,3,4,4,5,5,6,6,7,7-dodecafluoro-|7H-Perfluoroheptanoic acid",OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)F,JZHDEEOTEUVLHR-UHFFFAOYSA-N,DTXSID70165670,1
+1,239.0,,NOCAS_862702,,NS(=O)(=O)C1=CC2=C(C=C1Cl)NC(CC1=CC=C(F)C=C1)NS2(=O)=O,JDCJFONQCRLHND-UHFFFAOYSA-N,DTXSID60862702,1
+3,49.0,Trifluralin,1582-09-8,Trifluralin,CCCN(CCC)C1C(=CC(=CC=1[N+]([O-])=O)C(F)(F)F)[N+]([O-])=O,ZSDSQXJSNMTJDA-UHFFFAOYSA-N,DTXSID4021395,1
+2,189.0,"2,4-Difluorobenzoic acid",1583-58-0,"2,4-Difluorobenzoic acid",OC(=O)C1C=CC(F)=CC=1F,NJYBIFYEWYWYAN-UHFFFAOYSA-N,DTXSID00166397,0
+5,-4.3,"1,1,3,3,3-Pentafluoro-1,2,2-trichloropropane",1599-41-3,"1,1,3,3,3-Pentafluoro-1,2,2-trichloropropane",FC(F)(F)C(Cl)(Cl)C(F)(F)Cl,SFCFZNZZFJRHSD-UHFFFAOYSA-N,DTXSID50166766,1
+1,166.5,Flunitrazepam,1622-62-4,Flunitrazepam,CN1C2C=CC(=CC=2C(=NCC1=O)C1=CC=CC=C1F)[N+]([O-])=O,PPTYJKAXVCCBDU-UHFFFAOYSA-N,DTXSID7023065,0
+2,-101.1,"1,2-Dichloro-1,1-difluoroethane",1649-08-7,"1,2-Dichloro-1,1-difluoroethane",FC(F)(Cl)CCl,SKDFWEPBABSFMG-UHFFFAOYSA-N,DTXSID5031393,0
+1,74.0,Azaperone,1649-18-9,Azaperone,O=C(CCCN1CCN(CC1)C1=CC=CC=N1)C1C=CC(F)=CC=1,XTKDAFGWCDAMPY-UHFFFAOYSA-N,DTXSID2045361,1
+4,-123.15,"Methane, oxybis[difluoro-",1691-17-4,"Methane, oxybis[difluoro-",FC(F)OC(F)F,IOCGMLSHRBHNCM-UHFFFAOYSA-N,DTXSID2073271,1
+1,-30.0,"Benzoyl chloride, 3-fluoro-",1711-07-5,"Benzoyl chloride, 3-fluoro-",O=C(Cl)C1C=C(F)C=CC=1,SYVNVEGIRVXRQH-UHFFFAOYSA-N,DTXSID5061906,0
+1,-103.5,"1,1-Dichloro-1-fluoroethane",1717-00-6,"1,1-Dichloro-1-fluoroethane",CC(F)(Cl)Cl,FRCHKSNAZZFGCA-UHFFFAOYSA-N,DTXSID2020422,1
+3,206.5,,NOCAS_862751,,NS(=O)(=O)C1=CC2=C(C=C1Cl)NC(CSCC(F)(F)F)NS2(=O)=O,RINBGYCKMGDWPY-UHFFFAOYSA-N,DTXSID50862751,0
+50,189.0,Perfluorotetracosane,1766-41-2,Perfluorotetracosane,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,AXFFGMPNSZVEDX-UHFFFAOYSA-N,DTXSID10380022,1
+4,198.0,Tetrafluoroterephthalonitrile,1835-49-0,Tetrafluoroterephthalonitrile,N#CC1=C(F)C(F)=C(C#N)C(F)=C1F,PCRSJGWFEMHHEW-UHFFFAOYSA-N,DTXSID1075141,1
+4,83.0,Tetrafluorophthalonitrile,1835-65-0,Tetrafluorophthalonitrile,N#CC1C(C#N)=C(F)C(F)=C(F)C=1F,OFLRJMBSWDXSPG-UHFFFAOYSA-N,DTXSID6075142,0
+3,66.0,Benfluralin,1861-40-1,Benfluralin,CCCCN(CC)C1C(=CC(=CC=1[N+]([O-])=O)C(F)(F)F)[N+]([O-])=O,SMDHCQAYESWHAE-UHFFFAOYSA-N,DTXSID3023899,0
+1,-78.0,Dibromofluoromethane,1868-53-7,Dibromofluoromethane,FC(Br)Br,LTUTVFXOEGMHMP-UHFFFAOYSA-N,DTXSID2074320,1
+3,185.0,4-(Trifluoromethyl)benzamide,1891-90-3,4-(Trifluoromethyl)benzamide,NC(=O)C1C=CC(=CC=1)C(F)(F)F,WEJHBEDHLLBJFW-UHFFFAOYSA-N,DTXSID70172304,1
+2,31.0,"2,6-Difluorobenzonitrile",1897-52-5,"2,6-Difluorobenzonitrile",N#CC1C(F)=CC=CC=1F,BNBRIFIJRKJGEI-UHFFFAOYSA-N,DTXSID5044609,1
+1,296.0,Flucytosine,2022-85-7,Flucytosine,NC1=NC(=O)N=CC1F,KXZWTXSSTDYZED-UHFFFAOYSA-N,DTXSID3023059,0
+3,206.0,,NOCAS_870931,,OC(=O)C=CC1=CC=CC=C1C(F)(F)F,AMVYAIXPAGBXOM-UHFFFAOYSA-N,DTXSID90870931,0
+2,216.0,Pimozide,2062-78-4,Pimozide,O=C1NC2C=CC=CC=2N1C1CCN(CCCC(C2C=CC(F)=CC=2)C2C=CC(F)=CC=2)CC1,YVUQSNJEYSNKRX-UHFFFAOYSA-N,DTXSID8023474,1
+1,170.9,Benperidol,2062-84-2,Benperidol,O=C1NC2C=CC=CC=2N1C1CCN(CCCC(=O)C2C=CC(F)=CC=2)CC1,FEBOTPHFXYHVPL-UHFFFAOYSA-N,DTXSID7045364,1
+3,-11.0,"1,2,4-Trifluoro-5-nitrobenzene",2105-61-5,"1,2,4-Trifluoro-5-nitrobenzene",[O-][N+](=O)C1=CC(F)=C(F)C=C1F,ROJNMGYMBLNTPK-UHFFFAOYSA-N,DTXSID30175270,1
+1,183.5,Betamethasone valerate,2152-44-5,Betamethasone valerate,CC1CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1(OC(=O)CCCC)C(=O)CO,SNHRLVCMMWUAJD-UHFFFAOYSA-N,DTXSID7022673,0
+3,164.0,Fluometuron,2164-17-2,Fluometuron,CN(C)C(=O)NC1C=C(C=CC=1)C(F)(F)F,RZILCCPWPBTYDO-UHFFFAOYSA-N,DTXSID8020628,1
+1,31.5,4-Fluoro-phenylpiperazine,2252-63-3,4-Fluoro-phenylpiperazine,FC1=CC=C(C=C1)N1CCNCC1,AVJKDKWRVSSJPK-UHFFFAOYSA-N,DTXSID50177039,1
+2,17.0,"1,3-Difluoro-5-nitrobenzene",2265-94-3,"1,3-Difluoro-5-nitrobenzene",[O-][N+](=O)C1C=C(F)C=C(F)C=1,AUQBBDWDLJSKMI-UHFFFAOYSA-N,DTXSID30177193,1
+3,29.0,"2,3,5-trifluorophenol",2268-15-7,"2,3,5-trifluorophenol",OC1C=C(F)C=C(F)C=1F,JNZQXSIWHRRMNO-UHFFFAOYSA-N,DTXSID30369839,1
+3,48.0,4-(Trifluoromethyl)phenylacetonitrile,2338-75-2,4-(Trifluoromethyl)phenylacetonitrile,N#CCC1=CC=C(C=C1)C(F)(F)F,QNKOCFJZJWOXDE-UHFFFAOYSA-N,DTXSID20177940,1
+3,130.5,"2,3,6-Trifluorobenzoic acid",2358-29-4,"2,3,6-Trifluorobenzoic acid",OC(=O)C1C(F)=C(F)C=CC=1F,MGUPHQGQNHDGNK-UHFFFAOYSA-N,DTXSID00334236,1
+1,-134.0,"Butane, 1-fluoro-",2366-52-1,"Butane, 1-fluoro-",CCCCF,FCBJLBCGHCTPAQ-UHFFFAOYSA-N,DTXSID4062351,1
+4,-48.0,"1,2,3,5-Tetrafluorobenzene",2367-82-0,"1,2,3,5-Tetrafluorobenzene",FC1C=C(F)C=C(F)C=1F,UHHYOKRQTQBKSB-UHFFFAOYSA-N,DTXSID10178340,1
+1,267.5,Flurogestone acetate,2529-45-5,Flurogestone acetate,CC12CCC(=O)C=C1CCC1C3CCC(OC(C)=O)(C(C)=O)C3(C)CC(O)C21F,JKQQZJHNUVDHKP-UHFFFAOYSA-N,DTXSID6046210,0
+2,242.0,Diflucortolone,2607-06-9,Diflucortolone,CC1CC2C3CC(F)C4=CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1C(=O)CO,OGPWIDANBSLJPC-UHFFFAOYSA-N,DTXSID50180705,1
+5,-130.0,"1-Propene, 2-chloro-1,1,3,3,3-pentafluoro-",2804-50-4,"1-Propene, 2-chloro-1,1,3,3,3-pentafluoro-",FC(F)=C(Cl)C(F)(F)F,YTCHAEAIYHLXBK-UHFFFAOYSA-N,DTXSID7073305,0
+3,32.0,"Phenol, 2,3,4-trifluoro-",2822-41-5,"Phenol, 2,3,4-trifluoro-",OC1C=CC(F)=C(F)C=1F,IJGSULQFKYOYEU-UHFFFAOYSA-N,DTXSID30182469,0
+1,181.0,,2825-60-7,,CC1(C)OC2CC3C4CC(C=O)=C5C=C(CCC5(C)C4(F)C(O)CC3(C)C2(O1)C(=O)COC(C)=O)OCCCl,QNXUUBBKHBYRFW-UHFFFAOYSA-N,,1
+1,41.0,Fluoresone [INN:DCF],2924-67-6,Fluoresone [INN:DCF],CCS(=O)(=O)C1C=CC(F)=CC=1,PRNNIHPVNFPWAH-UHFFFAOYSA-N,DTXSID10183494,1
+2,133.0,"2,5-Difluorobenzoic acid",2991-28-8,"2,5-Difluorobenzoic acid",OC(=O)C1C=C(F)C=CC=1F,LBQMIAVIGLLBGW-UHFFFAOYSA-N,DTXSID30184024,0
+3,33.0,2-(Trifluoromethyl)phenylacetonitrile,3038-47-9,2-(Trifluoromethyl)phenylacetonitrile,N#CCC1=CC=CC=C1C(F)(F)F,QXDCZSJGEUSERL-UHFFFAOYSA-N,DTXSID50184460,1
+1,190.0,Doxifluridine,3094-09-5,Doxifluridine,CC1OC(C(O)C1O)N1C=C(F)C(=O)NC1=O,ZWAOHEXOSAUJHY-UHFFFAOYSA-N,DTXSID2022967,0
+3,213.5,Chlorflurazole,3615-21-2,Chlorflurazole,FC(F)(F)C1NC2C=CC(Cl)=C(Cl)C=2N=1,KSROTSBULDYPKA-UHFFFAOYSA-N,DTXSID0041773,1
+1,297.5,Fluorometholone acetate [USAN:USP],3801-06-7,Fluorometholone acetate [USAN:USP],CC1CC2C3CCC(OC(C)=O)(C(C)=O)C3(C)CC(O)C2(F)C2(C)C=CC(=O)C=C21,YRFXGQHBPBMFHW-UHFFFAOYSA-N,DTXSID20191424,1
+8,85.0,"1,1'-Biphenyl, 2,2',3,3',5,5',6,6'-octafluoro-",3883-86-1,"1,1'-Biphenyl, 2,2',3,3',5,5',6,6'-octafluoro-",FC1C=C(F)C(F)=C(C2=C(F)C(F)=CC(F)=C2F)C=1F,QWCHHUZAAGRHDB-UHFFFAOYSA-N,DTXSID2063218,1
+1,296.0,Fludiazepam,3900-31-0,Fludiazepam,CN1C(=O)CN=C(C2=CC=CC=C2F)C2C=C(Cl)C=CC1=2,ROYOYTLGDLIGBX-UHFFFAOYSA-N,DTXSID00192277,0
+17,96.0,Sulfluramid|N-Ethylperfluorooctanesulfonamide,4151-50-2,Sulfluramid|N-Ethylperfluorooctanesulfonamide,CCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,CCEKAJIANROZEO-UHFFFAOYSA-N,DTXSID1032646,1
+5,-80.0,,4259-43-2,,FC(F)(F)C(F)(F)C(Cl)(Cl)Cl,HJRXHKBZNQULJQ-UHFFFAOYSA-N,DTXSID20863351,0
+2,164.0,,NOCAS_871084,,OC(=O)C1=CC=CC(F)=C1F,JLZVIWSFUPLSOR-UHFFFAOYSA-N,DTXSID90871084,0
+1,110.5,Flurbiprofen,5104-49-4,Flurbiprofen,CC(C(O)=O)C1C=C(F)C(=CC=1)C1C=CC=CC=1,SYTBZMRGLBWNTM-UHFFFAOYSA-N,DTXSID0037231,0
+4,34.0,"2,3,5,6-Tetrafluorobenzonitrile",5216-17-1,"2,3,5,6-Tetrafluorobenzonitrile",N#CC1=C(F)C(F)=CC(F)=C1F,IOQMWOBRUDNEOA-UHFFFAOYSA-N,DTXSID50304989,1
+4,28.0,"Aniline, 2,3,4,5-tetrafluoro- (8CI)",5580-80-3,"Aniline, 2,3,4,5-tetrafluoro- (8CI)",NC1=CC(F)=C(F)C(F)=C1F,BEECAQIHCYTZHC-UHFFFAOYSA-N,DTXSID80204387,1
+1,295.0,Triamcinolone hexacetonide,5611-51-8,Triamcinolone hexacetonide,CC(C)(C)CC(=O)OCC(=O)C12OC(C)(C)OC1CC1C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC21C,TZIZWYVVGLXXFV-UHFFFAOYSA-N,DTXSID0048634,0
+1,155.0,Bromperidol,10457-90-6,Bromperidol,OC1(CCN(CCCC(=O)C2C=CC(F)=CC=2)CC1)C1C=CC(Br)=CC=1,RKLNONIVDFXQRX-UHFFFAOYSA-N,DTXSID0022690,1
+3,103.0,Fenazaflor,14255-88-0,Fenazaflor,O=C(OC1C=CC=CC=1)N1C(=NC2C=C(Cl)C(Cl)=CC1=2)C(F)(F)F,ISVQSVPUDBVFFU-UHFFFAOYSA-N,DTXSID2041969,1
+5,109.0,(Pentafluorophenoxy)acetic acid,14892-14-9,(Pentafluorophenoxy)acetic acid,OC(=O)COC1C(F)=C(F)C(F)=C(F)C=1F,SMXPFEBIAASLOR-UHFFFAOYSA-N,DTXSID20164138,0
+3,94.0,Fluorodifen,15457-05-3,Fluorodifen,[O-][N+](=O)C1C=C(C=CC=1OC1C=CC(=CC=1)[N+]([O-])=O)C(F)(F)F,HHMCAJWVGYGUEF-UHFFFAOYSA-N,DTXSID7037553,1
+7,38.0,"3,5-Octanedione, 6,6,7,7,8,8,8-heptafluoro-2,2-dimethyl-",17587-22-3,"3,5-Octanedione, 6,6,7,7,8,8,8-heptafluoro-2,2-dimethyl-",CC(C)(C)C(=O)CC(=O)C(F)(F)C(F)(F)C(F)(F)F,SQNZLBOJCWQLGQ-UHFFFAOYSA-N,DTXSID3066215,1
+1,79.5,Flurazepam,17617-23-1,Flurazepam,CCN(CCN1C(=O)CN=C(C2C=CC=CC=2F)C2C=C(Cl)C=CC1=2)CC,SAADBVWGJQAEFS-UHFFFAOYSA-N,DTXSID1023071,1
+1,172.0,Tegafur,37076-68-9,Tegafur,O=C1NC(=O)C(F)=CN1C1CCCO1,WFWLQNSHRPWKFK-UHFFFAOYSA-N,DTXSID8021305,1
+2,146.5,"Benzamide, 2,6-difluoro-",18063-03-1,"Benzamide, 2,6-difluoro-",NC(=O)C1C(F)=CC=CC=1F,AVRQBXVUUXHRMY-UHFFFAOYSA-N,DTXSID4073417,1
+1,260.0,Fludarabine,21679-14-1,Fludarabine,NC1=NC(F)=NC2=C1N=CN2C1OC(CO)C(O)C1O,HBUBKKRHXORPQB-UHFFFAOYSA-N,DTXSID4039657,1
+2,215.5,Diflunisal,22494-42-4,Diflunisal,OC1C=CC(=CC=1C(O)=O)C1C=CC(F)=CC=1F,HUPFGZXOMWLGNK-UHFFFAOYSA-N,DTXSID5022932,1
+1,69.0,"Methanesulfonamide, N-phenyl-N-((1,1,2,2-tetrachloro-2-fluoroethyl)thio)- (9CI)",22729-75-5,"Methanesulfonamide, N-phenyl-N-((1,1,2,2-tetrachloro-2-fluoroethyl)thio)- (9CI)",CS(=O)(=O)N(SC(Cl)(Cl)C(F)(Cl)Cl)C1C=CC=CC=1,SVIKNKPDPGCMAE-UHFFFAOYSA-N,DTXSID60177262,1
+3,165.0,Halazepam,23092-17-3,Halazepam,O=C1CN=C(C2=CC(Cl)=CC=C2N1CC(F)(F)F)C1C=CC=CC=1,WYCLKVQLVUQKNZ-UHFFFAOYSA-N,DTXSID5023118,1
+3,179.5,Floctafenine,23779-99-9,Floctafenine,OCC(O)COC(=O)C1C=CC=CC=1NC1=CC=NC2C(=CC=CC1=2)C(F)(F)F,APQPGQGAWABJLN-UHFFFAOYSA-N,DTXSID8057695,0
+1,196.25,Clobetasol,25122-41-2,Clobetasol,CC1CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1(O)C(=O)CCl,FCSHDIVRCWTZOX-UHFFFAOYSA-N,DTXSID2048955,1
+1,196.25,Clobetasol propionate,25122-46-7,Clobetasol propionate,CC1CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1(OC(=O)CC)C(=O)CCl,CBGUOGMQLZIXBE-UHFFFAOYSA-N,DTXSID6045907,1
+1,95.0,Clobetasone butyrate,25122-57-0,Clobetasone butyrate,CC1CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(=O)CC2(C)C1(OC(=O)CCC)C(=O)CCl,FBRAWBYQGRLCEK-UHFFFAOYSA-N,DTXSID3046823,1
+3,136.5,Thiazafluron [BSI:ISO],25366-23-8,Thiazafluron [BSI:ISO],CNC(=O)N(C)C1=NN=C(S1)C(F)(F)F,BBJPZPLAZVZTGR-UHFFFAOYSA-N,DTXSID20180010,0
+1,177.0,Alovudine,25526-93-6,Alovudine,CC1=CN(C2CC(F)C(CO)O2)C(=O)NC1=O,UXCAQJAQSWSNPQ-UHFFFAOYSA-N,DTXSID4046579,1
+3,32.3,Profluralin,26399-36-0,Profluralin,CCCN(CC1CC1)C1C(=CC(=CC=1[N+]([O-])=O)C(F)(F)F)[N+]([O-])=O,ITVQAKZNYJEWKS-UHFFFAOYSA-N,DTXSID2044559,1
+5,48.5,Isoflurane,26675-46-7,Isoflurane,FC(F)OC(Cl)C(F)(F)F,PIWKPBJCKXDKJR-UHFFFAOYSA-N,DTXSID3020752,1
+5,106.0,Penfluridol,26864-56-2,Penfluridol,OC1(CCN(CCCC(C2C=CC(F)=CC=2)C2C=CC(F)=CC=2)CC1)C1C=C(C(Cl)=CC=1)C(F)(F)F,MDLAAYDRRZXJIF-UHFFFAOYSA-N,DTXSID5049021,1
+3,184.0,Norflurazon,27314-13-2,Norflurazon,CN=C1C=NN(C(=O)C1Cl)C1C=CC=C(C=1)C(F)(F)F,LXZVTHMPPAYLTH-UHFFFAOYSA-N,DTXSID8024234,1
+2,39.5,"2,6-Difluorophenol",28177-48-2,"2,6-Difluorophenol",OC1C(F)=CC=CC=1F,CKKOVFGIBXCEIJ-UHFFFAOYSA-N,DTXSID00182456,1
+3,143.0,"2,4,6-Trifluorobenzoic acid",28314-80-9,"2,4,6-Trifluorobenzoic acid",OC(=O)C1C(F)=CC(F)=CC=1F,SJZATRRXUILGHH-UHFFFAOYSA-N,DTXSID50334327,1
+3,98.0,Dinitramine,29091-05-2,Dinitramine,CCN(CC)C1=C(C=C(C(N)=C1[N+]([O-])=O)C(F)(F)F)[N+]([O-])=O,OFDYMSKSGFSLLM-UHFFFAOYSA-N,DTXSID9040265,0
+3,124.0,Prodiamine,29091-21-2,Prodiamine,CCCN(CCC)C1C(=CC(=C(N)C=1[N+]([O-])=O)C(F)(F)F)[N+]([O-])=O,RSVPPPHXAASNOL-UHFFFAOYSA-N,DTXSID1034210,1
+1,193.5,,29177-84-2,,CCOC(=O)C1N=C(C2=CC(Cl)=CC=C2NC1=O)C1=CC=CC=C1F,CUCHJCMWNFEYOM-UHFFFAOYSA-N,DTXSID60865475,1
+1,205.0,,31002-79-6,,CC1(C)OC2(C(CC3C4CCC5=CC(=O)C=CC5(C)C4(F)C(O)CC23C)O1)C(=O)COC(=O)C(C)CNC(=O)C1=CC=CC=C1,GUYPYYARYIIWJZ-UHFFFAOYSA-N,,1
+1,260.0,Flubendazole,31430-15-6,Flubendazole,COC(=O)NC1NC2=CC(=CC=C2N=1)C(=O)C1C=CC(F)=CC=1,CPEUVMUXAHMANV-UHFFFAOYSA-N,DTXSID8023058,1
+3,42.0,Fluchloralin,33245-39-5,Fluchloralin,CCCN(CCCl)C1C(=CC(=CC=1[N+]([O-])=O)C(F)(F)F)[N+]([O-])=O,MNFMIVVPXOGUMX-UHFFFAOYSA-N,DTXSID9032614,1
+2,113.5,Fluothiuron [ISO],33439-45-1,Fluothiuron [ISO],CN(C)C(=O)NC1=CC(Cl)=C(C=C1)SC(F)(F)Cl,YFEUKKUPOVGUIW-UHFFFAOYSA-N,DTXSID60187083,1
+2,239.0,Diflubenzuron,35367-38-5,Diflubenzuron,O=C(NC1C=CC(Cl)=CC=1)NC(=O)C1C(F)=CC=CC=1F,QQQYTWIFVNKMRW-UHFFFAOYSA-N,DTXSID1024049,0
+4,138.25,Quazepam,36735-22-5,Quazepam,FC1=CC=CC=C1C1=NCC(=S)N(CC(F)(F)F)C2C=CC(Cl)=CC=21,IKMPWMZBZSAONZ-UHFFFAOYSA-N,DTXSID60190193,1
+6,118.0,Flubenzimine,37893-02-0,Flubenzimine,FC(F)(F)N=C1C(=NC(F)(F)F)SC(=NC2C=CC=CC=2)N1C1C=CC=CC=1,IZFZCMFMJKDHJZ-UHFFFAOYSA-N,DTXSID4058079,0
+3,143.0,Perfluidone,37924-13-3,Perfluidone,CC1=CC(=CC=C1NS(=O)(=O)C(F)(F)F)S(=O)(=O)C1C=CC=CC=1,WHTBVLXUSXVMEV-UHFFFAOYSA-N,DTXSID3042267,1
+1,183.0,Sulindac,38194-50-2,Sulindac,CC1C(=CC2=CC=C(C=C2)S(C)=O)C2C=CC(F)=CC=2C=1CC(O)=O,MLKXDPUZXIRXEP-UHFFFAOYSA-N,DTXSID4023624,1
+1,186.0,AC1LOQWD,178374-44-2,AC1LOQWD,OCC1OC(CC1F)N1C=CC(=O)NC1=O,BKIUEHLYJFLWPK-UHFFFAOYSA-N,DTXSID00361446,1
+1,241.0,Fluoroimide,41205-21-4,Fluoroimide,O=C1C(Cl)=C(Cl)C(=O)N1C1C=CC(F)=CC=1,IPENDKRRWFURRE-UHFFFAOYSA-N,DTXSID7058092,0
+1,195.1,Fluocortin butyl,41767-29-7,Fluocortin butyl,CC1CC2C3CC(F)C4=CC(=O)C=CC4(C)C3C(O)CC2(C)C1C(=O)C(=O)OCCCC,XWTIDFOGTCVGQB-UHFFFAOYSA-N,DTXSID60194590,1
+3,68.0,Nitrofluorofen,42874-01-1,Nitrofluorofen,[O-][N+](=O)C1C=CC(=CC=1)OC1C=CC(=CC=1Cl)C(F)(F)F,ZGGSVBWJVIXBHV-UHFFFAOYSA-N,DTXSID9042205,1
+3,84.0,Oxyfluorfen,42874-03-3,Oxyfluorfen,CCOC1=CC(=CC=C1[N+]([O-])=O)OC1=CC=C(C=C1Cl)C(F)(F)F,OQMBBFQZGJFLBU-UHFFFAOYSA-N,DTXSID7024241,0
+3,176.0,Fluoridamid,47000-92-0,Fluoridamid,CC(=O)NC1C=C(NS(=O)(=O)C(F)(F)F)C(C)=CC=1,CUYDUAXYJJPSRK-UHFFFAOYSA-N,DTXSID5041980,1
+2,223.0,,NOCAS_872029,,FC1=CC2OC3=CC(Cl)=C(Cl)C=C3OC=2C=C1F,FPZFKQATIBLVHI-UHFFFAOYSA-N,DTXSID20872029,1
+2,210.0,"2,3-Dibromo-7,8-difluorodibenzo-p-dioxin",50585-43-8,"2,3-Dibromo-7,8-difluorodibenzo-p-dioxin",FC1C=C2OC3=CC(Br)=C(Br)C=C3OC2=CC=1F,OYZFZUIMCOBMIR-UHFFFAOYSA-N,DTXSID70198605,0
+3,150.0,Acifluorfen,50594-66-6,Acifluorfen,[O-][N+](=O)C1C=CC(=CC=1C(O)=O)OC1=CC=C(C=C1Cl)C(F)(F)F,NUFNQYOELLVIPL-UHFFFAOYSA-N,DTXSID0020022,1
+3,33.0,"Pyridine, 2-chloro-5-(trifluoromethyl)-",52334-81-3,"Pyridine, 2-chloro-5-(trifluoromethyl)-",FC(F)(F)C1C=CC(Cl)=NC=1,JFZJMSDDOOAOIV-UHFFFAOYSA-N,DTXSID8075251,0
+1,85.0,Flamprop-methyl,52756-25-9|63729-98-6,Flamprop-methyl,COC(=O)C(C)N(C1=CC(Cl)=C(F)C=C1)C(=O)C1C=CC=CC=1,RBNIGDFIUWJJEV-UHFFFAOYSA-N,DTXSID8040353|DTXSID4058445,1
+3,184.0,Mefluidide,53780-34-0,Mefluidide,CC(=O)NC1=CC(NS(=O)(=O)C(F)(F)F)=C(C)C=C1C,OKIBNKKYNPBDRS-UHFFFAOYSA-N,DTXSID7034709,1
+6,146.0,Flecainide,54143-55-4,Flecainide,O=C(NCC1CCCCN1)C1C=C(C=CC=1OCC(F)(F)F)OCC(F)(F)F,DJBNUMBKLMJRSA-UHFFFAOYSA-N,DTXSID8023054,1
+3,55.5,Ethalfluralin,55283-68-6,Ethalfluralin,CC(=C)CN(CC)C1C(=CC(=CC=1[N+]([O-])=O)C(F)(F)F)[N+]([O-])=O,PTFJIKYUEPWBMS-UHFFFAOYSA-N,DTXSID8032386,1
+3,95.0,Flurprimidol,56425-91-3,Flurprimidol,CC(C)C(O)(C1C=NC=NC=1)C1C=CC(=CC=1)OC(F)(F)F,VEVZCONIUDBCDC-UHFFFAOYSA-N,DTXSID3024108,1
+1,226.5,1-Methylcarbamoyl-5-fluorouracil,56563-18-9,1-Methylcarbamoyl-5-fluorouracil,CNC(=O)N1C=C(F)C(=O)NC1=O,CDACFMJJRHUMNA-UHFFFAOYSA-N,DTXSID10205120,1
+1,115.5,Flupirtine,56995-20-1,Flupirtine,CCOC(=O)NC1C=CC(NCC2=CC=C(F)C=C2)=NC=1N,JUUFBMODXQKSTD-UHFFFAOYSA-N,DTXSID4048436,1
+3,132.0,Fluotrimazole [BSI:ISO],31251-03-3,Fluotrimazole [BSI:ISO],FC(F)(F)C1C=C(C=CC=1)C(C1C=CC=CC=1)(C1C=CC=CC=1)N1C=NC=N1,LXMQMMSGERCRSU-UHFFFAOYSA-N,DTXSID80185182,1
+1,202.0,Timiperone,57648-21-2,Timiperone,O=C(CCCN1CCC(CC1)N1C(=S)NC2C=CC=CC1=2)C1C=CC(F)=CC=1,YDLQKLWVKKFPII-UHFFFAOYSA-N,DTXSID9023673,1
+1,78.5,L-Flamprop-isopropyl,57973-67-8|63782-90-1,L-Flamprop-isopropyl,CC(C)OC(=O)C(C)N(C1C=C(Cl)C(F)=CC=1)C(=O)C1C=CC=CC=1,IKVXBIIHQGXQRQ-UHFFFAOYSA-N,DTXSID9042095|DTXSID8058245,0
+2,195.0,Diflucortolone valerate,59198-70-8,Diflucortolone valerate,CC1CC2C3CC(F)C4=CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1C(=O)COC(=O)CCCC,HHJIUUAMYGBVSD-UHFFFAOYSA-N,DTXSID1048598,0
+1,159.0,Midazolam,59467-70-8,Midazolam,CC1=NC=C2CN=C(C3=CC=CC=C3F)C3=CC(Cl)=CC=C3N21,DDLIGBOFAVUZHB-UHFFFAOYSA-N,DTXSID5023320,1
+3,154.5,Fluridone,59756-60-4,Fluridone,CN1C=C(C(=O)C(=C1)C1C=CC=CC=1)C1=CC(=CC=C1)C(F)(F)F,YWBVHLJPRPCRSD-UHFFFAOYSA-N,DTXSID8024107,1
+3,141.0,"2,3,4-Trifluorobenzoic acid",61079-72-9,"2,3,4-Trifluorobenzoic acid",OC(=O)C1C=CC(F)=C(F)C=1F,WEPXLRANFJEOFZ-UHFFFAOYSA-N,DTXSID70307311,1
+3,67.65,Flurochloridone,61213-25-0,Flurochloridone,O=C1C(Cl)C(CN1C1=CC(=CC=C1)C(F)(F)F)CCl,OQZCSNDVOWYALR-UHFFFAOYSA-N,DTXSID0041987,1
+1,110.5,Carmofur,61422-45-5,Carmofur,CCCCCCNC(=O)N1C=C(F)C(=O)NC1=O,AOCCBINRVIKJHY-UHFFFAOYSA-N,DTXSID2045941,1
+1,134.0,Progabide,62666-20-0,Progabide,N=C(O)CCCN=C(C1C=C(F)C=CC=1O)C1C=CC(Cl)=CC=1,IBALRBWGSVJPAP-UHFFFAOYSA-N,DTXSID00878140,0
+4,102.0,Flumetralin,62924-70-3,Flumetralin,CCN(CC1C(F)=CC=CC=1Cl)C1C(=CC(=CC=1[N+]([O-])=O)C(F)(F)F)[N+]([O-])=O,PWNAWOCHVWERAR-UHFFFAOYSA-N,DTXSID7032553,0
+1,126.0,Nuarimol,63284-71-9,Nuarimol,OC(C1=CC=CC=C1Cl)(C1C=NC=NC=1)C1C=CC(F)=CC=1,SAPGTCDSBGMXCD-UHFFFAOYSA-N,DTXSID2042220,1
+3,150.5,Bromethalin,63333-35-7,Bromethalin,CN(C1C(Br)=CC(Br)=CC=1Br)C1C(=CC(=CC=1C(F)(F)F)[N+]([O-])=O)[N+]([O-])=O,USMZPYXTVKAYST-UHFFFAOYSA-N,DTXSID8032590,1
+1,136.0,"1(2H)-Pyrimidinecarboxamide, N-butyl-5-fluoro-3,4-dihydro-2,4-dioxo-",64098-82-4,"1(2H)-Pyrimidinecarboxamide, N-butyl-5-fluoro-3,4-dihydro-2,4-dioxo-",CCCCNC(=O)N1C=C(F)C(=O)NC1=O,PVSNDBKXSKXPHM-UHFFFAOYSA-N,DTXSID30214294,0
+3,195.0,Triflumuron,64628-44-0,Triflumuron,O=C(NC1C=CC(=CC=1)OC(F)(F)F)NC(=O)C1=CC=CC=C1Cl,XAIPTRIXGHTTNT-UHFFFAOYSA-N,DTXSID5034355,1
+3,104.5,Flutolanil,66332-96-5,Flutolanil,CC(C)OC1=CC(=CC=C1)NC(=O)C1C=CC=CC=1C(F)(F)F,PTCGDEVVHUXTMP-UHFFFAOYSA-N,DTXSID8024109,0
+6,187.5,Hydramethylnon,67485-29-4,Hydramethylnon,CC1(C)CNC(NC1)=NN=C(C=CC1C=CC(=CC=1)C(F)(F)F)C=CC1C=CC(=CC=1)C(F)(F)F,IQVNEKKDSLOHHK-UHFFFAOYSA-N,DTXSID6023868,1
+1,60.0,Cyfluthrin,68359-37-5,Cyfluthrin,CC1(C)C(C1C=C(Cl)Cl)C(=O)OC(C#N)C1C=C(OC2C=CC=CC=2)C(F)=CC=1,QQODLKZGRKWIFG-UHFFFAOYSA-N,DTXSID5035957,1
+3,63.5,Triflumizole,68694-11-1,Triflumizole,CCCOCC(=NC1C=CC(Cl)=CC=1C(F)(F)F)N1C=NC=C1,HSMVPDGQOIQYSR-UHFFFAOYSA-N,DTXSID2032500,1
+1,149.1,Astemizole,68844-77-9,Astemizole,COC1=CC=C(CCN2CCC(CC2)NC2=NC3=CC=CC=C3N2CC2C=CC(F)=CC=2)C=C1,GXDALQBWZGODGZ-UHFFFAOYSA-N,DTXSID9020110,1
+1,232.0,Fluroxypyr,69377-81-7,Fluroxypyr,NC1C(Cl)=C(N=C(F)C=1Cl)OCC(O)=O,MEFQWPUMEMWTJP-UHFFFAOYSA-N,DTXSID2034627,0
+6,161.0,"Benzenamine, 4,4'-[[2,2,2-trifluoro-1-(trifluoromethyl)ethylidene]bis(4,1-phenyleneoxy)]bis-",69563-88-8,"Benzenamine, 4,4'-[[2,2,2-trifluoro-1-(trifluoromethyl)ethylidene]bis(4,1-phenyleneoxy)]bis-",NC1C=CC(=CC=1)OC1C=CC(=CC=1)C(C1C=CC(=CC=1)OC1C=CC(N)=CC=1)(C(F)(F)F)C(F)(F)F,HHLMWQDRYZAENA-UHFFFAOYSA-N,DTXSID3071987,1
+3,107.5,Haloxyfop,69806-34-4,Haloxyfop,CC(OC1C=CC(=CC=1)OC1=NC=C(C=C1Cl)C(F)(F)F)C(O)=O,GOCUAJYOYBLQRH-UHFFFAOYSA-N,DTXSID7042019,0
+3,56.0,Haloxyfop-methyl,69806-40-2,Haloxyfop-methyl,COC(=O)C(C)OC1C=CC(=CC=1)OC1=NC=C(C=C1Cl)C(F)(F)F,MFSWTRQUCLNFOM-UHFFFAOYSA-N,DTXSID6024123,1
+3,9.0,Fluazifop-butyl,69806-50-4|79241-46-6,Fluazifop-butyl,CCCCOC(=O)C(C)OC1C=CC(=CC=1)OC1=CC=C(C=N1)C(F)(F)F,VAIZTNZGPYBOGF-UHFFFAOYSA-N,DTXSID3034612|DTXSID0034855,1
+1,227.5,Norfloxacin,70458-96-7,Norfloxacin,CCN1C=C(C(O)=O)C(=O)C2=CC(F)=C(C=C12)N1CCNCC1,OGJPXUAPXNRGGI-UHFFFAOYSA-N,DTXSID7037680,1
+3,220.0,Fomesafen,72178-02-0,Fomesafen,CS(=O)(=O)NC(=O)C1=CC(=CC=C1[N+]([O-])=O)OC1=CC=C(C=C1Cl)C(F)(F)F,BGZZWXTVIYUUEY-UHFFFAOYSA-N,DTXSID7024112,1
+3,52.0,Flurazole,72850-64-7,Flurazole,O=C(OCC1C=CC=CC=1)C1SC(Cl)=NC=1C(F)(F)F,MKQSWTQPLLCSOB-UHFFFAOYSA-N,DTXSID5052468,1
+1,222.0,Enoxacin,74011-58-8,Enoxacin,CCN1C=C(C(O)=O)C(=O)C2=CC(F)=C(N=C12)N1CCNCC1,IDYZIJYBMGIQMJ-UHFFFAOYSA-N,DTXSID5022984,1
+1,231.0,Ketanserin,74050-98-9,Ketanserin,O=C1C2=CC=CC=C2NC(=O)N1CCN1CCC(CC1)C(=O)C1C=CC(F)=CC=1,FPCCSQOGAWCVBH-UHFFFAOYSA-N,DTXSID3023188,0
+2,130.0,Flutriafol,76674-21-0,Flutriafol,OC(CN1C=NC=N1)(C1C=CC=CC=1F)C1C=CC(F)=CC=1,JWUCHKBSVLQQCO-UHFFFAOYSA-N,DTXSID8040727,0
+3,45.0,Lactofen,77501-63-4,Lactofen,CCOC(=O)C(C)OC(=O)C1C=C(C=CC=1[N+]([O-])=O)OC1C=CC(=CC=1Cl)C(F)(F)F,CONWAEURSVPLRM-UHFFFAOYSA-N,DTXSID7024160,1
+3,65.0,Fluoroglycofen-ethyl,77501-90-7,Fluoroglycofen-ethyl,CCOC(=O)COC(=O)C1C=C(C=CC=1[N+]([O-])=O)OC1C=CC(=CC=1Cl)C(F)(F)F,IPPAUTOBDWNELX-UHFFFAOYSA-N,DTXSID0041983,0
+1,202.0,Flumazenil,78755-81-4,Flumazenil,CN1CC2=C(N=CN2C2=CC=C(F)C=C2C1=O)C(=O)OCC,OFBIFZUFASYYRE-UHFFFAOYSA-N,DTXSID2023064,0
+7,44.6,Tefluthrin,79538-32-2,Tefluthrin,CC1(C)C(C=C(Cl)C(F)(F)F)C1C(=O)OCC1C(F)=C(F)C(C)=C(F)C=1F,ZFHGXWPMULPQSE-UHFFFAOYSA-N,DTXSID5032577,1
+6,113.0,Fluazinam,79622-59-6,Fluazinam,[O-][N+](=O)C1=CC(=C(Cl)C(=C1NC1N=CC(=CC=1Cl)C(F)(F)F)[N+]([O-])=O)C(F)(F)F,UZCGKGPEKUCDTF-UHFFFAOYSA-N,DTXSID7032551,1
+1,59.0,Fluroxypyr-meptyl,81406-37-3,Fluroxypyr-meptyl,CCCCCCC(C)OC(=O)COC1=NC(F)=C(Cl)C(N)=C1Cl,OLZQTUCTGLHFTQ-UHFFFAOYSA-N,DTXSID5034303,1
+3,69.0,Bifenthrin,82657-04-3,Bifenthrin,CC1(C)C(C1C=C(Cl)C(F)(F)F)C(=O)OCC1=CC=CC(C2C=CC=CC=2)=C1C,OMFRMAHOUUJSGP-UHFFFAOYSA-N,DTXSID9020160,1
+4,222.5,Teflubenzuron,83121-18-0,Teflubenzuron,O=C(NC1C=C(Cl)C(F)=C(Cl)C=1F)NC(=O)C1C(F)=CC=CC=1F,CJDWRQLODFKPEL-UHFFFAOYSA-N,DTXSID6042440,0
+5,160.0,Diflufenican,83164-33-4,Diflufenican,O=C(NC1=CC=C(F)C=C1F)C1C=CC=NC=1OC1=CC(=CC=C1)C(F)(F)F,WYEHFWKAOXOVJD-UHFFFAOYSA-N,DTXSID4041494,1
+3,170.0,Xenalipin,84392-17-6,Xenalipin,OC(=O)C1=CC=CC=C1C1C=CC(=CC=1)C(F)(F)F,IQOMYCGTGFGDFN-UHFFFAOYSA-N,DTXSID0046565,1
+2,54.0,Flusilazole,85509-19-9,Flusilazole,C[Si](CN1C=NC=N1)(C1C=CC(F)=CC=1)C1C=CC(F)=CC=1,FQKUGOMFVDPBIZ-UHFFFAOYSA-N,DTXSID3024235,1
+4,196.0,Primisulfuron-methyl,86209-51-0,Primisulfuron-methyl,COC(=O)C1C=CC=CC=1S(=O)(=O)NC(=O)NC1N=C(C=C(N=1)OC(F)F)OC(F)F,ZTYVMAQSHCZXLF-UHFFFAOYSA-N,DTXSID8032463,1
+6,203.5,Hexaflumuron,86479-06-3,Hexaflumuron,O=C(NC(=O)NC1C=C(Cl)C(OC(F)(F)C(F)F)=C(Cl)C=1)C1C(F)=CC=CC=1F,RGNPBRKPHBKNKX-UHFFFAOYSA-N,DTXSID3032620,1
+3,60.0,Haloxyfop-etotyl,87237-48-7,Haloxyfop-etotyl,CCOCCOC(=O)C(C)OC1C=CC(=CC=1)OC1=NC=C(C=C1Cl)C(F)(F)F,MIJLZGZLQLAQCM-UHFFFAOYSA-N,DTXSID9058492,1
+1,89.0,Flumiclorac-pentyl,87546-18-7,Flumiclorac-pentyl,CCCCCOC(=O)COC1C=C(C(F)=CC=1Cl)N1C(=O)C2CCCCC=2C1=O,IRECWLYBCAZIJM-UHFFFAOYSA-N,DTXSID2032554,1
+3,167.2,Flocoumafen,90035-08-8,Flocoumafen,O=C1C(C2CC(CC3C=CC=CC=32)C2C=CC(=CC=2)OCC2C=CC(=CC=2)C(F)(F)F)C(=O)OC2C=CC=CC1=2,YTKLADSUQQKUCY-UHFFFAOYSA-N,DTXSID1058212,0
+3,49.2,lambda-Cyhalothrin,91465-08-6,lambda-Cyhalothrin,CC1(C)C(C1C=C(Cl)C(F)(F)F)C(=O)OC(C#N)C1C=C(C=CC=1)OC1C=CC=CC=1,ZXQYGBMAQZUVMI-UHFFFAOYSA-N,DTXSID7032559,1
+1,220.0,Enrofloxacin,93106-60-6,Enrofloxacin,CCN1CCN(CC1)C1=CC2=C(C=C1F)C(=O)C(=CN2C1CC1)C(O)=O,SPFYMRJSYKOXGV-UHFFFAOYSA-N,DTXSID1045619,0
+5,65.0,Dithiopyr,97886-45-8,Dithiopyr,CC(C)CC1C(=C(N=C(C=1C(=O)SC)C(F)(F)F)C(F)F)C(=O)SC,YUBJPYNSGLJZPQ-UHFFFAOYSA-N,DTXSID9032379,1
+2,239.75,Lomefloxacin,98079-51-7,Lomefloxacin,CCN1C=C(C(=O)C2C=C(F)C(=C(F)C1=2)N1CCNC(C)C1)C(O)=O,ZEKZLJVOYLTDKK-UHFFFAOYSA-N,DTXSID4040680,0
+2,252.0,Flumetsulam,98967-40-9,Flumetsulam,CC1C=CN2N=C(N=C2N=1)S(=O)(=O)NC1C(F)=CC=CC=1F,RXCPQSJAVKGONC-UHFFFAOYSA-N,DTXSID4032615,0
+6,81.5,Acrinathrin,101007-06-1,Acrinathrin,CC1(C)C(C1C=CC(=O)OC(C(F)(F)F)C(F)(F)F)C(=O)OC(C#N)C1=CC(=CC=C1)OC1C=CC=CC=1,YLFSVIMMRPNPFK-UHFFFAOYSA-N,DTXSID3041584,1
+8,166.0,Lufenuron,103055-07-8,Lufenuron,O=C(NC1C=C(Cl)C(=CC=1Cl)OC(F)(F)C(F)C(F)(F)F)NC(=O)C1C(F)=CC=CC=1F,PWPJGUXAGUPAHP-UHFFFAOYSA-N,DTXSID5034357,1
+1,202.5,Flumioxazin,103361-09-7,Flumioxazin,C#CCN1C2C=C(C(F)=CC=2OCC1=O)N1C(=O)C2CCCCC=2C1=O,FOUWCSDKDDHKQP-UHFFFAOYSA-N,DTXSID7032555,1
+3,180.0,Flazasulfuron,104040-78-0,Flazasulfuron,COC1=CC(=NC(NC(=O)NS(=O)(=O)C2=NC=CC=C2C(F)(F)F)=N1)OC,HWATZEJQIXKWQS-UHFFFAOYSA-N,DTXSID3034610,1
+3,58.0,Fucaomi,104459-82-7,Fucaomi,COCC(=NOCC(=O)OC)C1C=C(C=CC=1[N+]([O-])=O)OC1C=CC(=CC=1Cl)C(F)(F)F,GAIFAPDHLCPUMF-UHFFFAOYSA-N,DTXSID9057923,1
+1,59.5,Clodinafop-propargyl,105512-06-9,Clodinafop-propargyl,CC(OC1C=CC(=CC=1)OC1=NC=C(Cl)C=C1F)C(=O)OCC#C,JBDHZKLJNAIJNC-UHFFFAOYSA-N,DTXSID6032354,1
+1,170.0,Risperidone,106266-06-2,Risperidone,CC1N=C2CCCCN2C(=O)C=1CCN1CCC(CC1)C1=NOC2C=C(F)C=CC=21,RAPZEAPATHNIPO-UHFFFAOYSA-N,DTXSID8045193,1
+3,170.0,Flusulfamide,106917-52-6,Flusulfamide,[O-][N+](=O)C1=CC(Cl)=C(C=C1)NS(=O)(=O)C1=CC(=C(Cl)C=C1)C(F)(F)F,GNVDAZSPJWCIQZ-UHFFFAOYSA-N,DTXSID9057929,0
+1,110.0,PUBCHEM_13960374,108966-70-7,PUBCHEM_13960374,NS(=O)(=O)C1=CC(F)=C(C=C1)SCCO,IQXIDCDQCNFSPY-UHFFFAOYSA-N,DTXSID60553340,0
+1,110.5,PUBCHEM_13960376,108966-74-1,PUBCHEM_13960376,NS(=O)(=O)C1=CC(F)=C(C=C1)SCCCO,YPMIELKCFBCTRA-UHFFFAOYSA-N,DTXSID80553342,1
+1,104.0,PUBCHEM_13960377,108966-75-2,PUBCHEM_13960377,NS(=O)(=O)C1=CC(F)=C(C=C1)SCCCCO,VCSKMHJYQZYTKJ-UHFFFAOYSA-N,DTXSID40553343,1
+1,165.0,PUBCHEM_13960378,108966-76-3,PUBCHEM_13960378,NS(=O)(=O)C1=CC(F)=C(C=C1)S(=O)(=O)CCO,IAWYFQRAIGYURV-UHFFFAOYSA-N,DTXSID00553344,0
+1,130.0,PUBCHEM_13960380,108966-77-4,PUBCHEM_13960380,NS(=O)(=O)C1=CC(F)=C(C=C1)S(=O)(=O)CCCO,YMPAILZZZMECHW-UHFFFAOYSA-N,DTXSID60553345,1
+1,104.0,Pentoxazone,110956-75-7,Pentoxazone,CC(C)=C1OC(=O)N(C2C=C(OC3CCCC3)C(Cl)=CC=2F)C1=O,JZPKLLLUDLHCEL-UHFFFAOYSA-N,DTXSID3057933,0
+4,6.0,Tetraconazole,112281-77-3,Tetraconazole,FC(F)C(F)(F)OCC(CN1C=NC=N1)C1C=CC(Cl)=CC=1Cl,LQDARGUHUSPFNL-UHFFFAOYSA-N,DTXSID8034956,1
+2,143.6,"Flucycloxuron, (Z)-",113036-88-7,"Flucycloxuron, (Z)-",O=C(NC1=CC=C(CON=C(C2CC2)C2C=CC(Cl)=CC=2)C=C1)NC(=O)C1C(F)=CC=CC=1F,PCKNFPQPGUWFHO-UHFFFAOYSA-N,DTXSID0034356,1
+8,177.5,Novaluron,116714-46-6,Novaluron,O=C(NC1=CC(Cl)=C(C=C1)OC(F)(F)C(F)OC(F)(F)F)NC(=O)C1C(F)=CC=CC=1F,NJPPVKZQTLUDBO-UHFFFAOYSA-N,DTXSID5034773,1
+1,106.0,Fluthiacet-methyl,117337-19-6,Fluthiacet-methyl,COC(=O)CSC1C=C(N=C2SC(=O)N3CCCCN32)C(F)=CC=1Cl,ZCNQYNHDVRPZIH-UHFFFAOYSA-N,DTXSID2032556,0
+5,78.0,Thiazopyr,117718-60-2,Thiazopyr,CC(C)CC1=C(C(=O)OC)C(=NC(=C1C1=NCCS1)C(F)(F)F)C(F)F,YIJZJEYQBAAWRJ-UHFFFAOYSA-N,DTXSID1032488,1
+4,32.0,Transfluthrin,118712-89-3,Transfluthrin,CC1(C)C(C=C(Cl)Cl)C1C(=O)OCC1=C(F)C(F)=CC(F)=C1F,DDVNRFNDOPPVQJ-UHFFFAOYSA-N,DTXSID4046812,1
+5,146.0,Flupoxam,119126-15-7,Flupoxam,NC(=O)C1N=C(C2C=CC=CC=2)N(N=1)C1=CC(COCC(F)(F)C(F)(F)F)=C(Cl)C=C1,AOQMRUTZEYVDIL-UHFFFAOYSA-N,DTXSID7057943,0
+6,200.5,Fipronil,120068-37-3,Fipronil,NC1=C(C(C#N)=NN1C1C(Cl)=CC(=CC=1Cl)C(F)(F)F)S(=O)C(F)(F)F,ZOCSXAVNDGMNBV-UHFFFAOYSA-N,DTXSID4034609,0
+3,98.0,"3,4,5-Trifluorobenzoic acid",121602-93-5,"3,4,5-Trifluorobenzoic acid",OC(=O)C1=CC(F)=C(F)C(F)=C1,VJMYKESYFHYUEQ-UHFFFAOYSA-N,DTXSID50357399,1
+3,100.5,Chlorfenapyr,122453-73-0,Chlorfenapyr,CCOCN1C(=C(C#N)C(Br)=C1C(F)(F)F)C1C=CC(Cl)=CC=1,CWFOCCVIPCEQCK-UHFFFAOYSA-N,DTXSID9032533,0
+2,122.0,Sulfentrazone,122836-35-5,Sulfentrazone,CC1=NN(C(=O)N1C(F)F)C1=CC(NS(C)(=O)=O)=C(Cl)C=C1Cl,OORLZFUTLGXMEF-UHFFFAOYSA-N,DTXSID6032645,1
+1,106.7,Quinoxyfen,124495-18-7,Quinoxyfen,FC1C=CC(=CC=1)OC1=CC=NC2=CC(Cl)=CC(Cl)=C12,WRPIRSINYZBGPK-UHFFFAOYSA-N,DTXSID2034881,1
+3,-22.1,Carfentrazone-ethyl,128639-02-1,Carfentrazone-ethyl,CC1=NN(C2=CC(CC(Cl)C(=O)OCC)=C(Cl)C=C2F)C(=O)N1C(F)F,MLKCGVHIFJBRCD-UHFFFAOYSA-N,DTXSID4032532,0
+6,178.0,Thifluzamide,130000-40-7,Thifluzamide,CC1=NC(=C(S1)/C(/O)=N/C1C(Br)=CC(=CC=1Br)OC(F)(F)F)C(F)(F)F,WOSNCVAPUOFXEH-UHFFFAOYSA-N,DTXSID6057954,1
+2,47.3,Diflumetorim,130339-07-0,Diflumetorim,CC1N=CN=C(NC(CC)C2C=CC(=CC=2)OC(F)F)C=1Cl,NEKULYKCZPJMMJ-UHFFFAOYSA-N,DTXSID1057955,1
+2,199.8,Fludioxonil,131341-86-1,Fludioxonil,N#CC1=CNC=C1C1C=CC=C2OC(F)(F)OC=12,MUJOIMFVNIBMKC-UHFFFAOYSA-N,DTXSID2032398,0
+3,161.5,Triflusulfuron [ISO],135990-29-3,Triflusulfuron [ISO],CC1C=CC=C(C=1S(=O)(=O)NC(=O)NC1N=C(N=C(N=1)N(C)C)OCC(F)(F)F)C(O)=O,AKTQJCBOGPBERP-UHFFFAOYSA-N,DTXSID10159614,1
+1,192.0,Fluquinconazole,136426-54-5,Fluquinconazole,O=C1C2C=C(F)C=CC=2N=C(N1C1C=CC(Cl)=CC=1Cl)N1C=NC=N1,IJJVMEJXYNJXOJ-UHFFFAOYSA-N,DTXSID5057965,1
+3,140.0,Isoxaflutole,141112-29-0,Isoxaflutole,CS(=O)(=O)C1C=C(C=CC=1C(=O)C1C=NOC=1C1CC1)C(F)(F)F,OYIKARCXOQLFHF-UHFFFAOYSA-N,DTXSID5034723,1
+4,76.0,Flufenacet,142459-58-3,Flufenacet,CC(C)N(C(=O)COC1=NN=C(S1)C(F)(F)F)C1=CC=C(F)C=C1,IANUJLZYFUDJIH-UHFFFAOYSA-N,DTXSID2032552,1
+3,140.5,(+-)-Indoxacarb,144171-61-9,(+-)-Indoxacarb,COC(=O)N(C1C=CC(=CC=1)OC(F)(F)F)C(=O)N1COC2(CC3C=C(Cl)C=CC=3C2=N1)C(=O)OC,VBCVPMMZEGZULK-UHFFFAOYSA-N,DTXSID3040801,0
+1,217.0,Cloransulam-methyl,147150-35-4,Cloransulam-methyl,COC(=O)C1C=CC=C(Cl)C=1NS(=O)(=O)C1N=C2C=C(F)N=C(OCC)N2N=1,BIKACRYIQSLICJ-UHFFFAOYSA-N,DTXSID8034372,1
+2,101.5,Etoxazole,153233-91-1,Etoxazole,CCOC1C=C(C=CC=1C1COC(=N1)C1C(F)=CC=CC=1F)C(C)(C)C,IXSZQYVWNJNRAL-UHFFFAOYSA-N,DTXSID8034586,1
+2,188.0,Diflovidazin,162320-67-4,Diflovidazin,FC1C=CC=C(F)C=1C1N=NC(=NN=1)C1=CC=CC=C1Cl,SWBHWUYHHJCADA-UHFFFAOYSA-N,DTXSID7057993,0
+3,158.0,Celecoxib,169590-42-5,Celecoxib,CC1C=CC(=CC=1)C1=CC(=NN1C1C=CC(=CC=1)S(N)(=O)=O)C(F)(F)F,RZEKVGVHFLEQIL-UHFFFAOYSA-N,DTXSID0022777,0
+4,80.0,Fluazolate,174514-07-9,Fluazolate,CC(C)OC(=O)C1=CC(C2=NN(C)C(=C2Br)C(F)(F)F)=C(F)C=C1Cl,FKLQIONHGSFYJY-UHFFFAOYSA-N,DTXSID7057999,1
+15,130.0,Ammonium perfluorooctanoate,3825-26-1,Ammonium perfluorooctanoate,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,SNGREZUHAYWORS-UHFFFAOYSA-N,DTXSID8037708,
+13,35.35,Perfluoroheptanoic acid,375-85-9,Perfluoroheptanoic acid,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,ZWBAMYVPMDSJGQ-UHFFFAOYSA-N,DTXSID1037303,
+21,98.53333333333333,Perfluoroundecanoic acid,2058-94-8,Perfluoroundecanoic acid,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,SIDINRCMMRKXGQ-UHFFFAOYSA-N,DTXSID8047553,
+13,190.0,Perfluorohexanesulfonic acid,355-46-4,Perfluorohexanesulfonic acid,OS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,QZHDEAJFRJCDMF-UHFFFAOYSA-N,DTXSID7040150,
+9,188.0,Potassium perfluorobutanesulfonate,29420-49-3,Potassium perfluorobutanesulfonate,OS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,JGTNAGYHADQMCM-UHFFFAOYSA-N,DTXSID3037707,
+9,-44.0,4:2 Fluorotelomer alcohol,2043-47-2,4:2 Fluorotelomer alcohol,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,JCMNMOBHVPONLD-UHFFFAOYSA-N,DTXSID1062122,
+3,43.5,"Ethane, 1,1-dibromo-1-chloro-2,2,2-trifluoro-",754-17-6,"Ethane, 1,1-dibromo-1-chloro-2,2,2-trifluoro-",FC(F)(F)C(Cl)(Br)Br,WGIRTDAEWOUFQR-UHFFFAOYSA-N,DTXSID6073231,
+4,-123.3,"Ethane, 1-bromo-2-chloro-1,1,2,2-tetrafluoro-",354-53-0,"Ethane, 1-bromo-2-chloro-1,1,2,2-tetrafluoro-",FC(F)(Br)C(F)(F)Cl,SXIPFAJOOHZHIQ-UHFFFAOYSA-N,DTXSID30188880,
+2,-141.0,"Ethane, 1,2,2-trichloro-1,1-difluoro-",354-21-2,"Ethane, 1,2,2-trichloro-1,1-difluoro-",FC(F)(Cl)C(Cl)Cl,FQAMAOOEZDRHHB-UHFFFAOYSA-N,DTXSID00861890,
+2,-173.0,"1,1,2-Trichloro-1,2-difluoroethane",354-15-4,"1,1,2-Trichloro-1,2-difluoroethane",FC(Cl)C(F)(Cl)Cl,BQNSLJQRJAJITR-UHFFFAOYSA-N,DTXSID30861888,
+4,-100.0,"2-Chloro-1,1,1,2-tetrafluoroethane",2837-89-0,"2-Chloro-1,1,1,2-tetrafluoroethane",FC(Cl)C(F)(F)F,BOUGCJDAQLKBQH-UHFFFAOYSA-N,DTXSID7029245,
+2,-155.0,"1,2-Dichloro-1,2-difluoroethane",431-06-1,"1,2-Dichloro-1,2-difluoroethane",FC(Cl)C(F)Cl,IDSKMUOSMAUASS-UHFFFAOYSA-N,DTXSID70861928,
+1,-60.0,"1,1-Dichloro-2-fluoroethane",430-53-5,"1,1-Dichloro-2-fluoroethane",FCC(Cl)Cl,RGZHHTKDHXSAQQ-UHFFFAOYSA-N,DTXSID90861925,
+4,-92.8,CFC-214cb,2268-46-4,CFC-214cb,FC(F)(Cl)C(F)(F)C(Cl)(Cl)Cl,IQJADVFBZGJGSI-UHFFFAOYSA-N,DTXSID2062296,
+6,-136.0,"1,2-Dichlorohexafluoropropane",661-97-2,"1,2-Dichlorohexafluoropropane",FC(F)(F)C(F)(Cl)C(F)(F)Cl,JSEUKVSKOHVLOV-UHFFFAOYSA-N,DTXSID80862360,
+6,-95.0,"1,2-Dibromohexafluoropropane",661-95-0,"1,2-Dibromohexafluoropropane",FC(F)(F)C(F)(Br)C(F)(F)Br,KTULQNFKNLFOHL-UHFFFAOYSA-N,DTXSID60880143,
+5,-132.6,"2,3-dichloro-1,1,1,2,3-pentafluoropropane",422-48-0,"2,3-dichloro-1,1,1,2,3-pentafluoropropane",FC(F)(F)C(F)(Cl)C(F)Cl,YGFIGGVCQHKDOL-UHFFFAOYSA-N,DTXSID1042025,
+5,-97.0,"1,3-Dichloro-1,1,2,2,3-pentafluoropropane",507-55-1,"1,3-Dichloro-1,1,2,2,3-pentafluoropropane",FC(F)(Cl)C(F)(F)C(F)Cl,UJIGKESMIPTWJH-UHFFFAOYSA-N,DTXSID6042028,
+5,-130.3,"1,2-dichloro-1,1,3,3,3-pentafluoropropane",431-86-7,"1,2-dichloro-1,1,3,3,3-pentafluoropropane",FC(F)(F)C(Cl)C(F)(F)Cl,XAHBEACGJQDUPF-UHFFFAOYSA-N,DTXSID0042030,
+6,-134.0,"1-Chloro-1,1,2,3,3,3-hexafluoropropane",359-58-0,"1-Chloro-1,1,2,3,3,3-hexafluoropropane",FC(F)(F)C(F)C(F)(F)Cl,JODPGPKOJGDHSV-UHFFFAOYSA-N,DTXSID10957319,
+7,-140.3,1H-Heptafluoropropane,2252-84-8,1H-Heptafluoropropane,FC(F)(F)C(F)(F)C(F)F,UKACHOXRXFQJFN-UHFFFAOYSA-N,DTXSID4075297,
+4,-98.0,"2,3-dichloro-1,1,1,3-tetrafluoropropane",146916-90-7,"2,3-dichloro-1,1,1,3-tetrafluoropropane",FC(Cl)C(Cl)C(F)(F)F,IRCLJRMKYIULFK-UHFFFAOYSA-N,DTXSID70382027,
+5,-85.0,"Propane, 3-chloro-1,1,1,2,2-pentafluoro-",422-02-6,"Propane, 3-chloro-1,1,1,2,2-pentafluoro-",FC(F)(F)C(F)(F)CCl,XTRPJEPJFXGYCI-UHFFFAOYSA-N,DTXSID5073905,
+5,-107.0,"1-Chloro-1,1,3,3,3-pentafluoropropane",460-92-4,"1-Chloro-1,1,3,3,3-pentafluoropropane",FC(F)(F)CC(F)(F)Cl,LLJWABOOFANACB-UHFFFAOYSA-N,DTXSID3060039,
+6,-105.4,"1,1,1,2,2,3-Hexafluoropropane",677-56-5,"1,1,1,2,2,3-Hexafluoropropane",FC(F)(F)C(F)(F)CF,SUAMPXQALWYDBK-UHFFFAOYSA-N,DTXSID80987047,
+6,-141.6,"1,1,1,2,3,3-Hexafluoropropane",431-63-0,"1,1,1,2,3,3-Hexafluoropropane",FC(F)C(F)C(F)(F)F,FYIRUPZTYPILDH-UHFFFAOYSA-N,DTXSID00861931,
+3,-71.6,,338-75-0,,FC(F)(F)C(Cl)CCl,QJMGASHUZRHZBT-UHFFFAOYSA-N,DTXSID40870507,
+4,-101.8,"3-Chloro-1,1,2,2-tetrafluoropropane",679-85-6,"3-Chloro-1,1,2,2-tetrafluoropropane",FC(F)C(F)(F)CCl,WMCLYSGSAJGCJY-UHFFFAOYSA-N,DTXSID80218121,
+5,-81.1,"1,1,1,2,2-Pentafluoropropane",1814-88-6,"1,1,1,2,2-Pentafluoropropane",CC(F)(F)C(F)(F)F,FDOPVENYMZRARC-UHFFFAOYSA-N,DTXSID90171137,
+3,-148.0,"Propane, 1,1,1-trifluoro-",421-07-8,"Propane, 1,1,1-trifluoro-",CCC(F)(F)F,KDWQLICBSFIDRM-UHFFFAOYSA-N,DTXSID80883378,
+1,-133.4,"Propane, 2-fluoro-",420-26-8,"Propane, 2-fluoro-",CC(C)F,PRNZBCYBKGCOFI-UHFFFAOYSA-N,DTXSID0073902,
+17,400.0,Potassium perfluorooctanesulfonate,2795-39-3,Potassium perfluorooctanesulfonate,OS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,YFSUTJLHUFNCNZ-UHFFFAOYSA-N,DTXSID8037706,
+11,102.0,"Cyclohexanecarboxamide, N-(2-bromo-4-nitrophenyl)-1,2,2,3,3,4,4,5,5,6,6-undecafluoro-",107349-85-9,"Cyclohexanecarboxamide, N-(2-bromo-4-nitrophenyl)-1,2,2,3,3,4,4,5,5,6,6-undecafluoro-",[O-][N+](=O)C1=CC(Br)=C(C=C1)NC(=O)C1(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C1(F)F,SAYBNFCGPRCAGY-UHFFFAOYSA-N,DTXSID7073775,
+3,-40.0,Trifluoromethanesulfonic acid,1493-13-6,Trifluoromethanesulfonic acid,OS(=O)(=O)C(F)(F)F,ITMCEJHCFYSIIV-UHFFFAOYSA-N,DTXSID2044397,
+13,13.0,Perfluoro-5-(trifluoromethyl)hexanoic acid,15899-29-3,Perfluoro-5-(trifluoromethyl)hexanoic acid,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)F,QTDMKZFMFHHSLJ-UHFFFAOYSA-N,DTXSID7065968,
+17,33.75,Perfluoro-6-methylheptanecarboxylic acid,15899-31-7,Perfluoro-6-methylheptanecarboxylic acid,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(C(F)(F)F)C(F)(F)F,WIXVASFEKZIRFM-UHFFFAOYSA-N,DTXSID2065969,
+17,57.5,N-Ethyl-N-(2-hydroxyethyl)perfluorooctanesulfonamide,1691-99-2,N-Ethyl-N-(2-hydroxyethyl)perfluorooctanesulfonamide,CCN(CCO)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,HUFHNYZNTFSKCT-UHFFFAOYSA-N,DTXSID6027426,
+18,92.5,,191528-99-1,,O=C(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,OLVCKTXXONYSKV-UHFFFAOYSA-N,DTXSID901015481,
+11,40.5,"N-(2,4-Difluorophenyl)-1,1,2,2,3,3,4,4,4-nonafluorobutane-1-sulfonamide",23375-29-3,"N-(2,4-Difluorophenyl)-1,1,2,2,3,3,4,4,4-nonafluorobutane-1-sulfonamide",O=S(=O)(NC1=CC=C(F)C=C1F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,UJIJCTJJFCYMGG-UHFFFAOYSA-N,DTXSID20896205,
+20,-70.0,1-(Trifluoromethyl)perfluorodecalin,306-92-3,1-(Trifluoromethyl)perfluorodecalin,FC(F)(F)C1(F)C2(F)C(F)(C(F)(F)C(F)(F)C(F)(F)C2(F)F)C(F)(F)C(F)(F)C1(F)F,LWRNQOBXRHWPGE-UHFFFAOYSA-N,DTXSID30897561,
+11,11.7,Perfluorohexanoic acid,307-24-4,Perfluorohexanoic acid,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,PXUULQAPEKKVAH-UHFFFAOYSA-N,DTXSID3031862,
+19,90.0,Perfluorodecanoic acid,335-76-2,Perfluorodecanoic acid,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,PCIUEQPBYFRTEM-UHFFFAOYSA-N,DTXSID3031860,
+3,50.0,"1,2-Dibromo-1-chloro-1,2,2-trifluoroethane",354-51-8,"1,2-Dibromo-1-chloro-1,2,2-trifluoroethane",FC(F)(Br)C(F)(Cl)Br,OVZATIUQXBLIQT-UHFFFAOYSA-N,DTXSID60861891,
+17,68.61999999999999,Perfluorononanoic acid,375-95-1,Perfluorononanoic acid,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,UZUFPBIDKMEQEQ-UHFFFAOYSA-N,DTXSID8031863,
+27,130.0,Perfluorotetradecanoic acid,376-06-7,Perfluorotetradecanoic acid,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,RUDINRUXCKIXAJ-UHFFFAOYSA-N,DTXSID3059921,
+17,6.0,1-Bromoheptadecafluorooctane,423-55-2,1-Bromoheptadecafluorooctane,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)Br,WTWWXOGTJWMJHI-UHFFFAOYSA-N,DTXSID5046560,
+9,91.0,"N-[3,5-Bis(trifluoromethyl)phenyl]-1,1,1-trifluoromethanesulfonamide",53719-32-7,"N-[3,5-Bis(trifluoromethyl)phenyl]-1,1,1-trifluoromethanesulfonamide",O=S(=O)(NC1C=C(C=C(C=1)C(F)(F)F)C(F)(F)F)C(F)(F)F,SQRYBELQIKCWHR-UHFFFAOYSA-N,DTXSID00968479,
+21,70.55,"2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,11-Henicosafluoroundecanal",63967-42-0,"2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,11-Henicosafluoroundecanal",O=CC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,SIGVLQANXAPTLB-UHFFFAOYSA-N,DTXSID80895532,
+17,47.4,8:2 Fluorotelomer alcohol,678-39-7,8:2 Fluorotelomer alcohol,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,JJUBFBTUBACDHW-UHFFFAOYSA-N,DTXSID7029904,
+16,105.0,2H-Perfluoro-2-decenoic acid,70887-84-2,2H-Perfluoro-2-decenoic acid,OC(=O)C=C(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,WHZXTVOEGZRRJM-UHFFFAOYSA-N,DTXSID60825615,
+25,118.65,Perfluorotridecanoic acid,72629-94-8,Perfluorotridecanoic acid,OC(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,LVDGGZAZAYHXEY-UHFFFAOYSA-N,DTXSID90868151,
+21,92.7,10:2 Fluorotelomer alcohol,865-86-1,10:2 Fluorotelomer alcohol,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,FLXYIZWPNQYPIT-UHFFFAOYSA-N,DTXSID2029905,

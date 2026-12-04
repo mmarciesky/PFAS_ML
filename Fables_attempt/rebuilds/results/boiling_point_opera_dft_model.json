@@ -1,0 +1,22 @@
+{
+ "ga_pool_selected": [
+  "nHeavyAtom",
+  "ATSC0s",
+  "nBondsD",
+  "SPC-5",
+  "nHBint2",
+  "SHssNH",
+  "ZMIC0",
+  "MLFER_E",
+  "piPC5",
+  "bde__CN_mean",
+  "bde__F_ratio",
+  "bde__CF_mean_x_pfrun"
+ ],
+ "dft_picked": [
+  "bde__CN_mean",
+  "bde__F_ratio",
+  "bde__CF_mean_x_pfrun"
+ ],
+ "k": 6
+}

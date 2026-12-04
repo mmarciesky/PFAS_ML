@@ -1,0 +1,9 @@
+endpoint,model,subset,n,r2,pearson_r2,rmse,mae,gf_cols,split_origin
+solubility_ph68,gnn+bde+pre(patents_bde),all,435,0.4185602555260616,0.4222498626901645,0.5692377762130467,0.3719065859984849,0,shipped
+solubility_ph68,gnn+bde+pre(patents_bde),fluorinated,68,0.49337234020021115,0.5375593138663104,0.564621670696926,0.403129320592208,0,shipped
+solubility_ph68,gnn+bde+pre(patents_bde),non-fluorinated,367,0.3997376864049731,0.4046038083658141,0.5700889720779811,0.3661214471636806,0,shipped
+solubility_ph68,gnn+bde+pre(patents_bde),run>=4 (PFAS),0,,,,,0,shipped
+solubility_ph68,gnn+pre(patents_bde),all,435,0.4152318482992934,0.4319922141186668,0.570864730189944,0.37530512721666687,0,shipped
+solubility_ph68,gnn+pre(patents_bde),fluorinated,68,0.4447646896946129,0.5158931298886633,0.5910873064811675,0.4209837150443435,0,shipped
+solubility_ph68,gnn+pre(patents_bde),non-fluorinated,367,0.40614418658930795,0.4178293667141612,0.5670385786028818,0.36684151966276496,0,shipped
+solubility_ph68,gnn+pre(patents_bde),run>=4 (PFAS),0,,,,,0,shipped

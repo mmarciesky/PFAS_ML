@@ -1,0 +1,10 @@
+endpoint,classical_best,my_best,classical_rmse,my_rmse,classical_rmse_sd,my_rmse_sd,classical_mae,my_mae,classical_mae_iqr,my_mae_iqr,classical_r2,my_r2,classical_seeds,my_seeds,my_rows,n_classical,my_n,classical_rmse_heldback,my_hb,classical_rmse_heldback_sd,my_hb_sd,my_hb_seeds
+fraction_unbound,claude_blend,claude_blend,0.4776,0.4776,0.0044,0.0044,0.358,0.358,0.314,0.314,0.6326,0.6326,3,3,3,151,151,0.4748,0.4748,0.0032,0.0032,3
+hlm_clearance,claude_blend,claude_blend,0.4946,0.4946,0.0012,0.0012,0.4049,0.4049,0.3441,0.3441,0.4018,0.4018,3,3,3,113,113,0.4917,0.4917,0.0038,0.0038,3
+mdr1_efflux,claude_blend,claude_blend,0.4748,0.4748,0.0104,0.0104,0.3628,0.3628,0.3328,0.3328,0.5471,0.5471,3,3,3,97,97,0.4682,0.4682,0.0021,0.0021,3
+ppb_human,claude_blend,claude_blend,0.416,0.416,0.0054,0.0054,0.3167,0.3167,0.3051,0.3051,0.629,0.629,3,3,3,112,112,0.414,0.414,0.0063,0.0063,3
+ppb_rat,claude_blend,claude_blend,0.421,0.421,0.002,0.002,0.3438,0.3438,0.5317,0.5317,0.5486,0.5486,3,3,3,48,48,0.4174,0.4174,0.0046,0.0046,3
+radiative_efficiency,claude_hgb,claude_hgb,0.1439,0.1439,0.0034,0.0034,0.0929,0.0929,0.3806,0.3806,0.5095,0.5095,3,3,3,52,52,0.1458,0.1458,0.0036,0.0036,3
+rlm_clearance,claude_blend,claude_blend,0.5319,0.5319,0.0032,0.0032,0.4003,0.4003,0.3761,0.3761,0.4588,0.4588,3,3,3,113,113,0.5348,0.5348,0.0056,0.0056,3
+solubility_ph68,claude_xgb,claude_xgb,0.6454,0.6454,0.0131,0.0131,0.4634,0.4634,0.4163,0.4163,0.3379,0.3379,3,3,3,68,68,0.6576,0.6576,0.0105,0.0105,3
+vapour_pressure,claude_blend,claude_blend,1.1199,1.1199,0.0126,0.0126,0.7417,0.7417,0.0797,0.0797,0.9442,0.9442,3,3,3,50,50,1.1152,1.1152,0.0101,0.0101,3

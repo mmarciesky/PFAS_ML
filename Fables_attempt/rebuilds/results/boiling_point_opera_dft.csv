@@ -1,0 +1,45 @@
+test,config,subset,n,rmse
+T1 append to OPERA's selected set,+ logKow,all,1358,22.8447
+T1 append to OPERA's selected set,+ logKow,fluorinated,115,27.0073
+T1 append to OPERA's selected set,+ logKow,non-fluorinated,1243,22.4205
+T1 append to OPERA's selected set,+ logKow,run>=4 (PFAS),15,20.1169
+T1 append to OPERA's selected set,+ logKaw,all,1358,22.5168
+T1 append to OPERA's selected set,+ logKaw,fluorinated,115,24.9719
+T1 append to OPERA's selected set,+ logKaw,non-fluorinated,1243,22.276
+T1 append to OPERA's selected set,+ logKaw,run>=4 (PFAS),15,19.7352
+T1 append to OPERA's selected set,+ dipole,all,1358,23.2525
+T1 append to OPERA's selected set,+ dipole,fluorinated,115,28.7427
+T1 append to OPERA's selected set,+ dipole,non-fluorinated,1243,22.6775
+T1 append to OPERA's selected set,+ dipole,run>=4 (PFAS),15,20.0728
+T1 append to OPERA's selected set,+ gap_neutral,all,1358,23.0623
+T1 append to OPERA's selected set,+ gap_neutral,fluorinated,115,29.1063
+T1 append to OPERA's selected set,+ gap_neutral,non-fluorinated,1243,22.4209
+T1 append to OPERA's selected set,+ gap_neutral,run>=4 (PFAS),15,17.0951
+T1 append to OPERA's selected set,+ gap_anionic,all,1358,23.1244
+T1 append to OPERA's selected set,+ gap_anionic,fluorinated,115,28.6126
+T1 append to OPERA's selected set,+ gap_anionic,non-fluorinated,1243,22.5492
+T1 append to OPERA's selected set,+ gap_anionic,run>=4 (PFAS),15,17.0624
+T1 append to OPERA's selected set,+ oxidation,all,1358,23.2616
+T1 append to OPERA's selected set,+ oxidation,fluorinated,115,26.6162
+T1 append to OPERA's selected set,+ oxidation,non-fluorinated,1243,22.9264
+T1 append to OPERA's selected set,+ oxidation,run>=4 (PFAS),15,17.6712
+T1 append to OPERA's selected set,+ reduction,all,1358,23.4786
+T1 append to OPERA's selected set,+ reduction,fluorinated,115,28.9055
+T1 append to OPERA's selected set,+ reduction,non-fluorinated,1243,22.9116
+T1 append to OPERA's selected set,+ reduction,run>=4 (PFAS),15,21.4436
+T1 append to OPERA's selected set,+ all 7 scalars,all,1358,22.5519
+T1 append to OPERA's selected set,+ all 7 scalars,fluorinated,115,25.8408
+T1 append to OPERA's selected set,+ all 7 scalars,non-fluorinated,1243,22.2231
+T1 append to OPERA's selected set,+ all 7 scalars,run>=4 (PFAS),15,20.256
+T1 append to OPERA's selected set,+ BDE scalars,all,1358,30.698
+T1 append to OPERA's selected set,+ BDE scalars,fluorinated,115,41.7332
+T1 append to OPERA's selected set,+ BDE scalars,non-fluorinated,1243,29.4689
+T1 append to OPERA's selected set,+ BDE scalars,run>=4 (PFAS),15,45.9814
+T1 append to OPERA's selected set,+ everything,all,1358,30.3949
+T1 append to OPERA's selected set,+ everything,fluorinated,115,40.3809
+T1 append to OPERA's selected set,+ everything,non-fluorinated,1243,29.2995
+T1 append to OPERA's selected set,+ everything,run>=4 (PFAS),15,49.6031
+T2 GA free choice over PaDEL+DFT,3 DFT of 12,all,1358,24.8934
+T2 GA free choice over PaDEL+DFT,3 DFT of 12,fluorinated,115,28.9141
+T2 GA free choice over PaDEL+DFT,3 DFT of 12,non-fluorinated,1243,24.4881
+T2 GA free choice over PaDEL+DFT,3 DFT of 12,run>=4 (PFAS),15,35.6312

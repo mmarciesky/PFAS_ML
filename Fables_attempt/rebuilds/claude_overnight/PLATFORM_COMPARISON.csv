@@ -1,0 +1,33 @@
+endpoint,tier,n,mine_best,mine_arm,mine_blend,gnn_plain,gnn_best,gnn_best_arm,classical_C,gnn_best_vs_mine_pct,gnn_plain_vs_mine_pct
+acute_oral_ld50,all,2174,0.5383,blend,0.5383,0.573,0.5474,gnn+pre(bde),0.5693,1.7,6.4
+acute_oral_ld50,fluorinated,144,0.6364,blend,0.6364,0.662,0.597,gnn+pre(bde),0.6628,-6.2,4.0
+acute_oral_ld50,run>=4 (PFAS),4,0.1644,xgb,0.1755,0.248,0.1692,gnn+bde+pre(patents_bde),0.187,2.9,50.9
+boiling_point,all,1358,16.0111,blend,16.0111,13.5676,13.4546,gnn+bde,17.6977,-16.0,-15.3
+boiling_point,fluorinated,115,17.3823,et,18.7762,13.071,13.071,gnn,17.2143,-24.8,-24.8
+boiling_point,run>=4 (PFAS),15,13.8883,ridge,21.513,16.7027,15.6164,gnn+pre(patents),15.1289,12.4,20.3
+fraction_unbound,all,807,0.4847,blend,0.4847,0.4871,0.47,gnn+bde+dft,0.5121,-3.0,0.5
+fraction_unbound,fluorinated,151,0.4688,xgb,0.4693,0.4781,0.4406,gnn+bde+pre(bde),0.4725,-6.0,2.0
+fraction_unbound,run>=4 (PFAS),3,0.177,ridge,0.3147,0.5055,0.2913,"gnn+bde+pre(patents_bde,frozen)",0.3228,64.6,185.6
+hlm_clearance,all,618,0.4477,blend,0.4477,0.4381,0.4366,gnn+bde,0.4686,-2.5,-2.1
+hlm_clearance,fluorinated,113,0.4955,blend,0.4955,0.4778,0.4448,gnn+pre(patents),0.5185,-10.2,-3.6
+mdr1_efflux,all,529,0.4297,xgb,0.4366,0.4286,0.3989,gnn+dft,0.4534,-7.2,-0.3
+mdr1_efflux,fluorinated,97,0.4682,blend,0.4682,0.4859,0.4429,gnn+bde+pre(patents),0.4732,-5.4,3.8
+melting_point,all,2166,41.842,blend,41.842,41.6999,41.2305,gnn+bde,41.723,-1.5,-0.3
+melting_point,fluorinated,150,40.2662,xgb,40.43,37.8433,37.8433,gnn,40.663,-6.0,-6.0
+melting_point,run>=4 (PFAS),5,37.3875,hgb,40.9831,31.6309,28.8824,gnn+bdescalars,38.2173,-22.7,-15.4
+ppb_human,all,362,0.4586,blend,0.4586,0.4599,0.4457,gnn+bde,0.4684,-2.8,0.3
+ppb_human,fluorinated,113,0.4188,blend,0.4188,0.4118,0.3883,gnn+bde,0.4059,-7.3,-1.7
+ppb_rat,all,177,0.5009,blend,0.5009,0.5493,0.5008,gnn+pre(bde),0.5165,-0.0,9.7
+ppb_rat,fluorinated,49,0.4197,blend,0.4197,0.4977,0.4287,gnn+bde+pre(bde),0.4653,2.1,18.6
+radiative_efficiency,all,121,0.0912,hgb,0.1045,0.0662,0.0652,gnn+bdescalars,0.1145,-28.5,-27.4
+radiative_efficiency,fluorinated,52,0.1378,hgb,0.1583,0.0974,0.0966,gnn+bdescalars,0.1661,-29.9,-29.3
+radiative_efficiency,run>=4 (PFAS),10,0.2263,hgb,0.2633,0.1466,0.1346,gnn+bdescalars,0.3039,-40.5,-35.2
+rlm_clearance,all,611,0.5349,blend,0.5349,0.4891,0.4891,gnn,0.5485,-8.6,-8.6
+rlm_clearance,fluorinated,113,0.5259,xgb,0.5331,0.4486,0.4245,gnn+bde,0.5239,-19.3,-14.7
+solubility_ph68,all,435,0.5979,blend,0.5979,0.6008,0.5643,gnn+bde+pre(bde),0.5907,-5.6,0.5
+solubility_ph68,fluorinated,68,0.6576,svr,0.6847,0.7128,0.5601,gnn+pre(patents),0.6677,-14.8,8.4
+vapour_pressure,all,679,0.9123,xgb,0.9744,1.087,1.0261,"gnn+bde+pre(patents_bde,frozen)",0.9106,12.5,19.1
+vapour_pressure,fluorinated,50,1.0526,xgb,1.0857,1.2288,1.176,gnn+dft,1.0743,11.7,16.7
+vapour_pressure,run>=4 (PFAS),4,0.8818,svr,1.7944,2.0816,1.7366,"gnn+bde+pre(patents,frozen)",1.4784,96.9,136.1
+water_solubility,all,1067,0.7254,blend,0.7254,0.6991,0.697,gnn+bde,0.7596,-3.9,-3.6
+water_solubility,fluorinated,53,0.875,xgb,0.8838,0.8804,0.7889,gnn+bde+pre(patents_bde),0.9261,-9.8,0.6

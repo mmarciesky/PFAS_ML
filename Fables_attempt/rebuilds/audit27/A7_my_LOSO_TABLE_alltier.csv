@@ -1,0 +1,6 @@
+endpoint,split,my_n,gnn_best,gnn_rmse,gnn_sd,gnn_mae_iqr,gnn_r2,gnn_seeds,ctrl_rmse,ctrl_sd
+boiling_point,PFCA,10,gnn,15.9175,0.3785,0.1866,0.8976,3,15.9175,0.3785
+boiling_point,PFECA,11,gnn,15.239,2.1579,0.2969,0.9367,3,15.239,2.1579
+melting_point,PFCA,20,gnn+dft,63.0209,10.8798,0.6144,-0.5971,3,82.5229,27.1185
+vapour_pressure,PFCA,10,gnn+dft,1.5835,0.0775,0.4398,0.416,3,1.5912,0.1119
+water_solubility,PFCA,15,gnn+bde+pre(patents_bde),1.8586,0.1667,0.5334,-0.0885,3,2.0247,0.4813

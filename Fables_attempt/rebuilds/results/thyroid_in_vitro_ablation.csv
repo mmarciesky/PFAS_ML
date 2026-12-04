@@ -1,0 +1,40 @@
+subset,feature,n,n_added,baseline,with_feature,delta,pct
+all,logKow ALONE,16,1,32.7294,31.7822,-0.9472,-2.9
+all,logKaw ALONE,16,1,32.7294,33.5317,0.8023,2.5
+all,dipole ALONE,16,1,32.7294,33.5248,0.7954,2.4
+all,gap_neutral ALONE,16,1,32.7294,33.0539,0.3245,1.0
+all,gap_anionic ALONE,16,1,32.7294,32.704,-0.0254,-0.1
+all,oxidation ALONE,16,1,32.7294,31.6896,-1.0398,-3.2
+all,reduction ALONE,16,1,32.7294,33.3349,0.6055,1.9
+all,gap (both states),16,2,32.7294,32.988,0.2586,0.8
+all,redox (ox + red),16,2,32.7294,32.0771,-0.6523,-2.0
+all,partition (Kow + Kaw),16,2,32.7294,31.7408,-0.9886,-3.0
+all,BDE scalars ONLY,16,75,32.7294,37.4958,4.7664,14.6
+all,all 7 scalars (no BDE),16,7,32.7294,31.9893,-0.7401,-2.3
+all,EVERYTHING,16,82,32.7294,36.9561,4.2267,12.9
+fluorinated,logKow ALONE,16,1,32.7294,31.7822,-0.9472,-2.9
+fluorinated,logKaw ALONE,16,1,32.7294,33.5317,0.8023,2.5
+fluorinated,dipole ALONE,16,1,32.7294,33.5248,0.7954,2.4
+fluorinated,gap_neutral ALONE,16,1,32.7294,33.0539,0.3245,1.0
+fluorinated,gap_anionic ALONE,16,1,32.7294,32.704,-0.0254,-0.1
+fluorinated,oxidation ALONE,16,1,32.7294,31.6896,-1.0398,-3.2
+fluorinated,reduction ALONE,16,1,32.7294,33.3349,0.6055,1.9
+fluorinated,gap (both states),16,2,32.7294,32.988,0.2586,0.8
+fluorinated,redox (ox + red),16,2,32.7294,32.0771,-0.6523,-2.0
+fluorinated,partition (Kow + Kaw),16,2,32.7294,31.7408,-0.9886,-3.0
+fluorinated,BDE scalars ONLY,16,75,32.7294,37.4958,4.7664,14.6
+fluorinated,all 7 scalars (no BDE),16,7,32.7294,31.9893,-0.7401,-2.3
+fluorinated,EVERYTHING,16,82,32.7294,36.9561,4.2267,12.9
+run>=4 (PFAS),logKow ALONE,14,1,34.8053,33.8314,-0.9739,-2.8
+run>=4 (PFAS),logKaw ALONE,14,1,34.8053,35.7082,0.9029,2.6
+run>=4 (PFAS),dipole ALONE,14,1,34.8053,35.5084,0.7031,2.0
+run>=4 (PFAS),gap_neutral ALONE,14,1,34.8053,35.012,0.2067,0.6
+run>=4 (PFAS),gap_anionic ALONE,14,1,34.8053,34.6319,-0.1734,-0.5
+run>=4 (PFAS),oxidation ALONE,14,1,34.8053,33.7344,-1.0709,-3.1
+run>=4 (PFAS),reduction ALONE,14,1,34.8053,35.4767,0.6714,1.9
+run>=4 (PFAS),gap (both states),14,2,34.8053,34.9338,0.1285,0.4
+run>=4 (PFAS),redox (ox + red),14,2,34.8053,34.1395,-0.6658,-1.9
+run>=4 (PFAS),partition (Kow + Kaw),14,2,34.8053,33.7791,-1.0262,-2.9
+run>=4 (PFAS),BDE scalars ONLY,14,75,34.8053,38.166,3.3607,9.7
+run>=4 (PFAS),all 7 scalars (no BDE),14,7,34.8053,33.5437,-1.2616,-3.6
+run>=4 (PFAS),EVERYTHING,14,82,34.8053,37.5421,2.7368,7.9

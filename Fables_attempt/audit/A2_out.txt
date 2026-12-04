@@ -1,0 +1,35 @@
+==============================================================================
+B_fluorinated   n=842  clusters=345  has_F=842 (100%)
+==============================================================================
+  MAE baseline 0.5693   +DFT 0.5744   +shuffledDFT 0.5666   +6 FP PCs 0.5692
+  treat - null   (07's statistic)    +0.0077  CI [-0.0027, +0.0179]  SE 0.0053  MDE(2.8SE) 0.0149  P(helps) 0.076
+  fpc6  - null   (structure only)    +0.0026  CI [-0.0143, +0.0187]  SE 0.0084  MDE(2.8SE) 0.0236  P(helps) 0.378
+  treat - fpc6   (DFT-SPECIFIC)      +0.0052  CI [-0.0063, +0.0170]  SE 0.0059  MDE(2.8SE) 0.0165  P(helps) 0.190
+  treat - baseline (deployable)      +0.0051  CI [-0.0018, +0.0115]  SE 0.0034  MDE(2.8SE) 0.0095  P(helps) 0.071
+
+==============================================================================
+C_indomain_all_six   n=221  clusters=75  has_F=221 (100%)
+==============================================================================
+  MAE baseline 0.4973   +DFT 0.5026   +shuffledDFT 0.5049   +6 FP PCs 0.4971
+  treat - null   (07's statistic)    -0.0023  CI [-0.0232, +0.0132]  SE 0.0094  MDE(2.8SE) 0.0264  P(helps) 0.627
+  fpc6  - null   (structure only)    -0.0078  CI [-0.0247, +0.0071]  SE 0.0080  MDE(2.8SE) 0.0223  P(helps) 0.859
+  treat - fpc6   (DFT-SPECIFIC)      +0.0055  CI [-0.0171, +0.0229]  SE 0.0102  MDE(2.8SE) 0.0286  P(helps) 0.312
+  treat - baseline (deployable)      +0.0053  CI [-0.0102, +0.0161]  SE 0.0068  MDE(2.8SE) 0.0189  P(helps) 0.248
+
+==============================================================================
+D_indomain_partition   n=628  clusters=224  has_F=377 (60%)
+==============================================================================
+  MAE baseline 0.4264   +DFT 0.4215   +shuffledDFT 0.4323   +6 FP PCs 0.4300
+  treat - null   (07's statistic)    -0.0109  CI [-0.0186, -0.0035]  SE 0.0039  MDE(2.8SE) 0.0108  P(helps) 0.998
+  fpc6  - null   (structure only)    -0.0023  CI [-0.0122, +0.0068]  SE 0.0048  MDE(2.8SE) 0.0135  P(helps) 0.666
+  treat - fpc6   (DFT-SPECIFIC)      -0.0086  CI [-0.0161, -0.0010]  SE 0.0039  MDE(2.8SE) 0.0108  P(helps) 0.987
+  treat - baseline (deployable)      -0.0049  CI [-0.0107, +0.0005]  SE 0.0028  MDE(2.8SE) 0.0080  P(helps) 0.962
+
+==============================================================================
+E_D_and_fluorinated   n=377  clusters=133  has_F=377 (100%)
+==============================================================================
+  MAE baseline 0.4787   +DFT 0.4874   +shuffledDFT 0.4910   +6 FP PCs 0.4839
+  treat - null   (07's statistic)    -0.0036  CI [-0.0153, +0.0086]  SE 0.0060  MDE(2.8SE) 0.0169  P(helps) 0.732
+  fpc6  - null   (structure only)    -0.0071  CI [-0.0177, +0.0037]  SE 0.0054  MDE(2.8SE) 0.0152  P(helps) 0.909
+  treat - fpc6   (DFT-SPECIFIC)      +0.0036  CI [-0.0093, +0.0174]  SE 0.0068  MDE(2.8SE) 0.0191  P(helps) 0.308
+  treat - baseline (deployable)      +0.0087  CI [+0.0001, +0.0167]  SE 0.0042  MDE(2.8SE) 0.0117  P(helps) 0.023

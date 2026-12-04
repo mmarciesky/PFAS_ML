@@ -1,0 +1,49 @@
+model,subset,n,r2,pearson_r2,rmse,mae
+A1 Morgan+8desc / RF,all,16,0.3864,0.5203,32.7294,26.4787
+A1 Morgan+8desc / RF,fluorinated,16,0.3864,0.5203,32.7294,26.4787
+A1 Morgan+8desc / RF,non-fluorinated,0,,,,
+A1 Morgan+8desc / RF,run>=4 (PFAS),14,0.3536,0.511,34.8053,29.1633
+A2 RDKit descriptors / RF,all,16,0.1973,0.4035,37.4323,30.0233
+A2 RDKit descriptors / RF,fluorinated,16,0.1973,0.4035,37.4323,30.0233
+A2 RDKit descriptors / RF,non-fluorinated,0,,,,
+A2 RDKit descriptors / RF,run>=4 (PFAS),14,0.1633,0.3703,39.5966,32.1334
+A3 RDKit desc / wkNN(5),all,16,-0.0635,0.3247,43.0877,31.5256
+A3 RDKit desc / wkNN(5),fluorinated,16,-0.0635,0.3247,43.0877,31.5256
+A3 RDKit desc / wkNN(5),non-fluorinated,0,,,,
+A3 RDKit desc / wkNN(5),run>=4 (PFAS),14,-0.1135,0.2836,45.6803,33.801
+B1 Morgan+8desc + DFT / RF,all,16,0.2176,0.4845,36.9561,28.9985
+B1 Morgan+8desc + DFT / RF,fluorinated,16,0.2176,0.4845,36.9561,28.9985
+B1 Morgan+8desc + DFT / RF,non-fluorinated,0,,,,
+B1 Morgan+8desc + DFT / RF,run>=4 (PFAS),14,0.2479,0.4729,37.5421,28.8741
+B2 RDKit descriptors + DFT / RF,all,16,0.2611,0.4816,35.9144,28.6327
+B2 RDKit descriptors + DFT / RF,fluorinated,16,0.2611,0.4816,35.9144,28.6327
+B2 RDKit descriptors + DFT / RF,non-fluorinated,0,,,,
+B2 RDKit descriptors + DFT / RF,run>=4 (PFAS),14,0.2552,0.4528,37.3603,29.4955
+B3 DFT features ALONE / RF,all,16,0.2118,0.4741,37.093,28.9664
+B3 DFT features ALONE / RF,fluorinated,16,0.2118,0.4741,37.093,28.9664
+B3 DFT features ALONE / RF,non-fluorinated,0,,,,
+B3 DFT features ALONE / RF,run>=4 (PFAS),14,0.2494,0.4643,37.5061,28.6197
+C HistGB / base,all,16,0.0543,0.4576,40.6316,33.1574
+C HistGB / base,fluorinated,16,0.0543,0.4576,40.6316,33.1574
+C HistGB / base,non-fluorinated,0,,,,
+C HistGB / base,run>=4 (PFAS),14,0.1134,0.4446,40.7609,32.4547
+C ExtraTrees / base,all,16,0.4351,0.5063,31.4038,21.9204
+C ExtraTrees / base,fluorinated,16,0.4351,0.5063,31.4038,21.9204
+C ExtraTrees / base,non-fluorinated,0,,,,
+C ExtraTrees / base,run>=4 (PFAS),14,0.487,0.5339,31.0055,20.8153
+C HistGB / base+dft,all,16,-0.0587,0.3183,42.9891,35.3174
+C HistGB / base+dft,fluorinated,16,-0.0587,0.3183,42.9891,35.3174
+C HistGB / base+dft,non-fluorinated,0,,,,
+C HistGB / base+dft,run>=4 (PFAS),14,0.0746,0.3457,41.6437,34.242
+C ExtraTrees / base+dft,all,16,0.5177,0.6229,29.016,22.5624
+C ExtraTrees / base+dft,fluorinated,16,0.5177,0.6229,29.016,22.5624
+C ExtraTrees / base+dft,non-fluorinated,0,,,,
+C ExtraTrees / base+dft,run>=4 (PFAS),14,0.5168,0.6005,30.0923,22.9502
+C HistGB / wide+dft,all,16,0.1369,0.2989,38.8162,31.5778
+C HistGB / wide+dft,fluorinated,16,0.1369,0.2989,38.8162,31.5778
+C HistGB / wide+dft,non-fluorinated,0,,,,
+C HistGB / wide+dft,run>=4 (PFAS),14,0.1848,0.3012,39.0846,31.8271
+C ExtraTrees / wide+dft,all,16,0.2561,0.4617,36.035,27.215
+C ExtraTrees / wide+dft,fluorinated,16,0.2561,0.4617,36.035,27.215
+C ExtraTrees / wide+dft,non-fluorinated,0,,,,
+C ExtraTrees / wide+dft,run>=4 (PFAS),14,0.2257,0.4286,38.0916,28.934

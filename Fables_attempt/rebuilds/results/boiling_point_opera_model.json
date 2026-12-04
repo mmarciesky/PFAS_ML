@@ -1,0 +1,19 @@
+{
+ "selected": [
+  "nX",
+  "ATS1m",
+  "AATSC0s",
+  "nHmisc",
+  "nssssssS",
+  "SdssC",
+  "ETA_dEpsilon_D",
+  "ETA_dPsi_A",
+  "ETA_Beta",
+  "ZMIC0",
+  "MLFER_L",
+  "VAdjMat"
+ ],
+ "k": 7,
+ "cv_q2": 0.9120675441778001,
+ "ga_q2": 0.9071778559152844
+}

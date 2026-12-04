@@ -1,0 +1,88 @@
+k grid    : [0.0, 0.1, 0.2, 0.35, 0.5, 0.75, 1.0, 1.5]
+seeds     : [0, 1, 2, 100, 101, 102, 103, 104]  (dev [0, 1, 2], holdout [100, 101, 102, 103, 104])
+=== vapour_pressure: train=2032 test=679 split=shipped baseline=2056 cols  target IQR=5.492 log10 mmHg
+  dipole   k=0     8 seeds in  25.0s
+  dipole   k=0.1   8 seeds in  21.1s
+  dipole   k=0.2   8 seeds in  20.7s
+  dipole   k=0.35  8 seeds in  21.3s
+  dipole   k=0.5   8 seeds in  23.3s
+  dipole   k=0.75  8 seeds in  21.6s
+  dipole   k=1     8 seeds in  21.4s
+  dipole   k=1.5   8 seeds in  21.5s
+  redox    k=0     8 seeds in  25.2s
+  redox    k=0.1   8 seeds in  26.4s
+  redox    k=0.2   8 seeds in  28.4s
+  redox    k=0.35  8 seeds in  27.9s
+  redox    k=0.5   8 seeds in  29.2s
+  redox    k=0.75  8 seeds in  30.3s
+  redox    k=1     8 seeds in  31.5s
+  redox    k=1.5   8 seeds in  30.7s
+  bde      k=0     8 seeds in  38.4s
+  bde      k=0.1   8 seeds in  48.4s
+  bde      k=0.2   8 seeds in  48.0s
+  bde      k=0.35  8 seeds in  48.1s
+  bde      k=0.5   8 seeds in  48.8s
+  bde      k=0.75  8 seeds in  47.8s
+  bde      k=1     8 seeds in  48.2s
+  bde      k=1.5   8 seeds in  48.1s
+  scalars7 k=0     8 seeds in  30.1s
+  scalars7 k=0.1   8 seeds in  30.3s
+  scalars7 k=0.2   8 seeds in  30.2s
+  scalars7 k=0.35  8 seeds in  28.6s
+  scalars7 k=0.5   8 seeds in  28.8s
+  scalars7 k=0.75  8 seeds in  29.6s
+  scalars7 k=1     8 seeds in  31.0s
+  scalars7 k=1.5   8 seeds in  32.4s
+  all_dft  k=0     8 seeds in  41.9s
+  all_dft  k=0.1   8 seeds in  51.1s
+  all_dft  k=0.2   8 seeds in  48.7s
+  all_dft  k=0.35  8 seeds in  48.4s
+  all_dft  k=0.5   8 seeds in  48.2s
+  all_dft  k=0.75  8 seeds in  46.1s
+  all_dft  k=1     8 seeds in  48.2s
+  all_dft  k=1.5   8 seeds in  49.2s
+--- vapour_pressure done in 1432s
+=== boiling_point: train=4076 test=1358 split=shipped baseline=2056 cols  target IQR=113.5 degC
+  dipole   k=0     8 seeds in  59.2s
+  dipole   k=0.1   8 seeds in  57.3s
+  dipole   k=0.2   8 seeds in  57.3s
+  dipole   k=0.35  8 seeds in  56.1s
+  dipole   k=0.5   8 seeds in  53.6s
+  dipole   k=0.75  8 seeds in  53.9s
+  dipole   k=1     8 seeds in  55.4s
+  dipole   k=1.5   8 seeds in  57.3s
+  redox    k=0     8 seeds in  55.0s
+  redox    k=0.1   8 seeds in  58.8s
+  redox    k=0.2   8 seeds in  56.5s
+  redox    k=0.35  8 seeds in  56.9s
+  redox    k=0.5   8 seeds in  56.2s
+  redox    k=0.75  8 seeds in  57.8s
+  redox    k=1     8 seeds in  55.3s
+  redox    k=1.5   8 seeds in  56.9s
+  bde      k=0     8 seeds in  76.6s
+  bde      k=0.1   8 seeds in 100.0s
+  bde      k=0.2   8 seeds in  98.7s
+  bde      k=0.35  8 seeds in 101.3s
+  bde      k=0.5   8 seeds in  99.8s
+  bde      k=0.75  8 seeds in  99.2s
+  bde      k=1     8 seeds in 100.2s
+  bde      k=1.5   8 seeds in  99.6s
+  scalars7 k=0     8 seeds in  59.8s
+  scalars7 k=0.1   8 seeds in  58.8s
+  scalars7 k=0.2   8 seeds in  58.2s
+  scalars7 k=0.35  8 seeds in  62.7s
+  scalars7 k=0.5   8 seeds in  59.9s
+  scalars7 k=0.75  8 seeds in  58.7s
+  scalars7 k=1     8 seeds in  59.8s
+  scalars7 k=1.5   8 seeds in  58.8s
+  all_dft  k=0     8 seeds in  82.2s
+  all_dft  k=0.1   8 seeds in 106.0s
+  all_dft  k=0.2   8 seeds in 105.6s
+  all_dft  k=0.35  8 seeds in 104.2s
+  all_dft  k=0.5   8 seeds in 104.6s
+  all_dft  k=0.75  8 seeds in 107.0s
+  all_dft  k=1     8 seeds in 105.4s
+  all_dft  k=1.5   8 seeds in 100.6s
+--- boiling_point done in 3033s
+wrote sweep_raw.csv  (2624 rows)
+wrote feature_spreads.csv

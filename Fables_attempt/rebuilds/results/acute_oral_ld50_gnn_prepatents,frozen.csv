@@ -1,0 +1,5 @@
+endpoint,model,subset,n,r2,pearson_r2,rmse,mae,gf_cols,split_origin
+acute_oral_ld50,"gnn+bde+pre(patents,frozen)",all,2019,0.4976500791891403,0.5003885194608729,0.6147197401958979,0.43779116746888375,0,shipped
+acute_oral_ld50,"gnn+bde+pre(patents,frozen)",fluorinated,140,0.5242280864269948,0.527134275992631,0.7026784945426255,0.5043540678284777,0,shipped
+acute_oral_ld50,"gnn+bde+pre(patents,frozen)",non-fluorinated,1879,0.4885631390561064,0.4915701252391775,0.6076566876591042,0.43283171773480017,0,shipped
+acute_oral_ld50,"gnn+bde+pre(patents,frozen)",run>=4 (PFAS),3,-0.9759675770271936,0.7795525456107746,0.30660691834534715,0.267419128230775,0,shipped

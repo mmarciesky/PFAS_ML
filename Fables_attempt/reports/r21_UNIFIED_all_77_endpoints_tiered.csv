@@ -1,0 +1,78 @@
+tier,domain,endpoint,dataset,F_measured,F_run4,licence,split,feature_route,status
+1,App-physical,Melting point,OPERA MP_QR + Bradley (CC0),627,52 (max run 24),MIT/CC0,shipped 6479/2166 (F 425/150),dipole + polarisability,"VERIFIED. Ski wax, pour point, hot-melt. BEST PFAS COVERAGE IN THE MAP"
+1,App-physical,Boiling point,OPERA BP_QR,470,53 (max 14),MIT/CC0,shipped 4076/1358 (F 355/115),dipole + polarisability,"VERIFIED. Soldering grade, drying fluid, heat transfer, PFPE vacuum"
+1,Biological,Human liver microsomal clearance,Biogen ADME,566,113 in test,MIT,shipped,BDE at site of oxidation,VERIFIED. LOFO 0.376->0.427
+1,Biological,Rat liver microsomal clearance,Biogen ADME,558,113 in test,MIT,shipped,BDE at site of oxidation,VERIFIED. LOFO 0.447->0.490
+1,Biological,Acute oral rat LD50,CATMoS + his 6775-CASRN aggregate,522,13,MIT/CC0,shipped,distal (whole-animal aggregate),VERIFIED. His labels carry the noise floor
+1,Biological,Human plasma protein binding,Biogen ADME,499,113 in test,MIT,shipped,logKow,VERIFIED. LOFO 0.407->0.411
+1,Biological,MDR1-MDCK efflux ratio,Biogen ADME,491,97 in test,MIT,shipped,logKow,"VERIFIED. LOFO 0.383->0.378, NO degradation"
+1,Biological,Aqueous solubility pH 6.8,Biogen ADME,401,68 in test,MIT,shipped,logKow,VERIFIED. LOFO 0.385->0.455
+1,Biological,Rat plasma protein binding,Biogen ADME,257,49 in test,MIT,shipped,logKow,VERIFIED. LOFO 0.429->0.502
+1,App-physical,Vapour pressure,OPERA VP_QR,234,30 (max 11),MIT/CC0,shipped 2032/679 (F 164/50),dipole + polarisability,"VERIFIED. PFPE vacuum duty, propellant, refrigerant"
+1,Environmental,Radiative efficiency and GWP,IPCC AR6 + Hodnebrog + EPA RE set,"205, halogenated by construction",high,IPCC / CC BY / EPA URL - CONFIRM,none,dipole derivative + lifetime via OH rate,REPORTED. HARD LEGAL GATE in 4 sectors
+1,Biological,"Thyroid in vitro (TPO, NIS, TTR)",EPA Degitz 2024,165 of 165 = 100%,high,US public domain,none,distal,REPORTED. Only purpose-built fluorinated tox asset
+1,Biological,Fraction unbound in plasma,OPERA FU_QR,171,13,MIT/CC0,shipped,logKow,VERIFIED
+1,App-physical,Water solubility,OPERA WS_QR,197 (178 neutral),low,MIT/CC0,shipped (53 F in test),logKow,VERIFIED. Count corrected from 323
+1,Environmental,Atmospheric OH rate constant,OPERA AOH_QR,96,2,MIT/CC0,shipped 516/176 (F 75/21),"C-H BDE + HOMO, DIRECTLY",VERIFIED. Strongest mechanism of any endpoint
+2,Environmental,Aqueous OH rate constant,AtmVOCkin,289 of 289 = 100%,high,none stated,none,"C-H BDE + HOMO, DIRECTLY",REPORTED. 167 with full Arrhenius. Licence is the only blocker
+2,Environmental,GAC adsorption capacity,Polanyi PFAS + PFAS-GAC matrix (EPA),"428, ~100%",high,EPA ScienceHub URL,none,logKow,REPORTED. Two assets
+2,App-interfacial,Battery electrolyte conductivity,CALiSol-23,"9,647 rows; 8 of 12 salts fluorinated",n/a (salts),CC BY 4.0,none,"ion pairing, reduction potential",REPORTED. Li-ion application
+2,Biological,Transthyretin displacement,Evangelista & Papa hTTR-PFAS,PFAS by construction,high,CC BY 4.0,none,distal,REPORTED
+2,App-physical,Critical T / P / density,CoolProp,HFC and HFO families are the core,high,MIT,none,corresponding states from dipole + polarisability,"REPORTED. Refrigerant, two-phase cooling"
+2,Environmental,Gas-phase kinetics (evaluated),McGillen EUROCHAMP,"halocarbons present, NOT SCOPED",?,CC BY,none,C-H BDE + HOMO,REPORTED. Settling query open
+2,App-physical,pKa,OPERA pKa_QR + IUPAC + EPA Lazare,115,2,MIT/CC0 (IUPAC is CC BY-NC),none,deprotonation thermochemistry,VERIFIED. Acid and base fields
+2,Biological,Intrinsic clearance,OPERA Clint_QR,66,13,MIT/CC0,shipped,BDE at site of oxidation,VERIFIED
+2,Environmental,Soil organic-carbon sorption,OPERA KOC_QR,48,0,MIT/CC0,shipped,logKow,VERIFIED
+2,Environmental,Hydrated-electron defluorination,Bentel 2019 + PFEC series,48 of 48 = 100%,high,NONE STATED,none,"C-F BDE + reduction potential, DIRECTLY",REPORTED. Most direct mechanism in the map; licence blocks it
+2,App-interfacial,Ready biodegradability,OPERA RBiodeg_QR,30,8,MIT/CC0,shipped,C-F BDE + reduction potential,VERIFIED. Only endpoint whose MECHANISM is PFAS persistence
+2,App-physical,HPLC retention time,OPERA RT_QR,27,18,MIT/CC0,none,logKow directly,VERIFIED. Highest PFAS fraction of any endpoint; n=27
+2,App-physical,N-F reagent electrophilic reactivity,N-F reactivity scale,100% by construction,high,CC BY 3.0,none,"reduction potential, DIRECTLY",REPORTED. Whole published field is one table
+2,Biological,Caco-2 permeability,OPERA Caco2_QR.csv,NOT YET PARSED,?,MIT/CC0,?,logKow,"ON DISK, UNPARSED"
+2,App-physical,Refractive index,refractiveindex.info,not established,?,CC0,none,polarisability via Lorentz-Lorenz,REPORTED. Optical devices; fine-as-is for small molecules
+2,App-interfacial,pCMC,SurfPro V2 + PSDI + Qin,50 / 21 / ?,high,CC BY-NC-SA / CC BY 4.0 / none,shipped (3 F in test),logKow + headgroup,"VERIFIED. LOFO 0.370->0.504. Cross-cutting, 8 categories"
+3,Biological,Estrogen receptor binding,CERAPP,445,23,MIT/CC0,NONE shipped,distal (shape + H-bonding),VERIFIED. Largest run>=4 count in the biological set
+3,Materials,Polymer gas permeability,polyVERSE gas transport,249,?,repo LICENSE / none on perm DB,none,free volume - NOT reachable from the seven,"REPORTED. Packaging, membranes, breathable film"
+3,Biological,Androgen receptor binding,CoMPARA,195,8,MIT/CC0,NONE shipped,distal,VERIFIED
+3,Biological,Bee acute toxicity,ApisTox,184 (6 PFAS-like),6,public,none,distal,REPORTED
+3,App-physical,Hansen solubility parameters,HSP_SMILES.csv,65-67,?,none stated,none,dipole + H-bonding terms are literally two of the three axes,"REPORTED. Fingerprint development, conservation, cleaning"
+3,App-interfacial,Dynamic surface tension,DST-SurfDB,22,all PFAS-like,CC BY 4.0,none,logKow / headgroup,REPORTED. 5 of 14 fields are unflagged fit outputs
+3,App-interfacial,Surface excess / min area / Pi_CMC,SurfPro V2,18 / 18 / 6,high,CC BY-NC-SA,ZERO F in test,derived from surface tension,VERIFIED. Cannot be benchmarked on fluorine
+3,Biological,Nuclear receptor panel,Evans 2022 (EPA),16 of 22 PFAS,high,US public domain,none,distal,REPORTED. Only 3 ER-active
+3,Environmental,Bioconcentration factor,OPERA BCF_QR,14,0,MIT/CC0,shipped,logKow,VERIFIED. Too thin
+3,Environmental,Fish biotransformation half-life,OPERA KM_QR,14,0,MIT/CC0,shipped,logKow,VERIFIED. Too thin
+3,App-interfacial,Air-water interfacial adsorption,Kia / Brusseau,PFAS-dense by design,high,"article open access, no deposit",none,logKow,"REPORTED. AFFF, soil transport"
+3,App-interfacial,pC20 (adsorption efficiency),SurfPro V2,"6, only 4 genuinely measured",high,CC BY-NC-SA,ZERO in test,logKow,VERIFIED. The quantity that matters; data absent
+3,Materials,Water contact angle,Sena 2025 SI,5 of 26 polymers,n/a,CC BY 4.0,LOOCV only,surface energy,REPORTED. All open data on the WRONG SUBSTRATE
+3,Materials,Heat of combustion,FAA AAR-422,3 of 49,n/a,"US govt, no statement",none,distal,VERIFIED. Count corrected 42->49. Two denominators disagree 5.4x
+3,App-physical,Fluoride-ion affinity,FIA49k,not published,?,CC BY 4.0 (data),none,reduction potential / electrophilicity,Settling query open
+3,Biological,Blood-brain barrier,B3DB,not published,?,CC0,none,logKow,Settling query open
+3,Biological,CYP inhibition x5,TDC / Veith,not published,likely 0,CC BY 4.0,none,BDE at site of oxidation,Settling query open
+3,Biological,CYP site of metabolism,Zaretzki / XenoSite,not established,?,MIT (redistributor),none,"BDE at site of oxidation, DIRECTLY",Settling query open. Mechanistically strong
+3,Biological,Bioactivity (large-scale),ChEMBL 37 / BindingDB,not established,?,CC BY-SA / mixed,none,distal,Settling query open
+3,Biological,Food-contact migration,FCCmigex v3,not established,?,CC BY 4.0,none,logKow,Settling query open
+3,Biological,Ecotoxicology benchmark,ADORE,not computed,?,article CC BY; dataset licence unclear,defined splits,distal,Settling query open
+3,App-physical,Solubility in organic solvents,BigSolDB 2.0,NOT STATED,?,not recorded,none,logKow analogue,Settling query open
+3,Materials,Chromophore absorption / emission,Deep4Chem,not published; BF2 cores are F-sparse,low,CC BY 4.0,none,"HOMO-LUMO gap, DIRECTLY","REPORTED. Mechanistically strong, fluorine thin"
+3,App-interfacial,Surfactant phase diagrams,PhDat,~7 perfluoroalkyl ethoxylates,some,CC BY 4.0,none,logKow + headgroup,REPORTED. Too thin
+3,App-interfacial,Surfactant adsorption isotherm,Ham 2024,"6 fluorocarbon-tail (+8 silicone, 78 HC)",6,none stated,none,logKow,REPORTED. One of few assets with a silicone arm
+3,App-physical,Surface tension / viscosity of binary mixtures,NIST SRD 103b,not established,?,NIST open,none,dipole + polarisability,Settling query open
+3,Biological,Serum half-life,Dawson / Wambaugh,11,11,n/a,none,logKow + protein binding,Data death at n=11
+3,Environmental,Flash point / lower flammability limit,AHRI A2L criteria,n/a,n/a,not stated,none,distal,"REPORTED. Criteria only, no structure-keyed dataset"
+3,App-physical,Kamlet-Taft solvatochromic parameters,stenutz table,TFE present at nF=3,low,NONE STATED,none,"dipole, directly",REPORTED. Pharma process solvents
+3,Materials,Proton / hydroxide conductivity,ORNL non-aqueous + AEM MLIP archive,not published,?,CC BY 4.0,none,descriptor-limited: needs hydrated domain spacing,"REPORTED. Fuel cell, electrolyser"
+4,Environmental,Biodegradation half-life,OPERA Biodeg_QR,0 of 150,0,MIT/CC0,shipped,-,VERIFIED DEAD: no fluorine at all
+4,App-physical,19F NMR chemical shift,nmrshiftdb2 Mendeley deposit,795 of 795 = 100%,high,CC BY 4.0,none,it IS a QM property,"VERIFIED DEAD: one .pt tensor, NO STRUCTURES"
+4,Materials,Dielectric anisotropy,Parton-Barr & Mandle,not stated (paper never says fluorine),?,NO LICENCE FILE,random 80:20,DIPOLE MOMENT via Maier-Meier - best fit in the map,VERIFIED DEAD on licence. Most frustrating entry here
+4,App-physical,Reduction potential (as a target),ReSolvedDB,not stated,?,NO LICENCE FILE,unnamed,it IS one of his seven,DEAD on licence
+4,Environmental,Sulfate radical / O3 / HOCl / ClO2 rates,Zhong four-oxidant,not established,?,not stated,not stated,C-H BDE + HOMO,DEAD ROUTE: open mirror serves the manuscript PDF
+4,Materials,Electron scattering / swarm parameters,LXCat,not established,?,ALL RIGHTS RESERVED,none,distal,DEAD on licence. SF6-free switchgear
+4,Materials,Oil / water repellency grade,"AATCC TM118, AWPA E4/E10, ISO 14419",n/a,n/a,"PROPRIETARY, purchase required",none,surface energy,DEAD twice: licence AND censored at the method floor
+4,App-physical,Gas solubility in perfluorocarbons,IUPAC-NIST SDS Vol 7 + 103,4 of 4 in the one readable paper,high,none stated; scanned PDF,none,n/a,"DEAD as asset: no structured export, no structure column. 4-category cross-cutting endpoint"
+4,Materials,Polymer Tg / density / refractive index,PolyBench26,not established,?,NO LICENCE (release ID only),5-fold CV,distal,DEAD on licence
+4,Materials,Frequency-dependent dielectric constant,Ramprasad,NOT REPORTED,?,request-only,none,descriptor-limited: needs eps-dbl-prime(omega),DEAD: request-only
+4,Materials,Polymer dielectric constant,Huan / Khazana,STRUCTURALLY ZERO,0,none stated,none,distal,DEAD: no fluorine by construction
+4,App-physical,Octanol-air partition (KOA),OPERA KOA_QR,1 of 270,0,MIT/CC0,shipped,logKow analogue,"VERIFIED DEAD: one fluorinated molecule, zero in test"
+4,App-physical,Fluorinated reagent properties,FluoBase,"2,050 of 2,050 = 100%",high,NON-PROFIT ACADEMIC ONLY,none,various,DEAD on licence for a commercial platform
+4,Biological,Food-safety hazard values,OpenFoodTox 3.0,unknown,?,CC BY-ND 4.0 - NO DERIVATIVES,none,distal,DEAD on licence: ND forbids a derived model
+4,App-physical,Nucleophilicity / electrophilicity,Mayr reactivity parameters,page 1 of 137 has ZERO fluorine,0,NONE STATED,none,reduction potential,DEAD: no licence and no fluorine found
+4,Materials,PFPE thermal decomposition,NASA TM-106223 / 106081,"17 fluids + PTFE, 100%",n/a,US government work,none,C-F BDE - but MW distributions,DEAD as structure-keyed data: grade-level MW distributions

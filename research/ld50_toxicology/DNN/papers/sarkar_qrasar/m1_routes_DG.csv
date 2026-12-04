@@ -1,0 +1,7 @@
+property,D_multitask,G_sim_as_feature,G_train_filter,n_in_domain
+logKaw,0.0184,0.0134,0.0119,45
+logKow,0.0061,0.0113,0.0214,46
+dipole,0.0069,0.0138,0.0329,37
+gap,0.0141,0.0122,0.0367,32
+oxidation,0.0164,0.0121,0.0327,42
+reduction,0.0048,0.0125,0.0181,43

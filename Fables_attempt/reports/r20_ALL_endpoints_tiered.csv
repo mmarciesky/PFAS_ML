@@ -1,0 +1,49 @@
+tier,endpoint,dataset,F_measured,F_run4,licence,split,feature_route,status
+1,Human liver microsomal clearance,Biogen ADME (Fang 2023),566,113 in test,MIT,shipped,BDE at the site of oxidation," VERIFIED; LOFO 0.376→0.427, transfers"
+1,Rat liver microsomal clearance,Biogen ADME,558,113 in test,MIT,shipped,as above,VERIFIED; LOFO 0.447→0.490
+1,Human plasma protein binding,Biogen ADME,499,113 in test,MIT,shipped,logKow,"VERIFIED; LOFO 0.407→0.411, fluorinated BETTER on pub split"
+1,MDR1-MDCK efflux ratio,Biogen ADME,491,97 in test,MIT,shipped,logKow,"VERIFIED; LOFO 0.383→0.378, NO degradation"
+1,Aqueous solubility pH 6.8,Biogen ADME,401,68 in test,MIT,shipped,logKow,VERIFIED; LOFO 0.385→0.455
+1,Acute oral rat LD50,"CATMoS + his own 6,775-CASRN aggregate",522,13,MIT / CC0,shipped,distal: whole-animal aggregate,"VERIFIED; his labels have the noise floor, CATMoS has the structures"
+1,Rat plasma protein binding,Biogen ADME,257,49 in test,MIT,shipped,logKow,VERIFIED; LOFO 0.429→0.502
+1,Fraction unbound in plasma,OPERA FU_QR,171,13,MIT / CC0,shipped,logKow,VERIFIED
+1,"Thyroid in vitro (TPO, NIS, TTR...)",EPA Degitz 2024,165 of 165 = 100%,high,US public domain,none,"distal, but the only purpose-built fluorinated tox asset",REPORTED; 136 unique chemicals
+1,Atmospheric OH rate constant,OPERA AOH_QR,96,2,MIT / CC0,shipped,"C-H BDE + HOMO, acting DIRECTLY",VERIFIED; strongest mechanism of any endpoint
+2,Aqueous OH rate constant,AtmVOCkin,289 of 289 = 100%,high,none stated,none,C-H BDE + HOMO,REPORTED; 167 with full Arrhenius
+2,GAC adsorption capacity,Polanyi theory PFAS (EPA),"428, ~100%",high,"EPA ScienceHub URL, not a licence",none,logKow,REPORTED
+2,Transthyretin displacement,Evangelista & Papa hTTR-PFAS,PFAS by construction,high,CC BY 4.0,none,distal,REPORTED
+2,pKa,OPERA pKa_QR,115,2,MIT / CC0,none,deprotonation thermochemistry; his table has protonation states,VERIFIED; acid + base fields
+2,Intrinsic clearance,OPERA Clint_QR,66,13,MIT / CC0,shipped,BDE at site of oxidation,VERIFIED
+2,Soil organic-carbon sorption,OPERA KOC_QR,48,0,MIT / CC0,shipped,"logKow, the classical descriptor",VERIFIED
+2,Hydrated-electron defluorination,Bentel 2019 + PFEC series,48 of 48 = 100%,high,NONE STATED,none,"C-F BDE + reduction potential, DIRECTLY",REPORTED; licence is the blocker
+2,Ready biodegradability,OPERA RBiodeg_QR,30,8,MIT / CC0,shipped,C-F BDE + reduction potential,VERIFIED; only endpoint whose MECHANISM is PFAS persistence
+2,HPLC retention time,OPERA RT_QR,27,18,MIT / CC0,none,logKow directly,"VERIFIED; HIGHEST PFAS fraction of any endpoint, but n=27"
+2,Caco-2 permeability,OPERA Caco2_QR.csv,NOT YET PARSED,?,MIT / CC0,?,logKow,"ON DISK, UNPARSED - one hour of work"
+3,Estrogen receptor binding,CERAPP,445,23,MIT / CC0,none shipped,distal: shape + H-bonding,VERIFIED; largest run>=4 count of any endpoint
+3,Androgen receptor binding,CoMPARA,195,8,MIT / CC0,none shipped,distal,VERIFIED
+3,pCMC,SurfPro V2,50,high,CC BY-NC-SA (non-commercial),"shipped, 3 F in test",logKow / headgroup,"VERIFIED; LOFO 0.370→0.504, transfers"
+3,Dynamic surface tension,DST-SurfDB,22,all PFAS-like,CC BY 4.0,none,logKow,REPORTED; 5 of 14 fields are unflagged fit outputs
+3,CMC,PSDI NSRDS-36,21,some,CC BY 4.0,none,logKow,REPORTED; the clean-licence alternative to SurfPro
+3,Nuclear receptor panel,Evans 2022 (EPA),16 of 22 PFAS,high,US public domain,none,distal,REPORTED; only 3 ER-active
+3,Bioconcentration factor,OPERA BCF_QR,14,0,MIT / CC0,shipped,logKow,VERIFIED; too thin
+3,Fish biotransformation half-life,OPERA KM_QR,14,0,MIT / CC0,shipped,logKow,VERIFIED; too thin
+3,Surface excess / min area / Pi_CMC,SurfPro V2,18 / 18 / 6,high,CC BY-NC-SA,ZERO fluorinated in test,derived from surface tension,VERIFIED; cannot be benchmarked on fluorine
+3,pC20 (adsorption efficiency),SurfPro V2,"6, of which 4 genuinely measured",high,CC BY-NC-SA,ZERO in test,logKow,"VERIFIED; the quantity that matters, and the data is absent"
+3,Water contact angle,Sena 2025 SI,5 polymers,n/a,CC BY 4.0,LOOCV only,surface energy,REPORTED; 26 polymers total
+3,Heat of combustion,FAA AAR-422,3 of 49,n/a,"US govt, no statement",none,distal,VERIFIED count corrected 42→49 polymers
+3,Bee acute toxicity,ApisTox,184 (6 PFAS-like),6,public,none,distal,REPORTED
+3,Blood-brain barrier,B3DB,not published,?,CC0,none,logKow,settling query open
+3,CYP inhibition x5,TDC / Veith,not published,likely 0,CC BY 4.0,none,BDE at site of oxidation,settling query open
+3,Food-contact migration,FCCmigex v3,not established,?,CC BY 4.0,none,logKow,settling query open
+3,Fluoride-ion affinity,FIA49k,not published,?,CC BY 4.0 (data),none,reduction potential / electrophilicity,settling query open
+3,Serum half-life,Dawson / Wambaugh,11,11,n/a,none,logKow + protein binding,data death at n=11
+4,Biodegradation half-life,OPERA Biodeg_QR,0 of 150,0,MIT / CC0,shipped,-,VERIFIED: NO FLUORINE AT ALL
+4,19F NMR chemical shift,nmrshiftdb2 Mendeley deposit,795 of 795 = 100%,high,CC BY 4.0,none,n/a - it IS a QM property,"VERIFIED DEAD: deposit is one .pt tensor, NO STRUCTURES"
+4,Dielectric anisotropy,Parton-Barr & Mandle,not stated,?,NO LICENCE FILE,random 80:20,"dipole moment, directly",VERIFIED DEAD on licence; repo root has no LICENSE
+4,Reduction potential (as endpoint),ReSolvedDB,not stated,?,NO LICENCE FILE,unnamed,it IS one of his features,DEAD on licence
+4,Sulfate-radical / ozone / HOCl rate constants,Zhong four-oxidant,not established,?,not stated,not stated,C-H BDE + HOMO,"DEAD ROUTE: the open mirror serves the manuscript PDF, not the workbook"
+4,Electron scattering / swarm parameters,LXCat,not established,?,ALL RIGHTS RESERVED,none,distal,DEAD on licence
+4,Oil / water repellency grade,AATCC TM118 / AWPA,n/a,n/a,"PROPRIETARY, purchase required",none,surface energy,DEAD on licence; and censored at the method floor
+4,Gas solubility in perfluorocarbons,IUPAC-NIST SDS Vol 7 + 103,4 of 4 in the one readable paper,high,none stated; scanned PDF,none,n/a,"DEAD as an asset: no structured export, no structure column"
+4,Polymer Tg / density / refractive index,PolyBench26,not established,?,NO LICENCE (release ID only),5-fold CV,distal,DEAD on licence
+4,Frequency-dependent dielectric constant,Ramprasad,NOT REPORTED,?,data request-only,none,descriptor-limited: needs eps-double-prime(omega),DEAD: request-only

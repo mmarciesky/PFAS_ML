@@ -1,0 +1,205 @@
+Item,Polymer,SMILES,Atoms,Category,Tm (K),Tg (K),Chemical Family,He (Barrer),H2,CO2,N2,O2,CH4,Polyinfo name,fam_fluoro,n_F
+1,Poly(chlorotrifluoroethylene),*C(C(F)(F)*)()F,"C, H, , F",Semi-crystalline,499.0,360,Fluoropolymer,18.3,3.2,1.3,0.5,0.6,0.3,,True,
+2,"Poly(vinyl chloride), PVC",*CC()*,"C, H, ",Amorphous,431.0,356,Polyvinyl,0.9,0.7,0.1,0.0048,0.033,0.029,,False,
+3,"Poly(vinyl fluoride), PVF",*CC(F)*,"C, H, F",Semi-crystalline,449.0,326,Polyvinyl,0.5,0.3,0.084,0.0022,0.02,0.019,,False,1.0
+4,"Poly(vinylidene chloride), PVDC",*CC()()*,"C, H",Semi-crystalline,483.0,256,Polyvinyl,0.1,0.063,0.028,0.00099,0.0053,0.0037,,False,
+5,"Poly(vinylidene fluoride), PVDF",*CC(F)(F)*,"C, F",Semi-crystalline,541.0,240,Fluoropolymer,1.5,0.5,0.5,0.023,0.083,0.025,,True,2.0
+6,"Teflon, PTFE",*C(F)(F)*,"C, F",Semi-crystalline,538.0,392,Fluoropolymer,86.4,17.3,13.0,2.8,5.3,1.7,,True,2.0
+7,"Polychloroprene, Neoprene",*CCC=C()*,"C, H, ",Amorphous,438.0,237,Other,18.6,27.3,26.2,1.4,3.8,1.3,,False,
+8,Poly(acrylamide),*C(C(=O)N)C*,"C, H, O, N",Amorphous,346.0,438,Other,1.3,1.2,1.1,0.8,0.9,0.7,,False,0.0
+9,"Poly(N,N-dimethylacrylamide)",*CC(C(=O)N(C)C)*,"C, H, O",Amorphous,332.0,379,Other,10.0,6.0,8.4,1.2,2.6,1.6,,False,0.0
+10,Poly(2-cyanobutyl acrylate),*CC(C(=O)OCC(C#N)CC)*,"C, H, O",Amorphous,,384,Acrylic,44.8,16.8,15.6,0.7,2.4,1.6,,False,0.0
+11,Poly(2-cyanoethyl acrylate),*C(C(=O)OCCC#N)C*,"C, H, O",Amorphous,504.0,277,Acrylic,1.3,0.3,0.2,0.021,0.044,0.037,,False,0.0
+12,Poly(2-ethylhexyl acrylate),CCCCC(COC(=O)C(C*)*)CC,"C, H, O",Amorphous,423.0,221,Acrylic,54.2,52.0,67.7,3.7,13.8,7.7,,False,0.0
+13,"Poly(2,2,3,3-tetrafluoropropyl acrylate)",*CC(C(=O)OC(C(F)(F)F)F)(C)*,"C, H, O",Amorphous,,249,Fluoropolymer,59.0,25.6,10.8,0.5,2.6,0.5,,True,4.0
+14,"Poly(3,3,5-trimethylcyohexyl acrylate)",*CC(C(=O)OC1CC(C)CC(C1)(C)C)*,"C, H, O",Amorphous,,302,Acrylic,130.0,130.0,110.0,5.2,20.8,8.9,,False,0.0
+15,Poly(4-cyanobutyl acrylate),*C(C(=O)OCCCCC#N)C*,"C, H, O",Amorphous,,236,Acrylic,23.8,11.8,14.5,0.7,1.9,2.0,,False,0.0
+16,"Poly(acrylic acid), PAA",*C(C(=O)O)C*,"C, H, O",Amorphous,393.0,374,Acrylic,2.1,1.4,1.3,0.052,0.2,0.08,,False,0.0
+17,Poly(benzyl acrylate),*CC(C(=O)OCc1ccccc1)*,"C, H, O",Amorphous,,277,Acrylic,11.7,14.0,11.2,0.4,1.5,0.6,,False,0.0
+18,Poly(butyl acrylate),CCCCOC(=O)C(C*)*,"C, H, O",Amorphous,358.0,220,Acrylic,55.4,65.5,110.0,4.9,16.4,11.3,,False,0.0
+19,Poly(cyanomethyl acrylate),*C(C(=O)OCC#N)C*,"C, H, O",Amorphous,481.0,296,Acrylic,12.4,3.5,2.5,0.1,0.3,0.3,,False,0.0
+20,Poly(cyohexyl acrylate),*CC(C(=O)OC1CCCCC1)*,"C, H, O",Amorphous,473.0,288,Acrylic,38.4,38.3,21.1,1.0,4.8,1.4,,False,0.0
+21,Poly(dodecyl acrylate),CCCCCCCCCCCCOC(=O)C(C*)*,"C, H, O",Amorphous,316.0,255,Acrylic,69.3,110.0,300.0,16.6,46.2,57.3,,False,0.0
+22,Poly(ethyl acrylate),CCOC(=O)C(C*)*,"C, H, O",Amorphous,375.0,250,Acrylic,86.3,93.6,120.0,4.7,17.8,8.9,,False,0.0
+23,Poly(hexyl acrylate),CCCCCCOC(=O)C(C*)*,"C, H",Amorphous,349.0,215,Acrylic,56.6,76.2,140.0,7.5,23.5,18.5,,False,0.0
+24,Poly(isobornyl acrylate),*CC(C(=O)OC1CC2C(C1(C)CC2)(C)C)*,"C, H",Amorphous,,359,Acrylic,11.7,14.0,11.2,0.4,1.5,0.6,,False,0.0
+25,Poly(isobutyl acrylate),*CC(C(=O)OCC(C)C)*,"C, H",Amorphous,430.0,240,Acrylic,180.0,190.0,230.0,11.5,43.9,24.7,,False,0.0
+26,Poly(isopropyl acrylate),*CC(C(=O)OC(C)C)*,"C, H",Amorphous,427.0,271,Acrylic,220.0,250.0,280.0,13.5,50.0,24.3,,False,0.0
+27,"Poly(methyl acrylate), PMA",*C(C(=O)OC)C*,"C, H",Amorphous,383.0,283,Acrylic,11.8,10.5,7.8,0.2,1.0,0.3,,False,0.0
+28,Poly(nonyl acrylate),CCCCCCCCCOC(=O)C(C*)*,"C, H",Amorphous,323.0,200,Acrylic,79.8,120.0,310.0,15.9,45.4,52.5,,False,0.0
+29,Poly(octadecyl acrylate),CCCCCCCCCCCCCCCCCCOC(=O)C(C*)*,"C, H, O",Amorphous,307.0,314,Acrylic,8.2,11.9,27.3,1.7,5.0,5.5,,False,0.0
+30,Poly(phenoxyethyl acrylate),*CC(C(=O)OCCOc1ccccc1)*,"C, H, O",Amorphous,391.0,279,Acrylic,11.5,11.7,20.0,0.4,1.7,1.4,,False,0.0
+31,Poly(propyl acrylate),CCCOC(=O)C(C*)*,"C, H, O",Amorphous,364.0,231,Acrylic,51.6,56.1,84.2,3.5,12.1,7.6,,False,0.0
+32,Poly(sec-butyl acrylate),*CC(C(=O)OC(CC)C)*,"C, H, O",Amorphous,430.0,253,Acrylic,120.0,110.0,130.0,6.5,24.3,10.5,,False,0.0
+33,Poly(tert-butyl acrylate),*CC(C(=O)OC(C)(C)C)*,"C, H, O",Amorphous,469.0,311,Acrylic,240.0,240.0,180.0,8.7,38.9,11.8,,False,0.0
+34,Poly(tetrahydro furfuryl acrylate),*CC(C(=O)OCC1CCCO1)*,"C, H, O",Semi-crystalline,406.0,260,Acrylic,19.3,21.1,18.2,0.6,2.9,1.2,,False,0.0
+35,Poly(1-butene),*CC(CC)*,"C, H, O",Semi-crystalline,434.0,244,Other,13.4,11.5,8.0,0.5,2.1,1.8,,False,0.0
+36,Poly(1-octene),CCCCCCC(C*)*,"C, H, O",Amorphous,347.0,218,Other,18.9,28.3,29.9,2.1,6.9,9.1,,False,0.0
+37,Poly(1-pentene),CCCC(C*)*,"C, H, O",Amorphous,420.0,238,Polyolefin,10.7,10.5,8.0,0.5,2.0,1.9,,False,0.0
+38,Poly(4-methylpent-1-ene),*CC(CC(C)C)*,"C, H, O",Amorphous,481.0,302,Polyolefin,110.0,110.0,80.4,6.0,24.7,22.2,,False,0.0
+39,Poly(cyohexylethene),*CC(C1CCCCC1)*,"C, H, O, N",Amorphous,529.0,393,Other,11.3,8.6,2.9,0.2,0.9,0.6,,False,0.0
+40,Poly(ethylene),,"C, H, O, N",Amorphous,331.0,193,Other,4.1,9.1,10.8,0.4,1.5,3.2,,False,
+41,Poly(isobutene),*CC(C)(C)*,"C, H",Semi-crystalline,433.0,203,Other,5.7,4.5,1.0,0.069,0.3,0.1,,False,0.0
+42,Poly(propylene),*CC(C)*,"C, H",Semi-crystalline,457.0,263,Other,17.9,12.5,8.6,0.5,2.1,1.7,,False,0.0
+43,Poly[1-(tert-butyl)ethene],*CCCC(C)(C)*,"C, H",Amorphous,,337,Other,3.6,3.8,1.3,0.07,0.3,0.2,,False,0.0
+45,"Poly(8-aminooctanoic acid), Nylon 8",*CCCCCCCC(=O)N*,"C, H",Semi-crystalline,,390,Polyamide,1.5,1.3,0.5,0.04,0.1,0.1,,False,0.0
+46,"Poly(caprolactam), Nylon 6",*CCCCCC(=O)N*,"C, H, O",Semi-crystalline,,323,Polyamide,0.8,0.6,0.2,0.019,0.04,0.039,,False,0.0
+47,"Poly(hexamethylene adipamide), Nylon 6,6",*CCCCCCNC(=O)CCCCC(=O)N*,"C, H, O",Semi-crystalline,528.0,324,Polyamide,1.0,0.7,0.2,0.024,0.053,0.052,,False,0.0
+48,"Poly(hexamethylene sebacamide), Nylon 6,10",*CCCCCCNC(=O)CCCCCCCCC(=O)N*,"C, H, O",Semi-crystalline,493.0,324,Polyamide,1.5,1.3,0.5,0.041,0.1,0.1,,False,0.0
+49,"Poly(iminoadipoyliminoheptamethylene), Nylon 7,6",*CCCCCCCNC(=O)CCCCC(=O)N*,"C, H, O",Semi-crystalline,495.0,320,Polyamide,0.9,0.7,0.2,0.032,0.073,0.07,,False,0.0
+50,"Poly(iminosebacoyliminodecamethylene), Nylon 10,10",*CCCCCCCCCCNC(=O)CCCCCCCCC(=O)N*,"C, H, O",Semi-crystalline,,326,Polyamide,2.2,2.0,0.9,0.065,0.2,0.2,,False,0.0
+51,"Poly(m-phenylene terephthalamide), Nomex MPDI",*Nc1cccc(c1)NC(=O)c1ccc(cc1)C(=O)*,"C, H, O",Semi-crystalline,,326,Other,2.9,2.4,0.6,0.026,0.1,0.019,,False,0.0
+52,"Poly(p-phenylene terephthalamide), Kevlar, PPTA",*Nc1ccc(cc1)NC(=O)c1ccc(cc1)C(=O)*,"C, H, O",Semi-crystalline,,537,Polyolefin,0.5,0.4,0.089,0.0023,0.017,0.0022,,False,0.0
+53,"Poly(?-dodecanamide), Nylon 12",*CCCCCCCCCCCC(=O)N*,"C, H, O",Semi-crystalline,560.0,600,Polyamide,2.6,2.7,1.4,0.087,0.3,0.3,,False,0.0
+54,"Poly(?-undecanamide), Nylon 11",*CCCCCCCCCCC(=O)N*,"C, H, O",Semi-crystalline,,313,Polyamide,2.4,2.4,1.2,0.075,0.2,0.2,,False,0.0
+55,"Poly(4,4'-methylenedioxy dibenzoic anhydride)",*O=C1OC(=O)c2ccc(Oc3ccc4c(c3)C(=O)OC4=O)cc21*,"C, H, O",Semi-crystalline,,317,Other,0.4,0.2,0.042,0.0029,0.019,0.01,,False,
+56,"Poly(4,4'-pentamethylenedibenzoic anhydride)",*OC(=O)c1ccc(cc1)CCCCCc1ccc(cc1)C(=O)*,"C, H, O",Semi-crystalline,,407,Polyolefin,1.2,1.2,0.4,0.018,0.1,0.058,,False,0.0
+57,"Poly(4,4'-tetramethylenedibenzoic anhydride)",*OC(=O)c1ccc(cc1)CCCCc1ccc(cc1)C(=O)*,"C, H, O",Semi-crystalline,,320,Other,1.0,1.0,0.3,0.014,0.089,0.045,,False,0.0
+58,Poly(isophthalic anhydride),*OC(=O)c1cccc(c1)C(=O)*,"C, H, O",Amorphous,,316,Other,0.7,0.6,0.095,0.012,0.063,0.018,,False,0.0
+59,"Poly(1,2-ethylene carbonate)",*CCOC(=O)O*,"C, H, O",Semi-crystalline,,385,Other,3.8,1.5,0.9,0.1,0.2,0.6,,False,0.0
+60,"Poly(1,2-propylene carbonate) , PPC",*OC(COC(=O)*)C,"C, H, O",Amorphous,,290,Polyolefin,13.9,5.2,2.3,0.2,0.6,0.6,,False,0.0
+61,"Poly(1,4-cyohexanecarbonate)",*OC1CCC(CC1)OC(=O)*,"C, H, O",Semi-crystalline,,310,Other,10.5,5.6,1.2,0.074,0.3,0.1,,False,0.0
+62,"Poly(1,5-pentylene carbonate)",*CCCCCOC(=O)O*,"C, H, O",Semi-crystalline,,400,Polyolefin,4.4,2.7,2.5,0.1,0.4,0.7,,False,0.0
+63,"Poly(1,6-hexylene carbonate)",*CCCCCCOC(=O)O*,"C, H, O",Semi-crystalline,,277,Other,6.6,4.3,6.4,0.3,0.9,1.4,,False,0.0
+64,"Poly(1,8-octylene carbonate)",*CCCCCCCCOC(=O)O*,"C, H, O",Semi-crystalline,,271,Other,4.8,3.8,4.2,0.2,0.6,1.0,,False,0.0
+65,"Poly(2,6,3',5'-tetrachloro bisphenol A carbonate)",*Oc1c()cc(cc1)C(c1c()cc(cc1)OC(=O)*)(C)C,"C, H, O",Semi-crystalline,,266,Phenolic,30.2,23.4,6.6,0.3,2.2,0.2,,False,
+67,"Poly(4,4'-thiodiphenylene carbonate)",*Oc1ccc(cc1)Sc1ccc(cc1)OC(=O)*,"C, H, O",Amorphous,,500,Other,9.9,8.0,4.1,0.2,0.8,0.2,,False,0.0
+68,Poly(Bisphenol A carbonate),*Oc1ccc(cc1)C(c1ccc(cc1)OC(=O)*)(C)C,"C, H, O",Amorphous,,364,Phenolic,0.1893,3.933,0.0627,0.0128,0.1505,0.176,,False,0.0
+70,Poly(Bisphenol B carbonate),CCC(C)(c1ccc(O)cc1)c2ccc(OC=O)cc2,"C, H, O",Amorphous,,391,Phenolic,14.7,12.0,5.5,0.1,0.9,0.2,,False,0.0
+71,Poly(Bisphenol C carbonate),Cc2cc(C(C)(C)c1ccc(OC=O)c(C)c1)ccc2O,"C, H, O",Amorphous,,424,Phenolic,44.3,51.9,26.8,0.9,4.6,1.0,,False,0.0
+72,Poly(tetramethyl Bisphenol A carbonate),*Oc1c(C)c(C)ccc1C(c1ccc(C)c(C)c1)OC(=O)*,"C, H, O",Amorphous,,460,Phenolic,15.2,14.5,5.5,0.3,1.4,0.3,,False,0.0
+73,Poly(Bisphenol E carbonate),CC(c1ccc(O)cc1)c2ccc(OC=O)cc2,"C, H, O",Amorphous,,415,Phenolic,14.3,11.3,6.4,0.1,0.8,0.1,,False,0.0
+75,Poly(methyl cyanoacrylate),*C(C(=O)OCC#N)C*,"C, H, O",Amorphous,,381,Acrylic,12.4,3.5,2.5,0.1,0.3,0.3,,False,0.0
+76,Poly(ethyl cyanoacrylate),CCOC(=O)C(C#N)(C*)*,"C, H, O",Amorphous,,467,Acrylic,8.1,2.7,0.6,0.029,0.1,0.044,,False,0.0
+77,Poly(butyl cyanoacrylate),CCCCOC(=O)C(C#N)(C*)*,"C, H, O",Amorphous,,416,Acrylic,10.0,4.7,2.0,0.091,0.3,0.2,,False,0.0
+78,"PoIy(1,2-butadiene)",*CCC=C*,"C, H, O",Amorphous,,407,Other,12.5,14.1,35.8,2.8,4.2,3.8,,False,0.0
+79,PoIy(1-pentenylene),*CC(CCC)*,"C, H, O",Amorphous,,436,Polyolefin,10.7,10.5,8.0,0.5,2.0,1.9,,False,0.0
+80,"Poly(1,4-butadiene)",*CCC=C*,"C, H, O",Amorphous,509.0,422,Other,53.7,150.0,190.0,18.7,23.3,14.5,,False,0.0
+81,Poly(1-methyl-1-butenylene),*CCC=C(C)*,"C, H, O",Amorphous,440.0,379,Other,31.3,45.81,72.4,8.93,10.03,,,False,0.0
+82,Poly(norbornene),*C=CC1CCC(C1)*,"C, H, O",Amorphous,419.0,261,Other,23.0,26.1,16.0,1.4,3.1,2.3,,False,0.0
+83,"Poly(1,4-butylene adipate)",*CCCCOC(=O)CCCCC(=O)O*,"C, H, O",Amorphous,,176,Other,4.1,3.9,5.7,0.2,0.7,0.7,,False,0.0
+86,Poly(caprolactone),*CCCCCC(=O)O*,"C, H, O",Amorphous,354.0,168,Other,2.93,5.24,28.8,0.951,2.53,2.27,,False,0.0
+87,Poly(decamethylene terephthalate),*CCCCCCCCCCOC(=O)c1ccc(cc1)C(=O)O*,"C, H, O",Amorphous,,203,Polyester,5.0,4.3,2.5,0.1,0.5,1.3,,False,0.0
+88,Poly(nonamethylene terephthalate),*CCCCCCCCCOC(=O)c1ccc(cc1)C(=O)O*,"C, H, O",Amorphous,,316,Polyester,4.7,3.9,2.1,0.1,0.5,1.2,,False,0.0
+89,"Poly(ethylene 2,6-naphthalate)",*CCOC(=O)c1ccc2c(c1)ccc(c2)C(=O)O*,"C, H, O",Amorphous,,205,Other,1.5,0.8,0.2,0.0055,0.027,0.014,,False,0.0
+90,Poly(ethylene adipate),*CCOC(=O)CCCCC(=O)O*,"C, H, O",Amorphous,,328,Other,2.8,2.4,3.2,0.2,0.4,0.4,,False,0.0
+91,Poly(ethylene phthalate),*CCOC(=O)c1ccccc1C(=O)O*,"C, H, O",Amorphous,,214,Other,0.5,0.3,0.088,0.0026,0.014,0.012,,False,0.0
+92,Poly(ethylene terephthalate),*CCOC(=O)c1ccc(cc1)C(=O)O*,"C, H",Amorphous,,207,Polyester,3.4,2.1,0.3,0.024,0.1,1.1,,False,0.0
+93,Poly(hexamethylene terephthalate),*CCCCCCOC(=O)c1ccc(cc1)C(=O)O*,"C, H",Amorphous,,283,Polyester,5.2,3.7,1.8,0.088,0.4,1.4,"poly[(terephthalic acid)-alt-(decane-1,10-diol)]",False,0.0
+94,Poly(neopentyl glycol succinate),CC(C)(O)COC(=O)CCC(=O)O,"C, H, ",Amorphous,,289,Polyolefin,0.4,0.3,0.098,0.0065,0.019,0.01,,False,0.0
+95,Poly-(R)-3-hydroxybutyrate,*OC(CC(=O)*)C,"C, H",Semi-crystalline,,392,Other,13.5,9.5,4.2,0.3,0.8,0.3,"poly(ethylene naphthalene-2,6-dicarboxylate)",False,0.0
+96,Poly(trimethylene terephthalate),*CCCOC(=O)c1ccc(cc1)C(=O)O*,"C, H",Semi-crystalline,269.0,230,Polyester,3.4,2.2,0.4,0.029,0.2,1.0,,False,0.0
+97,Poly[(tetramethylene isophthalate),*CCCCOC(=O)c1cccc(c1)C(=O)O*,"C, H, O",Semi-crystalline,,297,Other,0.7,0.5,0.2,0.008,0.039,0.03,,False,0.0
+98,Poly[(tetramethylene terephthalate),*CCCCOC(=O)c1ccc(cc1)C(=O)O*,"C, H, O",Amorphous,459.0,346,Polyester,3.6,2.5,0.6,0.038,0.2,0.9,,False,0.0
+99,Poly(Bisphenol A terephthalate),*Oc1ccc(cc1)C(c1ccc(cc1)OC(=O)c1ccc(cc1)C(=O)*)(C)C,"C, H",Amorphous,,291,Polyester,17.1,21.1,8.7,0.5,2.3,0.9,,False,0.0
+100,Poly(tetramethyl bisphenol A terephthalate),Cc3cc(C(C)(C)c2ccc(OC(=O)c1cc(C)c(C(=O)O)cc1C)cc2C)ccc3O,"C, H",Amorphous,,257,Polyester,74.7,110.0,52.6,1.8,8.5,3.5,,False,0.0
+101,Poly(tetrachloro Bisphenol A terephthalate),*Oc1c()cc(cc1)C(c1cc()c(c(c1))OC(=O)c1ccc(cc1)C(=O)*)(C)C,"C, H, O",Amorphous,347.0,273,Polyester,23.7,24.8,5.7,0.3,1.9,0.5,,False,
+102,Poly(diisopropyl Bisphenol A terephthalate),CC(C)OC(=O)c3ccc(C(=O)Oc2ccc(C(C)(C)c1ccc(OC(C)C)cc1)cc2)cc3,"C, H",Amorphous,432.0,328,Polyester,32.1,42.1,36.0,1.5,6.5,4.1,,False,0.0
+103,Poly(diisobutyl Bisphenol A terephthalate),CC(C)COC(=O)c3ccc(C(=O)Oc2ccc(C(C)(C)c1ccc(OCC(C)C)cc1)cc2)cc3,"C, H",Amorphous,,297,Polyester,16.7,19.1,16.8,0.7,3.2,2.0,,False,0.0
+104,Poly(Bisphenol C terephthalate),Cc3cc(C(C)(C)c2ccc(OC(=O)c1ccc(C(=O)O)cc1)c(C)c2)ccc3O,"C, H",Amorphous,436.0,313,Polyester,24.2,27.8,11.6,0.4,2.2,1.1,,False,0.0
+105,Poly(bisphenol AP isophthalate),Cc4cc(C(C)(c1ccccc1)c3ccc(OC(=O)c2ccc(C(=O)O)cc2)c(C)c3)ccc4O,"C, H",Amorphous,,385,Phenolic,19.0,22.6,11.3,0.3,1.8,0.9,,False,0.0
+106,"Polyglycolide, PGL",*CC(=O)O*,"C, H, ",Amorphous,,492,Other,3.4,2.9,0.6,0.1,0.2,0.1,,False,0.0
+107,"Polylactic acid, PLA",*OC(C(=O)*)C,"C, H, O",Amorphous,,483,Other,0.06,0.03,0.0045,0.0018,0.0035,0.0017,,False,0.0
+108,"Poly(ether ketone ketone), PEKK",*Oc1ccc(cc1)C(=O)c1ccc(cc1)C(=O)c1ccc(cc1)*,"C, H, ",Amorphous,,408,Polyolefin,1.3,1.6,0.4,0.013,0.098,0.018,,False,0.0
+112,Poly(diethyl fumarate),CCOC(=O)C(*)*,"C, H, O",Semi-crystalline,,373,Other,48.5,56.7,88.3,8.3,19.0,12.4,,False,0.0
+113,Poly(dimethyl fumarate),COC(=O)C(*)*,"C, H, O",Semi-crystalline,,445,Other,4.5,4.8,4.4,0.5,1.1,0.5,,False,0.0
+114,Poly(dipropyl fumarate),CCCOC(=O)C(*)*,"C, H, O",Semi-crystalline,,473,Other,44.5,50.3,99.9,7.6,18.4,13.8,,False,0.0
+116,Poly(1-chloromethyl)ethylene oxide),CCOC(C*)*,"C, H, O",Amorphous,377.0,312,Other,7.3,10.3,13.2,0.5,1.7,1.5,,False,0.0
+117,Poly(epichlorohydrin),*CC(O*)C,"C, H, O",Amorphous,370.0,332,Other,0.0425,37.33,0.675,0.00425,0.044,0.042,,False,0.0
+118,"Poly(ethylene glycol), PEG",*CCO*,"C, H, O",Amorphous,,437,Polyolefin,2.0,3.83,3.39,0.169,0.499,0.499,,False,0.0
+119,"Poly(propylene glycol), PPG",*CC(O*)C,"C, H, O",Amorphous,,428,Polyolefin,75.4,10.91,95.59,3.4,13.3,5.8,,False,0.0
+120,"Poly(tetrahydrofuran), PTHF, PTMG",*CCCCO*,"C, H, O",Amorphous,,420,Other,3.3,5.1,11.5,0.3,1.1,1.7,,False,0.0
+121,Poly(trimethylene glycol),*CCOCO*,"C, H, O",Amorphous,,433,Other,1.3,1.3,3.8,0.1,0.3,0.3,,False,0.0
+122,"Polyacetal, Poly(methylene oxide), POM",*OC*,"C, H, O",Amorphous,,284,Polyacetal,0.4,0.3,0.0213,0.024,0.0072,0.048,,False,0.0
+123,"Poly(dimethyl itaconate), PDMI",COC(=O)CC(C(=O)OC)(C*)*,"C, H, O",Amorphous,,373,Other,0.5,0.7,0.3,0.074,0.1,0.083,,False,0.0
+124,Poly[di(n-propyl) itaconate],CCCOC(=O)CC(C(=O)OCCC)(C*)*,"C, H, O",Amorphous,,259,Other,6.0,8.7,5.9,0.5,1.4,1.0,,False,0.0
+125,"Poly(ethyleneketone), PEK",*C(C(=O)C)C*,"C, H, O",Amorphous,,189,Polyolefin,2.6,1.7,1.3,0.2,0.4,0.2,,False,0.0
+126,poly[(prop-1-ene)-alt-(carbon monooxide)],*CCCC(O)*,"C, H, , O",Amorphous,,250,Other,0.0072,0.0048,0.0019,0.00012,0.00048,0.00046,,False,0.0
+127,Poly(1-(Diethylamino)ethyl methacrylate),CCN(CCOC(=O)C(C*)(C)*)CC,"C, H, O",Amorphous,,251,Acrylic,41.5,42.7,26.1,2.0,6.6,2.9,,False,0.0
+128,Poly(1-(Dimethylamino)ethyl methacrylate),*CC(C(=O)OCCN(C)C)(C)*,"C, H, O",Amorphous,,207,Acrylic,46.7,45.5,24.4,1.4,5.9,2.0,,False,0.0
+129,"Poly(2-hydroxyethyl methacrylate), PHEMA",OCCOC(=O)C(C*)(C)*,"C, H, O",Amorphous,,200,Acrylic,1.1,0.7,0.3,0.012,0.051,0.021,,False,0.0
+130,Poly(2-hydroxypropyl methacrylate),*C(C(=O)OCC(O)C)(C*)C,"C, H, O",Amorphous,,187,Acrylic,2.7,1.7,0.5,0.026,0.1,0.033,poly(tetramethylene glycol) (Mixed gas P),False,0.0
+131,Poly(2-phenylethyl methacrylate),*CC(C(=O)OCCc1ccccc1)(C)*,"C, H, O",Amorphous,,197,Acrylic,33.8,33.8,17.2,0.5,2.5,0.8,"poly(1,3-dioxolane)",False,0.0
+132,"Poly(2,2,2-trifluoroethyl methacrylate)",*CC(C(=O)OCC(F)(F)F)(C)*,"C, H, F, O",Amorphous,,207,Fluoropolymer,66.1,35.2,18.5,1.0,4.1,0.9,,True,3.0
+133,"Poly(2,2,3,3-tetrafluoropropyl methacrylate)",*CC(C(=O)OCC(C(F)F)(F)F)(C)*,"C, H, F, O",Amorphous,,373,Fluoropolymer,18.4,9.1,2.9,0.1,0.7,0.2,,True,4.0
+134,Poly(4-tert-butylcyohexyl methacrylate),*CC(C(=O)OC1CCC(CC1)C(C)(C)C)(C)*,"C, H, O",Amorphous,,306,Acrylic,28.5,22.7,5.8,0.3,1.9,0.4,,False,0.0
+135,Poly(benzyl methacrylate),*CC(C(=O)OCc1ccccc1)(C)*,"C, H, O",Amorphous,,288,Acrylic,29.8,29.1,11.1,0.4,1.9,0.5,,False,0.0
+136,Poly(butyl methacrylate),CCCCOC(=O)C(C*)(C)*,"C, H, O",Amorphous,,312,Acrylic,22.1,21.3,11.9,0.6,2.4,1.0,,False,0.0
+137,Poly(cyohexyl methacrylate),*CC(C(=O)OC1CCCCC1)(C)*,"C, H, O",Amorphous,,293,Acrylic,22.7,19.2,4.9,0.2,1.4,0.3,,False,0.0
+138,Poly(decyl methacrylate),CCCCCCCCCCOC(=O)C(C*)(C)*,"C, H, O",Amorphous,,292,Acrylic,99.7,130.0,170.0,8.3,26.5,23.1,,False,0.0
+139,Poly(dodecyl methacrylate),CCCCCCCCCCCCOC(=O)C(C*)(C)*,"C, H, O",Amorphous,,350,Acrylic,96.1,130.0,200.0,10.0,30.5,29.2,,False,0.0
+140,"Poly(ethyl methacrylate), PEMA",CCOC(=O)C(C*)(C)*,"C, H, O",Amorphous,,345,Polyolefin,26.3,22.4,7.6,0.3,1.7,0.4,,False,0.0
+141,Poly(glycidyl methacrylate),*C(C(=O)OCC1CO1)(C*)C,"C, H, O",Amorphous,,299,Acrylic,8.7,6.9,2.7,0.1,0.6,0.2,,False,0.0
+142,Poly(hexadecyl methacrylate),CCCCCCOC(=O)C(C*)(C)*,"C, H, O",Amorphous,,347,Acrylic,72.0,110.0,180.0,9.8,28.6,30.5,,False,0.0
+143,Poly(hexyl methacrylate),CCCCCCOC(=O)C(C*)(C)*,"C, H, O",Amorphous,,344,Acrylic,24.2,26.8,19.1,1.0,3.9,2.0,,False,0.0
+144,Poly(isobornyl methacrylate),*CC(C(=O)OC1CC2C(C1(C)CC2)(C)C)(C)*,"C, H, O",Amorphous,,403,Acrylic,140.0,120.0,63.2,2.8,13.2,5.9,,False,0.0
+145,Poly(isobutyl methacrylate),*CC(C(=O)OCC(C)C)(C)*,"C, H, O",Amorphous,,328,Acrylic,54.4,48.0,20.7,1.0,4.9,1.6,,False,0.0
+146,Poly(isodecyl methacrylate),*CC(C(=O)OCCCCCCCC(C)C)(C)*,"C, H, O",Amorphous,,293,Acrylic,120.0,140.0,150.0,7.3,25.7,19.8,,False,0.0
+147,Poly(isopropyl methacrylate),*CC(C(=O)OC(C)C)(C)*,"C, H, O",Amorphous,,389,Acrylic,57.7,53.8,19.4,1.0,4.6,1.3,,False,0.0
+148,"Poly(methacrylic acid), PMAA",*C(C(=O)O)(C*)C,"C, H, O",Amorphous,,211,Acrylic,4.0,2.0,0.4,0.016,0.076,0.014,,False,0.0
+149,"Poly(methyl methacrylate), PMMA",*C(C(=O)OC)(C*)C,"C, H, O",Amorphous ,,218,Acrylic,3.7,2.5,0.5,0.016,0.098,0.012,,False,0.0
+150,Poly(neopentyl methacrylate),*C(C(=O)OC)(C*)C,"C, H, O",Amorphous,,338,Polyolefin,24.6,19.0,4.9,0.3,1.5,0.3,,False,0.0
+151,Poly(octadecyl methacrylate),CCCCCCCCCCCCCCCCCCOC(=O)C(C*)(C)*,"C, H, O",Amorphous,,334,Acrylic,17.4,21.3,29.4,1.6,5.1,4.6,,False,0.0
+152,Poly(octyl methacrylate),CCCCCCCCOC(=O)C(C*)(C)*,"C, H, O",Amorphous,,289,Acrylic,98.9,120.0,140.0,6.3,21.1,16.1,,False,0.0
+153,Poly(pentyl methacrylate),CCCCCOC(=O)C(C*)(C)*,"C, H, O",Amorphous,,268,Polyolefin,23.6,24.6,15.7,0.8,3.2,1.5,,False,0.0
+154,Poly(phenyl methacrylate),CCCCCOC(=O)C(C*)(C)*,"C, H, O",Amorphous,,383,Acrylic,5.7,5.3,2.0,0.069,0.5,0.076,,False,0.0
+155,Poly(propyl methacrylate),CCCOC(=O)C(C*)(C)*,"C, H, O",Amorphous,,330,Acrylic,19.4,17.0,7.9,0.4,1.6,0.5,,False,0.0
+156,Poly(tert-butyl methacrylate),*CC(C(=O)OC(C)(C)C)(C)*,"C, H, O",Amorphous,,232,Acrylic,66.6,54.2,15.3,0.8,4.2,0.8,,False,0.0
+157,Poly(tetradecyl methacrylate),CCCCCCCCCCCCCCOC(=O)C(C*)(C)*,"C, H, O",Amorphous,,356,Acrylic,90.1,130.0,210.0,11.2,33.1,34.1,,False,0.0
+158,Poly(tetrahydrofurfuryl methacrylate),*CC(C(=O)OCC1CCCO1)(C)*,"C, H, O",Amorphous,,501,Acrylic,12.6,11.5,4.1,0.2,0.9,0.2,,False,0.0
+159,"Poly(acrylonitrile), PAN",*C(C#N)C*,"C, H, N",Amorphous,,378,Other,0.4,0.0081,0.002,0.00018,0.00035,0.00067,,False,0.0
+160,Poly(methacrylonitrile),*C(C#N)(C*)C,"C, H, N",Amorphous,,299,Other,0.3,0.029,0.0034,0.00033,0.0012,0.00063,,False,0.0
+161,Poly(2-chloro-p-xylylene),*CCc1ccc(c(c1))*,"C, H, ",Amorphous,,311,Other,0.7,0.8,0.098,0.0056,0.041,0.0059,,False,0.0
+162,"Poly(p-phenylene), PPP",*c1ccc(cc1)*,"C, H",Semi-crystalline,,228,Polyolefin,73.3,76.2,45.4,1.9,9.1,1.9,,False,0.0
+163,Poly(p-xylene),*CCc1ccc(cc1)*,"C, H",Semi-crystalline,,276,Other,1.9,2.6,1.0,1.0,0.2,0.05,,False,0.0
+164,"Poly(1,4-phenyl ether), PPE",*Oc1ccc(cc1)*,"C, H, O",Amorphous,,383,Polyolefin,840.0,1400.0,500.0,35.9,100.0,56.3,,False,0.0
+165,"Poly(2,6-dimethyl-p-phenylene oxide), PPO",*Oc1c(C)cc(cc1C)*,"C, H, O",Semi-crystalline,,316,Polyolefin,86.2,76.5,75.2,3.6,15.3,3.7,,False,0.0
+166,"Poly(2,6-diphenyl-p-phenylene oxide)",*Oc1c(cc(cc1c1ccccc1)*)c1ccccc1,"C, H, O",Amorphous,,388,Other,28.8,30.4,37.2,1.5,6.0,1.9,,False,0.0
+167,Poly(2-methoxystyrene),*CC(c1ccccc1OC)*,"C, H, O",Amorphous,,264,Polystyrene,4.2,3.9,3.3,0.1,0.5,0.1,,False,0.0
+168,Poly(2-methylstyrene),*CC(c1ccccc1C)*,"C, H",Amorphous ,,327,Polystyrene,4.9,5.1,3.3,0.2,0.8,0.2,,False,0.0
+169,Poly(3-methylstyrene),*CC(c1cccc(c1)C)*,"C, H",Amorphous,,383,Polystyrene,7.6,6.4,3.5,0.2,0.9,0.2,,False,0.0
+170,Poly(4-ethylstyrene),*CC(c1ccc(cc1)CC)*,"C, H",Amorphous,,388,Polystyrene,29.4,35.5,35.4,2.0,7.6,3.3,,False,0.0
+171,Poly(4-isopropylstyrene),*CC(c1ccc(cc1)CC)*,"C, H",Amorphous,,356,Polystyrene,80.1,110.0,100.0,7.0,25.2,14.3,,False,0.0
+172,Poly(4-methoxy-2-methylstyrene),*CC(c1ccc(cc1C)OC)*,"C, H, O",Amorphous,,538,Polystyrene,26.5,21.7,13.8,0.6,2.2,0.5,,False,0.0
+173,Poly(4-methoxystyrene),*CC(c1ccc(cc1)OC)*,"C, H, O",Amorphous,,343,Polystyrene,19.6,14.8,16.0,0.6,2.4,0.8,,False,0.0
+174,Poly(4-methylstyrene),*CC(c1ccc(cc1)C)*,"C, H",Amorphous,,361,Polystyrene,34.6,34.7,34.4,1.8,7.4,2.5,,False,0.0
+175,Poly(4-phenylstyrene),*CC(c1ccc(cc1)c1ccccc1)*,"C, H",Amorphous,,487,Polystyrene,15.7,17.6,27.6,1.1,4.2,2.3,,False,0.0
+176,Poly(4-tert-butylstyrene),*CC(c1ccc(cc1)C(C)(C)C)*,"C, H",Amorphous,,497,Polystyrene,100.0,160.0,120.0,8.8,32.6,15.1,,False,0.0
+177,"Poly(a-methylstyrene), PaMS",*CC(c1ccccc1)(C)*,"C, H",Amorphous,,348,Polystyrene,9.6,7.6,3.3,0.2,0.8,0.2,,False,0.0
+178,"Polystyrene, PS",*CC(c1ccccc1)*,"C, H",Amorphous,,409,Polystyrene,21.1,22.4,12.5,0.6,2.7,0.8,,False,0.0
+179,Poly(2-chlorostyrene),*CC(c1ccccc1)*,"C, H, ",Amorphous,,370,Polystyrene,3.4,2.5,1.3,0.052,0.3,0.063,,False,0.0
+180,Poly(4-bromostyrene),*CC(c1ccc(cc1)Br)*,"C, H, Br",Amorphous,,326,Polystyrene,15.7,9.3,8.5,0.3,1.9,0.5,,False,0.0
+181,Poly(4-chlorostyrene),*CC(c1ccc(cc1))*,"C, H, ",Amorphous,,360,Polystyrene,14.4,6.2,4.5,0.2,1.2,0.3,,False,0.0
+182,Poly(4-fluorostyrene),*CC(c1ccc(cc1)F)*,"C, H, F",Amorphous,,361,Polystyrene,33.1,19.6,16.8,0.9,4.3,1.1,,False,1.0
+184,"Poly(1,4-phenylene ether ether sulfone), PEE",*Oc1ccc(cc1)Oc1ccc(cc1)S(=O)(=O)c1ccc(cc1)*,"C, H, O, S",Semi-crystalline,,386,Polysulfone,9.9,10.9,4.5,0.2,1.0,0.2,,False,0.0
+185,"Poly(1,4-phenylene ether-sulfone), PES",*Oc1ccc(cc1)S(=O)(=O)c1ccc(cc1)*,"C, H, O, S",Semi-crystalline,,377,Polysulfone,9.5,8.6,4.3,0.2,1.1,0.2,,False,0.0
+188,"Poly(1,4-phenylene sulfide), PPS",*Sc1ccc(cc1)*,"C, H, S",Semi-crystalline,,423,Polyolefin,4.8,3.0,1.5,0.049,0.2,0.071,,False,0.0
+189,Poly(ethylene sulfide),*CCS*,"C, H, S",Semi-crystalline,,402,Other,1.6,1.3,1.5,0.3,0.8,0.6,,False,0.0
+190,"Poly(propylene sulfide), PPS",*CC(S*)C,"C, H, S",Semi-crystalline,,445,Polyolefin,5.9,4.1,4.5,0.8,2.3,1.3,,False,0.0
+191,"Poly[(ethylene glycol)-alt-(hexamethylene diisocyanate)],PEG 50 - HMDI",*CCOC(=O)NCCCCCCNC(=O)O*,"C, H, O, N",Amorphous,,373,Polyolefin,7.7,4.9,2.0,0.2,0.4,0.4,,False,0.0
+193,"Poly(vinyl alcohol), PVOH, PVA",*CC(O)*,"C, H, O",Amorphous,,395,Other,3.2e-05,1e-05,2e-06,2.6e-07,9.2e-07,6.2e-07,,False,0.0
+194,"Poly(4-hydroxystyrene), PVAc, PVA",*CC(c1ccc(cc1)O)*,"C, H, O",Amorphous,,411,Polystyrene,2.9,1.3,1.1,0.025,0.1,0.046,,False,0.0
+195,"Poly(vinyl acetate), PVAc, PVA",*C(OC(=O)C)C*,"C, H, O",Amorphous,,398,Other,10.7,8.1,3.7,0.3,0.7,0.3,,False,0.0
+196,Poly(vinyl benzoate),*CC(OC(=O)c1ccccc1)*,"C, H, O",Amorphous,,376,Other,11.7,7.3,5.7,0.2,0.9,0.4,,False,0.0
+197,"Poly(vinyl butyrate), PVB",CCCC(=O)OC(C*)*,"C, H, O",Amorphous,,482,Other,7.1,6.1,6.2,0.4,1.1,0.6,,False,0.0
+198,Poly(vinyl formate),*CC(OC=O)*,"C, H, O",Amorphous,,479,Other,7.4,6.0,6.7,0.2,1.0,0.3,,False,0.0
+199,Poly(vinyl propionate),*CC(OC(=O)CC)*,"C, H, O",Amorphous,,490,Other,13.0,11.1,7.9,0.5,1.4,0.7,,False,0.0
+200,Poly(vinyl stearate),CCCCCCCCCCCCCCCCCC(=O)OC(C*)*,"C, H, O",Amorphous,,519,Other,8.8,13.2,30.2,2.1,5.6,6.6,,False,0.0
+201,Poly(butyl vinyl ether),CCCCOC(C*)*,"C, H, O",Amorphous,,457,Other,26.8,35.6,56.7,3.2,9.7,9.2,,False,0.0
+202,Poly(ethyl vinyl ether),CCOC(C*)*,"C, H, O",Amorphous,,363,Other,54.0,56.3,75.3,4.0,14.0,8.5,,False,0.0
+203,Poly(hexyl vinyl ether),CCCCCCOC(C*)*,"C, H, O",Amorphous,,223,Other,29.2,47.9,77.7,4.9,14.0,16.3,,False,0.0
+204,Poly(isobutyl vinyl  ether),*CC(OCC(C)C)*,"C, H, O",Amorphous,,227,Other,160.0,190.0,210.0,13.2,48.1,34.8,,False,0.0
+205,Poly(isopropyl vinyl ether),*CC(OC(C)C)*,"C, H, O",Amorphous,,301,Other,240.0,280.0,310.0,20.9,73.3,42.8,,False,0.0
+206,Poly(methyl vinyl ether),*C(OC)C*,"C, H, O",Amorphous,,412,Other,6.9,5.8,6.4,0.2,0.9,0.3,,False,0.0
+207,Poly(octyl vinyl ether),CCCCCCCCOC(C*)*,"C, H, O",Amorphous,,353,Other,29.8,55.9,90.3,6.5,17.4,22.4,,False,0.0
+208,Poly(propyl vinyl ether),*CC(OC(C)C)*,"C, H, O",Amorphous,,430,Other,240.0,280.0,310.0,20.9,73.3,42.8,,False,0.0
+210,Poly(vinyl butyral),CCCC1OC(C*)CC(O1)*,"C, H, O",Amorphous,,307,Other,36.5,46.0,32.8,1.9,5.6,5.4,,False,0.0
+211,Poly(4-chlorophenyl vinyl ketone),*CC(C(=O)c1ccc(cc1))*,"C, H, O",Amorphous,,344,Other,14.5,7.3,5.0,0.2,1.0,0.2,,False,0.0
+212,Poly(methyl isopropenyl ketone),*C(C(=O)C)(C*)C,"C, H, O, ",Amorphous,,278,Polyolefin,0.4,0.6,0.7,0.061,0.1,0.08,,False,0.0
+213,Poly(phenyl vinyl ketone),*CC(C(=O)c1ccccc1)*,"C, H, O",Amorphous,,307,Other,2.3,1.8,1.2,0.044,0.2,0.06,,False,0.0
+214,Poly(vinyl ethyl ketone),*CC(C(=O)CC)*,"C, H, O",Amorphous,,283,Other,4.1,2.9,2.8,0.3,0.7,0.5,,False,0.0
+215,Poly(vinyl methyl ketone),*C(C(=O)C)C*,"C, H, O",Amorphous,,318,Other,2.6,1.7,1.3,0.2,0.4,0.2,,False,0.0
+216,Poly(butyl vinyl thioether),CCCCSC(C*)*,"C, H, S",Amorphous,,219,Other,26.8,35.6,56.7,3.2,9.7,9.2,,False,0.0
+217,Poly(ethyl vinyl thioether),CCSC(C*)*,"C, H, S",Amorphous,,232,Other,54.0,56.3,75.3,4.0,14.0,8.5,,False,0.0
+218,Poly(methyl vinyl thioether),*C(SC)C*,"C, H, S",Amorphous,,198,Other,6.9,5.8,6.4,0.2,0.9,0.3,,False,0.0
+219,Poly(vinyl phenyl sulfide),*CC(Sc1ccccc1)*,"C, H, S",Amorphous,,255,Other,29.3,17.8,20.8,0.9,4.5,1.8,,False,0.0

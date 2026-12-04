@@ -1,0 +1,254 @@
+[
+  {
+    "endpoint": "hlm_clearance",
+    "suffix": "+pre(patents_bde)",
+    "ok": true,
+    "secs": 281.5
+  },
+  {
+    "endpoint": "hlm_clearance",
+    "suffix": "+pre(patents_bde,frozen)",
+    "ok": true,
+    "secs": 46.0
+  },
+  {
+    "endpoint": "hlm_clearance",
+    "suffix": "+pre(patents)",
+    "ok": true,
+    "secs": 231.5
+  },
+  {
+    "endpoint": "hlm_clearance",
+    "suffix": "+pre(patents,frozen)",
+    "ok": true,
+    "secs": 59.7
+  },
+  {
+    "endpoint": "hlm_clearance",
+    "suffix": "+pre(bde)",
+    "ok": true,
+    "secs": 287.2
+  },
+  {
+    "endpoint": "hlm_clearance",
+    "suffix": "+pre(bde,frozen)",
+    "ok": true,
+    "secs": 49.3
+  },
+  {
+    "endpoint": "rlm_clearance",
+    "suffix": "+pre(patents_bde)",
+    "ok": true,
+    "secs": 277.6
+  },
+  {
+    "endpoint": "rlm_clearance",
+    "suffix": "+pre(patents_bde,frozen)",
+    "ok": true,
+    "secs": 48.9
+  },
+  {
+    "endpoint": "rlm_clearance",
+    "suffix": "+pre(patents)",
+    "ok": true,
+    "secs": 249.7
+  },
+  {
+    "endpoint": "rlm_clearance",
+    "suffix": "+pre(patents,frozen)",
+    "ok": true,
+    "secs": 66.3
+  },
+  {
+    "endpoint": "rlm_clearance",
+    "suffix": "+pre(bde)",
+    "ok": true,
+    "secs": 276.6
+  },
+  {
+    "endpoint": "rlm_clearance",
+    "suffix": "+pre(bde,frozen)",
+    "ok": true,
+    "secs": 67.0
+  },
+  {
+    "endpoint": "ppb_human",
+    "suffix": "+pre(patents_bde)",
+    "ok": true,
+    "secs": 190.2
+  },
+  {
+    "endpoint": "ppb_human",
+    "suffix": "+pre(patents_bde,frozen)",
+    "ok": true,
+    "secs": 34.9
+  },
+  {
+    "endpoint": "ppb_human",
+    "suffix": "+pre(patents)",
+    "ok": true,
+    "secs": 147.6
+  },
+  {
+    "endpoint": "ppb_human",
+    "suffix": "+pre(patents,frozen)",
+    "ok": true,
+    "secs": 36.5
+  },
+  {
+    "endpoint": "ppb_human",
+    "suffix": "+pre(bde)",
+    "ok": true,
+    "secs": 166.2
+  },
+  {
+    "endpoint": "ppb_human",
+    "suffix": "+pre(bde,frozen)",
+    "ok": true,
+    "secs": 48.6
+  },
+  {
+    "endpoint": "ppb_rat",
+    "suffix": "+pre(patents_bde)",
+    "ok": true,
+    "secs": 86.2
+  },
+  {
+    "endpoint": "ppb_rat",
+    "suffix": "+pre(patents_bde,frozen)",
+    "ok": true,
+    "secs": 12.9
+  },
+  {
+    "endpoint": "ppb_rat",
+    "suffix": "+pre(patents)",
+    "ok": true,
+    "secs": 87.3
+  },
+  {
+    "endpoint": "ppb_rat",
+    "suffix": "+pre(patents,frozen)",
+    "ok": true,
+    "secs": 12.9
+  },
+  {
+    "endpoint": "ppb_rat",
+    "suffix": "+pre(bde)",
+    "ok": true,
+    "secs": 76.1
+  },
+  {
+    "endpoint": "ppb_rat",
+    "suffix": "+pre(bde,frozen)",
+    "ok": true,
+    "secs": 19.1
+  },
+  {
+    "endpoint": "mdr1_efflux",
+    "suffix": "+pre(patents_bde)",
+    "ok": true,
+    "secs": 304.9
+  },
+  {
+    "endpoint": "mdr1_efflux",
+    "suffix": "+pre(patents_bde,frozen)",
+    "ok": true,
+    "secs": 53.9
+  },
+  {
+    "endpoint": "mdr1_efflux",
+    "suffix": "+pre(patents)",
+    "ok": true,
+    "secs": 214.0
+  },
+  {
+    "endpoint": "mdr1_efflux",
+    "suffix": "+pre(patents,frozen)",
+    "ok": true,
+    "secs": 43.2
+  },
+  {
+    "endpoint": "mdr1_efflux",
+    "suffix": "+pre(bde)",
+    "ok": true,
+    "secs": 194.0
+  },
+  {
+    "endpoint": "mdr1_efflux",
+    "suffix": "+pre(bde,frozen)",
+    "ok": true,
+    "secs": 78.4
+  },
+  {
+    "endpoint": "solubility_ph68",
+    "suffix": "+pre(patents_bde)",
+    "ok": true,
+    "secs": 171.7
+  },
+  {
+    "endpoint": "solubility_ph68",
+    "suffix": "+pre(patents_bde,frozen)",
+    "ok": true,
+    "secs": 50.2
+  },
+  {
+    "endpoint": "solubility_ph68",
+    "suffix": "+pre(patents)",
+    "ok": true,
+    "secs": 173.7
+  },
+  {
+    "endpoint": "solubility_ph68",
+    "suffix": "+pre(patents,frozen)",
+    "ok": true,
+    "secs": 29.0
+  },
+  {
+    "endpoint": "solubility_ph68",
+    "suffix": "+pre(bde)",
+    "ok": true,
+    "secs": 182.7
+  },
+  {
+    "endpoint": "solubility_ph68",
+    "suffix": "+pre(bde,frozen)",
+    "ok": true,
+    "secs": 31.1
+  },
+  {
+    "endpoint": "atmospheric_oh_rate",
+    "suffix": "+pre(patents_bde)",
+    "ok": false,
+    "secs": 0.0
+  },
+  {
+    "endpoint": "atmospheric_oh_rate",
+    "suffix": "+pre(patents_bde,frozen)",
+    "ok": false,
+    "secs": 0.0
+  },
+  {
+    "endpoint": "atmospheric_oh_rate",
+    "suffix": "+pre(patents)",
+    "ok": false,
+    "secs": 0.0
+  },
+  {
+    "endpoint": "atmospheric_oh_rate",
+    "suffix": "+pre(patents,frozen)",
+    "ok": false,
+    "secs": 0.0
+  },
+  {
+    "endpoint": "atmospheric_oh_rate",
+    "suffix": "+pre(bde)",
+    "ok": false,
+    "secs": 0.0
+  },
+  {
+    "endpoint": "atmospheric_oh_rate",
+    "suffix": "+pre(bde,frozen)",
+    "ok": false,
+    "secs": 0.0
+  }
+]

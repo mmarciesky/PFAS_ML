@@ -1,0 +1,10 @@
+endpoint,n,seeds_c,seeds_g,my_classical_rmse,tbl_classical_rmse,my_gnn_rmse,tbl_gnn_rmse,tbl_winner,tbl_verdict,tbl_gap,tbl_gap_vs_pooled_sd,my_gap,boot_ci_lo,boot_ci_hi,boot_p,ci_excludes_zero,bootstrap_sd,seed_pooled_sd,gap_vs_bootstrap_sd,sd_ratio_test_over_seed
+fraction_unbound,151,3,5,0.4776,0.4776,0.4743,0.4743,tie,inside spread,0.0033,0.11,0.0033,-0.0256,0.0322,0.7815,False,0.0149,0.0294,0.22,0.5
+hlm_clearance,113,3,3,0.4946,0.4946,0.4865,0.4865,tie,inside spread,0.0081,0.9,0.0081,-0.0485,0.0647,0.7505,False,0.0285,0.009,0.28,3.2
+mdr1_efflux,97,3,3,0.4748,0.4748,0.4867,0.4867,tie,inside spread,0.0119,0.64,-0.0119,-0.0517,0.0301,0.583,False,0.0211,0.0186,0.56,1.1
+ppb_human,112,3,3,0.416,0.416,0.42,0.42,tie,inside spread,0.004,0.4,-0.0041,-0.055,0.0465,0.8725,False,0.0258,0.0099,0.16,2.6
+ppb_rat,48,3,3,0.421,0.421,0.4712,0.4712,classical,win,0.0502,1.85,-0.0502,-0.1223,0.0309,0.2205,False,0.0389,0.0271,1.29,1.4
+radiative_efficiency,52,3,5,0.1439,0.1439,0.0996,0.0996,GNN,win,0.0443,6.85,0.0443,0.0108,0.083,0.003,True,0.0188,0.0065,2.36,2.9
+rlm_clearance,113,3,3,0.5319,0.5319,0.475,0.475,GNN,win,0.0569,4.58,0.0569,-0.0053,0.1249,0.0705,False,0.0333,0.0124,1.71,2.7
+solubility_ph68,68,3,3,0.6454,0.6454,0.5931,0.5931,GNN,win,0.0523,2.23,0.0523,-0.0319,0.1378,0.238,False,0.0433,0.0235,1.21,1.8
+vapour_pressure,50,3,5,1.1199,1.1199,1.2022,1.2022,classical,win,0.0823,1.32,-0.0823,-0.246,0.1042,0.3895,False,0.0912,0.0622,0.9,1.5

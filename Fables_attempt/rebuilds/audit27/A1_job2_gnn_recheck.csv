@@ -1,0 +1,10 @@
+endpoint,gnn_best,gnn_rmse,gnn_rmse_sd,gnn_mae,gnn_seeds,n_gnn,control_gnn_rmse,control_gnn_rmse_sd,my_gnn_best,my_gnn_rmse,my_gnn_rmse_sd,my_gnn_mae,my_gnn_rows,my_gnn_nseed,my_gnn_seedlist,my_gnn_n,my_ctrl_rmse,my_ctrl_sd,n_arms_considered
+fraction_unbound,gnn+bde+pre(bde),0.4743,0.0291,0.3522,5,151,0.4873,0.0161,gnn+bde+pre(bde),0.4743,0.0291,0.3522,5,5,"[np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]",151,0.4873,0.0161,3
+hlm_clearance,gnn+pre(patents),0.4865,0.0089,0.3614,3,113,0.5094,0.028,gnn+pre(patents),0.4865,0.0089,0.3614,3,3,"[np.int64(0), np.int64(1), np.int64(2)]",113,0.5094,0.028,3
+mdr1_efflux,gnn+bde+pre(patents),0.4867,0.0154,0.3542,3,97,0.5069,0.0305,gnn+bde+pre(patents),0.4867,0.0154,0.3542,3,3,"[np.int64(0), np.int64(1), np.int64(2)]",97,0.5069,0.0305,3
+ppb_human,gnn+bde,0.42,0.0083,0.3242,3,112,0.4318,0.0226,gnn+bde,0.42,0.0083,0.3242,3,3,"[np.int64(0), np.int64(1), np.int64(2)]",112,0.4318,0.0226,3
+ppb_rat,gnn+bde+pre(bde),0.4712,0.027,0.3663,3,48,0.5251,0.0282,gnn+bde+pre(bde),0.4712,0.027,0.3663,3,3,"[np.int64(0), np.int64(1), np.int64(2)]",48,0.5251,0.0282,3
+radiative_efficiency,gnn+bdescalars,0.0996,0.0055,0.0682,5,52,0.1018,0.0045,gnn+bdescalars,0.0996,0.0055,0.0682,5,5,"[np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]",52,0.1018,0.0045,3
+rlm_clearance,gnn+bde,0.475,0.012,0.3655,3,113,0.4824,0.033,gnn+bde,0.475,0.012,0.3655,3,3,"[np.int64(0), np.int64(1), np.int64(2)]",113,0.4824,0.033,3
+solubility_ph68,gnn+pre(bde),0.5931,0.0195,0.4165,3,68,0.6767,0.0277,gnn+pre(bde),0.5931,0.0195,0.4165,3,3,"[np.int64(0), np.int64(1), np.int64(2)]",68,0.6767,0.0277,3
+vapour_pressure,gnn+dft,1.2022,0.0609,0.7252,5,50,1.2299,0.0496,gnn+dft,1.2022,0.0609,0.7252,5,5,"[np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)]",50,1.2299,0.0496,3

@@ -1,0 +1,20 @@
+{
+ "all": {
+  "best_model": "C ExtraTrees / wide+dft",
+  "n": 2019,
+  "rmse": 0.5693,
+  "r2": 0.5692
+ },
+ "fluorinated": {
+  "best_model": "A1 Morgan+8desc / RF",
+  "n": 140,
+  "rmse": 0.6217,
+  "r2": 0.6276
+ },
+ "run>=4 (PFAS)": {
+  "best_model": "A3 RDKit desc / wkNN(5)",
+  "n": 3,
+  "rmse": 0.1831,
+  "r2": 0.2956
+ }
+}

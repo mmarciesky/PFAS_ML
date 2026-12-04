@@ -1,0 +1,15 @@
+endpoint,scope,n_scored,n_clusters,singletons,largest_cluster,pct_in_largest
+boiling_point,fluorinated only,470,321,261,19,4.0
+melting_point,fluorinated only,627,430,343,17,2.7
+vapour_pressure,all compounds,2819,1816,1469,101,3.6
+water_solubility,fluorinated only,330,236,193,11,3.3
+fraction_unbound,all compounds,3229,2112,1694,34,1.1
+hlm_clearance,all compounds,3087,2792,2564,9,0.3
+rlm_clearance,all compounds,3054,2762,2536,9,0.3
+ppb_human,all compounds,1808,1065,839,34,1.9
+ppb_rat,all compounds,885,650,550,27,3.1
+mdr1_efflux,all compounds,2642,2396,2191,9,0.3
+solubility_ph68,all compounds,2173,1977,1822,8,0.4
+acute_oral_ld50,fluorinated only,560,365,289,20,3.6
+thyroid_in_vitro,all compounds,39,14,8,16,41.0
+radiative_efficiency,all compounds,445,362,324,13,2.9

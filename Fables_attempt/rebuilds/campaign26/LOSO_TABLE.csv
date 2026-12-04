@@ -1,0 +1,6 @@
+endpoint,split,tier,track,n,obs_iqr,unit,gnn_best,gnn_best_rmse,gnn_best_rmse_sd,gnn_best_mae,gnn_best_mae_iqr,gnn_best_r2,gnn_best_seeds,gnn_best_rmse_heldback,gnn_best_rmse_heldback_sd,gnn_best_mae_iqr_heldback,control_gnn_rmse,control_gnn_rmse_sd,control_gnn_mae_iqr,control_gnn_seeds,gnn_best_beats_control
+boiling_point,PFCA,fluorinated,leak_free,10,64.75,degC,gnn,15.9175,0.37849054770661344,12.0837,0.1866,0.8976,3,13.9942,1.3246637953847034,0.1719,15.9175,0.37849054770661344,0.1866,3,worse-or-equal
+boiling_point,PFECA,fluorinated,leak_free,11,40.125,degC,gnn,15.239,2.1579495202971932,11.9139,0.2969,0.9367,3,21.52,4.027021730110044,0.401,15.239,2.1579495202971932,0.2969,3,worse-or-equal
+melting_point,PFCA,fluorinated,leak_free,20,90.5525,degC,gnn+dft,63.0209,10.879814588510783,55.638,0.6144,-0.5971,3,62.084,7.025747799387317,0.625,82.5229,27.118491013011187,0.8396,3,inside spread
+vapour_pressure,PFCA,fluorinated,leak_free,10,2.8309,log10 mmHg,gnn+dft,1.5835,0.07749076680739465,1.2451,0.4398,0.416,3,1.6033,0.09237277729073752,0.4515,1.5912,0.11190284633766508,0.4051,3,inside spread
+water_solubility,PFCA,fluorinated,leak_free,15,2.8883,log10 mol/L,gnn+bde+pre(patents_bde),1.8586,0.16666186612687564,1.5407,0.5334,-0.0885,3,1.8729,0.2505962079881409,0.5328,2.0247,0.4812579398265551,0.565,3,inside spread

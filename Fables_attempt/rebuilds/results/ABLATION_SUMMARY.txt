@@ -1,0 +1,51 @@
+===== ALL =====
+                        median % helped  best %         best endpoint  worst %
+feature                                                                       
+logKow ALONE                 0.2   3/14    -2.9      thyroid_in_vitro      1.2
+logKaw ALONE                -0.2   8/14    -4.5       vapour_pressure      2.5
+dipole ALONE                 0.3   4/14    -0.8  radiative_efficiency      2.4
+gap_neutral ALONE            0.3   4/14    -0.9         boiling_point      6.3
+gap_anionic ALONE            0.2   5/14    -1.1       vapour_pressure      6.2
+oxidation ALONE              0.1   4/14    -3.2      thyroid_in_vitro     12.9
+reduction ALONE              0.4   2/14    -0.2           mdr1_efflux      5.6
+gap (both states)            0.2   4/14    -1.0       vapour_pressure      6.0
+redox (ox + red)             0.4   2/14    -2.0      thyroid_in_vitro     14.7
+partition (Kow + Kaw)       -0.1   7/14    -4.3       vapour_pressure      1.1
+BDE scalars ONLY             0.9   3/14    -0.7         boiling_point     14.6
+all 7 scalars (no BDE)       0.6   4/14    -4.0       vapour_pressure     16.5
+EVERYTHING                   0.9   5/14    -2.1         melting_point     12.9
+
+===== FLUORINATED =====
+                        median % helped  best %         best endpoint  worst %
+feature                                                                       
+logKow ALONE                 0.5   5/14    -2.9      thyroid_in_vitro      2.7
+logKaw ALONE                -0.6   8/14   -13.5       vapour_pressure      2.5
+dipole ALONE                 0.5   4/14    -1.0  radiative_efficiency      2.4
+gap_neutral ALONE            0.5   4/14    -4.4       vapour_pressure      6.4
+gap_anionic ALONE            0.4   3/14    -5.0       vapour_pressure      6.3
+oxidation ALONE              0.6   5/14   -22.5       vapour_pressure     12.8
+reduction ALONE              0.6   0/14     0.0         boiling_point      4.9
+gap (both states)            0.6   4/14    -4.9       vapour_pressure      6.1
+redox (ox + red)             0.4   5/14   -21.5       vapour_pressure     14.1
+partition (Kow + Kaw)       -0.8   8/14   -15.0       vapour_pressure      2.3
+BDE scalars ONLY             0.4   7/14   -22.1         boiling_point     14.6
+all 7 scalars (no BDE)       0.8   5/14   -25.9       vapour_pressure     16.0
+EVERYTHING                   0.6   7/14   -26.2       vapour_pressure     12.9
+
+===== RUN>=4 (PFAS) =====
+                        median % helped  best %    best endpoint  worst %
+feature                                                                  
+logKow ALONE                -2.1    5/7    -7.2  acute_oral_ld50      1.3
+logKaw ALONE                -4.9    6/7   -36.8  vapour_pressure      2.6
+dipole ALONE                -4.9    6/7   -13.7    melting_point      2.0
+gap_neutral ALONE            0.6    3/7    -8.6  acute_oral_ld50      5.6
+gap_anionic ALONE            0.7    3/7   -11.5  acute_oral_ld50     21.1
+oxidation ALONE             -6.0    6/7   -67.6  vapour_pressure     10.0
+reduction ALONE              0.5    3/7   -33.8  acute_oral_ld50      3.9
+gap (both states)            1.4    2/7    -7.5  acute_oral_ld50      5.3
+redox (ox + red)            -4.2    6/7   -69.5  vapour_pressure     11.1
+partition (Kow + Kaw)       -4.9    6/7   -38.6  vapour_pressure      0.6
+BDE scalars ONLY            -4.2    4/7   -54.4  vapour_pressure     29.2
+all 7 scalars (no BDE)      -4.6    6/7   -75.7  vapour_pressure     12.8
+EVERYTHING                   4.8    3/7   -65.8  vapour_pressure     11.6
+

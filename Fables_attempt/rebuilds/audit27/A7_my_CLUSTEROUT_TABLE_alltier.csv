@@ -1,0 +1,6 @@
+endpoint,split,my_n,gnn_best,gnn_rmse,gnn_sd,gnn_mae_iqr,gnn_r2,gnn_seeds,ctrl_rmse,ctrl_sd,cls_best,cls_rmse,cls_sd,cls_mae_iqr,cls_r2,cls_seeds
+mdr1_efflux,fold0,529,gnn,0.4403,0.0172,0.3228,0.5637,3,0.4403,0.0172,,,,,,
+ppb_human,fold0,362,gnn+bde,0.4912,0.0103,0.3406,0.5584,3,0.5014,0.0109,claude_blend,0.4861,0.0053,0.3381,0.5677,3.0
+ppb_rat,fold0,177,gnn,0.6063,0.0187,0.4875,0.325,3,0.6063,0.0187,claude_blend,0.5487,0.008,0.4366,0.4474,3.0
+radiative_efficiency,fold0,89,gnn+bdescalars,0.0467,0.0,0.3227,0.7624,1,0.0576,0.0,claude_rf,0.0468,0.001,0.3172,0.7611,2.0
+solubility_ph68,fold0,435,gnn+pre(patents),0.5706,0.0112,0.5924,0.3262,3,0.5724,0.0043,,,,,,

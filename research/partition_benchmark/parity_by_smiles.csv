@@ -1,0 +1,92 @@
+abbrev,prop,klass,strong_acid,n_F,heavy_atoms,value,dft,cosmo,err_dft,err_cosmo,method_rank,sources_used,smiles
+4:2 FTS,logKaw,PFAS,True,9,19,-1.05,-7.208,-6.063,-6.158,-5.013,3,Abusallout2022,O=S(=O)(O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+6:2 FTS,logKaw,PFAS,True,13,25,-0.8,-5.951,-5.113,-5.151,-4.313,3,Abusallout2022,O=S(=O)(O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+MeFBSA,logKow,PFAS,False,9,18,3.51,1.169,3.878,-2.341,0.368,1,Endo2023_desc;ExpKow_PFAS,CNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+,logKow,Fluorinated,False,3,19,3.9,1.619,,-2.281,,2,Sangster,Cc1oncc1C(=O)Nc1ccc(C(F)(F)F)cc1
+,logKow,Fluorinated,False,3,17,3.21,1.154,,-2.056,,2,Sangster,O=[N+]([O-])c1cc2[nH]c(C(F)(F)F)nc2cc1Cl
+,logKow,Fluorinated,False,3,16,2.68,0.667,,-2.013,,2,Sangster,O=[N+]([O-])c1ccc2[nH]c(C(F)(F)F)nc2c1
+6:2 FTI,logKaw,PFAS,False,13,22,-0.52,1.487,1.555,2.007,2.075,3,Abusallout2022,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)CCI
+,logKow,Fluorinated,False,3,15,3.99,2.182,,-1.808,,2,Sangster,FC(F)(F)c1nc2cc(Cl)c(Cl)cc2[nH]1
+,logKow,Fluorinated,False,3,15,3.34,1.558,,-1.782,,2,Sangster,Nc1nc2ccc(OC(F)(F)F)cc2s1
+,logKow,Fluorinated,False,1,5,0.55,-1.118,,-1.668,,2,Sangster,CS(=O)(=O)F
+,logKow,Fluorinated,False,1,8,0.3,1.962,,1.662,,2,Sangster,CC(C)OP(C)(=O)F
+,logKow,Fluorinated,False,2,21,2.12,3.756,,1.636,,2,Sangster,O=C(NC(=O)c1c(F)cccc1F)Nc1ccc(Cl)cc1
+,logKow,Fluorinated,False,4,24,2.9,4.486,,1.586,,2,Sangster,O=C(NC(=O)c1c(F)cccc1F)Nc1cc(Cl)c(F)c(Cl)c1F
+PFBSA,logKow,PFAS,False,9,17,2.85,1.272,3.087,-1.578,0.237,1,Endo2023_desc;ExpKow_PFAS,NS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+,logKow,Fluorinated,False,3,14,3.39,1.826,,-1.564,,2,Sangster,FC(F)(F)c1nc2cc(Cl)ccc2[nH]1
+,logKow,Fluorinated,False,2,18,3.95,2.404,,-1.546,,2,Sangster,O=C(O)c1cc(-c2ccc(F)cc2F)ccc1O
+,logKow,Fluorinated,False,1,14,-0.27,1.117,,1.387,,2,Sangster,O=c1[nH]c(=O)n(C2CCCO2)cc1F
+PFOA,logKow,PFAS,False,15,25,4.67,3.314,5.832,-1.356,1.162,3,ExpKow_PFAS,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+,logKow,Fluorinated,False,1,4,-0.67,0.66,,1.33,,2,Sangster,OCCF
+,logKow,Fluorinated,False,3,16,3.87,2.668,,-1.202,,2,Sangster,FC(F)(F)c1nc2c(Cl)c(Cl)c(Cl)cc2[nH]1
+,logKow,Fluorinated,False,3,16,4.08,2.907,,-1.173,,2,Sangster,FC(F)(F)c1nc2c(Br)c(Br)c(Br)cc2[nH]1
+PFNA,logKow,PFAS,False,17,28,5.02,3.869,6.471,-1.151,1.451,3,ExpKow_PFAS,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+,logKow,Fluorinated,False,3,17,4.81,3.66,,-1.15,,2,Sangster,FC(F)(F)c1nc2c(Br)c(Br)c(Br)c(Br)c2[nH]1
+,logKow,Fluorinated,False,3,15,3.49,2.383,,-1.107,,2,Sangster,FC(F)(F)c1nc2c(Cl)cc(Cl)cc2[nH]1
+,logKow,Fluorinated,False,3,14,2.93,1.833,,-1.097,,2,Sangster,FC(F)(F)c1nc2c(Cl)cccc2[nH]1
+,logKow,Fluorinated,False,3,20,4.47,3.379,,-1.091,,2,Sangster,O=C(O)c1ccccc1Nc1cccc(C(F)(F)F)c1
+dodecafluorocyclohexane,logKow,PFAS,False,12,18,2.91,3.871,5.524,0.961,2.614,2,Sangster,FC1(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C1(F)F
+,logKow,Fluorinated,False,1,15,1.74,0.78,,-0.96,,2,Sangster,Nc1c(Cl)c(F)nc(OCC(=O)O)c1Cl
+,logKow,Fluorinated,False,2,5,1.93,2.818,,0.888,,2,Sangster,FC(F)(Cl)Cl
+PFHxA,logKow,PFAS,False,11,19,3.99,3.104,4.187,-0.886,0.197,3,ExpKow_PFAS,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+PFPeA,logKow,PFAS,False,9,16,3.19,2.311,3.665,-0.879,0.475,3,ExpKow_PFAS,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+,logKow,Fluorinated,False,3,23,3.7,2.833,,-0.867,,2,Sangster,O=[N+]([O-])c1ccc(Oc2ccc(C(F)(F)F)cc2[N+](=O)[O-])cc1
+PFHpA,logKow,PFAS,False,13,22,4.4,3.55,4.857,-0.85,0.457,3,ExpKow_PFAS,O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+,logKow,Fluorinated,False,1,16,2.3,3.127,,0.827,,2,Sangster,O=C1C(Cl)=C(Cl)C(=O)N1c1ccc(F)cc1
+,logKow,Fluorinated,False,6,26,4.0,3.212,,-0.788,,2,Sangster,N#Cc1nn(-c2c(Cl)cc(C(F)(F)F)cc2Cl)c(N)c1S(=O)C(F)(F)F
+,logKow,Fluorinated,False,4,6,1.06,1.835,,0.775,,2,Sangster,FCC(F)(F)F
+,logKow,Fluorinated,False,3,16,3.78,3.013,,-0.767,,2,Sangster,FC(F)(F)c1nc2c(Cl)c(Cl)cc(Cl)c2[nH]1
+,logKow,Fluorinated,False,1,5,-1.05,-0.284,,0.766,,2,Sangster,NC(=O)CF
+,logKow,Fluorinated,False,3,19,3.35,2.59,,-0.76,,2,Sangster,CC(C)C(=O)Nc1ccc([N+](=O)[O-])c(C(F)(F)F)c1
+,logKow,Fluorinated,False,3,21,4.54,3.837,,-0.703,,2,Sangster,O=[N+]([O-])c1ccc(Oc2ccc(C(F)(F)F)cc2Cl)cc1
+6:2 FTOH,logKow,PFAS,False,13,22,4.54,3.837,4.581,-0.703,0.041,1,Endo2023_desc;ExpKow_PFAS,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+,logKow,Fluorinated,False,1,5,1.95,2.637,,0.687,,2,Sangster,CC(F)(Cl)Cl
+,logKow,Fluorinated,False,3,7,0.39,1.068,,0.678,,2,Sangster,OCCC(F)(F)F
+,logKow,Fluorinated,False,2,4,1.08,1.757,,0.677,,2,Sangster,FC(F)Cl
+,logKow,Fluorinated,False,6,13,2.15,1.493,,-0.657,,2,Sangster,O=NN(CC(F)(F)F)CC(F)(F)F
+,logKow,Fluorinated,False,1,5,2.26,2.896,,0.636,,2,Sangster,FC(Cl)(Cl)Cl
+,logKow,Fluorinated,False,3,4,0.64,1.274,,0.634,,2,Sangster,FC(F)F
+,logKow,Fluorinated,False,3,17,3.97,3.35,,-0.62,,2,Sangster,FC(F)(F)c1nc2c(Cl)c(Cl)c(Cl)c(Cl)c2[nH]1
+hexafluorobenzene,logKow,Fluorinated,False,6,12,2.22,2.839,3.647,0.619,1.427,2,Sangster,Fc1c(F)c(F)c(F)c(F)c1F
+,logKow,Fluorinated,False,1,20,4.66,4.053,,-0.607,,2,Sangster,Fc1ccc(Oc2ccnc3cc(Cl)cc(Cl)c23)cc1
+,logKow,Fluorinated,False,3,19,3.36,3.961,,0.601,,2,Sangster,O=C1C(Cl)C(CCl)CN1c1cccc(C(F)(F)F)c1
+MeFHxSA,logKaw,PFAS,False,13,24,-2.01,-1.413,-1.64,0.597,0.37,1,Endo2023_Kaw,CNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+,logKow,Fluorinated,False,3,7,2.3,2.871,,0.571,,2,Sangster,FC(F)(F)C(Cl)Br
+PFBSA,logKaw,PFAS,False,9,17,-4.89,-4.326,-3.997,0.564,0.893,1,Endo2023_Kaw,NS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+PFBA,logKow,PFAS,False,7,13,1.05,1.605,2.989,0.555,1.939,3,ExpKow_PFAS,O=C(O)C(F)(F)C(F)(F)C(F)(F)F
+,logKow,Fluorinated,False,2,11,0.25,0.797,,0.547,,2,Sangster,NC(=O)c1c(F)cccc1F
+,logKow,Fluorinated,False,3,5,1.56,2.103,,0.543,,2,Sangster,FC(F)(F)Cl
+,logKow,Fluorinated,False,1,18,3.7,3.161,,-0.539,,2,Sangster,CN(C)S(=O)(=O)N(SC(F)(Cl)Cl)c1ccccc1
+,logKow,Fluorinated,False,5,7,1.45,1.982,,0.532,,2,Sangster,FC(F)C(F)(F)F
+,logKow,Fluorinated,False,3,20,2.52,2.002,,-0.518,,2,Sangster,CNc1cnn(-c2cccc(C(F)(F)F)c2)c(=O)c1Cl
+,logKow,Fluorinated,False,2,8,0.87,1.368,,0.498,,2,Sangster,CCOC(=O)C(F)F
+,logKow,Fluorinated,False,2,8,2.21,2.695,,0.485,,2,Sangster,COC(F)(F)C(Cl)Cl
+"1-chloro-1,1,2,2,2-pentafluoroethane",logKow,Fluorinated,False,5,8,2.23,2.705,3.293,0.475,1.063,2,Sangster,FC(F)(F)C(F)(F)Cl
+,logKow,PFAS,False,12,17,4.4,3.928,,-0.472,,2,Sangster,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+,logKow,Fluorinated,False,5,10,2.1,2.57,,0.47,,2,Sangster,FC(F)OC(F)(F)C(F)Cl
+4:2 FTOH,logKow,PFAS,False,9,16,3.3,2.835,3.203,-0.465,-0.097,1,Endo2023_desc;ExpKow_PFAS,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+MeFBSA,logKaw,PFAS,False,9,18,-2.85,-3.307,-2.347,-0.457,0.503,1,Endo2023_Kaw,CNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+6:2 FTOH,logKaw,PFAS,False,13,22,-0.64,-0.197,-1.17,0.443,-0.53,1,Endo2023_Kaw,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+,logKow,Fluorinated,False,3,16,2.42,2.824,,0.404,,2,Sangster,CN(C)C(=O)Nc1cccc(C(F)(F)F)c1
+hexafluoroprop-1-ene,logKow,Fluorinated,False,6,9,1.98,2.378,3.071,0.398,1.091,2,Sangster,FC(F)=C(F)C(F)(F)F
+,logKow,Fluorinated,False,3,21,3.78,3.452,,-0.328,,2,Sangster,O=C1c2ccccc2C(=O)C1c1ccc(C(F)(F)F)cc1
+,logKow,Fluorinated,False,7,10,2.22,2.538,,0.318,,2,Sangster,FC(C(F)(F)F)C(F)(F)F
+,logKow,Fluorinated,False,3,16,2.18,1.863,,-0.317,,2,Sangster,FC(F)(F)c1cccc(C2CNCCO2)c1
+8:2 FTOH,logKow,PFAS,False,17,28,5.58,5.889,5.905,0.309,0.325,1,Endo2023_desc;ExpKow_PFAS,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+,logKow,Fluorinated,False,3,15,2.87,2.561,,-0.309,,2,Sangster,FC(F)(F)c1nc2c(Cl)ccc(Cl)c2[nH]1
+,logKow,Fluorinated,False,2,9,1.56,1.859,,0.299,,2,Sangster,Nc1ccc(F)cc1F
+tetrafluoromethane,logKow,Fluorinated,False,4,5,1.36,1.658,1.87,0.298,0.51,2,Sangster,FC(F)(F)F
+hexafluoroethane,logKow,PFAS,False,6,8,2.0,2.294,2.931,0.294,0.931,2,Sangster,FC(F)(F)C(F)(F)F
+,logKow,Fluorinated,False,3,10,2.14,1.884,,-0.256,,2,Sangster,Nc1ccc(F)c(F)c1F
+,logKow,Fluorinated,False,5,10,2.06,2.312,,0.252,,2,Sangster,FC(F)OC(Cl)C(F)(F)F
+,logKow,Fluorinated,False,6,14,3.83,3.59,,-0.24,,2,Sangster,FC(F)(F)c1ccc(C(F)(F)F)cc1
+,logKow,Fluorinated,False,6,14,3.83,3.6,,-0.23,,2,Sangster,FC(F)(F)c1cccc(C(F)(F)F)c1
+,logKow,Fluorinated,False,5,11,2.53,2.715,,0.185,,2,Sangster,Fc1cc(F)c(F)c(F)c1F
+PFHxSA,logKaw,PFAS,False,13,23,-3.94,-3.762,-3.3,0.178,0.64,1,Endo2023_Kaw,NS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+4:2 FTOH,logKaw,PFAS,False,9,16,-1.51,-1.632,-1.845,-0.122,-0.335,1,Endo2023_Kaw;KWR2024,OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+(trifluoromethyl)benzene,logKow,Fluorinated,False,3,10,2.9,3.0,3.183,0.1,0.283,2,Sangster,FC(F)(F)c1ccccc1
+EtFHxSA,logKaw,PFAS,False,13,25,-1.58,-1.672,-1.297,-0.092,0.283,1,Endo2023_Kaw,CCNS(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F
+,logKow,Fluorinated,False,3,11,2.39,2.312,,-0.078,,2,Sangster,Nc1ccc(C(F)(F)F)cc1
+,logKow,Fluorinated,False,3,20,2.95,3.022,,0.072,,2,Sangster,O=C(O)c1cccnc1Nc1cccc(C(F)(F)F)c1
+,logKow,Fluorinated,False,1,2,0.51,0.535,,0.025,,2,Sangster,CF
+"1,2,3,4,5-pentafluoro-6-(trifluoromethyl)benzene",logKow,Fluorinated,False,8,15,3.0,2.991,2.524,-0.009,-0.476,2,Sangster,Fc1c(F)c(F)c(C(F)(F)F)c(F)c1F

@@ -1,0 +1,112 @@
+{
+  "noise_boiling_point": {
+    "ok": true,
+    "rc": 0,
+    "secs": 1230.5
+  },
+  "noise_melting_point": {
+    "ok": true,
+    "rc": 0,
+    "secs": 1340.9
+  },
+  "nodebde_boiling_point": {
+    "ok": true,
+    "rc": 0,
+    "secs": 38229.2
+  },
+  "nodebde_melting_point": {
+    "ok": true,
+    "rc": 0,
+    "secs": 1791.0
+  },
+  "nodebde_vapour_pressure": {
+    "ok": true,
+    "rc": 0,
+    "secs": 913.5
+  },
+  "nodebde_fraction_unbound": {
+    "ok": true,
+    "rc": 0,
+    "secs": 887.8
+  },
+  "nodebde_thyroid_in_vitro": {
+    "ok": true,
+    "rc": 0,
+    "secs": 33.1
+  },
+  "nodebde_radiative_efficiency": {
+    "ok": true,
+    "rc": 0,
+    "secs": 124.8
+  },
+  "nodebde_water_solubility": {
+    "ok": true,
+    "rc": 0,
+    "secs": 919.1
+  },
+  "curve_boiling_point": {
+    "ok": true,
+    "rc": 0,
+    "secs": 1324.3
+  },
+  "curve_melting_point": {
+    "ok": true,
+    "rc": 0,
+    "secs": 1752.2
+  },
+  "noise_vapour_pressure": {
+    "ok": true,
+    "rc": 0,
+    "secs": 765.9
+  },
+  "noise_fraction_unbound": {
+    "ok": true,
+    "rc": 0,
+    "secs": 1036.2
+  },
+  "noise_thyroid_in_vitro": {
+    "ok": true,
+    "rc": 0,
+    "secs": 40.5
+  },
+  "noise_radiative_efficiency": {
+    "ok": true,
+    "rc": 0,
+    "secs": 82.2
+  },
+  "perfeat_boiling_point": {
+    "ok": true,
+    "rc": 0,
+    "secs": 4567.0
+  },
+  "perfeat_melting_point": {
+    "ok": true,
+    "rc": 0,
+    "secs": 3459.1
+  },
+  "perfeat_vapour_pressure": {
+    "ok": true,
+    "rc": 0,
+    "secs": 868.1
+  },
+  "perfeat_fraction_unbound": {
+    "ok": true,
+    "rc": 0,
+    "secs": 1201.5
+  },
+  "perfeat_thyroid_in_vitro": {
+    "ok": true,
+    "rc": 0,
+    "secs": 63.4
+  },
+  "perfeat_radiative_efficiency": {
+    "ok": true,
+    "rc": 0,
+    "secs": 128.5
+  },
+  "perfeat_water_solubility": {
+    "ok": true,
+    "rc": 0,
+    "secs": 1313.3
+  }
+}

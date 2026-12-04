@@ -1,0 +1,17 @@
+{
+  "gnn_scratch": {
+    "ok": true,
+    "rc": 0,
+    "secs": 2191.4
+  },
+  "gnn_transfer": {
+    "ok": true,
+    "rc": 0,
+    "secs": 2445.0
+  },
+  "summary": {
+    "ok": true,
+    "rc": 0,
+    "secs": 1.3
+  }
+}

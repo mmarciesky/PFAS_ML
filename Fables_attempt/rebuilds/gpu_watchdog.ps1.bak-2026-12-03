@@ -1,0 +1,99 @@
+# Suspend the round-25 training jobs whenever ComfyUI is actually using the GPU,
+# resume when it stops. Checks every 15 s.
+#
+# Idle CPU priority already keeps the machine responsive, but CUDA does not
+# respect process priority - kernels just queue. Suspending is the only way to
+# guarantee a generation gets the whole GPU.
+#
+# Threshold: total GPU memory in use by OTHER processes. Measured 2026-12-02:
+# ComfyUI sitting IDLE with a model loaded holds ~4.9 GB, not the ~2 GB this
+# originally assumed, so a 4500 MB limit suspended training permanently just
+# for Comfy being open (it parked the nodebde probe for 9h). The limit is now
+# 6500 MB, above idle Comfy and below an active generation; UTIL_LIMIT is the
+# trigger that actually catches a generation starting.
+
+Add-Type -Namespace Win -Name Proc -MemberDefinition @"
+[DllImport("ntdll.dll")] public static extern int NtSuspendProcess(IntPtr h);
+[DllImport("ntdll.dll")] public static extern int NtResumeProcess(IntPtr h);
+"@
+
+$pats = @("campaign.py","probe_routes.py","chain.py","run_all_gnn.py","queue_pk.py","pretrain.py")
+$VRAM_LIMIT_MB = 6500      # other processes above this => pause
+$UTIL_LIMIT    = 55        # or GPU utilisation above this
+$suspended = $false
+$log = "C:\Users\nateb\Documents\ML\Fables_attempt\rebuilds\results\_watchdog.log"
+
+function Mine {
+  Get-CimInstance Win32_Process -Filter "Name='python.exe'" |
+    Where-Object { $cl = $_.CommandLine; ($pats | Where-Object { $cl -like "*$_*" }).Count -gt 0 }
+}
+
+function Say($m) {
+  $line = ((Get-Date).ToString("HH:mm:ss") + "  " + $m)
+  Write-Output $line
+  Add-Content -Path $log -Value $line
+}
+
+Say "watchdog started (vram>$VRAM_LIMIT_MB MB or util>$UTIL_LIMIT% => suspend)"
+
+# Safety: if this watchdog is killed while the jobs are suspended they would
+# stay frozen forever. Always resume on the way out.
+try {
+
+while ($true) {
+  $mineIds = (Mine | ForEach-Object { $_.ProcessId })
+  if (-not $mineIds) { Say "no jobs left; watchdog exiting"; break }
+
+  $used = 0; $util = 0
+  try {
+    $q = (& nvidia-smi --query-gpu=memory.used,utilization.gpu --format=csv,noheader,nounits) -split ","
+    $used = [int]$q[0].Trim(); $util = [int]$q[1].Trim()
+  } catch { }
+
+  # subtract what my own processes hold, so I am not reacting to myself
+  $myVram = 0
+  try {
+    foreach ($l in (& nvidia-smi --query-compute-apps=pid,used_memory --format=csv,noheader,nounits)) {
+      $p = $l -split ","
+      if ($p.Count -ge 2) {
+        $pid2 = [int]$p[0].Trim()
+        if ($mineIds -contains $pid2) {
+          $v = $p[1].Trim()
+          if ($v -match '^\d+$') { $myVram += [int]$v }
+        }
+      }
+    }
+  } catch { }
+  $others = $used - $myVram
+
+  $busy = ($others -gt $VRAM_LIMIT_MB) -or ($util -gt $UTIL_LIMIT)
+
+  if ($busy -and -not $suspended) {
+    foreach ($id in $mineIds) {
+      try { [Win.Proc]::NtSuspendProcess((Get-Process -Id $id).Handle) | Out-Null } catch { }
+    }
+    $suspended = $true
+    Say ("SUSPENDED training - others using " + $others + " MB, util " + $util + "%")
+  }
+  elseif (-not $busy -and $suspended) {
+    foreach ($id in $mineIds) {
+      try { [Win.Proc]::NtResumeProcess((Get-Process -Id $id).Handle) | Out-Null } catch { }
+    }
+    $suspended = $false
+    Say ("resumed training - others " + $others + " MB, util " + $util + "%")
+  }
+
+  Start-Sleep -Seconds 15
+}
+
+}
+finally {
+  if ($suspended) {
+    foreach ($m in (Mine)) {
+      try { [Win.Proc]::NtResumeProcess((Get-Process -Id $m.ProcessId).Handle) | Out-Null } catch { }
+    }
+    Say "watchdog exiting - RESUMED training so nothing is left frozen"
+  } else {
+    Say "watchdog exiting - training was not suspended"
+  }
+}

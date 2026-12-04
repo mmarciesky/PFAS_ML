@@ -1,0 +1,10 @@
+endpoint,chosen,argmin_select,argmin_heldback,argmin_allseeds,chosen_is_select_argmin,chosen_is_heldback_argmin,heldback_rank_of_chosen,n_arms
+fraction_unbound,claude_blend,claude_blend,claude_blend,claude_blend,True,True,1,7
+hlm_clearance,claude_blend,claude_blend,claude_blend,claude_blend,True,True,1,7
+mdr1_efflux,claude_blend,claude_blend,claude_blend,claude_blend,True,True,1,7
+ppb_human,claude_blend,claude_blend,claude_blend,claude_blend,True,True,1,7
+ppb_rat,claude_blend,claude_blend,claude_blend,claude_blend,True,True,1,7
+radiative_efficiency,claude_hgb,claude_hgb,claude_rf,claude_hgb,True,False,2,7
+rlm_clearance,claude_blend,claude_blend,claude_blend,claude_blend,True,True,1,7
+solubility_ph68,claude_xgb,claude_xgb,claude_hgb,claude_xgb,True,False,2,7
+vapour_pressure,claude_blend,claude_blend,claude_blend,claude_blend,True,True,1,7
