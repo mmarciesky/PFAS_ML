@@ -65,34 +65,34 @@ the two models are nearly identical.
 
 ---
 
-## `research/` — endpoint modelling
+## What's coming: endpoint prediction
 
-Separate from the platform above: predicting toxicity and physical-chemistry
-endpoints, and testing whether the DFT features help.
+The seven models above predict molecular properties. The next layer predicts the
+**endpoints** that decide whether a replacement candidate is actually viable —
+toxicity, environmental fate, persistence — using those properties as features
+alongside the molecular graph.
+
+Fifteen endpoints are in development:
+
+| Group | Endpoints |
+|---|---|
+| **Physical / environmental fate** | boiling point, melting point, vapour pressure, water solubility, solubility at pH 6.8, radiative efficiency, atmospheric OH rate |
+| **ADME** | fraction unbound, plasma protein binding (human and rat), HLM clearance, RLM clearance, MDR1 efflux |
+| **Toxicity** | acute oral LD50, thyroid in vitro |
+
+Every model is evaluated on leave-whole-cluster-out splits (Butina clustering,
+Tanimoto 0.6 on ECFP4) rather than random splits, so the test set contains no
+structural near-twins of anything in training. That is the situation the platform
+actually faces: a replacement candidate nobody has measured before.
+
+That work lives under `research/`, which is not needed to run the app:
 
 | Folder | What it is |
 |---|---|
-| `research/endpoint_campaign/` | Fifteen endpoints: data collection, published-model rebuilds, honest-split evaluation, DFT-feature ablations. *(currently still at `Fables_attempt/` — see Still to do)* |
-| `research/ld50_toxicology/` | Acute oral LD50, the first endpoint attempted, with the source papers. |
-| `research/pm7_benchmark/` | The measurement that retired the PM7 transfer-learning route. |
-| `research/partition_benchmark/` | logKow and logKaw against experiment and against COSMO-RS. |
-
-### Headline findings
-
-- **PM7 is too noisy to serve as a feature.** A BDE feature stays useful up to
-  0.5–3.5 kcal/mol of random error. PM7 carries 7.29 kcal/mol of irreducible
-  scatter after the best linear correction, GFN2-xTB 12.37 — both past the point
-  where the feature is worse than no feature at all. PM7 is *fine* for zero-point
-  energy and entropy (affine R² above 0.99). It fails on exactly the two
-  properties this project needed: bond dissociation energy and dipole.
-- **The published splits leak.** They are random, so structural near-twins
-  straddle train and test. Under leave-whole-cluster-out splits (Butina, Tanimoto
-  0.6 on ECFP4) the DFT features survive in the winning arm on 1 of 13 endpoints,
-  against 4 of 14 on the random splits. That collapse is roughly the size of the
-  leak.
-- **Where the DFT features do earn their place:** on fluorinated molecules, for
-  volatility endpoints. Vapour pressure improves 4.5% and boiling point 4.0%
-  inside the strongest classical model, both clearing seed spread.
+| `research/endpoint_campaign/` | The fifteen endpoints: data collection, model building, evaluation. *(currently still at `Fables_attempt/` — see Still to do)* |
+| `research/ld50_toxicology/` | Acute oral LD50, the first endpoint attempted, with source papers. |
+| `research/partition_benchmark/` | logKow and logKaw checked against experimental values. |
+| `research/pm7_benchmark/` | Level-of-theory benchmarking for the feature set. |
 
 ---
 
@@ -170,15 +170,13 @@ it is not silently ignored before assuming it was committed.**
 
 ## Still to do
 
+- Gas-phase DFT bond dissociation energies for the fluorinated LD50 set.
+- Atmospheric OH rate is the one endpoint of the fifteen with no data yet.
+- Per-atom partial charges as graph-network node features, to give the networks
+  charge information the current molecule-level features cannot carry.
 - `Fables_attempt/` is the endpoint campaign and belongs at
   `research/endpoint_campaign/`. The move is pending because long-running jobs
   currently hold files open in it.
-- Gas-phase DFT bond dissociation energies for the fluorinated LD50 set. This is
-  the gap PM7 was meant to fill, and the reason the PM7 result matters.
-- Atmospheric OH rate is the one endpoint of the fifteen with no data yet.
-- Per-atom partial charges as graph-network node features. Prefer Hirshfeld or
-  CM5 over Mulliken or Löwdin, which are strongly basis-set dependent and
-  especially unreliable with a diffuse basis like def2-TZVPD.
 
 ---
 
