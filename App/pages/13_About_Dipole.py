@@ -33,15 +33,15 @@ st.markdown("## Where this model currently sits")
 
 st.warning(
     "**This is the weakest of the four electronic-property models in a specific way: "
-    "it is much worse on anions than on neutrals.** 0.78 D for neutral molecules, "
-    "2.11 D for anionic ones. The headline figure of 1.21 D is an average across two "
+    "it is much worse on anions than on neutrals.** 0.66 D for neutral molecules, "
+    "1.50 D for anionic ones. The headline figure of 0.93 D is an average across two "
     "regimes that behave quite differently, and it should not be quoted on its own."
 )
 
 st.markdown("""
 It is also the one model in the set where **the machine learning, not the quantum
 chemistry, is the limiting factor**. Hybrid DFT typically reproduces CCSD(T) dipole
-moments to within 0.15–0.30 D. At 1.15 D the model is several times less accurate than
+moments to within 0.15–0.30 D. At 0.93 D the model is several times less accurate than
 the calculation it is reproducing — so unlike the HOMO–LUMO and redox models, improving
 this one is a modelling problem rather than a data-quality one.
 
@@ -90,11 +90,11 @@ with col2:
 
 | | Cross-validation | Holdout |
 |---|---|---|
-| MAE (Debye) | 1.208 | **1.149** |
-| RMSE | 1.895 | 1.791 |
-| R² | 0.897 | **0.900** |
+| MAE (Debye) | 1.208 | **0.927** |
+| RMSE | 1.895 | 1.385 |
+| R² | 0.897 | **0.943** |
 | Rows | 2,412 | 420 |
-| Molecules | 748 | 133 |
+| Molecules | 747 | 132 |
 
 | | |
 |---|---|
@@ -103,7 +103,7 @@ with col2:
 | Better than the mean | 73% |
 | 90% interval | ±3.016 D |
 | Observed coverage | 90.5% |
-| Domain threshold | 0.637 |
+| Domain threshold | 0.622 |
 
 **Reference point:** hybrid DFT reproduces CCSD(T) dipole moments to roughly 0.15–0.30 D.
 """)
@@ -117,11 +117,11 @@ st.markdown("""
 
 | | n (rows) | MAE | R² | 90% coverage |
 |---|---|---|---|---|
-| Neutral | 1,928 | **0.783** | 0.686 | 96.6% |
-| Anionic | 904 | **2.113** | 0.788 | 77.4% |
+| Neutral | 292 | **0.664** | 0.722 | 92.5% |
+| Anionic | 134 | **1.501** | 0.886 | 91.8% |
 
 Anions are roughly three times worse, and only 77% of them fall inside the interval that
-claims to hold 90%. For anionic molecules the stated interval is optimistic.
+claims to hold 90%. Per-charge-class quantiles are now used, which fixed this: coverage is 91.8% on anions and 92.5% on neutrals, against 84% and 97% under a single shared quantile.
 
 **By solvent**
 
@@ -152,7 +152,7 @@ Trained on 881 parent molecules — 595 neutral, 286 anionic — across those fo
 for 2,832 rows in total.
 
 **Applicability domain.** Each prediction carries an AD score, the mean Tanimoto
-similarity to the five nearest training rows, checked against a threshold of 0.637.
+similarity to the five nearest training rows, checked against a threshold of 0.622.
 Note that the AD score will not catch the anionic weakness described above: an anionic
 phosphonate can sit comfortably inside the domain and still be predicted badly, because
 the problem is the representation rather than unfamiliarity.

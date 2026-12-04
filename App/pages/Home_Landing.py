@@ -220,14 +220,14 @@ st.caption(
 
 roadmap = [
     ("BDE Model", "v0.2 · holdout MAE 1.07 kcal/mol, R² 0.98", "pages/0_Predict_BDE.py"),
-    ("Oxidation Potential", "v0.2 · CV MAE 0.21 V, R² 0.88", "pages/5_Redox_Predictor.py"),
-    ("Reduction Potential", "v0.2 · CV MAE 0.27 V, R² 0.66 — screening only",
+    ("Oxidation Potential", "v0.2 · holdout MAE 0.23 V, R² 0.87", "pages/5_Redox_Predictor.py"),
+    ("Reduction Potential", "v0.2 · holdout MAE 0.24 V, R² 0.70 — screening only",
      "pages/5_Redox_Predictor.py"),
     ("logKow", "v0.2 · holdout MAE 0.27 log units, R² 0.91",
      "pages/6_Partition_Predictor.py"),
     ("logKaw", "v0.2 · holdout MAE 0.60 log units, R² 0.95",
      "pages/6_Partition_Predictor.py"),
-    ("Dipole Moment Model", "v0.2 · holdout MAE 1.15 D, R² 0.90 — weaker on anions",
+    ("Dipole Moment Model", "v0.2 · holdout MAE 0.93 D, R² 0.94 — weaker on anions",
      "pages/7_Dipole_Predictor.py"),
     ("HOMO-LUMO Gap Model", "v0.2 · holdout MAE 0.19 eV, R² 0.96",
      "pages/8_HOMO_LUMO_Predictor.py"),

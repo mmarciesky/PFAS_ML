@@ -18,7 +18,7 @@ st.divider()
 
 st.warning(
     "**Oxidation and reduction are not equally reliable.** Oxidation is a strong model "
-    "(R² 0.88). Reduction is a screening tool (R² 0.66) — useful for ranking molecules, "
+    "(R² 0.87). Reduction is a screening tool (R² 0.70) — useful for ranking molecules, "
     "not for quoting a number. Treat the two outputs differently."
 )
 
@@ -46,7 +46,7 @@ st.markdown("""
   Predicted potential in volts vs SHE
 
 - **Lower_90 / Upper_90**
-  90% conformal prediction interval — ±0.530 V for oxidation, ±0.701 V for reduction.
+  90% conformal prediction interval — ±0.537 V for oxidation, ±0.723 V for reduction.
   These were calibrated on out-of-fold residuals and observed to cover 89.9% and 90.0%
   of predictions, so the stated 90% is close to the real 90%
 
@@ -57,7 +57,7 @@ st.markdown("""
 
 - **AD_Score**
   Mean Tanimoto similarity to the five nearest training molecules, compared against a
-  threshold of 0.372 (oxidation) or 0.378 (reduction)
+  threshold of 0.367 (oxidation) or 0.358 (reduction)
 """)
 
 st.divider()
@@ -67,19 +67,19 @@ st.markdown("""
 
 **Oxidation potential — usable as a number**
 
-Typical error is 0.21 V, against a property spanning about 1.1 V of standard deviation.
+Typical error is 0.23 V, against a property spanning about 1.1 V of standard deviation.
 For scale, 1 kcal/mol for a one-electron process is 0.043 V, and DFT itself reproduces
 experimental redox potentials to roughly 0.1–0.3 V. The model's error is therefore
 comparable to the uncertainty of the calculation it reproduces.
 
 **Reduction potential — usable as a ranking**
 
-Typical error is 0.27 V against a property with only 0.75 V of spread. The model beats
+Typical error is 0.24 V against a property with only 0.75 V of spread. The model beats
 predicting the average by 46%, which is real but modest. Use it to sort molecules into
 "more" and "less" easily reduced; do not quote a single predicted value as though it
 were a calculated one.
 
-**The ±0.70 V interval on reduction is wide for a reason.** It is honest. If that
+**The ±0.72 V interval on reduction is wide for a reason.** It is honest. If that
 interval is too wide to answer your question, the answer from this model is that it
 cannot answer your question.
 
@@ -98,7 +98,7 @@ st.markdown("""
 - **No held-out test set.** Both models report cross-validation only — 812 and 830
   molecules is too few to hold a meaningful fraction back. This is weaker evidence than
   the BDE or partition models provide
-- **Reduction is weak.** R² 0.66 and only 46% better than predicting the mean
+- **Reduction is weak.** R² 0.70 and only 46% better than predicting the mean
 - Radical species are excluded from training and are extrapolation
 - Unusual single-example chemistry (SF₆, hypofluorites) is predicted poorly by both
   models

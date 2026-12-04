@@ -47,7 +47,7 @@ The training sets grew substantially in v0.2. An earlier version of this page de
 roughly 30 molecules per target; the current models are trained on **812 and 830
 molecules**, which is why every number here differs from what the app reported before.
 
-Neither model has a held-out test set. With this many molecules, holding 15% back would
+Both models now have a held-out test set - 122 molecules for oxidation, 124 for reduction. Earlier versions did not. With this many molecules, holding 15% back would
 leave too few to evaluate on honestly, so both report **grouped cross-validation only**.
 That is a weaker form of evidence than the BDE or partition models, which do have
 holdouts, and it should be stated whenever these numbers are quoted.
@@ -89,15 +89,15 @@ with col2:
 | | Oxidation | Reduction |
 |---|---|---|
 | Molecules | 812 | 830 |
-| CV MAE (V) | **0.206** | **0.273** |
-| CV RMSE | 0.382 | 0.438 |
-| CV R² | **0.876** | **0.658** |
+| Holdout MAE (V) | **0.233** | **0.243** |
+| Holdout RMSE | 0.387 | 0.334 |
+| Holdout R² | **0.870** | **0.704** |
 | Spread of target (sd) | 1.084 | 0.749 |
 | MAE / spread | 0.190 | 0.365 |
 | Better than the mean | 77% | 46% |
-| 90% interval | ±0.530 | ±0.701 |
+| 90% interval | ±0.537 | ±0.723 |
 | Observed coverage | 89.9% | 90.0% |
-| Domain threshold | 0.372 | 0.378 |
+| Domain threshold | 0.367 | 0.358 |
 
 **Read the MAE / spread row, not the MAE row.** The two raw MAEs look close, but
 reduction potentials span a narrower range in this dataset, so the same absolute error
@@ -151,9 +151,9 @@ st.markdown("""
   extrapolation
 
 **Applicability domain.** Each prediction carries an AD score — mean Tanimoto similarity
-to the five nearest training molecules — checked against a threshold of 0.372
-(oxidation) or 0.378 (reduction). These thresholds are lower than the dipole and
-HOMO–LUMO models' 0.637 because the redox training sets have one row per molecule rather
+to the five nearest training molecules — checked against a threshold of 0.367
+(oxidation) or 0.358 (reduction). These thresholds are lower than the dipole and
+HOMO–LUMO models' 0.62-0.64 because the redox training sets have one row per molecule rather
 than one per solvent, so the fingerprint neighbourhood is sparser.
 
 **Would more data help? Yes, substantially.** Grouped learning curves show MAE still

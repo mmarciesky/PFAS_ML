@@ -17,8 +17,8 @@ st.divider()
 
 st.error(
     "**Check the charge of your molecule before trusting the number.** "
-    "This model predicts neutral molecules to 0.78 D but anionic molecules only to "
-    "2.11 D. If your SMILES carries a negative charge, expect roughly three times the "
+    "This model predicts neutral molecules to 0.66 D but anionic molecules only to "
+    "1.50 D. If your SMILES carries a negative charge, expect roughly twice the "
     "error, and note that the applicability domain score will not warn you."
 )
 
@@ -51,7 +51,7 @@ st.markdown("""
 
 - **In_Domain** and **AD_Score**
   Mean Tanimoto similarity to the five nearest training rows, against a threshold of
-  0.637. This catches unfamiliar structures; it does **not** catch the anionic problem
+  0.622. This catches unfamiliar structures; it does **not** catch the anionic problem
 """)
 
 st.divider()
@@ -63,8 +63,8 @@ st.markdown("""
 
 | Your molecule | Typical error | Interval behaviour |
 |---|---|---|
-| Neutral | 0.78 D | Conservative — 97% fall inside the 90% interval |
-| Anionic | 2.11 D | Optimistic — only 77% fall inside |
+| Neutral | 0.66 D | 92.5% fall inside the per-class 90% interval |
+| Anionic | 1.50 D | 91.8% fall inside the per-class 90% interval |
 
 **Solvent affects accuracy too.** Gas phase is the most reliable (0.81 D), then DMSO
 (1.15), octanol (1.32) and water (1.44). The pattern follows environment polarity, which
@@ -80,7 +80,7 @@ and the same charge state is more reliable than any single predicted value, beca
 systematic part of the error is shared.
 
 **Context for the numbers.** Hybrid DFT reproduces high-level reference dipole moments to
-about 0.15–0.30 D. The model's 1.15 D is several times that, so for this property the
+about 0.15–0.30 D. The model's 0.93 D is several times that, so for this property the
 machine learning layer — not the quantum chemistry — is what limits you.
 """)
 
