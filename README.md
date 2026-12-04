@@ -15,7 +15,7 @@ SMD implicit solvation. Gas-phase rows have no solvation model.
 |---|---|
 | **`Data/`** | The DFT database. `BDE_Table.csv` (12,253 bonds, 642 parent molecules) and `main_table.csv` (11,393 species rows) are the clean tables everything else is built from. |
 | **`ML_Models/`** | The seven trained property models the app loads, plus the notebooks that build them. |
-| **`App/`** | The Streamlit app. |
+| **`App/`** | The Streamlit app. Entry point is `App/Home.py`. |
 | **`src/`** | Shared helpers used by the app and the notebooks. |
 | **`data_export/`** | Clean, fully documented extracts of the DFT data for collaborators. **Start here if you want the data rather than the code.** |
 | **`research/`** | Endpoint modelling. Not part of the app and not needed to run it. |
@@ -108,8 +108,12 @@ pip install -r requirements.txt
 **Run the app:**
 
 ```bash
-streamlit run App/Home_Landing.py
+streamlit run App/Home.py
 ```
+
+`App/Home.py` is the entry point: it builds the navigation and routes to the
+pages in `App/pages/`. Running a page file directly will load that one page
+without the navigation around it.
 
 **Predict BDEs from the command line:**
 
