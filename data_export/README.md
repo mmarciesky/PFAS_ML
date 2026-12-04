@@ -1,4 +1,4 @@
-# PFAS DFT data export for the collaborator
+# PFAS DFT data export
 
 **Prepared:** 2026-12-03
 **Prepared by:** Nate (PFAS screening-platform project)
@@ -22,7 +22,7 @@ row-to-row; join them on InChIKey + solvent if you need to.
 
 In `C:\Users\nateb\Documents\ML\Data` there are files whose names read as if they were the
 cleaned tables. **They are not.** They are the lists of what was *taken out*. This is the
-single thing that confused the earlier hand-off, so here it is explicitly, with row counts
+single easiest mistake to make with these source files, so here it is explicitly, with row counts
 I verified by loading each file:
 
 | Source file | Rows | What it actually is |
