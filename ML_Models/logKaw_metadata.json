@@ -1,22 +1,43 @@
 {
   "target": "logKaw",
   "hyperparameters": {
-    "alpha": 1.2543547265323844,
-    "solver": "auto"
+    "alpha": 0.15117387644880573,
+    "solver": "lsqr"
   },
   "confidence": {
-    "conformal_quantile_80": 0.8590555543730695,
-    "conformal_quantile_90": 1.3556913559184693,
-    "conformal_quantile_95": 1.8544517425876008,
-    "domain_threshold": 0.2816434065728302,
+    "conformal_quantile_80": 0.9489791931018615,
+    "conformal_quantile_90": 1.264809900736154,
+    "conformal_quantile_95": 1.6027179675057914,
+    "domain_threshold": 0.29919005165174467,
     "domain_threshold_percentile": 10,
     "domain_threshold_method": "leave-one-out mean top-5 Tanimoto similarity within training set"
   },
   "training_info": {
-    "n_dev_samples": 369,
-    "n_unique_groups": 369,
+    "n_dev_samples": 450,
+    "n_unique_groups": 450,
     "cv_splits": 5,
-    "feature_type": "Parent Morgan fingerprint + categorical flags"
+    "feature_type": "Morgan fingerprint + 2D RDKit descriptors",
+    "model": "Ridge",
+    "species": "non-radical, formally neutral, q0",
+    "headgroup_source": "rdkit_smarts",
+    "outlier_method": "tukey_per_headgroup_k1.5_min8",
+    "n_outliers_dropped": 12,
+    "fp_radius": 2,
+    "fp_bits": 2048,
+    "descriptors": [
+      "crippen_logp",
+      "crippen_mr",
+      "tpsa",
+      "mw",
+      "heavy_atoms",
+      "rotatable",
+      "hba",
+      "hbd",
+      "rings",
+      "fraction_csp3",
+      "balaban_j",
+      "bertz_ct"
+    ]
   },
-  "date_trained": "2026-09-06"
+  "date_trained": "2026-10-01"
 }

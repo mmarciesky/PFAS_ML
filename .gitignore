@@ -1,6 +1,63 @@
+# ---- Python ----
 __pycache__/
 *.pyc
-*.joblib
+*.pyo
 .env
-.DS_Store
 .ipynb_checkpoints/
+.DS_Store
+
+# ---- Virtual environments (never commit these) ----
+PFAS_Predict/
+.venv/
+venv/
+env/
+
+# ---- Model weights and checkpoints ----
+# GitHub rejects files over 100 MB. Trained weights are build outputs:
+# regenerate them from the notebooks rather than versioning them.
+*.pt
+*.pth
+*.safetensors
+*.joblib
+*.pkl
+*.ckpt
+ML_Models/pfas_gpt2_finetuned/
+**/checkpoint-*/
+
+# ---- Large data and caches ----
+# Kept on disk, not in git. See README for how to obtain or rebuild.
+Fables_attempt/audit2/
+Fables_attempt/audit3/
+Fables_attempt/downloads/
+Fables_attempt/endpoint_data/
+Fables_attempt/stage/
+Fables_attempt/matrix/
+Fables_attempt/oof/
+**/_cache/
+*.npy
+*.npz
+*.tgz
+*.tar.gz
+*.zip
+*.bz2
+*.sdf
+*.arc
+
+# ---- Scratch and logs ----
+_to_delete/
+_abandoned/
+*.log
+*.err
+nb_exec.*
+queue.*
+tiers.*
+finish.*
+_*.txt
+
+# ---- Keep these despite the rules above ----
+!requirements.txt
+!packages.txt
+!README.md
+
+# Raw pipeline dump, superseded by data_export/ (see README)
+Data/ALL_PFAS_Pipeline_2.csv

@@ -1,29 +1,46 @@
 {
   "target": "dipole_moment_debye",
   "hyperparameters": {
-    "n_estimators": 624,
-    "max_depth": 9,
-    "learning_rate": 0.10476479898789923,
-    "subsample": 0.8815627349783595,
-    "colsample_bytree": 0.9055712162746893,
-    "min_child_weight": 2,
-    "gamma": 0.051318258342892116,
-    "reg_alpha": 0.0353504691346666,
-    "reg_lambda": 13.344046086770804
+    "n_estimators": 194,
+    "max_depth": 8,
+    "learning_rate": 0.14700397502386514,
+    "subsample": 0.7104736154510489,
+    "colsample_bytree": 0.601689115978295,
+    "min_child_weight": 5,
+    "gamma": 0.0014730273919305106,
+    "reg_alpha": 0.19215926040228204,
+    "reg_lambda": 5.166471083272273
   },
   "confidence": {
-    "conformal_quantile_80": 1.704288754682032,
-    "conformal_quantile_90": 2.9462658714915557,
-    "conformal_quantile_95": 4.352899724935374,
-    "domain_threshold": 0.6521463127515759,
+    "conformal_quantile_80": 1.9379614571043946,
+    "conformal_quantile_90": 3.0158941559632573,
+    "conformal_quantile_95": 4.117968079094122,
+    "domain_threshold": 0.6366013071895426,
     "domain_threshold_percentile": 10,
     "domain_threshold_method": "leave-one-out mean top-5 Tanimoto similarity within training set"
   },
   "training_info": {
-    "n_dev_samples": 8482,
-    "n_unique_groups": 3899,
+    "n_dev_samples": 2412,
+    "n_unique_groups": 748,
     "cv_splits": 5,
-    "feature_type": "Parent Morgan fingerprint + categorical flags"
+    "n_features": 2054,
+    "feature_order": [
+      "fingerprint",
+      "solvent",
+      "charge_class"
+    ],
+    "feature_type": "Morgan fingerprint (r=2, 2048) + categorical flags",
+    "gating": {
+      "parents_only": true,
+      "q0_only": true
+    }
   },
-  "date_trained": "2026-09-07"
+  "date_trained": "2026-10-01",
+  "holdout": {
+    "n_rows": 420,
+    "n_molecules": 133,
+    "mae": 1.1485105649287422,
+    "rmse": 1.7912826574595841,
+    "r2": 0.9001617119216847
+  }
 }

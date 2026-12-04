@@ -1,23 +1,45 @@
 {
   "target": "logKow",
   "hyperparameters": {
-    "alpha": 0.014324102307975872,
-    "l1_ratio": 0.07930003146130517,
-    "tol": 3.428032442403547e-05
+    "alpha": 0.008309494227911274,
+    "l1_ratio": 0.34286682631005666,
+    "tol": 0.0001469203461540102,
+    "max_iter": 50000
   },
   "confidence": {
-    "conformal_quantile_80": 0.3202805757777869,
-    "conformal_quantile_90": 0.4177936721734835,
-    "conformal_quantile_95": 0.5883104065510986,
-    "domain_threshold": 0.3757894736842105,
+    "conformal_quantile_80": 0.4334754570157089,
+    "conformal_quantile_90": 0.6977906607307047,
+    "conformal_quantile_95": 0.967171285926645,
+    "domain_threshold": 0.2945348151062156,
     "domain_threshold_percentile": 10,
     "domain_threshold_method": "leave-one-out mean top-5 Tanimoto similarity within training set"
   },
   "training_info": {
-    "n_dev_samples": 177,
-    "n_unique_groups": 177,
+    "n_dev_samples": 481,
+    "n_unique_groups": 481,
     "cv_splits": 5,
-    "feature_type": "Parent Morgan fingerprint + categorical flags"
+    "feature_type": "Morgan fingerprint + 2D RDKit descriptors",
+    "model": "ElasticNet",
+    "species": "non-radical, formally neutral, q0",
+    "headgroup_source": "rdkit_smarts",
+    "outlier_method": "tukey_per_headgroup_k1.5_min8",
+    "n_outliers_dropped": 9,
+    "fp_radius": 2,
+    "fp_bits": 2048,
+    "descriptors": [
+      "crippen_logp",
+      "crippen_mr",
+      "tpsa",
+      "mw",
+      "heavy_atoms",
+      "rotatable",
+      "hba",
+      "hbd",
+      "rings",
+      "fraction_csp3",
+      "balaban_j",
+      "bertz_ct"
+    ]
   },
-  "date_trained": "2026-09-06"
+  "date_trained": "2026-10-01"
 }

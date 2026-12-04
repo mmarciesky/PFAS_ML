@@ -5,7 +5,6 @@ import sys
 
 sys.path.append(str(Path(__file__).parent.parent))
 import mol_tools as mt
-from rdkit import Chem
 
 st.set_page_config(page_title="Data Explorer", layout="wide")
 st.title("PFAS Data Explorer")
@@ -17,41 +16,64 @@ st.caption(
 )
 MAIN_TABLE_PATH = Path(__file__).parent.parent / "main_table.csv"
 BDE_TABLE_PATH = Path(__file__).parent.parent / "BDE_table.csv"
-    
+
 if not MAIN_TABLE_PATH.exists():
     st.error(f"Couldn't find main_table.csv at {MAIN_TABLE_PATH}")
 else:
     main_df = pd.read_csv(MAIN_TABLE_PATH)
     main_df = mt.enrich_with_structural_classes(main_df)
-
-    # ------------------------------------------------------------------
-    # Formal charge, computed from the structure.
-    #
-    # The 'protonation_state' column disagrees with the actual structure on
-    # ~32% of rows -- 3,118 rows labelled 'neutral' carry a formal charge of
-    # -1 or -2, and 112 labelled 'anionic' are neutral. It records the charge
-    # the QM job was run at, not the charge of the molecule in the SMILES, so
-    # it cannot be used to filter anions out. charge_state below is derived
-    # from the SMILES and is the one to filter on.
-    # ------------------------------------------------------------------
-    @st.cache_data
-    def add_formal_charge(df):
-        df = df.copy()
-        charges = {}
-        for smi in df['canonical_smiles'].dropna().unique():
-            mol = Chem.MolFromSmiles(smi)
-            charges[smi] = Chem.GetFormalCharge(mol) if mol is not None else None
-        df['formal_charge'] = df['canonical_smiles'].map(charges)
-        df['charge_state'] = df['formal_charge'].map(
-            lambda c: 'Neutral' if c == 0 else ('Anionic' if (c is not None and c < 0)
-                                                else ('Cationic' if c is not None else 'Unknown'))
-        )
-        return df
-
-    main_df = add_formal_charge(main_df)
     bde_df = mt.load_bde_table(BDE_TABLE_PATH) if BDE_TABLE_PATH.exists() else pd.DataFrame()
     if bde_df.empty:
         st.warning(f"Couldn't find BDE table at {BDE_TABLE_PATH} — BDE sections will be skipped.")
+
+    # -----------------------------------------------------------------------
+    # Species and fluorination classes
+    #
+    # is_radical and formal_charge come from build_main_table.ipynb, read off the
+    # structure with RDKit. If an older main_table.csv is in place they are
+    # missing, so everything below degrades to "all parents, charge unknown"
+    # rather than crashing.
+    # -----------------------------------------------------------------------
+    HAS_SPECIES_COLS = {'is_radical', 'formal_charge'}.issubset(main_df.columns)
+
+    if HAS_SPECIES_COLS:
+        main_df['is_radical'] = main_df['is_radical'].astype(bool)
+        main_df['species_type'] = main_df['is_radical'].map(
+            {True: 'Radical fragment', False: 'Parent'}
+        )
+        main_df['charge_class'] = main_df['formal_charge'].map(
+            lambda c: 'Neutral' if c == 0 else ('Anionic' if c < 0 else 'Cationic')
+        )
+    else:
+        st.info(
+            "This main_table.csv predates the species columns (`is_radical`, "
+            "`formal_charge`). Rebuild it with build_main_table.ipynb to split "
+            "parents from radical fragments."
+        )
+        main_df['is_radical'] = False
+        main_df['species_type'] = 'Parent'
+        main_df['charge_class'] = 'Unknown'
+
+    # Perfluorinated  = fluorinated with no C-H bonds left (fluorination_ratio == 1)
+    # Polyfluorinated = fluorinated but some C-H remains
+    # fluorination_ratio is n_F / (n_F + hydrogens on carbon), so a carboxylic
+    # acid's -OH does not count against it: PFOA reads perfluorinated, a 6:2
+    # fluorotelomer alcohol reads polyfluorinated.
+    _RATIO_TOL = 1e-9
+
+    def _fluorination_class(row):
+        if pd.isna(row.get('n_F')) or pd.isna(row.get('fluorination_ratio')):
+            return 'Unknown'
+        if row['n_F'] == 0:
+            return 'Non-fluorinated'
+        return ('Perfluorinated' if row['fluorination_ratio'] >= 1 - _RATIO_TOL
+                else 'Polyfluorinated')
+
+    main_df['fluorination_class'] = main_df.apply(_fluorination_class, axis=1)
+
+    # -----------------------------------------------------------------------
+    # Sidebar filters
+    # -----------------------------------------------------------------------
     st.sidebar.header("Filters")
     solvent_options = sorted(
         set(main_df['Solvent'].dropna().unique())
@@ -61,20 +83,38 @@ else:
         "Solvent", options=solvent_options, default=solvent_options,
     )
 
-    charge_options = sorted(main_df['charge_state'].dropna().unique())
+    species_options = sorted(main_df['species_type'].dropna().unique())
+    species_filter = st.sidebar.multiselect(
+        "Species type", options=species_options, default=species_options,
+    )
+
+    charge_options = sorted(main_df['charge_class'].dropna().unique())
     charge_filter = st.sidebar.multiselect(
-        "Charge state (from structure)", options=charge_options, default=charge_options,
+        "Charge of the molecule", options=charge_options, default=charge_options,
+    )
+    st.sidebar.caption("Formal charge of the structure as drawn.")
+
+    fluor_options = [c for c in ['Perfluorinated', 'Polyfluorinated',
+                                 'Non-fluorinated', 'Unknown']
+                     if c in set(main_df['fluorination_class'])]
+    fluor_filter = st.sidebar.multiselect(
+        "Fluorination", options=fluor_options, default=fluor_options,
+    )
+
+    protonation_options = sorted(main_df['protonation_state'].dropna().unique())
+    protonation_filter = st.sidebar.multiselect(
+        "Excess charge state", options=protonation_options, default=protonation_options,
     )
     st.sidebar.caption(
-        "Derived from the SMILES formal charge. The table's own "
-        "'protonation_state' column is unreliable and is not used for filtering."
+        "q0 → neutral, q-1 → anionic. This is the charge *added* to the structure, "
+        "not whether the molecule is an anion — use the charge filter above for that."
     )
-    main_df['headgroup_display'] = main_df['headgroup'].fillna('Unknown')
+
+    main_df['headgroup_display'] = main_df['headgroup'].fillna('No headgroup')
     headgroup_options = sorted(main_df['headgroup_display'].unique())
     headgroup_filter = st.sidebar.multiselect(
         "Headgroup", options=headgroup_options, default=headgroup_options,
     )
-
 
     structural_class_map = {
         'Ether-containing': 'has_ether',
@@ -99,23 +139,19 @@ else:
 
     filtered_df = main_df[
         main_df['Solvent'].isin(solvent_filter)
-        & main_df['charge_state'].isin(charge_filter)
+        & main_df['species_type'].isin(species_filter)
+        & main_df['charge_class'].isin(charge_filter)
+        & main_df['fluorination_class'].isin(fluor_filter)
+        & main_df['protonation_state'].isin(protonation_filter)
         & main_df['headgroup_display'].isin(headgroup_filter)
         & structural_mask
     ]
 
-    # ------------------------------------------------------------------
-    # Molecule-level view. logKow, logKaw, headgroup, mw, fluorination_ratio
-    # and the structural flags are properties of the molecule, not of the
-    # solvent -- main_table repeats them across every solvent row. Plotting
-    # filtered_df directly counts each molecule 3-5 times (logKow is inflated
-    # 4.3x, logKaw 3.4x). Anything molecule-level is plotted from mol_df.
-    # Solvent-specific values (dipole, HOMO-LUMO, redox) stay on filtered_df.
-    # ------------------------------------------------------------------
-    mol_df = filtered_df.drop_duplicates(subset='Inchikey')
     if not bde_df.empty:
         molecule_attrs = main_df.drop_duplicates(subset='Inchikey')[
-            ['Inchikey', 'charge_state', 'headgroup_display'] + list(structural_class_map.values())
+            ['Inchikey', 'protonation_state', 'headgroup_display', 'species_type',
+             'charge_class', 'fluorination_class', 'is_radical']
+            + list(structural_class_map.values())
         ]
         bde_df_annotated = bde_df.merge(molecule_attrs, on='Inchikey', how='left')
         bde_structural_mask = (
@@ -124,44 +160,105 @@ else:
         )
         filtered_bde_df = bde_df_annotated[
             bde_df_annotated['Solvent'].isin(solvent_filter)
-            & bde_df_annotated['charge_state'].isin(charge_filter)
+            & bde_df_annotated['species_type'].isin(species_filter)
+            & bde_df_annotated['charge_class'].isin(charge_filter)
+            & bde_df_annotated['fluorination_class'].isin(fluor_filter)
+            & bde_df_annotated['protonation_state'].isin(protonation_filter)
             & bde_df_annotated['headgroup_display'].isin(headgroup_filter)
             & bde_structural_mask
         ]
     else:
         filtered_bde_df = bde_df
 
-# --- Quick counts dashboard ---
-    st.subheader("At a glance")
+    # -----------------------------------------------------------------------
+    # Molecule counts
+    #
+    # Every count below is unique molecules (Inchikey), never rows -- a molecule
+    # appears once per solvent, so row counts run several times high.
+    # -----------------------------------------------------------------------
+    def _n_mols(df, mask=None):
+        sub = df if mask is None else df[mask]
+        return int(sub['Inchikey'].nunique())
+
+    parents_mask = ~filtered_df['is_radical']
+    parents_df = filtered_df[parents_mask]
+
+    n_all = _n_mols(filtered_df)
+    n_parents = _n_mols(parents_df)
+    n_radicals = _n_mols(filtered_df, filtered_df['is_radical'])
+    n_neutral = _n_mols(parents_df, parents_df['charge_class'] == 'Neutral')
+    n_anionic = _n_mols(parents_df, parents_df['charge_class'] == 'Anionic')
+    n_cationic = _n_mols(parents_df, parents_df['charge_class'] == 'Cationic')
+    n_fluor = _n_mols(parents_df, parents_df['fluorination_class'].isin(
+        ['Perfluorinated', 'Polyfluorinated']))
+    n_per = _n_mols(parents_df, parents_df['fluorination_class'] == 'Perfluorinated')
+    n_poly = _n_mols(parents_df, parents_df['fluorination_class'] == 'Polyfluorinated')
+
+    if not filtered_bde_df.empty and 'is_radical' in filtered_bde_df.columns:
+        n_parents_bde = int(
+            filtered_bde_df.loc[~filtered_bde_df['is_radical'].fillna(False).astype(bool),
+                                'Inchikey'].nunique()
+        )
+    elif not filtered_bde_df.empty:
+        n_parents_bde = int(filtered_bde_df['Inchikey'].nunique())
+    else:
+        n_parents_bde = 0
+
+    st.subheader("Molecules at a glance")
     with st.container(border=True):
-        metrics = [
-            ("Unique molecules", filtered_df['Inchikey'].nunique()),
+        st.caption("All counts are unique molecules, not rows.")
+
+        mol_metrics = [
+            ("Unique molecules", n_all),
+            ("Parent molecules", n_parents),
+            ("Radical fragments", n_radicals),
+            ("Parents with BDE data", n_parents_bde),
         ]
+        cols = st.columns(4, gap="small")
+        for col, (label, value) in zip(cols, mol_metrics):
+            col.metric(label, f"{value:,}")
+
+        st.divider()
+        st.caption("Parent molecules by charge and fluorination")
+
+        parent_metrics = [
+            ("Neutral parents", n_neutral),
+            ("Anionic parents", n_anionic),
+            ("Cationic parents", n_cationic),
+            ("Fluorinated parents", n_fluor),
+            ("Perfluorinated", n_per),
+            ("Polyfluorinated", n_poly),
+        ]
+        for row_start in range(0, len(parent_metrics), 3):
+            cols = st.columns(3, gap="small")
+            for col, (label, value) in zip(cols, parent_metrics[row_start:row_start + 3]):
+                col.metric(label, f"{value:,}")
+
+    st.subheader("Property coverage")
+    with st.container(border=True):
+        st.caption("Unique molecules carrying each property, after the gating rules.")
+        metrics = []
         for solvent in solvent_options:
-            n = filtered_df.loc[filtered_df['Solvent'] == solvent, 'Inchikey'].nunique()
-            metrics.append((f"In {solvent}", n))
-
+            metrics.append((f"In {solvent}", _n_mols(filtered_df,
+                                                     filtered_df['Solvent'] == solvent)))
         metrics += [
-            ("Oxidation potentials", int(filtered_df.loc[filtered_df['oxidation_potential_V_vs_SHE'].notna(), 'Inchikey'].nunique())),
-            ("Reduction potentials", int(filtered_df.loc[filtered_df['reduction_potential_V_vs_SHE'].notna(), 'Inchikey'].nunique())),
-            ("logKow (molecules)", int(mol_df.loc[mol_df['logKow'].notna(), 'Inchikey'].nunique())),
-            ("logKaw (molecules)", int(mol_df.loc[mol_df['logKaw'].notna(), 'Inchikey'].nunique())),
-            ("Dipole moment", int(filtered_df.loc[filtered_df['dipole_moment_debye'].notna(), 'Inchikey'].nunique())),
-            ("HOMO-LUMO gap", int(filtered_df.loc[filtered_df['homo_lumo_gap_eV'].notna(), 'Inchikey'].nunique())),
+            ("Oxidation potentials", _n_mols(filtered_df, filtered_df['oxidation_potential_V_vs_SHE'].notna())),
+            ("Reduction potentials", _n_mols(filtered_df, filtered_df['reduction_potential_V_vs_SHE'].notna())),
+            ("logKow", _n_mols(filtered_df, filtered_df['logKow'].notna())),
+            ("logKaw", _n_mols(filtered_df, filtered_df['logKaw'].notna())),
+            ("Dipole moment", _n_mols(filtered_df, filtered_df['dipole_moment_debye'].notna())),
+            ("HOMO-LUMO gap", _n_mols(filtered_df, filtered_df['homo_lumo_gap_eV'].notna())),
         ]
-
         if not filtered_bde_df.empty:
-            metrics += [
-                ("Total BDE values", len(filtered_bde_df)),
-                ("Parent molecules with BDE data", filtered_bde_df['Inchikey'].nunique()),
-            ]
+            metrics.append(("Total BDE values", len(filtered_bde_df)))
 
         n_cols = 4
         for row_start in range(0, len(metrics), n_cols):
             row_metrics = metrics[row_start:row_start + n_cols]
             cols = st.columns(n_cols, gap="small")
             for col, (label, value) in zip(cols, row_metrics):
-                col.metric(label, value)
+                col.metric(label, f"{value:,}")
+
     st.subheader("Structural diversity")
     with st.container(border=True):
 
@@ -169,13 +266,26 @@ else:
 
         class_row = st.columns(2, gap="medium")
         with class_row[0]:
-            st.caption(f"Structural motifs present (of {n_unique} unique molecules)")
-            fig = mt.plot_structural_class_counts(mol_df)
+            st.caption(f"Structural motifs present (of {n_unique:,} unique molecules)")
+            fig = mt.plot_structural_class_counts(filtered_df)
             mt.chart_with_expand(fig, key="struct_classes", base_width=440, expanded_width=900)
         with class_row[1]:
             st.caption("Carbon chain length distribution")
-            fig = mt.plot_histogram(mol_df, 'n_carbon')
+            fig = mt.plot_histogram(filtered_df.drop_duplicates(subset='Inchikey'), 'n_carbon')
             mt.chart_with_expand(fig, key="n_carbon", base_width=440, expanded_width=900)
+
+        fluor_row = st.columns(2, gap="medium")
+        with fluor_row[0]:
+            st.caption("Fluorination class (unique molecules)")
+            fig = mt.plot_categorical_counts(
+                filtered_df.drop_duplicates(subset='Inchikey'), 'fluorination_class')
+            mt.chart_with_expand(fig, key="fluor_class", base_width=440, expanded_width=900)
+        with fluor_row[1]:
+            st.caption("Species type (unique molecules)")
+            fig = mt.plot_categorical_counts(
+                filtered_df.drop_duplicates(subset='Inchikey'), 'species_type')
+            mt.chart_with_expand(fig, key="species_type", base_width=440, expanded_width=900)
+
     st.divider()
     left_col, right_col = st.columns(2, gap="medium")
 
@@ -185,34 +295,36 @@ else:
             row_a = st.columns(2, gap="small")
             with row_a[0]:
                 st.caption("By headgroup (unique molecules)")
-                if 'headgroup' in mol_df.columns:
-                    fig = mt.plot_categorical_counts(mol_df, 'headgroup')
-                    mt.chart_with_expand(fig, key="headgroup", base_width=340, expanded_width=800)
+                fig = mt.plot_categorical_counts(
+                    filtered_df.drop_duplicates(subset='Inchikey'), 'headgroup_display')
+                mt.chart_with_expand(fig, key="headgroup", base_width=340, expanded_width=800)
             with row_a[1]:
-                st.caption("By charge state (unique molecules)")
-                if 'charge_state' in mol_df.columns:
-                    fig = mt.plot_categorical_counts(mol_df, 'charge_state')
-                    mt.chart_with_expand(fig, key="charge_state", base_width=340, expanded_width=800)
+                st.caption("By charge (unique molecules)")
+                fig = mt.plot_categorical_counts(
+                    filtered_df.drop_duplicates(subset='Inchikey'), 'charge_class')
+                mt.chart_with_expand(fig, key="charge_class", base_width=340, expanded_width=800)
 
             st.divider()
 
             row_b = st.columns(2, gap="small")
             with row_b[0]:
                 st.caption("Fluorination ratio (unique molecules)")
-                fig = mt.plot_histogram(mol_df, 'fluorination_ratio')
+                fig = mt.plot_histogram(
+                    filtered_df.drop_duplicates(subset='Inchikey'), 'fluorination_ratio')
                 mt.chart_with_expand(fig, key="fluor_hist", base_width=340, expanded_width=800)
             with row_b[1]:
                 st.caption("Molecular weight (unique molecules)")
-                fig = mt.plot_histogram(mol_df, 'mw')
+                fig = mt.plot_histogram(
+                    filtered_df.drop_duplicates(subset='Inchikey'), 'mw')
                 mt.chart_with_expand(fig, key="mw_hist", base_width=340, expanded_width=800)
 
             row_c = st.columns(2, gap="small")
             with row_c[0]:
-                st.caption("Dipole moment (Debye) — one point per molecule x solvent")
+                st.caption("Dipole moment (Debye) — one point per molecule × solvent")
                 fig = mt.plot_histogram(filtered_df, 'dipole_moment_debye')
                 mt.chart_with_expand(fig, key="dipole_hist", base_width=340, expanded_width=800)
             with row_c[1]:
-                st.caption("HOMO-LUMO gap (eV) — one point per molecule x solvent")
+                st.caption("HOMO-LUMO gap (eV) — one point per molecule × solvent")
                 fig = mt.plot_histogram(filtered_df, 'homo_lumo_gap_eV')
                 mt.chart_with_expand(fig, key="gap_hist", base_width=340, expanded_width=800)
 
@@ -225,13 +337,14 @@ else:
                 default=['dipole_moment_debye', 'homo_lumo_gap_eV', 'fluorination_ratio'],
                 key="umap_props",
             )
-            color_options = ['headgroup', 'fluorination_ratio', 'charge_state', 'Solvent']
+            color_options = ['headgroup_display', 'fluorination_class', 'species_type',
+                             'charge_class', 'fluorination_ratio', 'Solvent']
             color_by = st.selectbox("Color by", options=color_options, key="umap_color")
 
             if len(umap_props) >= 2:
                 try:
                     umap_df, reducer, scaler = mt.compute_umap(filtered_df, umap_props)
-                    hover_cols = ['Inchikey', 'headgroup', 'Solvent'] + umap_props
+                    hover_cols = ['Inchikey', 'headgroup_display', 'Solvent'] + umap_props
                     umap_expanded = st.checkbox("Expand", key="expand_umap", value=False)
                     w, h = (1300, 1100) if umap_expanded else (900, 800)
                     fig = mt.plot_embedding_scatter_interactive(umap_df, 'UMAP1', 'UMAP2', color_by, hover_cols, width=w, height=h)
@@ -241,14 +354,17 @@ else:
                     st.warning(str(e))
             else:
                 st.info("Pick at least 2 properties to run UMAP.")
+
     st.divider()
     st.subheader("Redox and partition coefficients vs. fluorination")
-    st.caption(
-        "Redox potentials are solvent-specific, so those panels use every matching row. "
-        "logKow and logKaw are molecule-level and identical across solvents, so those "
-        "panels are deduplicated to one point per molecule."
-    )
     with st.container(border=True):
+        st.caption(
+            "Redox potentials are solvent-specific, so those panels use every matching row. "
+            "logKow and logKaw are molecule-level and identical across solvents, so those "
+            "panels are deduplicated to one point per molecule."
+        )
+        mol_level_df = filtered_df.drop_duplicates(subset='Inchikey')
+
         dist_row1 = st.columns(2, gap="small")
         with dist_row1[0]:
             fig, n = mt.plot_scatter_by_group(filtered_df, 'fluorination_ratio', 'oxidation_potential_V_vs_SHE')
@@ -261,13 +377,14 @@ else:
 
         dist_row2 = st.columns(2, gap="small")
         with dist_row2[0]:
-            fig, n = mt.plot_scatter_by_group(mol_df, 'fluorination_ratio', 'logKow')
+            fig, n = mt.plot_scatter_by_group(mol_level_df, 'fluorination_ratio', 'logKow')
             st.caption(f"logKow vs. fluorination ratio — n={n} molecules")
             mt.chart_with_expand(fig, key="kow_fluor", base_width=440, expanded_width=900, empty_message="No overlapping data for this combination.")
         with dist_row2[1]:
-            fig, n = mt.plot_scatter_by_group(mol_df, 'fluorination_ratio', 'logKaw')
+            fig, n = mt.plot_scatter_by_group(mol_level_df, 'fluorination_ratio', 'logKaw')
             st.caption(f"logKaw vs. fluorination ratio — n={n} molecules")
             mt.chart_with_expand(fig, key="kaw_fluor", base_width=440, expanded_width=900, empty_message="No overlapping data for this combination.")
+
     st.divider()
     st.subheader("Bond dissociation energies")
     if filtered_bde_df.empty:
@@ -284,6 +401,7 @@ else:
                 st.caption("BDE by bond type (top 8 most common)")
                 fig = mt.plot_boxplot_by_group(bde_enriched, 'BDE_wB97X-V', 'bond_type')
                 mt.chart_with_expand(fig, key="bde_bondtype", base_width=440, expanded_width=900)
+
     st.divider()
     st.subheader("Look up a molecule")
     with st.container(border=True):
@@ -344,13 +462,14 @@ else:
                                 st.caption("Structure diagram not shown for nearest-neighbor matches — table only.")
                         else:
                             st.info("No BDE data found for this molecule.")
+
     st.divider()
     st.subheader("Raw data")
     display_df = lookup_df if lookup_df is not None and len(lookup_df) else filtered_df
     showing_lookup = lookup_df is not None and len(lookup_df) > 0
 
     with st.expander("View table", expanded=showing_lookup):
-        st.write(f"Showing {'lookup result' if showing_lookup else 'all filtered rows'}: {len(display_df)} rows")
+        st.write(f"Showing {'lookup result' if showing_lookup else 'all filtered rows'}: {len(display_df):,} rows")
         st.dataframe(display_df, use_container_width=True)
         st.download_button(
             "Download this table as CSV",
@@ -358,6 +477,7 @@ else:
             file_name="main_table_export.csv",
             mime="text/csv",
         )
+
     st.divider()
     st.subheader("BDE table")
     if not filtered_bde_df.empty:
@@ -381,7 +501,7 @@ st.sidebar.markdown(
 
 <strong>Affiliations</strong><br>
 <a href="https://www.modelnglab.com/" target="_blank">Ng Lab</a><br>
-<a href="https://keithlab.pitt.edu/" target="_blank">Keith Lab</a>  
+<a href="https://keithlab.pitt.edu/" target="_blank">Keith Lab</a>
 
 <br>
 <strong>Model</strong><br>

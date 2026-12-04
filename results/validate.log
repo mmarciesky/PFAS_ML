@@ -1,5 +1,5 @@
 Found 6 matches with DFT data
-  MAE:  0.549 kcal/mol
-  RMSE: 0.649 kcal/mol
-  Bias: +0.190 kcal/mol
-  Max:  0.950 kcal/mol
+  MAE:  4.389 kcal/mol
+  RMSE: 9.248 kcal/mol
+  Bias: -3.270 kcal/mol
+  Max:  22.576 kcal/mol
