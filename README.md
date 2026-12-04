@@ -46,7 +46,7 @@ Production_PFAS_BDE_Predictor
 
 - **Algorithm**: XGBoost (hyperparameter tuned)
 - **Features**: Morgan fingerprints (radius=2, 2048 bits) + solvent encoding
-- **Training**: 700+ bonds from ωB97X-V/def2-TZVP DFT calculations
+- **Training**: 700+ bonds from ωB97X-V/def2-TZVPD DFT calculations (SMD implicit solvation)
 - **Cross-validation**: GroupKFold (by parent molecule)
 
 ### Model Comparison (Pre-Tuning)

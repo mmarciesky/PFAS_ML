@@ -3,7 +3,8 @@
 **Prepared:** 2026-12-03
 **Prepared by:** Nate (PFAS screening-platform project)
 **Encoding:** both CSVs are UTF-8, comma-separated, with a single header row.
-**Level of theory for everything in both files:** wB97X-V/def2-TZVPD
+**Level of theory for everything in both files:** wB97X-V/def2-TZVPD with SMD implicit
+solvation (gas-phase rows have no solvation model - see the `solvation_model` column)
 (the functional is *omega*-B97X-V; written here as `wB97X-V` in plain ASCII on purpose - see
 "Note on the omega character" at the end).
 
@@ -105,6 +106,7 @@ label (12,142 of 12,253), with zero mismatches and zero out-of-range indices. Th
 | `fragment_2_smiles` | SMILES, **may be blank** | the other fragment. Blank for the 111 ring bonds - breaking a ring bond gives one diradical, not two pieces. |
 | `bde_kcal_per_mol` | **kcal/mol** | the bond dissociation energy. This is the source column `BDE_wB97X-V`, unchanged. |
 | `level_of_theory` | constant `wB97X-V/def2-TZVPD` | |
+| `solvation_model` | `SMD` or blank | the implicit solvation model applied. Blank for gas-phase rows, which have none. |
 | `parent_geometry_has_imaginary_frequency` | `True` / `False` | see "imaginary frequencies" below |
 | `fragment_1_geometry_has_imaginary_frequency` | `True` / `False` | same flag for fragment 1 |
 | `fragment_2_geometry_has_imaginary_frequency` | `True`/`False`, **blank** for ring bonds | same flag for fragment 2 |
@@ -242,6 +244,7 @@ current files - see "Things worth a second look" below.)
 | `head_group_from_structure` | `Carboxylate`, `Sulphonate`, `Sulphonamide`, `Phosphate`, `Phosphonate`, `Alkoxide`, `Alcohol`, `No head group` | head group classified from the structure by RDKit SMARTS, first match wins, most specific first |
 | `geometry_has_imaginary_frequency` | `True` / `False` | see below. 299 of 2,833 rows are True. |
 | `level_of_theory` | constant `wB97X-V/def2-TZVPD` | |
+| `solvation_model` | `SMD` or blank | the implicit solvation model applied. Blank for gas-phase rows, which have none. |
 
 The `n_CF*` counts come from walking the atoms and counting fluorine neighbours per carbon,
 not from SMARTS matching - SMARTS double-counts (a CF3 registers as three CF2 matches) and
@@ -306,20 +309,21 @@ the non-gas rows. I did not take this on trust; what I checked:
   is asserted from the project documentation above, not read off these two files. It is stated
   as a constant column in both exports rather than silently assumed.
 
-**Caveats I could not resolve from the data:**
+**Confirmed by Nate, 4 December 2026:**
 
-- The basis set `def2-TZVPD` is not recorded in `main_table.csv` or `BDE_Table.csv`. It comes
-  from the project README and the app's About page. In `Neutral_table_full.csv` the method
-  name `wB97X-V` is stored without a basis set, while other methods there do carry one
-  (`PBEh-3c/Def2-TZVPD`, `M06-2X/6-311++G**`), so the basis for the reference method is
-  documentation, not data.
-- `ML\README.md` is internally inconsistent: one line says `def2-TZVPD` and another says
-  `def2-TZVP` (no D). The About page and the rest of the README say `def2-TZVPD`, so that is
-  what is written here.
-- The **solvent model** is not recorded in either source table. `Solvent` is only a label
-  (`Gas`/`Water`/`DMSO`/`OCT`). Other notebooks in the project mention SMD and CPCM, but I
-  could not tie a specific model to these rows, so no solvent-model column is claimed here.
-  Ask Nate before quoting one.
+- **Basis set: `def2-TZVPD`.** This settles the inconsistency in `ML\README.md`, where one line
+  says `def2-TZVPD` and another says `def2-TZVP` (no D). `def2-TZVPD` is correct; the `def2-TZVP`
+  line is a typo and should be fixed at source.
+- **Solvent model: `SMD`.** The `Solvent` column in these files is only the medium label
+  (`Gas` / `Water` / `DMSO` / `OCT`); the model applied to every non-gas row is SMD.
+
+So the full level of theory for every number in both files is:
+
+> **wB97X-V/def2-TZVPD, SMD implicit solvation** (gas-phase rows have no solvation model).
+
+Neither the basis set nor the solvent model is recorded as a column in `main_table.csv` or
+`BDE_Table.csv` - both come from Nate directly rather than from the data. Worth adding to the
+source tables so the next person does not have to ask.
 
 ### Note on the omega character
 
